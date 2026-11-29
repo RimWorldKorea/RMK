@@ -39,14 +39,14 @@
   <RimMarket.ShoppersForColonyStall>{0}의 쇼핑객들이 정착지 노점에 어떤 물건이 있는지 보러 왔습니다.</RimMarket.ShoppersForColonyStall>
   <RimMarket.ShoppersForBargains>{0}의 쇼핑객들이 이 정착지의 물건이 싸다는 소문을 듣고 저렴한 물건을 사러 왔습니다.</RimMarket.ShoppersForBargains>
   <RimMarket.Settings.InnPrice>시장 여관의 1박당 요금</RimMarket.Settings.InnPrice>
-  <RimMarket.Settings.InnPriceHint>시장 여관으로 지정한 침대에서 하룻밤을 보내는 투숙객 한 명당 요금입니다. 상인은 상단 경비원들의 요금을 내고, 쇼핑객은 자신의 요금을 냅니다. 형편없는 방에 비싼 요금을 매기면 손님들이 기억해 둡니다. 0으로 설정하면 무료로 운영합니다.</RimMarket.Settings.InnPriceHint>
+  <RimMarket.Settings.InnPriceHint>일반실의 기본 1박 요금입니다. 공동실은 절반, 특실은 두 배입니다. 각 정착지의 여관 장부에서 요금을 따로 설정할 수 있습니다. 상인은 상단 경비원들의 요금을 내고, 쇼핑객은 자기 몫을 냅니다. 0으로 설정하면 무료로 운영합니다.</RimMarket.Settings.InnPriceHint>
   <RimMarket.CommandInnBed>시장 여관</RimMarket.CommandInnBed>
   <RimMarket.CommandInnBedDesc>시장을 찾는 상인, 비번인 경비원, 지나가는 쇼핑객에게 이 침대를 빌려줍니다. 하룻밤마다 요금을 내고(모드 설정에서 가격 지정), 침대 옆에 은을 놓고 갑니다. 정착민, 수감자, 노예는 이용하지 않습니다. 좋은 개인실은 만족을 주지만, 헛간에 놓인 침낭은 그렇지 않습니다.</RimMarket.CommandInnBedDesc>
   <RimMarket.InnBedPrisonCell>감방은 여관으로 적합하지 않습니다.</RimMarket.InnBedPrisonCell>
   <RimMarket.InnBedHotelGuest>호텔 손님용 침대입니다. 먼저 호텔 지정을 해제하세요.</RimMarket.InnBedHotelGuest>
   <RimMarket.InnBedLocked>시장 여관으로 대여 중인 침대입니다. 먼저 시장 여관 지정을 해제하세요.</RimMarket.InnBedLocked>
-  <RimMarket.InnBedInspect>시장 여관: 1박당 {0} 은.</RimMarket.InnBedInspect>
-  <RimMarket.InnBedInspectFree>시장 여관: 무료.</RimMarket.InnBedInspectFree>
+  <RimMarket.InnBedInspect>시장 여관, {1}: 1박당 {0} 은.</RimMarket.InnBedInspect>
+  <RimMarket.InnBedInspectFree>시장 여관, {0}: 무료.</RimMarket.InnBedInspectFree>
   <RimMarket.InnBedLabel>여관 ({0})</RimMarket.InnBedLabel>
   <RimMarket.InnBedLabelFree>여관 (무료)</RimMarket.InnBedLabelFree>
   <RimMarket.ReportGoingToInn>여관 침대로 이동 중</RimMarket.ReportGoingToInn>
@@ -78,20 +78,13 @@
   <RimMarket.ShowSpotLabel>지점 표시</RimMarket.ShowSpotLabel>
   <RimMarket.ShowSpotDesc>바닥 표식을 표시하거나 숨깁니다. 어느 쪽이든 기능은 유지되며, 해당 칸을 클릭하면 선택할 수 있습니다.</RimMarket.ShowSpotDesc>
   <RimMarket.OpenMarketLabel>시장 개방</RimMarket.OpenMarketLabel>
-  <RimMarket.OpenMarketDesc>시장이 열려 있으면 도착한 무역 상단이 이 표식의 반경 안에 있는 빈 노점을 차지합니다. 닫으면 새 상단은 평소처럼 정착지 벽 밖에서 기다립니다. 이미 노점에 있는 상인은 떠날 때까지 머뭅니다.</RimMarket.OpenMarketDesc>
+  <RimMarket.OpenMarketDesc>시장이 열려 있으면 도착한 무역 상단이 이 표식으로 지정한 시장 구역에서 빈 노점을 차지합니다. 시장을 닫으면 새 상단은 평소처럼 정착지 벽 밖에서 기다립니다. 이미 노점에 있는 상인은 떠날 때까지 머뭅니다.</RimMarket.OpenMarketDesc>
   <RimMarket.FeeModeLabel>사용료: {0}</RimMarket.FeeModeLabel>
   <RimMarket.FeeModeDesc>이 시장에서 상인이 노점 사용료를 내는 방식입니다. 도착 시 사용료: 노점을 열기 전에 계산대에서 은으로 지불합니다. 사용료 없음: 무료로 이용합니다. 모드 설정을 따를 수도 있습니다.</RimMarket.FeeModeDesc>
   <RimMarket.FeeModeDescShare>매출 비례 사용료: 당신의 손님(Hospitality 또는 Hotels and Recreation)이 노점에서 쓴 돈 중 일부를 방문 기간 중 계산대에 놓고 갑니다. 당신이 직접 구매하는 물건에는 세금을 부과하지 않습니다.</RimMarket.FeeModeDescShare>
   <RimMarket.CloseMarketLabel>상인 즉시 철수</RimMarket.CloseMarketLabel>
   <RimMarket.CloseMarketDesc>이 시장의 노점에 있는 모든 상인을 즉시 집으로 돌려보냅니다. 짐을 챙겨 평소 경로로 떠납니다. 지도 내 다른 시장에는 영향을 주지 않으며, 이후에 찾아올 상단을 위한 시장 개방 상태도 바꾸지 않습니다.</RimMarket.CloseMarketDesc>
   <RimMarket.CloseMarketConfirm>지금 상인 {0}명을 돌려보내겠습니까?</RimMarket.CloseMarketConfirm>
-  <RimMarket.RadiusPlus>반경 {0} +</RimMarket.RadiusPlus>
-  <RimMarket.RadiusMinus>반경 {0} -</RimMarket.RadiusMinus>
-  <RimMarket.RadiusDesc>이 반경 안의 노점은 이 시장에 속합니다.</RimMarket.RadiusDesc>
-  <RimMarket.RadiusAuto>자동</RimMarket.RadiusAuto>
-  <RimMarket.RadiusAutoDesc>표식 주변의 벽, 울타리, 문에 맞춰 시장 광장의 범위를 설정합니다.</RimMarket.RadiusAutoDesc>
-  <RimMarket.QuarterNotEnclosed>표식에서 {0}칸 이내에 광장이 완전히 둘러싸여 있지 않습니다. 벽이나 울타리로 둘러싸거나 반경을 직접 설정하세요.</RimMarket.QuarterNotEnclosed>
-  <RimMarket.QuarterAutoFit>벽에 맞춰 시장 광장의 범위를 설정했습니다: {0}칸.</RimMarket.QuarterAutoFit>
   <RimMarket.MarketOpen>시장 개방 중</RimMarket.MarketOpen>
   <RimMarket.MarketClosed>새 상단을 받지 않는 중</RimMarket.MarketClosed>
   <RimMarket.MarkerStalls>노점: {0}개 (빈 노점 {1}개, 사용 중 {2}개)</RimMarket.MarkerStalls>
@@ -128,7 +121,7 @@
   <RimMarket.ColonyStallOrderLine>  {0}: 판매할 수량 {1}, 계산대 수량 {2}, 가치 {3}</RimMarket.ColonyStallOrderLine>
   <RimMarket.ColonyStallMoreOrders>  외 {0}개</RimMarket.ColonyStallMoreOrders>
   <RimMarket.StallSetupTitle>{0}: 판매 목록</RimMarket.StallSetupTitle>
-  <RimMarket.StallSetupIntro>계산대에 올릴 상품, 수량, 가격을 정하세요. 운반 담당자가 알아서 상품을 가져오며, 정한 수량을 모두 팔면 판매를 멈춥니다. 고객은 자신의 은으로 구매하며, 상품이 비쌀수록 그냥 지나치는 사람이 많아집니다.</RimMarket.StallSetupIntro>
+  <RimMarket.StallSetupIntro>계산대에 올릴 상품, 수량, 가격을 정하세요. 운반 담당자가 알아서 상품을 가져오며, 정한 수량을 모두 팔면 해당 상품의 판매를 멈춥니다. 자동 보충을 켜면 계산대에 정한 수량만큼 계속 채워 둡니다. 고객은 자기 은으로 값을 내며, 상품이 비쌀수록 그냥 지나치는 사람이 많아집니다.</RimMarket.StallSetupIntro>
   <RimMarket.StallSetupOnlyForSale>판매 상품만 표시</RimMarket.StallSetupOnlyForSale>
   <RimMarket.StallSetupItem>상품</RimMarket.StallSetupItem>
   <RimMarket.StallSetupAvailable>정착지 보유량</RimMarket.StallSetupAvailable>
@@ -136,9 +129,9 @@
   <RimMarket.StallSetupToSell>판매할 수량</RimMarket.StallSetupToSell>
   <RimMarket.StallSetupPrice>가격</RimMarket.StallSetupPrice>
   <RimMarket.StallSetupAll>전부</RimMarket.StallSetupAll>
-  <RimMarket.StallSetupAdjustTip>정착지가 보유한 물건 중 판매할 수량입니다. Shift: 한 번에 10개. Ctrl: 한 번에 100개. 전부: 모두 선택하며, 이미 전부 선택된 경우 모두 해제합니다.</RimMarket.StallSetupAdjustTip>
-  <RimMarket.StallSetupPriceHeaderTip>상품 가치 대비 판매 가격의 비율입니다. Shift: 한 번에 25%씩 조정합니다.</RimMarket.StallSetupPriceHeaderTip>
-  <RimMarket.StallSetupPriceTip>상품 가치의 {0}: 개당 {1} 은. 이 가격에서 상품을 마음에 들어 하는 고객이 구매할 확률은 {2}입니다.</RimMarket.StallSetupPriceTip>
+  <RimMarket.StallSetupAdjustTip>정착지가 보유한 물건 중 판매할 수량입니다. 자동 보충을 켜면 계산대에 유지할 수량을 뜻합니다. 칸에 수량을 직접 입력하거나 버튼으로 조절하세요. Shift를 누르면 한 번에 10개, Ctrl을 누르면 100개씩 조절합니다. '전부'를 누르면 모두 선택하고, 이미 전부 선택했다면 모두 해제합니다. 여러 줄의 '전부' 버튼을 가로질러 드래그하면 한꺼번에 설정할 수 있습니다.</RimMarket.StallSetupAdjustTip>
+  <RimMarket.StallSetupPriceHeaderTip>기본 판매가에 적용할 가격 비율입니다. 기본 게임과 마찬가지로 무기의 기본 판매가는 가치의 20%, 가구는 70%입니다. Shift를 누르면 한 번에 25%씩 조절합니다.</RimMarket.StallSetupPriceHeaderTip>
+  <RimMarket.StallSetupPriceTip>기본 판매가의 {0}: 개당 {1} 은. 이 가격에서 상품을 마음에 들어 하는 고객이 구매할 확률은 {2}입니다.</RimMarket.StallSetupPriceTip>
   <RimMarket.StallSetupSummary>{1}종류의 상품 {0}개를 판매합니다. 모두 팔리면 약 {2} 은을 받습니다.</RimMarket.StallSetupSummary>
   <RimMarket.StallSetupSummaryNone>아직 판매할 물건이 없습니다.</RimMarket.StallSetupSummaryNone>
   <RimMarket.StallSetupDrawOff>모드 설정에서 쇼핑객이 꺼져 있습니다. Hospitality 손님만 이곳에서 구매합니다.</RimMarket.StallSetupDrawOff>
@@ -298,7 +291,7 @@
   <RimMarket.AwayEndNormal>{0}(이)가 장사를 마치고 {1}의 노점을 철수합니다.</RimMarket.AwayEndNormal>
   <RimMarket.AwayEndPackedUp>{0}(이)가 {1}의 노점을 일찍 철수합니다.</RimMarket.AwayEndPackedUp>
   <RimMarket.AwayEndMoved>{0}(이)가 노점을 챙겨 {1}(을)를 떠났습니다.</RimMarket.AwayEndMoved>
-  <RimMarket.AwayEndSoldOut>{0}(이)가 {1} 시장에서 원하는 상품을 모두 팔아 짐을 챙깁니다.</RimMarket.AwayEndSoldOut>
+  <RimMarket.AwayEndSoldOut>{0}(이)가 {1} 시장에 내놓은 상품을 모두 팔아 짐을 챙깁니다.</RimMarket.AwayEndSoldOut>
   <RimMarket.AwayTakings>매출: 물건 {0}개를 팔아 {1} 은을 벌었으며, 그중 {2}(을)를 시장에 냈습니다.</RimMarket.AwayTakings>
   <RimMarket.AwayNoSales>아무것도 팔리지 않았습니다.</RimMarket.AwayNoSales>
   <RimMarket.Settings.SlaveAuctions>노예 경매</RimMarket.Settings.SlaveAuctions>
@@ -427,7 +420,6 @@
   <RimMarket.OrderStatusPacking>아직 상품을 모으고 있으며, 약 {0} 후 출발합니다.</RimMarket.OrderStatusPacking>
   <RimMarket.OrderLeft>주문한 상품이 {0}에서 출발했습니다. 이동에 약 {1} 걸립니다.</RimMarket.OrderLeft>
   <RimMarket.OrderArrivedLabel>특별 주문 도착</RimMarket.OrderArrivedLabel>
-  <RimMarket.OrderArrivedText>{1}에서 온 {0} 상단이 주문한 상품을 가져왔습니다: {2}.\n\n이미 운송비를 지불했으므로 노점 사용료는 면제됩니다. 종류별 주문 상품은 평소 가격에 판매합니다. 할인해 준다는 말은 없었습니다. 구매 공고로 주문한 상품은 이미 대금을 지불했으므로 바로 건네받습니다.</RimMarket.OrderArrivedText>
   <RimMarket.OrderTurnedBack>{1}에서 온 상단이 정착지 가장자리에서 기다리다 포기했습니다. 주문 비용 중 {2} 은이 반환됩니다.</RimMarket.OrderTurnedBack>
   <RimMarket.OrderCancelledGone>{0}(이)가 더 이상 {1}에서 주문 상품을 보내 줄 수 없습니다. {2} 은이 반환됩니다.</RimMarket.OrderCancelledGone>
   <RimMarket.OrderCancelledHostile>{0}(이)가 적대적으로 돌아서 {1}에서 보내기로 한 주문도 취소되었습니다. {2} 은이 반환됩니다. 적이 돈까지 돌려주는 일은 드뭅니다.</RimMarket.OrderCancelledHostile>
@@ -448,8 +440,6 @@
   <RimMarket.WantedSilverWord>{0} 은</RimMarket.WantedSilverWord>
   <RimMarket.WantedBarterWord>물물교환</RimMarket.WantedBarterWord>
   <RimMarket.WantedClosed>구매 공고가 종료되었습니다.</RimMarket.WantedClosed>
-  <RimMarket.WantedGizmo>구매 공고 ({0})</RimMarket.WantedGizmo>
-  <RimMarket.WantedGizmoDesc>구매 공고에 들어온 제안을 확인하고, 하나를 수락하거나 공고를 내립니다.</RimMarket.WantedGizmoDesc>
   <RimMarket.WantedBoardTitle>구매 공고에 들어온 제안</RimMarket.WantedBoardTitle>
   <RimMarket.WantedBoardHead>요청한 상품: {0}.</RimMarket.WantedBoardHead>
   <RimMarket.WantedBoardWaiting>아직 응답이 더 올 수 있습니다.</RimMarket.WantedBoardWaiting>
@@ -480,7 +470,6 @@
   <RimMarket.WantedBarterSilver>교환품이 없어 {0}(이)가 대신 {1} 은을 받았습니다.</RimMarket.WantedBarterSilver>
   <RimMarket.WantedBarterFailedLabel>물물교환 무산</RimMarket.WantedBarterFailedLabel>
   <RimMarket.WantedBarterFailedText>{0}(이)가 {1} 또는 {2} 은을 받으러 왔지만, 어느 쪽도 없었습니다. 주문한 상품은 건네주지 않으며, 이번 일을 기억할 것입니다.</RimMarket.WantedBarterFailedText>
-  <RimMarket.WantedHandedOver>{0}(이)가 주문한 상품을 건넸습니다: {1}.</RimMarket.WantedHandedOver>
   <RimMarket.AlertWantedOffers>공고에 들어온 제안: {0}</RimMarket.AlertWantedOffers>
   <RimMarket.AlertWantedOffersDesc>마을들이 구매 공고에 응답했습니다. 클릭해 제안을 확인하세요.</RimMarket.AlertWantedOffersDesc>
   <RimMarket.OrderTooManyLines>한 주문에는 최대 {0}종류의 상품을 담을 수 있습니다.</RimMarket.OrderTooManyLines>
@@ -511,7 +500,7 @@
   <RimMarket.ConvoyRepelled>{0}의 무역 수송대가 {1}(을)를 격퇴하고 다시 이동합니다. 몇 시간 늦어졌습니다.</RimMarket.ConvoyRepelled>
   <RimMarket.ConvoyPlundered>{0}의 무역 수송대가 {1}에게서 벗어났지만, 상품의 약 {2}(을)를 잃었습니다. 남은 상품을 가지고 계속 이동합니다.</RimMarket.ConvoyPlundered>
   <RimMarket.ConvoyLost>{0}의 무역 수송대가 {1}의 공격에 무너졌습니다. 다음 수송대는 예정대로 출발합니다.</RimMarket.ConvoyLost>
-  <RimMarket.ConvoyUnderAttack>{0}에게 공격받는 중! 전투는 약 {1} 후 끝날 것입니다.</RimMarket.ConvoyUnderAttack>
+  <RimMarket.ConvoyUnderAttack>{0}에게 공격받는 중! 약 {1} 동안 버틸 수 있습니다.</RimMarket.ConvoyUnderAttack>
   <RimMarket.ConvoyEscorted>호위와 함께 이동 중</RimMarket.ConvoyEscorted>
   <RimMarket.ConvoyPlunderedLine>도중에 상품의 약 {0}(을)를 잃음.</RimMarket.ConvoyPlunderedLine>
   <RimMarket.RouteNoTowns>수송대를 보낼 마을이 없습니다.</RimMarket.RouteNoTowns>
@@ -534,7 +523,6 @@
   <RimMarket.RouteGrudge>당신의 시장에 앙심을 품고 있음</RimMarket.RouteGrudge>
   <RimMarket.RouteLimit>무역로 한도에 도달함</RimMarket.RouteLimit>
   <RimMarket.RouteConvoyLeft>{1}(을)를 동반한 무역 수송대가 {0}에서 당신의 시장을 향해 출발했습니다. 약 {2} 후 도착할 것입니다.</RimMarket.RouteConvoyLeft>
-  <RimMarket.RouteConvoyWaiting>{0}의 무역 수송대가 정착지 가장자리에서 기다립니다. 당신의 시장에 이들의 적이 있습니다.</RimMarket.RouteConvoyWaiting>
   <RimMarket.RouteConvoyDelayed>{0}의 무역 수송대가 정착지에 도착했지만 아직 들어올 수 없습니다. 다시 시도할 것입니다.</RimMarket.RouteConvoyDelayed>
   <RimMarket.RouteConvoyTurnedBack>{0}의 무역 수송대가 기다리다 포기하고 집으로 돌아갔습니다.</RimMarket.RouteConvoyTurnedBack>
   <RimMarket.RouteStrike>{0}(은)는 시장에서 좋지 않은 하루를 보낸 뒤 무역로에 대한 신뢰를 잃어 가고 있습니다 ({1}/{2}).</RimMarket.RouteStrike>
@@ -551,7 +539,7 @@
   <RimMarket.Guide.GizmoLabel>안내서</RimMarket.Guide.GizmoLabel>
   <RimMarket.Guide.GizmoDesc>시장 안내서를 엽니다. 각 시설을 어디에 배치하는지, 이 지도에서 시장에 아직 필요한 것은 무엇인지, 상단이 아직 찾아오지 않는 이유를 확인할 수 있습니다.</RimMarket.Guide.GizmoDesc>
   <RimMarket.GuideLetterLabel>첫 시장</RimMarket.GuideLetterLabel>
-  <RimMarket.GuideLetterText>시장 표식을 놓았습니다. 이제 반경 안에 시장 노점을 몇 개 짓고, 각 계산대 끝의 상인 자리를 비워 두세요. 상단이 지도 가장자리에서 들어올 길도 확보하세요.\n\n표식을 선택하고 안내서를 누르면 시장에 아직 필요한 것과 상단이 찾아오지 않는 이유를 단계별로 확인할 수 있습니다.</RimMarket.GuideLetterText>
+  <RimMarket.GuideLetterText>시장 표식을 놓았습니다. 이제 시장 구역 안에 시장 노점을 몇 개 짓고, 각 계산대 끝의 상인 자리를 비워 두세요. 상단이 지도 가장자리에서 들어올 길도 확보하세요.\n\n표식을 선택하고 안내서를 누르면 시장에 아직 필요한 것과 상단이 찾아오지 않는 이유를 단계별로 확인할 수 있습니다.</RimMarket.GuideLetterText>
   <RimMarket.Guide.Title>시장 안내서</RimMarket.Guide.Title>
   <RimMarket.Guide.Progress>시장 준비: {1}단계 중 {0}단계 완료</RimMarket.Guide.Progress>
   <RimMarket.Guide.NoMap>정착지를 불러오면 시장의 상태를 확인할 수 있습니다.</RimMarket.Guide.NoMap>
@@ -568,18 +556,20 @@
   <RimMarket.Guide.PlaceAuction>경매 기둥 배치</RimMarket.Guide.PlaceAuction>
   <RimMarket.Guide.OpenSettings>설정 열기</RimMarket.Guide.OpenSettings>
   <RimMarket.Guide.MarkerTitle>시장 표식</RimMarket.Guide.MarkerTitle>
-  <RimMarket.Guide.MarkerBody>모든 것은 시장 표식에서 시작됩니다(구상 → 기타). 광장 한가운데에 놓으세요. 반경 안에 있는 모든 노점이 이 시장에 속합니다.\n\n표식을 선택해 한 번의 클릭으로 반경을 벽에 맞추고, 노점 사용료를 설정하거나 시장을 열고 닫으며, 평판을 확인하고 대장터 개최를 공고할 수 있습니다. 광장을 완성하면 표식을 숨길 수 있습니다.</RimMarket.Guide.MarkerBody>
+  <RimMarket.Guide.MarkerBody>모든 것은 시장 표식에서 시작됩니다(구상 → 시장). 광장 한가운데에 놓으세요. 시장 구역 안에 있는 모든 노점이 이 시장에 속합니다. 처음에는 표식을 중심으로 원형 구역이 지정됩니다.\n\n표식을 선택하면 보관 구역처럼 시장 구역을 직접 지정하거나 일부를 지울 수 있습니다. 노점 사용료를 설정하거나 시장을 열고 닫으며, 평판을 확인하고 대장터 개최를 공고할 수도 있습니다. 광장을 완성하면 표식을 숨길 수 있습니다.\n\n시장 구역은 표식에서 최대 30칸까지 지정할 수 있습니다. 더 큰 시장이 필요하거나 벽 안팎에 각각 시장을 열고 싶다면 표식을 더 놓으세요. 이 지도에도, 다른 지도에도 여러 개를 놓을 수 있습니다.</RimMarket.Guide.MarkerBody>
   <RimMarket.Guide.MarkerPlaced>이 지도에 시장 표식 있음</RimMarket.Guide.MarkerPlaced>
   <RimMarket.Guide.MarkerOpen>시장 개방 중</RimMarket.Guide.MarkerOpen>
   <RimMarket.Guide.StallsTitle>당신의 노점</RimMarket.Guide.StallsTitle>
-  <RimMarket.Guide.StallsBody>시장 표식의 반경 안에 시장 노점을 지으세요(구상 → 기타). 각 노점의 상인 자리는 비워 두어야 합니다. 계산대 끝에 있는 칸으로, 배치할 때 흰색 테두리로 표시됩니다.\n\n상단은 지도 가장자리에서 걸어 들어오고 우호적인 방문객처럼 문을 열 수 있습니다. 들어올 길을 확보하세요. 계산대는 재료의 색을 따르며, 차양은 노점을 선택해 칠할 수 있습니다.</RimMarket.Guide.StallsBody>
-  <RimMarket.Guide.StallInside>표식 반경 안에 노점이 하나 이상 있음</RimMarket.Guide.StallInside>
-  <RimMarket.Guide.StallNoneOutside>표식 반경 밖에 남은 노점 없음</RimMarket.Guide.StallNoneOutside>
+  <RimMarket.Guide.StallsBody>시장 구역 안에 시장 노점을 지으세요(구상 → 시장). 각 노점의 상인 자리는 비워 두어야 합니다. 계산대 끝에 있는 칸으로, 배치할 때 흰색 테두리로 표시됩니다.\n\n상단은 지도 가장자리에서 걸어 들어오고 우호적인 방문객처럼 문을 열 수 있습니다. 들어올 길을 확보하세요. 계산대는 재료의 색을 따르며, 차양은 노점을 선택해 칠할 수 있습니다.</RimMarket.Guide.StallsBody>
+  <RimMarket.Guide.StallInside>시장 구역 안에 노점이 하나 이상 있음</RimMarket.Guide.StallInside>
+  <RimMarket.Guide.StallNoneOutside>시장 구역 밖에 남은 노점 없음</RimMarket.Guide.StallNoneOutside>
   <RimMarket.Guide.StallSpotFree>모든 노점의 상인 자리가 비어 있음</RimMarket.Guide.StallSpotFree>
   <RimMarket.Guide.StallFromEdge>상단이 지도 가장자리에서 모든 노점까지 걸어올 수 있음</RimMarket.Guide.StallFromEdge>
   <RimMarket.Guide.StallThree>대장터를 위한 노점 3개 이상</RimMarket.Guide.StallThree>
   <RimMarket.Guide.SpotsTitle>야영지와 휴식 지점</RimMarket.Guide.SpotsTitle>
-  <RimMarket.Guide.SpotsBody>두 지점으로 광장을 정돈할 수 있습니다(구상 → 기타). 상단 야영지는 짐꾼 동물이 기다리는 곳입니다. 울타리로 둘러싸면 동물들이 그 안에 머뭅니다. 경비원 휴식 지점은 경비원 한 명이 노점을 지키는 동안 비번인 경비원들이 앉아서 잡담하고 식사하는 곳입니다.\n\n둘 다 선택 사항입니다. 없으면 동물과 경비원이 시장 바로 밖에서 기다립니다. 각 지점의 위치를 익힌 뒤 표식을 숨길 수 있습니다.</RimMarket.Guide.SpotsBody>
+  <RimMarket.Guide.SpotsBody>두 지점으로 광장을 정돈할 수 있습니다(구상 → 시장). 상단 야영지는 짐꾼 동물이 기다리는 곳입니다. 울타리로 둘러싸면 동물들이 그 안에 머뭅니다. 경비원 한 명이 노점을 지키는 동안 비번인 경비원들은 휴식 구역에 앉아 잡담을 나누고 식사하거나 탁상 게임을 하고 TV를 봅니다. 지점을 선택하면 보관 구역처럼 그 구역을 직접 지정할 수 있습니다.\n\n둘 다 선택 사항이며 시장 안팎 어디에든 놓을 수 있습니다. 상단은 가장 가까운 지점을 이용합니다. 지점이 없으면 동물과 경비원이 시장 바로 밖에서 기다립니다. 각 지점의 위치를 익힌 뒤에는 표식을 숨길 수 있습니다.
+
+시장 구역에 의자를 갖춘 탁자나 모닥불이 있으면 저녁에 모일 곳이 생깁니다. 상인, 비번인 경비원, 쇼핑객이 저녁 8시부터 잠자리에 들 때까지 그곳에 함께 앉아 시간을 보냅니다.</RimMarket.Guide.SpotsBody>
   <RimMarket.Guide.SpotCamp>짐꾼 동물을 위한 상단 야영지</RimMarket.Guide.SpotCamp>
   <RimMarket.Guide.SpotRest>호위 경비원을 위한 휴식 지점</RimMarket.Guide.SpotRest>
   <RimMarket.Guide.FeesTitle>사용료와 흥정</RimMarket.Guide.FeesTitle>
@@ -588,16 +578,16 @@
   <RimMarket.Guide.FeeHaggle>흥정: {0}</RimMarket.Guide.FeeHaggle>
   <RimMarket.Guide.FeeDay>시장 체류 기간: {0}</RimMarket.Guide.FeeDay>
   <RimMarket.Guide.ColonyStallTitle>정착지 노점</RimMarket.Guide.ColonyStallTitle>
-  <RimMarket.Guide.ColonyStallBody>어떤 노점에서든 정착지의 물건을 팔 수 있습니다. 노점을 선택해 정착지 노점으로 전환하세요. 판매 목록에는 정착지가 보유한 물건이 표시됩니다. 판매할 상품, 수량, 가격을 정하면 운반 담당자가 상품을 가져옵니다.\n\n우호적인 세력의 쇼핑객과 당신의 손님이 계산대에서 돈을 냅니다. 가격이 저렴할수록 쇼핑객이 더 자주 찾아옵니다.</RimMarket.Guide.ColonyStallBody>
+  <RimMarket.Guide.ColonyStallBody>어떤 노점에서든 정착지의 물건을 팔 수 있습니다. 노점을 선택해 정착지 노점으로 전환하세요. 판매 목록에는 정착지가 보유한 물건이 표시됩니다. 판매할 상품, 수량, 가격을 정하면 운반 담당자가 상품을 가져옵니다. 노점이 여러 개라면 한 곳을 설정한 뒤 판매 목록을 복사해 다른 노점에 붙여넣을 수 있습니다.\n\n우호적인 세력의 쇼핑객과 방문객이 계산대에서 값을 냅니다. 가격이 저렴할수록 쇼핑객이 더 자주 찾아옵니다. 같은 상품을 많이 팔면 며칠 동안 수요가 줄어드니 여러 종류를 골고루 판매하세요. 판매 목록에서 상품 이름 아래의 막대로 수요를 확인할 수 있습니다.</RimMarket.Guide.ColonyStallBody>
   <RimMarket.Guide.ColonyStallBuilt>정착지 노점 있음</RimMarket.Guide.ColonyStallBuilt>
   <RimMarket.Guide.ColonyStallStocked>판매 목록에 상품 있음</RimMarket.Guide.ColonyStallStocked>
   <RimMarket.Guide.InnTitle>여관</RimMarket.Guide.InnTitle>
-  <RimMarket.Guide.InnBody>어떤 침대든 여관 침대로 바꿀 수 있습니다. 침대를 선택하고 시장 여관 버튼을 누르세요. 상인, 경비원, 쇼핑객이 하룻밤마다 요금을 내며, 상단은 짐에 든 돈으로 지불합니다. 상인과 경비원이 침대를 우선 이용합니다.\n\n좋은 개인실은 시장의 매력을 높여 줍니다. 형편없는 방이나 비싼 요금은 반대의 영향을 줍니다.</RimMarket.Guide.InnBody>
+  <RimMarket.Guide.InnBody>어떤 침대든 여관 침대로 바꿀 수 있습니다. 침대를 선택하고 '정착민용' 버튼(정착민, 수감자, 노예용을 전환하는 버튼)을 눌러 '시장 여관'을 고르세요. 이데올로기 DLC가 없으면 '시장 여관' 버튼이 따로 표시됩니다. 여러 침대를 선택해 한꺼번에 설정할 수도 있습니다. 침대는 시장 구역 밖을 포함해 지도 어디에든 놓을 수 있습니다. 상인, 경비원, 쇼핑객이 하룻밤마다 요금을 내며, 상단은 짐에 든 은으로 지불합니다. 객실은 세 종류입니다. 공동실(여럿이 쓰거나 허름한 방)은 기본 요금의 절반, 일반실은 기본 요금, 특실(2인용 침대와 협탁이나 옷장이 있는 인상적인 개인실)은 두 배를 받습니다. 상인과 경비원이 침대를 우선 이용하며, 상인은 가장 좋은 방을 씁니다. 시장 표식이나 여관 침대에서 여관 장부를 열어 모든 침대를 확인하고 요금을 설정하거나 방명록에서 투숙객의 소감을 읽을 수 있습니다. 좋은 방에서 적정한 요금을 내고 잔 상인은 노점을 반나절 더 열어 둡니다. 여관에서 잔 경비원은 다음 날 도둑을 더 빨리 제압합니다.\n\n좋은 개인실은 시장의 매력을 높이고, 허름한 방이나 비싼 요금은 매력을 떨어뜨립니다. 적정한 요금을 내고 푹 잔 손님은 정착지에 조금 더 호의적인 태도로 떠납니다.</RimMarket.Guide.InnBody>
   <RimMarket.Guide.InnBed>여관 침대가 하나 이상 있음</RimMarket.Guide.InnBed>
   <RimMarket.Guide.FairTitle>대장터</RimMarket.Guide.FairTitle>
-  <RimMarket.Guide.FairBody>노점이 3개 이상 있으면 표식에서 사흘 뒤 열릴 대장터를 공고할 수 있습니다. 당일에는 최대 6개 상단이 동시에 자리를 잡고, 평소보다 두둑한 지갑을 가진 쇼핑객들이 몰려오며, 정착민들도 즐기러 찾아옵니다.\n\n저녁 6시에 심사위원들이 최고의 노점을 선정합니다. 밤 10시에는 풍등을 띄우며 대장터를 마칩니다. 대부분의 노점이 금속으로 지어졌다면 대신 불꽃놀이를 합니다.</RimMarket.Guide.FairBody>
+  <RimMarket.Guide.FairBody>노점이 3개 이상 있으면 표식에서 사흘 뒤 열릴 대장터를 공고할 수 있습니다. 당일에는 최대 6개 상단이 동시에 자리를 잡고, 평소보다 두둑한 지갑을 가진 쇼핑객들이 몰려옵니다. 노점이 많을수록 더 많은 손님이 찾아옵니다. 정착민들도 대장터를 즐기러 옵니다.\n\n저녁 6시에 심사위원들이 최고의 노점을 선정합니다. 밤 10시에는 풍등을 띄우며 대장터를 마칩니다. 대부분의 노점이 금속으로 지어졌다면 대신 불꽃놀이를 합니다.</RimMarket.Guide.FairBody>
   <RimMarket.Guide.AuctionTitle>노예 경매</RimMarket.Guide.AuctionTitle>
-  <RimMarket.Guide.AuctionBody>시장 안에 경매 기둥을 지으세요(구상 → 기타). 상단이 노예를 데려오면 두 시간 전에 경매를 공고하고, 구매자들이 기둥 앞에 앉으러 찾아옵니다. 각 노예의 시작 입찰가는 가치의 절반입니다.\n\n노예가 경매에 나와 있을 때 기둥을 선택하면 입찰할 수 있습니다. 더 높은 입찰이 없으면 보관 구역에서 은을 지불하고, 노예가 정착지에 합류합니다.</RimMarket.Guide.AuctionBody>
+  <RimMarket.Guide.AuctionBody>시장 안에 경매 기둥을 지으세요(구상 → 시장). 상단이 노예를 데려오면 두 시간 전에 경매를 공고하고, 구매자들이 기둥 앞에 앉으러 찾아옵니다. 각 노예의 시작 입찰가는 가치의 절반입니다.\n\n노예가 경매에 나와 있을 때 기둥을 선택하면 입찰할 수 있습니다. 더 높은 입찰이 없으면 보관 구역에서 은을 지불하고, 노예가 정착지에 합류합니다.</RimMarket.Guide.AuctionBody>
   <RimMarket.Guide.AuctionPost>경매 기둥 있음</RimMarket.Guide.AuctionPost>
   <RimMarket.Guide.RoutesTitle>무역로, 주문, 공고</RimMarket.Guide.RoutesTitle>
   <RimMarket.Guide.RoutesBody>통신기에서 무역로를 개설하거나, 수레 한 대 분량의 상품을 특별 주문하거나, 구매 공고를 낼 수 있습니다. 무역로를 열면 해당 마을에서 1~2주마다 수송대를 보냅니다. 구매 공고에는 며칠에 걸쳐 마을들이 응답하며, 표식에서 제안을 수락할 수 있습니다.\n\n당신의 상단도 우호적인 마을에서 하루 동안 노점을 운영할 수 있습니다.</RimMarket.Guide.RoutesBody>
@@ -644,4 +634,263 @@
   <RimMarket.DealsNoAway>노점을 운영하는 아군 상단이 없습니다. 우호적인 마을로 상단을 보내고, 도착하면 "시장 노점 운영"을 선택하세요.</RimMarket.DealsNoAway>
   <RimMarket.DealsHintComms>통신기에서 해당 세력과 대화해 개설, 폐쇄, 변경할 수 있습니다.</RimMarket.DealsHintComms>
   <RimMarket.DealsHintAway>상단은 장사가 끝나면 알아서 노점을 철수합니다.</RimMarket.DealsHintAway>
+  <RimMarket.Settings.ThiefReaction>도난 발생 시</RimMarket.Settings.ThiefReaction>
+  <RimMarket.Settings.ThiefReactionHint>도둑이 물건을 훔쳤을 때 게임 속도를 어떻게 조절할지 정합니다.\n\n속도 유지: 현재 속도를 유지합니다.\n보통 속도: 전투 때처럼 도둑을 잡거나 도둑이 떠날 때까지 보통 속도로 전환합니다.\n일시정지: 도난이 발생하는 즉시 게임을 일시정지합니다.</RimMarket.Settings.ThiefReactionHint>
+  <RimMarket.Settings.ThiefKeepSpeed>속도 유지</RimMarket.Settings.ThiefKeepSpeed>
+  <RimMarket.Settings.ThiefNormalSpeed>보통 속도</RimMarket.Settings.ThiefNormalSpeed>
+  <RimMarket.Settings.ThiefPause>일시정지</RimMarket.Settings.ThiefPause>
+  <RimMarket.Settings.NewsHint>RimMarket을 업데이트한 뒤 처음으로 정착지를 불러올 때 변경 사항을 한 번 보여 줍니다.</RimMarket.Settings.NewsHint>
+  <RimMarket.ShoppersRich>{0}에서 온 부유한 손님이 당신의 {1} 상품을 사러 왔습니다.</RimMarket.ShoppersRich>
+  <RimMarket.InnTierDorm>공동실</RimMarket.InnTierDorm>
+  <RimMarket.InnTierRoom>일반실</RimMarket.InnTierRoom>
+  <RimMarket.InnTierSuite>특실</RimMarket.InnTierSuite>
+  <RimMarket.InnTierDormDesc>여럿이 쓰는 방, 허름한 방, 또는 야외의 침대입니다.</RimMarket.InnTierDormDesc>
+  <RimMarket.InnTierRoomDesc>허름하지 않은 개인실입니다.</RimMarket.InnTierRoomDesc>
+  <RimMarket.InnTierSuiteDesc>2인용 침대와 협탁이나 옷장 같은 가구를 갖춘 인상적인 개인실입니다.</RimMarket.InnTierSuiteDesc>
+  <RimMarket.InnBedUnsupported>이 침대는 투숙객에게 내줄 수 없습니다</RimMarket.InnBedUnsupported>
+  <RimMarket.BuildMenuLabel>건설</RimMarket.BuildMenuLabel>
+  <RimMarket.BuildMenuDesc>구상 메뉴를 찾아볼 필요 없이 시장 건물을 바로 배치합니다. 노점, 상단 야영지, 경비원 휴식 지점, 경매 기둥을 배치할 수 있습니다.</RimMarket.BuildMenuDesc>
+  <RimMarket.BuildMenuLocked>아직 사용할 수 없음</RimMarket.BuildMenuLocked>
+  <RimMarket.InnStayLonger>{0}(이)가 여관에서 왕처럼 푹 쉬고는 노점을 반나절 더 열어 두기로 했습니다.</RimMarket.InnStayLonger>
+  <RimMarket.InnRegisterLabel>여관 장부</RimMarket.InnRegisterLabel>
+  <RimMarket.InnRegisterDesc>오늘 밤 누가 어디서 자는지, 침대마다 얼마나 벌었는지, 객실 유형별 요금과 방명록에 남은 투숙객의 소감을 한눈에 확인합니다.</RimMarket.InnRegisterDesc>
+  <RimMarket.InnRegisterTitle>여관 장부</RimMarket.InnRegisterTitle>
+  <RimMarket.InnRegisterSummary>오늘 밤 침대 {1}개 중 {0}개 사용 중. 지금까지 {3}박 동안 은 {2}개를 벌었습니다.</RimMarket.InnRegisterSummary>
+  <RimMarket.InnRegisterPrices>1박 요금</RimMarket.InnRegisterPrices>
+  <RimMarket.InnRegisterReset>기본값으로 되돌리기</RimMarket.InnRegisterReset>
+  <RimMarket.InnRegisterDefault>설정의 기본 요금은 은 {0}개입니다. Shift를 누르면 한 번에 25씩 조절합니다.</RimMarket.InnRegisterDefault>
+  <RimMarket.InnRegisterFree>무료</RimMarket.InnRegisterFree>
+  <RimMarket.InnRegisterBeds>침대</RimMarket.InnRegisterBeds>
+  <RimMarket.InnRegisterColRoom>유형</RimMarket.InnRegisterColRoom>
+  <RimMarket.InnRegisterColPrice>요금</RimMarket.InnRegisterColPrice>
+  <RimMarket.InnRegisterColTonight>오늘 밤</RimMarket.InnRegisterColTonight>
+  <RimMarket.InnRegisterColNights>숙박 일수</RimMarket.InnRegisterColNights>
+  <RimMarket.InnRegisterColEarned>수입</RimMarket.InnRegisterColEarned>
+  <RimMarket.InnRegisterJump>클릭하면 이 침대로 이동합니다.</RimMarket.InnRegisterJump>
+  <RimMarket.InnRegisterBook>방명록</RimMarket.InnRegisterBook>
+  <RimMarket.InnRegisterBookEmpty>아직 아무도 여기서 묵지 않았습니다.</RimMarket.InnRegisterBookEmpty>
+  <RimMarket.InnRegisterAverage>최근 {1}박 평균 {0}/5</RimMarket.InnRegisterAverage>
+  <RimMarket.InnReviewWho>{0} ({2} 출신 {1})</RimMarket.InnReviewWho>
+  <RimMarket.InnReviewStay>{0}, 은 {1}개, {2}/5점, {3} 전</RimMarket.InnReviewStay>
+  <RimMarket.InnRoleMerchant>상인</RimMarket.InnRoleMerchant>
+  <RimMarket.InnRoleGuard>상단 경비원</RimMarket.InnRoleGuard>
+  <RimMarket.InnRoleShopper>쇼핑객</RimMarket.InnRoleShopper>
+  <RimMarket.ReviewSuite>끝내주는 특실이군</RimMarket.ReviewSuite>
+  <RimMarket.ReviewFine>방이 정말 좋았어</RimMarket.ReviewFine>
+  <RimMarket.ReviewRoom>그럭저럭 깨끗했어</RimMarket.ReviewRoom>
+  <RimMarket.ReviewDorm>좀 북적였어</RimMarket.ReviewDorm>
+  <RimMarket.ReviewPoor>허름한 곳이군</RimMarket.ReviewPoor>
+  <RimMarket.ReviewOutdoors>하늘을 이불 삼아 잤지</RimMarket.ReviewOutdoors>
+  <RimMarket.ReviewPricey>너무 비쌌어</RimMarket.ReviewPricey>
+  <RimMarket.ReviewFair>값이 적당했어</RimMarket.ReviewFair>
+  <RimMarket.ReviewFree>게다가 공짜였어</RimMarket.ReviewFree>
+  <RimMarket.Settings.ExtraCaravans>시장 평판에 따른 추가 상단</RimMarket.Settings.ExtraCaravans>
+  <RimMarket.Settings.ExtraCaravansHint>평판이 좋은 시장에는 이야기꾼이 보내는 상단 외에도 이틀에 한 번꼴로 상단이 더 찾아올 수 있습니다. 값을 내리면 덜 자주 찾아오고, 0%로 설정하면 추가 상단이 오지 않습니다. 보기 드문 상인이 오거나 가격이 좋아지는 효과는 계속 적용됩니다.</RimMarket.Settings.ExtraCaravansHint>
+  <RimMarket.Settings.News>업데이트 소식</RimMarket.Settings.News>
+  <RimMarket.AreaPaintMarket>시장 구역 추가</RimMarket.AreaPaintMarket>
+  <RimMarket.AreaPaintDescMarket>보관 구역을 지정하듯 드래그해 시장 광장에 칸을 추가합니다. 직접 지정하면 기존 원형 구역을 대신합니다.</RimMarket.AreaPaintDescMarket>
+  <RimMarket.AreaEraseMarket>시장 구역 지우기</RimMarket.AreaEraseMarket>
+  <RimMarket.AreaEraseDescMarket>드래그해 시장 광장에서 칸을 뺍니다. 표식이 있는 칸은 항상 구역에 포함됩니다.</RimMarket.AreaEraseDescMarket>
+  <RimMarket.AreaKeepMarket>표식은 시장 구역 안에 있어야 합니다.</RimMarket.AreaKeepMarket>
+  <RimMarket.AreaPaintCamp>야영지 구역 추가</RimMarket.AreaPaintCamp>
+  <RimMarket.AreaPaintDescCamp>보관 구역을 지정하듯 드래그해 짐꾼 동물이 기다릴 칸을 추가합니다. 직접 지정하면 기존 원형 구역을 대신합니다.</RimMarket.AreaPaintDescCamp>
+  <RimMarket.AreaEraseCamp>야영지 구역 지우기</RimMarket.AreaEraseCamp>
+  <RimMarket.AreaEraseDescCamp>드래그해 야영지에서 칸을 뺍니다. 야영지 지점이 있는 칸은 항상 구역에 포함됩니다.</RimMarket.AreaEraseDescCamp>
+  <RimMarket.AreaKeepCamp>야영지 지점은 야영지 구역 안에 있어야 합니다.</RimMarket.AreaKeepCamp>
+  <RimMarket.AreaPaintGuard>경비원 휴식 구역 추가</RimMarket.AreaPaintGuard>
+  <RimMarket.AreaPaintDescGuard>보관 구역을 지정하듯 드래그해 비번인 경비원들이 앉아 잡담을 나누고 식사할 칸을 추가합니다. 직접 지정하면 기존 원형 구역을 대신합니다.</RimMarket.AreaPaintDescGuard>
+  <RimMarket.AreaEraseGuard>경비원 휴식 구역 지우기</RimMarket.AreaEraseGuard>
+  <RimMarket.AreaEraseDescGuard>드래그해 경비원 휴식 구역에서 칸을 뺍니다. 휴식 지점이 있는 칸은 항상 구역에 포함됩니다.</RimMarket.AreaEraseDescGuard>
+  <RimMarket.AreaKeepGuard>휴식 지점은 휴식 구역 안에 있어야 합니다.</RimMarket.AreaKeepGuard>
+  <RimMarket.AreaTooFar>너무 멉니다. 이 구역은 지점에서 최대 {0}칸까지 지정할 수 있습니다.</RimMarket.AreaTooFar>
+  <RimMarket.SwapSideLabel>상인 자리 바꾸기</RimMarket.SwapSideLabel>
+  <RimMarket.SwapSideDesc>상인 자리를 노점의 반대쪽 끝으로 옮깁니다.</RimMarket.SwapSideDesc>
+  <RimMarket.SwapSideBusy>상인이 이 노점을 사용 중입니다</RimMarket.SwapSideBusy>
+  <RimMarket.StallFightingHold>전투가 끝나면 짐을 챙길 예정</RimMarket.StallFightingHold>
+  <RimMarket.StallCopySetup>판매 목록 복사</RimMarket.StallCopySetup>
+  <RimMarket.StallCopySetupDesc>이 노점의 판매 목록을 복사합니다. 상품, 수량, 가격, 품질, 자동 보충과 비축 수량 설정이 포함됩니다. 다른 노점에 붙여넣으면 같은 설정을 적용합니다.</RimMarket.StallCopySetupDesc>
+  <RimMarket.StallPasteSetup>판매 목록 붙여넣기</RimMarket.StallPasteSetup>
+  <RimMarket.StallPasteSetupDesc>이 노점의 판매 목록을 복사한 목록으로 바꿉니다. 일반 노점은 정착지 노점으로 전환됩니다. 여러 노점을 선택하면 한꺼번에 설정할 수 있습니다.\n\n수량은 노점마다 적용됩니다. 판매 수량을 50개로 정한 목록을 노점 5곳에 붙여넣으면 총 250개를 팝니다.</RimMarket.StallPasteSetupDesc>
+  <RimMarket.ColonyStallRefillLine>  {0}: {1}개 유지, 계산대에 {2}개, 가치의 {3}</RimMarket.ColonyStallRefillLine>
+  <RimMarket.StallSetupQuality>품질</RimMarket.StallSetupQuality>
+  <RimMarket.StallSetupQualityTip>이 품질 범위에 해당하는 물건만 계산대에 올립니다. 질 낮은 물건을 처분하거나 좋은 물건만 골라 팔 수 있습니다.</RimMarket.StallSetupQualityTip>
+  <RimMarket.StallSetupNoneAround>현재 지도에 없습니다.</RimMarket.StallSetupNoneAround>
+  <RimMarket.QualityAny>모든 품질</RimMarket.QualityAny>
+  <RimMarket.QualityAnyShort>전체</RimMarket.QualityAnyShort>
+  <RimMarket.QualityOnly>{0}만</RimMarket.QualityOnly>
+  <RimMarket.QualityOrWorse>{0} 이하</RimMarket.QualityOrWorse>
+  <RimMarket.QualityOrBetter>{0} 이상</RimMarket.QualityOrBetter>
+  <RimMarket.QualityUpTo>최대 {0}</RimMarket.QualityUpTo>
+  <RimMarket.QualityFromShort>{0}+</RimMarket.QualityFromShort>
+  <RimMarket.StallSetupRefill>자동 보충</RimMarket.StallSetupRefill>
+  <RimMarket.StallSetupRefillTip>켜짐: 계산대에 이 수량을 유지하도록 상품이 팔릴 때마다 운반 담당자가 채웁니다. 판매 수량에 제한이 없습니다.\n꺼짐: 이 수량만큼 팔면 해당 상품 판매를 끝냅니다.\n\n여러 줄의 체크 상자를 드래그하면 한꺼번에 설정할 수 있습니다.</RimMarket.StallSetupRefillTip>
+  <RimMarket.StallSetupReserve>비축 수량</RimMarket.StallSetupReserve>
+  <RimMarket.StallSetupReserveTip>정착지에 이 수량만큼만 남으면 운반 담당자가 더 이상 노점으로 가져가지 않습니다. 남은 약까지 팔아 버리는 일을 막을 수 있습니다. 이미 계산대에 있는 상품은 계속 판매합니다.\n\nShift를 누르면 한 번에 10개, Ctrl을 누르면 100개씩 조절합니다.</RimMarket.StallSetupReserveTip>
+  <RimMarket.StallFreezerOn>냉동고 가동 중: 이 노점의 상품은 상하지 않습니다</RimMarket.StallFreezerOn>
+  <RimMarket.StallFreezerOff>냉동고 정지: 이 노점의 상품은 평소처럼 상합니다</RimMarket.StallFreezerOff>
+  <RimMarket.News.Title>RimMarket 업데이트 소식</RimMarket.News.Title>
+  <RimMarket.News3.Headline>시장 전용 탭이 생겼습니다</RimMarket.News3.Headline>
+  <RimMarket.News3.Body>시장 건물이 기타에서 나왔습니다. 이제 시장 표식, 노점, 상단 야영지, 경비원 휴식 지점, 경매 기둥을 구상 메뉴의 시장 탭에서 찾을 수 있습니다.
+
+Better Architect Menu를 사용 중이라면 세계 탭의 기타 바로 아래를 보세요.</RimMarket.News3.Body>
+  <RimMarket.News3.Also>상단이 다른 마을에서 노점을 열 때 판매 목록에서 선택을 해제한 물건은 다음에 노점을 열 때도 빠져 있습니다.</RimMarket.News3.Also>
+  <RimMarket.News.KeepShowing>업데이트 후 소식 표시</RimMarket.News.KeepShowing>
+  <RimMarket.RoundsLabel>노점을 돌며 거래</RimMarket.RoundsLabel>
+  <RimMarket.RoundsDesc>정착민 한 명을 보내 이 시장의 모든 상인과 거래합니다. 가장 가까운 곳부터 노점을 하나씩 돌며, 계산대마다 거래 창이 열립니다.</RimMarket.RoundsDesc>
+  <RimMarket.RoundsCount>상인 {0}명</RimMarket.RoundsCount>
+  <RimMarket.RoundsNobody>거래할 수 있는 상인이 없습니다</RimMarket.RoundsNobody>
+  <RimMarket.TradeNotNow>지금은 {0}(와)과 거래할 수 없습니다: {1}.</RimMarket.TradeNotNow>
+  <RimMarket.TradeWhyGone>이미 떠났습니다</RimMarket.TradeWhyGone>
+  <RimMarket.TradeWhyAsleep>자고 있습니다. 깨어난 뒤에 다시 오세요</RimMarket.TradeWhyAsleep>
+  <RimMarket.TradeWhyUnwell>몸 상태가 좋지 않습니다</RimMarket.TradeWhyUnwell>
+  <RimMarket.TradeWhyLeaving>떠날 준비를 하고 있습니다</RimMarket.TradeWhyLeaving>
+  <RimMarket.TradeWhyBusy>다른 일을 하고 있습니다. 잠시 뒤 다시 시도하세요</RimMarket.TradeWhyBusy>
+  <RimMarket.CaravanWaitsFighting>{0} 상단이 짐을 챙기려던 참에 전투가 벌어졌습니다. 전투가 끝날 때까지 노점에 머뭅니다.</RimMarket.CaravanWaitsFighting>
+  <RimMarket.CaravanWaitsDanger>{0} 상단이 정착지 벽 안에 갇혔습니다. 바깥의 위험을 알아차린 상단은 억지로 빠져나가는 대신 위험이 지나갈 때까지 기다립니다.</RimMarket.CaravanWaitsDanger>
+  <RimMarket.ChantOpen1>경매 물건 {0}번! {1}, {2} {3}! 첫 입찰 하실 분?</RimMarket.ChantOpen1>
+  <RimMarket.ChantOpen2>자, 경매 물건 {0}번입니다! {1}, {2} {3}! 아주 훌륭합니다!</RimMarket.ChantOpen2>
+  <RimMarket.ChantOpen3>경매 물건 {0}번! {1}, {2} {3}! 노새처럼 일합니다!</RimMarket.ChantOpen3>
+  <RimMarket.ChantOpen4>경매 물건 {0}번! {1}, 올해 이만한 {2} 인재는 또 못 봅니다!</RimMarket.ChantOpen4>
+  <RimMarket.ChantOpenPassion>경매 물건 {0}번! {1}, {2} {3}! 이 일이라면 아주 좋아합니다!</RimMarket.ChantOpenPassion>
+  <RimMarket.ChantOpenPlain>경매 물건 {0}번! {1}, 허리도 튼튼하고 이도 다 붙어 있습니다!</RimMarket.ChantOpenPlain>
+  <RimMarket.ChantMore1>{0}(은)는 {1}도 합니다! 수준이 {2}입니다!</RimMarket.ChantMore1>
+  <RimMarket.ChantMore2>여러분, {1}에도 솜씨가 좋습니다!</RimMarket.ChantMore2>
+  <RimMarket.ChantMore3>거기에 {1} {2}까지! 이만한 거래가 어디 있습니까!</RimMarket.ChantMore3>
+  <RimMarket.ChantMorePlain>건강하고, 밥도 적게 먹고, 군말도 없습니다!</RimMarket.ChantMorePlain>
+  <RimMarket.ChantWeak1>다만 {1}에는 영 소질이 없습니다!</RimMarket.ChantWeak1>
+  <RimMarket.ChantWeak2>{0}에게 {1}만큼은 맡기지 마세요. 제 말 믿으세요.</RimMarket.ChantWeak2>
+  <RimMarket.ChantWeak3>{1}요? 그건 영 아닙니다. 나머지는 잘해요!</RimMarket.ChantWeak3>
+  <RimMarket.ChantNudge1>자, {0}부터 시작합니다!</RimMarket.ChantNudge1>
+  <RimMarket.ChantNudge2>은 {0}개에 하실 분? 거저나 다름없습니다!</RimMarket.ChantNudge2>
+  <RimMarket.ChantNudge3>망설이지 마세요, {0}!</RimMarket.ChantNudge3>
+  <RimMarket.ChantBid1>{0}! {1} 부르실 분?</RimMarket.ChantBid1>
+  <RimMarket.ChantBid2>{0} 나왔습니다. {1} 하실 분?</RimMarket.ChantBid2>
+  <RimMarket.ChantBid3>{0}, {0} 나왔습니다. 이제 {1}, {1} 없습니까?</RimMarket.ChantBid3>
+  <RimMarket.ChantBid4>{0} 입찰! {1} 하실 분 없습니까?</RimMarket.ChantBid4>
+  <RimMarket.ChantGoingOnce>{0}, 한 번…</RimMarket.ChantGoingOnce>
+  <RimMarket.ChantGoingTwice>{0}, 두 번…</RimMarket.ChantGoingTwice>
+  <RimMarket.ChantLastCall>마지막 기회, 은 {0}개!</RimMarket.ChantLastCall>
+  <RimMarket.ChantSold1>낙찰! 은 {0}개입니다!</RimMarket.ChantSold1>
+  <RimMarket.ChantSold2>{0}에 낙찰!</RimMarket.ChantSold2>
+  <RimMarket.ChantSold3>{0}에 낙찰! 거래해 주셔서 감사합니다!</RimMarket.ChantSold3>
+  <RimMarket.ChantNoTakers1>아무도 안 계십니까? 아쉽군요.</RimMarket.ChantNoTakers1>
+  <RimMarket.ChantNoTakers2>아무도 없어요? 그럼 다음으로 넘어갑니다.</RimMarket.ChantNoTakers2>
+  <RimMarket.Cry1>{0}! 와서 보고 가세요!</RimMarket.Cry1>
+  <RimMarket.Cry2>좋은 {0}, 값도 적당합니다!</RimMarket.Cry2>
+  <RimMarket.Cry3>{0}, 여기 있습니다!</RimMarket.Cry3>
+  <RimMarket.Cry4>{0} 찾으시는 분?</RimMarket.Cry4>
+  <RimMarket.Cry5>이 변방에서 제일가는 {0}입니다!</RimMarket.Cry5>
+  <RimMarket.Cry6>{0}! 금방 동납니다!</RimMarket.Cry6>
+  <RimMarket.Cry7>이 {0} 좀 보고 가세요!</RimMarket.Cry7>
+  <RimMarket.Cry8>{0} 팝니다!</RimMarket.Cry8>
+  <RimMarket.Cry9>좋은 {0}, 좋은 가격!</RimMarket.Cry9>
+  <RimMarket.Cry10>{0} 찾으세요? 여기 있습니다!</RimMarket.Cry10>
+  <RimMarket.Cry11>거기 손님! {0} 필요하세요?</RimMarket.Cry11>
+  <RimMarket.Cry12>길에서 막 들여온 {0}입니다!</RimMarket.Cry12>
+  <RimMarket.Cry13>이런 {0} 상품은 다른 데서 못 구합니다!</RimMarket.Cry13>
+  <RimMarket.Cry14>{0}! 생각보다 쌉니다!</RimMarket.Cry14>
+  <RimMarket.Cry15>가까이 오세요, 구경은 공짜입니다!</RimMarket.Cry15>
+  <RimMarket.Cry16>철수 전에 마지막 {0}입니다!</RimMarket.Cry16>
+  <RimMarket.MoteGotYouRested>잡았다! 푹 자고 오길 잘했네!</RimMarket.MoteGotYouRested>
+  <RimMarket.MessageThiefArrested>{0}(이)가 도둑 {1}(을)를 붙잡았습니다. 물건은 상인에게 돌아갑니다.</RimMarket.MessageThiefArrested>
+  <RimMarket.Settings.CaptionHegemony>Hegemony</RimMarket.Settings.CaptionHegemony>
+  <RimMarket.Settings.HegemonyPrices>외지 노점에 현지 가격 적용</RimMarket.Settings.HegemonyPrices>
+  <RimMarket.Settings.HegemonyPricesHint>다른 마을의 노점에서는 Hegemony가 정한 현지 가격으로 상품을 팝니다. 그 마을에서 부족한 상품은 비싸고, 풍부한 상품은 쌉니다.</RimMarket.Settings.HegemonyPricesHint>
+  <RimMarket.Settings.HegemonyStock>판매한 상품을 마을 재고에 추가</RimMarket.Settings.HegemonyStock>
+  <RimMarket.Settings.HegemonyStockHint>외지 노점에서 판 건설 재료와 그 밖에 Hegemony에서 취급하는 상품은 마을 재고에 들어갑니다. 끄면 Hegemony가 없을 때처럼 상품이 사라집니다.</RimMarket.Settings.HegemonyStockHint>
+  <RimMarket.Settings.HegemonyGoodwill>노점 판매를 무역으로 집계</RimMarket.Settings.HegemonyGoodwill>
+  <RimMarket.Settings.HegemonyGoodwillHint>정착지 노점과 외지 노점에서의 판매, 경매 낙찰이 기본 거래 창에서의 거래처럼 Hegemony의 무역 우호도에 반영됩니다.</RimMarket.Settings.HegemonyGoodwillHint>
+  <RimMarket.Settings.HegemonyTerritory>적대 세력 영토에서의 매복</RimMarket.Settings.HegemonyTerritory>
+  <RimMarket.Settings.HegemonyTerritoryHint>적대 세력이 영유권을 주장하는 땅을 지나는 무역 수송대는 그 세력의 매복 공격을 받을 수 있습니다.</RimMarket.Settings.HegemonyTerritoryHint>
+  <RimMarket.AwayGoodsLabel>노점 상품</RimMarket.AwayGoodsLabel>
+  <RimMarket.AwayGoodsDesc>계산대에 올릴 물건과 짐에 남겨 둘 물건을 고릅니다.</RimMarket.AwayGoodsDesc>
+  <RimMarket.AwayGoodsTitle>{0}의 아군 노점</RimMarket.AwayGoodsTitle>
+  <RimMarket.AwayGoodsIntro>짐에 남겨 둘 물건은 선택을 해제하세요. 나머지는 계산대에 올립니다. 식량과 약품은 판매 목록에서 항상 제외됩니다. 상단의 '노점 상품' 버튼을 눌러 언제든 바꿀 수 있습니다. 선택을 해제한 물건은 다음 노점에서도 빠져 있습니다.</RimMarket.AwayGoodsIntro>
+  <RimMarket.AwayGoodsSellAll>전부 판매</RimMarket.AwayGoodsSellAll>
+  <RimMarket.AwayGoodsKeepAll>전부 보관</RimMarket.AwayGoodsKeepAll>
+  <RimMarket.AwayGoodsItem>상품</RimMarket.AwayGoodsItem>
+  <RimMarket.AwayGoodsCount>수량</RimMarket.AwayGoodsCount>
+  <RimMarket.AwayGoodsValue>가치</RimMarket.AwayGoodsValue>
+  <RimMarket.AwayGoodsSell>판매</RimMarket.AwayGoodsSell>
+  <RimMarket.AwayGoodsSummary>총 {1}종 중 {0}종을 계산대에 올렸습니다. 가치는 은 약 {2}개입니다.</RimMarket.AwayGoodsSummary>
+  <RimMarket.AuctionBuyerGone>구매자가 떠났거나 대금을 낼 수 없어 {0}의 낙찰이 취소되었습니다. 노예상은 경매에 내놓은 노예를 데려갑니다.</RimMarket.AuctionBuyerGone>
+  <RimMarket.Settings.Difficulty>시장 난이도</RimMarket.Settings.Difficulty>
+  <RimMarket.Settings.DifficultyHint>시장에서 은을 벌기가 얼마나 어려운지 정합니다.\n\n쉬움: 노점의 판매가가 조금 높고 수요가 천천히 줄어듭니다. 쇼핑객이 더 많은 은을 가져오고, 도둑이 덜 찾아옵니다.\n보통: 기본 설정입니다.\n어려움: 노점의 판매가가 조금 낮고 수요가 빠르게 줄어듭니다. 쇼핑객이 가져오는 은은 줄고, 수입을 노리는 도둑은 더 자주 찾아옵니다.</RimMarket.Settings.DifficultyHint>
+  <RimMarket.DifficultyRelaxed>쉬움</RimMarket.DifficultyRelaxed>
+  <RimMarket.DifficultyStandard>보통</RimMarket.DifficultyStandard>
+  <RimMarket.DifficultyTough>어려움</RimMarket.DifficultyTough>
+  <RimMarket.MarkerWealthThieves>시장 수입 소문에 도둑이 몰려듭니다: ×{0}</RimMarket.MarkerWealthThieves>
+  <RimMarket.Settings.MarketSaturation>같은 상품을 많이 팔면 수요 감소</RimMarket.Settings.MarketSaturation>
+  <RimMarket.Settings.MarketSaturationHint>정착지 노점에서 같은 물건을 많이 팔면 수요가 줄어 팔리는 빈도와 가격이 떨어집니다. 수요는 며칠에 걸쳐 회복되니 여러 상품을 골고루 판매하세요. Vanilla Trading Expanded를 쓰면 가격은 해당 모드에서 이미 내리므로 이 설정은 판매 확률만 낮춥니다.</RimMarket.Settings.MarketSaturationHint>
+  <RimMarket.Settings.SellTainted>정착지 노점에 시체에서 벗긴 의류 진열</RimMarket.Settings.SellTainted>
+  <RimMarket.Settings.SellTaintedHint>끄면 시체에서 벗긴 의류를 정착지 노점에 올리지 않습니다. 판매와 자동 보충 대상에서 모두 빠집니다.</RimMarket.Settings.SellTaintedHint>
+  <RimMarket.Settings.EveningGathering>시장에서 보내는 저녁</RimMarket.Settings.EveningGathering>
+  <RimMarket.Settings.EveningGatheringHint>저녁 8시부터 잠자리에 들 때까지 상인, 비번인 경비원, 쇼핑객이 시장 구역의 탁자나 불이 붙은 모닥불에 함께 둘러앉습니다. 그동안 노점은 비워 두지만, 정착민이 거래하러 오면 상인이 돌아옵니다. 시장에 탁자나 모닥불이 없으면 모이지 않습니다.</RimMarket.Settings.EveningGatheringHint>
+  <RimMarket.StallSetupDemandTip>수요: {0}. 이 상품을 팔 때마다 수요가 줄고, 며칠에 걸쳐 회복됩니다. 수요가 낮으면 더 드물게, 더 싼값에 팔립니다.</RimMarket.StallSetupDemandTip>
+  <RimMarket.StallSetupDemandVte>Vanilla Trading Expanded를 쓰면 수요는 판매 빈도에만 영향을 줍니다. 가격은 해당 모드의 시장을 따릅니다.</RimMarket.StallSetupDemandVte>
+  <RimMarket.FairGuestsLabel>대장터 손님</RimMarket.FairGuestsLabel>
+  <RimMarket.FairGuestsDesc>전령이 대장터에 초대할 세력을 정합니다.</RimMarket.FairGuestsDesc>
+  <RimMarket.FairGuestsTitle>대장터 손님</RimMarket.FairGuestsTitle>
+  <RimMarket.FairGuestsIntro>선택을 해제한 세력의 상단과 쇼핑객은 대장터가 열리는 동안 찾아오지 않습니다. 서로 전쟁 중인 세력은 같은 시장을 이용하지 않으므로 한쪽을 초대하지 않으면 다른 쪽은 노점에 계속 머무를 수 있습니다.</RimMarket.FairGuestsIntro>
+  <RimMarket.FairGuestsInviteAll>모두 초대</RimMarket.FairGuestsInviteAll>
+  <RimMarket.FairGuestsInviteNone>모두 초대 해제</RimMarket.FairGuestsInviteNone>
+  <RimMarket.FairGuestsFaction>세력</RimMarket.FairGuestsFaction>
+  <RimMarket.FairGuestsGoodwill>우호도</RimMarket.FairGuestsGoodwill>
+  <RimMarket.FairGuestsEnemies>전쟁 중인 상대</RimMarket.FairGuestsEnemies>
+  <RimMarket.FairGuestsInvited>초대</RimMarket.FairGuestsInvited>
+  <RimMarket.FairGuestsSummary>총 {1}개 세력 중 {0}개 초대.</RimMarket.FairGuestsSummary>
+  <RimMarket.Settings.WantedPrice>구매 공고 가격</RimMarket.Settings.WantedPrice>
+  <RimMarket.Settings.WantedPriceHint>세력이 구매 공고에 응할 때 요구하는 은이나 물품의 양에 적용할 배율을 정합니다.</RimMarket.Settings.WantedPriceHint>
+  <RimMarket.OrderArrivedFamilyText>{1}에서 온 {0} 상단이 주문한 상품을 가져왔습니다: {2}.
+
+상품은 상단의 짐꾼 동물에 실려 있으며 평소 가격에 팝니다. 할인해 준다는 말은 없었습니다. 상단의 노점에서 거래해 원하는 만큼 사세요. 남은 물건은 상단이 다시 가져갑니다.
+
+이미 운송비를 지불했으므로 노점 사용료는 면제됩니다.</RimMarket.OrderArrivedFamilyText>
+  <RimMarket.OrderArrivedPaidText>{1}에서 온 {0} 상단이 주문한 상품을 가져왔습니다: {2}.
+
+당신이 지불할 몫은 이미 치렀습니다. 상단은 노점을 차리자마자, 늦어도 몇 시간 안에 노점 옆에서 상품을 건넵니다. 상품을 넘겨준 위치는 편지로 알려 줍니다.
+
+이미 운송비를 지불했으므로 노점 사용료는 면제됩니다.</RimMarket.OrderArrivedPaidText>
+  <RimMarket.WantedCallBoard>구매 공고 보기</RimMarket.WantedCallBoard>
+  <RimMarket.WantedCountTip>수량을 입력하고 Enter를 누르거나 다른 곳을 클릭하세요. Shift를 누르면 한 번에 10개씩, Ctrl을 누르면 100개씩 버튼으로 조절할 수 있습니다.</RimMarket.WantedCountTip>
+  <RimMarket.WantedHandedOverLabel>주문 상품 인도 완료</RimMarket.WantedHandedOverLabel>
+  <RimMarket.WantedHandedOverText>{0}(이)가 노점 옆에 주문한 상품을 넘겨주었습니다: {1}.
+
+이제 당신의 물건입니다. 운반 담당자가 보관 장소로 옮깁니다. 이 편지에서 상품이 있는 곳으로 바로 이동할 수도 있습니다.</RimMarket.WantedHandedOverText>
+  <RimMarket.RouteSeaOption>{0} ({1}타일, 약 {2}, {3})</RimMarket.RouteSeaOption>
+  <RimMarket.RouteRiskSea>해상 이동, 매복 없음</RimMarket.RouteRiskSea>
+  <RimMarket.ConvoyUnderAttackHelped>{0}에게 공격받는 중! 정착민들이 수송대와 함께 싸우고 있습니다.</RimMarket.ConvoyUnderAttackHelped>
+  <RimMarket.ConvoyBySea>해상으로 이동 중입니다.</RimMarket.ConvoyBySea>
+  <RimMarket.ConvoyAmbushedLabel>수송대 매복 공격</RimMarket.ConvoyAmbushedLabel>
+  <RimMarket.ConvoyAmbushedHelp>{0}에서 온 무역 수송대가 {1}의 매복 공격을 받았습니다!\n\n수송대는 원형으로 진을 쳤으며 약 {2} 동안 버틸 수 있습니다. 상단을 보내 도와주거나 수송대가 알아서 대응하도록 둘 수 있습니다.</RimMarket.ConvoyAmbushedHelp>
+  <RimMarket.HelpConvoy>수송대 지원</RimMarket.HelpConvoy>
+  <RimMarket.HelpingConvoy>{0}에서 온 수송대를 도우러 가는 중</RimMarket.HelpingConvoy>
+  <RimMarket.HelpNotAtWar>{0}(와)과 전쟁 중이 아닙니다</RimMarket.HelpNotAtWar>
+  <RimMarket.HelpNoRoom>그곳에서 이미 다른 일이 진행 중입니다</RimMarket.HelpNoRoom>
+  <RimMarket.HelpFailed>수송대 전투를 시작할 수 없습니다. 수송대가 스스로 대응해야 합니다.</RimMarket.HelpFailed>
+  <RimMarket.ConvoyBattleLabel>공격받는 수송대</RimMarket.ConvoyBattleLabel>
+  <RimMarket.ConvoyBattleText>{0}(이)가 {1}에서 온 수송대를 발견했습니다. 수송대는 원형으로 진을 치고 {2}의 공격에 맞서고 있습니다.\n\n{3}(을)를 살리고 공격자들을 몰아내세요. 상인이 죽거나 끌려가면 수송대를 잃습니다.</RimMarket.ConvoyBattleText>
+  <RimMarket.ConvoySavedLabel>수송대 구조</RimMarket.ConvoySavedLabel>
+  <RimMarket.ConvoySavedText>공격자들이 물러났습니다. {0}에서 온 상인들은 부상자들을 태우고 다시 길을 떠납니다.\n\n{1}(은)는 이 일을 잊지 않을 것입니다. 우호도 +{2}.</RimMarket.ConvoySavedText>
+  <RimMarket.ConvoySavedFee>이들이 도착하면 노점 사용료를 면제합니다.</RimMarket.ConvoySavedFee>
+  <RimMarket.ConvoyFellLabel>수송대 손실</RimMarket.ConvoyFellLabel>
+  <RimMarket.ConvoyFellText>{0}에서 온 상인이 사라져 수송대도 흩어졌습니다. 수송대가 운반하던 물건은 주변에 널려 있어 누구든 가져갈 수 있습니다.</RimMarket.ConvoyFellText>
+  <RimMarket.WantedTownGone>상대 마을이 사라졌습니다.</RimMarket.WantedTownGone>
+  <RimMarket.ConvoyBlockedLabel>대기 중인 수송대</RimMarket.ConvoyBlockedLabel>
+  <RimMarket.ConvoyBlockedText>{0}({1})에서 온 무역 수송대가 정착지 가장자리에 도착했습니다. 지금 지도에는 {2} 소속 사람들이 있으며, 이들은 {1}(와)과 전쟁 중입니다.\n\n수송대는 스스로 들어오지 않습니다. 최대 하루 동안 기다렸다가 돌아갑니다.\n\n그래도 수송대를 들여보낼 수 있습니다. 양측이 마주치면 싸움이 벌어질 수 있습니다.</RimMarket.ConvoyBlockedText>
+  <RimMarket.ConvoyLetIn>들여보내기</RimMarket.ConvoyLetIn>
+  <RimMarket.ConvoyKeepWaiting>계속 기다리게 하기</RimMarket.ConvoyKeepWaiting>
+  <RimMarket.RouteClosedNoCaravans>{0}(와)과의 무역로가 폐쇄되었습니다. {1}에는 당신의 정착지까지 올 수 있는 상단이 없습니다.</RimMarket.RouteClosedNoCaravans>
+  <RimMarket.OrderParcelRefunded>{0}의 배달원이 주문한 상품을 건네기 전에 떠났습니다. 은 {1}개를 돌려받습니다.</RimMarket.OrderParcelRefunded>
+  <RimMarket.OrderNoCaravans>{0}에는 당신의 정착지까지 올 수 있는 상단이 없어 {1}에 넣은 주문이 취소됩니다. 은 {2}개 전액을 돌려받습니다.</RimMarket.OrderNoCaravans>
+  <RimMarket.Guide.StallResearch>시장 노점 연구 완료</RimMarket.Guide.StallResearch>
+  <RimMarket.Guide.SpotEvening>저녁에 모일 수 있도록 시장 구역에 탁자나 모닥불이 있음</RimMarket.Guide.SpotEvening>
+  <RimMarket.Guide.FeeDifficulty>시장 난이도: {0}</RimMarket.Guide.FeeDifficulty>
+  <RimMarket.Guide.HegemonyTitle>Hegemony</RimMarket.Guide.HegemonyTitle>
+  <RimMarket.Guide.HegemonyBody>Hegemony를 사용하면 거래하는 마을마다 실제 재고가 생깁니다.\n\n아군 상단이 마을에 노점을 열면 현지 가격으로 상품을 팝니다. 그 마을에서 부족한 상품은 비싸고, 풍부한 상품은 쌉니다. 판매한 재료는 마을 재고에 추가됩니다.\n\n정착지 노점과 외지 노점에서의 판매, 경매 낙찰이 기본 거래 창에서의 거래처럼 Hegemony의 무역 우호도에 반영됩니다.\n\n적대 세력의 영토를 지나는 무역 수송대는 그 세력의 매복 공격을 받을 수 있습니다.\n\n무역 설정에서 각 기능을 따로 끌 수 있습니다.</RimMarket.Guide.HegemonyBody>
+  <RimMarket.Guide.SettingState>{0}: {1}</RimMarket.Guide.SettingState>
+  <RimMarket.Guide.DiagRoomNoLimit>상인이 더 들어올 자리 있음 (거래 중 {0}명, 인원 제한 없음)</RimMarket.Guide.DiagRoomNoLimit>
+  <RimMarket.Guide.DiagWeather>현재 기온에 이곳으로 올 수 있는 세력: {1}개 중 {0}개</RimMarket.Guide.DiagWeather>
+  <RimMarket.Guide.DiagWeatherNone>바깥이 너무 춥거나 더워 이곳으로 올 수 있는 세력이 없습니다</RimMarket.Guide.DiagWeatherNone>
+  <RimMarket.Guide.DiagCondition>{0} 때문에 방문객과 상단이 오지 못합니다</RimMarket.Guide.DiagCondition>
 </LanguageData>
