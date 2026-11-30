@@ -1,0 +1,775 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MF.AshenCatalysis.Label>계통 데이터 촉매</MF.AshenCatalysis.Label>
+  <MF.AshenCatalysis.Description>지도에서 성숙시킬 식물 집단을 선택합니다. 비용은 남은 성장량·식물 영양가·기본 수확량에 따라 계산됩니다. 합계는 올림하며 최소 기계 데이터 20입니다.</MF.AshenCatalysis.Description>
+  <MF.AshenCatalysis.Quote>선택: 식물 {0}개. 합계: 기계 데이터 {1}.</MF.AshenCatalysis.Quote>
+  <MF.AshenCatalysis.NoPlants>선택한 집단에 성숙시킬 수 있는 식물이 없습니다.</MF.AshenCatalysis.NoPlants>
+  <MF.AshenCatalysis.Crops>파종 작물</MF.AshenCatalysis.Crops>
+  <MF.AshenCatalysis.Wild>수확 가능한 야생 식물</MF.AshenCatalysis.Wild>
+  <MF.AshenCatalysis.Timber>목재용 나무</MF.AshenCatalysis.Timber>
+  <MF.AshenCatalysis.Row>식물 {0}개 · 데이터 약 {1}</MF.AshenCatalysis.Row>
+  <MF.AshenCatalysis.Confirm>식물 성숙</MF.AshenCatalysis.Confirm>
+  <MF.AshenCatalysis.Changed>식물이나 비용이 바뀌었습니다. 갱신된 견적을 확인하십시오.</MF.AshenCatalysis.Changed>
+  <MF.AshenCatalysis.Completed>기계 데이터 {1}로 식물 {0}개를 성숙시켰습니다.</MF.AshenCatalysis.Completed>
+  <MF.AshenSeedreaperSupport.Label>시드리퍼 지도 간 지원</MF.AshenSeedreaperSupport.Label>
+  <MF.AshenSeedreaperSupport.Description>지원 시드리퍼 레비아탄 한 기로 선택한 메카와 모사 핵의 완전한 증원 부대를 보냅니다. 비행마다 일반 시드리퍼의 기본 대역폭과 부대 비용을 소모합니다. 다른 지도에서 비어 있는 5×5 착륙 구역을 지정하십시오. 현지 소환과 대기시간을 공유합니다.</MF.AshenSeedreaperSupport.Description>
+  <MF.AshenSeedreaperSupport.Quote>{0} · {1} × {2} · {3} · 비행 {4} + 메카 {5} = 기계 데이터 {6}</MF.AshenSeedreaperSupport.Quote>
+  <MF.AshenSeedreaperSupport.InsufficientData>수송에 데이터 {0}, 메카 한 기에 데이터 {1} 이상이 필요합니다.</MF.AshenSeedreaperSupport.InsufficientData>
+  <MF.AshenSeedreaperSupport.Unavailable>군체 어미가 지금 시드리퍼 시련 보상을 사용할 수 없습니다.</MF.AshenSeedreaperSupport.Unavailable>
+  <MF.AshenSeedreaperSupport.NoOtherMaps>생성된 다른 지도가 없습니다.</MF.AshenSeedreaperSupport.NoOtherMaps>
+  <MF.AshenSeedreaperSupport.BlockedMap>{0} (빈 착륙 구역 없음)</MF.AshenSeedreaperSupport.BlockedMap>
+  <MF.AshenSeedreaperSupport.QuoteChanged>가능한 부대나 비용이 바뀌었습니다. 지도 간 지원 메뉴를 다시 여십시오.</MF.AshenSeedreaperSupport.QuoteChanged>
+  <MF.AshenSeedreaperSupport.NoLaunchSpace>이륙하려면 군체 어미 근처에 빈 5×5 구역이 필요합니다.</MF.AshenSeedreaperSupport.NoLaunchSpace>
+  <MF.AshenSeedreaperSupport.InvalidLanding>다른 생성된 지도에서 빈 5×5 착륙 구역을 선택하십시오.</MF.AshenSeedreaperSupport.InvalidLanding>
+  <MF.AshenSeedreaperSupport.Refund>일부 메카를 배치하지 못해 선불 기계 데이터 {0}을 돌려받았습니다.</MF.AshenSeedreaperSupport.Refund>
+  <MF.AshenSeedreaperSupport.RefundFlight>부대를 배치하지 못해 비행 비용 {0}과 메카 비용 {1}의 기계 데이터를 돌려받았습니다.</MF.AshenSeedreaperSupport.RefundFlight>
+  <MF.AshenSummon.ShutdownBrood>군체 새끼 정지</MF.AshenSummon.ShutdownBrood>
+  <MF.AshenSummon.ShutdownBroodDesc>이 지도에서 이 어미가 배치한 살아 있는 군체 새끼를 모두 정지합니다. 사망 효과는 발동하지 않습니다.</MF.AshenSummon.ShutdownBroodDesc>
+  <MF.AshenSummon.Release>{0} 방출</MF.AshenSummon.Release>
+  <MF.AshenSummon.ReleaseDesc>유닛당 {1} {2}개를 소모해 최대 {0}기를 배치합니다. 사망 시 잔해를 회수합니다.</MF.AshenSummon.ReleaseDesc>
+  <MF.AshenSummon.ProductionCost>자손마다 대역폭만큼 어미의 기계 데이터를 소모합니다. 부족하면 감당 가능한 수만 배치합니다. 생산 비용은 자손이 죽거나 생산자를 회수해도 반환되지 않습니다. 정착지는 생산 재료를 보급할 수 없습니다.</MF.AshenSummon.ProductionCost>
+  <MF.AshenSummon.NoProductionData>유닛을 생산할 군체 어미의 기계 데이터가 부족합니다.</MF.AshenSummon.NoProductionData>
+  <MF.AshenSummon.ChildCost>각 유닛은 추가로 어미의 기계 데이터 {0}을 소모합니다. 생산 비용은 반환되지 않습니다.</MF.AshenSummon.ChildCost>
+  <MF.AshenSummon.Core.None>모사 핵 없음</MF.AshenSummon.Core.None>
+  <MF.AshenSummon.Core.Personality>인격 핵 모사</MF.AshenSummon.Core.Personality>
+  <MF.AshenSummon.Core.Reactive>에너지 반응 핵 모사</MF.AshenSummon.Core.Reactive>
+  <MF.AshenSummon.Core.Shield>군단 보호막 핵 모사</MF.AshenSummon.Core.Shield>
+  <MF.AshenSummon.Core.Ecological>생태 연산 핵 모사</MF.AshenSummon.Core.Ecological>
+  <MF.AshenSummon.CoreMenu>다음 부대의 모사 핵을 선택합니다. 메카당 추가 데이터 +{0}, 총비용 {1}.</MF.AshenSummon.CoreMenu>
+  <MF.AshenSummon.CoreOption>{0} (데이터 +{1}, 메카당 합계 {2})</MF.AshenSummon.CoreOption>
+  <MF.AshenSummon.CoreRequiresOdyssey>{0} (오디세이 필요)</MF.AshenSummon.CoreRequiresOdyssey>
+  <MF.AshenSummon.KindAndCost>{0} (메카당 데이터 {1})</MF.AshenSummon.KindAndCost>
+  <MF.AshenSummon.Overload>과부하</MF.AshenSummon.Overload>
+  <MF_BigApocritonShockwaveWarning>파괴 시 반경 42칸의 거다이맥스 메카 대역 충격파를 방출합니다. 메카노이드는 40초간 기절하고 범위 내 비플레이어 기계 구조물은 20초간 무력화됩니다.</MF_BigApocritonShockwaveWarning>
+  <MF_BigApocritonResuscitationInvalid>부활 가능한 메카노이드 잔해를 선택하십시오. 거다이맥스 아포크리톤은 소생시킬 수 없습니다.</MF_BigApocritonResuscitationInvalid>
+  <MF_BigApocritonResuscitationTargets>범위 내 부활 가능 메카노이드: {0}</MF_BigApocritonResuscitationTargets>
+  <MF_BigApocritonOverclockRemaining>게임 시간 {0}시간 후 식별 체계가 고장 납니다.</MF_BigApocritonOverclockRemaining>
+  <MF_BigApocritonOverclockUnstable>식별 체계가 고장 났습니다. 쓰러지거나 파괴될 때까지 무차별 공격합니다.</MF_BigApocritonOverclockUnstable>
+  <MF_BigApocritonOverclockSubdued>오버클럭이 냉각 중이며 게임 시간 약 {0}시간 후 0에 도달하면 사라집니다. 수리 후에도 냉각이 계속됩니다.</MF_BigApocritonOverclockSubdued>
+  <MF_BigApocritonOverclockWarning>{0}: 불안정한 오버클럭이 80%에 도달했습니다. 게임 시간 약 {1}시간 후 식별 체계가 고장 납니다!</MF_BigApocritonOverclockWarning>
+  <MF_BigApocritonOverclockBerserk>{0}: 오버클럭으로 식별 체계가 고장 났습니다. 주변 유닛을 무차별 공격합니다!</MF_BigApocritonOverclockBerserk>
+  <MF_DynamaxCancel>투영 취소</MF_DynamaxCancel>
+  <MF_DynamaxCancelDesc>투영된 메카를 원래 크기와 무기 탄도로 되돌립니다.</MF_DynamaxCancelDesc>
+  <MF_DynamaxAlly>이 지도에서 살아 있고 쓰러지지 않은 다른 아군 메카를 선택하십시오.</MF_DynamaxAlly>
+  <MF_DynamaxSize>이 모델은 너무 크거나 투영과 호환되지 않습니다.</MF_DynamaxSize>
+  <MF_DynamaxActive>이미 거대화된 메카입니다.</MF_DynamaxActive>
+  <MF_DynamaxTemporary>임시·파생 메카에는 투영할 수 없습니다.</MF_DynamaxTemporary>
+  <MF_DynamaxEnergy>메카 에너지 {0} 필요.</MF_DynamaxEnergy>
+  <MF_BigFireflyInvisibilityLabel>광역 은폐: {0}</MF_BigFireflyInvisibilityLabel>
+  <MF_BigFireflyInvisibilityDesc>{1}초마다 반경 {0}칸 내 아군 메카노이드에게 {2}초간 투명화를 갱신합니다. 갱신마다 지원 대상 한 기당 에너지 {3}을 소모합니다. 반딧불이와 거다이맥스 반딧불이는 은폐되지 않습니다.</MF_BigFireflyInvisibilityDesc>
+  <MF_BigFireflyNoEnergy>거다이맥스 반딧불이의 에너지가 부족합니다.</MF_BigFireflyNoEnergy>
+  <MF_BigFireflyCharging>거다이맥스 반딧불이가 충전 중이거나 자체 정지 상태입니다.</MF_BigFireflyCharging>
+  <MF.ChameleonDeep.InvalidTarget>이 지도에서 스캔 가능한 핵이 있는 살아 있는 메카를 선택하십시오. 고에너지 반응·군단 보호막 핵은 Autumn 확장이, 생태 연산 핵은 오디세이가 필요합니다.</MF.ChameleonDeep.InvalidTarget>
+  <MF.ChameleonDeep.AlreadyActive>카멜레온이 이미 이 심층 모사 핵을 유지 중입니다.</MF.ChameleonDeep.AlreadyActive>
+  <MF.ChameleonDeep.Unreachable>카멜레온이 스캔 대상에게 갈 수 없습니다.</MF.ChameleonDeep.Unreachable>
+  <MF.ChameleonDeep.Completed>{0}이(가) 스캔을 완료하여 {1}을(를) 유지합니다.</MF.ChameleonDeep.Completed>
+  <MF.ChameleonDeep.Cancel>능동 핵 모사 취소</MF.ChameleonDeep.Cancel>
+  <MF.ChameleonDeep.CancelDesc>{0} 유지 중단. 지도 내 핵 신호로 수동 모사는 계속 가동할 수 있습니다.</MF.ChameleonDeep.CancelDesc>
+  <MF.ChameleonDeep.AllWarTemplates>심층 생태 연산이 다섯 전쟁 형판을 모두 가동 중입니다.</MF.ChameleonDeep.AllWarTemplates>
+  <MF.ChameleonTail.InvalidTarget>같은 지도에 있는 살아 있는 적대 유닛을 지정하십시오.</MF.ChameleonTail.InvalidTarget>
+  <MF.ChameleonTail.NotHostile>적대 유닛만 대상으로 삼을 수 있습니다.</MF.ChameleonTail.NotHostile>
+  <MF.ChameleonTail.ModeBlacklisted>{0}: 궤도 발사 제외 대상입니다. 지도 내 밀치기만 적용됩니다.</MF.ChameleonTail.ModeBlacklisted>
+  <MF.ChameleonTail.ModeTooLarge>대상의 신체 크기 {0}이(가) 궤도 발사 한도 {1}을(를) 초과합니다. 지도 내 밀치기만 적용됩니다.</MF.ChameleonTail.ModeTooLarge>
+  <MF.ChameleonTail.ModeNoWorldLayer>사용 가능한 월드 층이나 안전한 복귀 지점이 없습니다. 지도 내 밀치기만 적용됩니다.</MF.ChameleonTail.ModeNoWorldLayer>
+  <MF.ChameleonTail.ModeOrbit>대상을 {0} 월드 층에서 한 바퀴 돌도록 발사합니다 (신체 크기 한도 {1}).</MF.ChameleonTail.ModeOrbit>
+  <MF.ChameleonTail.EcologicalTemplate>동기화된 전쟁 형판: {0}</MF.ChameleonTail.EcologicalTemplate>
+  <MF.ChameleonTail.WorldLabel>{0} (궤도 선회 중)</MF.ChameleonTail.WorldLabel>
+  <MF.ChameleonTail.WorldInspect>{0}: 카멜레온의 꼬리에 날려져 {1} 월드 층에서 행성을 선회 중입니다.\n남은 시간: {2}</MF.ChameleonTail.WorldInspect>
+  <MF.ChameleonTail.WorldInspectWaiting>{0}: 선회를 마쳤지만 원래 지도에 안전한 착륙 지점이 없어 {1} 월드 층에서 대기 중입니다.</MF.ChameleonTail.WorldInspectWaiting>
+  <MF.ChameleonTail.ReturnWaiting>{0}: 현재 원래 지도로 돌아갈 수 없습니다. 궤도상의 월드 개체가 유닛을 보관하며 안전한 착륙을 계속 시도합니다.</MF.ChameleonTail.ReturnWaiting>
+  <MF_ControlledNanoFireLabel>통제된 나노화염</MF_ControlledNanoFireLabel>
+  <GD.KillAllMiniCentipedeBurner>미니 화염방사 센티피드 정지</GD.KillAllMiniCentipedeBurner>
+  <GD.KillAllMiniCentipedeBurnerDesc>지도에서 작동 중인 아군 미니 화염방사 센티피드를 모두 정지합니다.</GD.KillAllMiniCentipedeBurnerDesc>
+  <GD.CanNotKillMiniCentipedeBurner>작동 중인 아군 미니 화염방사 센티피드가 없습니다.</GD.CanNotKillMiniCentipedeBurner>
+  <MF.Debug.Ashen.AllBattlesCleared>불러온 모든 지도에서 조우 우두머리 {0}기와 전투·연출 상태를 제거했습니다. 플레이어 유닛은 모두 보존했습니다. 승리 보상이나 퀘스트 완료는 발동하지 않았습니다.</MF.Debug.Ashen.AllBattlesCleared>
+  <MF.Debug.Ashen.BattleCleared>이 지도에서 퀘스트 군체 어미 우두머리 {0}기와 수호기·노드·진행 표시를 제거했습니다. 승리 보상이나 토벌 완료는 발동하지 않았습니다. 퀘스트를 진행하려면 “제국 퀘스트 성공 처리”를 사용하십시오.</MF.Debug.Ashen.BattleCleared>
+  <MF.Debug.Ashen.NoBattleToClear>지도에 퀘스트 군체 어미 우두머리가 없습니다. 남아 있던 이 지도의 연출 상태를 정리했습니다.</MF.Debug.Ashen.NoBattleToClear>
+  <MF.Debug.Ashen.NoMap>이 디버그 작업은 지도를 불러온 상태에서 사용해야 합니다.</MF.Debug.Ashen.NoMap>
+  <MF.Debug.Ashen.HuntAlreadyActive>잿빛 군체 어미 사냥 퀘스트가 이미 진행 중입니다.</MF.Debug.Ashen.HuntAlreadyActive>
+  <MF.Debug.Ashen.MissingHuntScript>잿빛 군체 어미 사냥 대화 스크립트를 찾을 수 없습니다.</MF.Debug.Ashen.MissingHuntScript>
+  <MF.Debug.Ashen.NoCommunicator>이 지도에는 통신에 참여할 플레이어 유닛이 없습니다.</MF.Debug.Ashen.NoCommunicator>
+  <MF.Debug.Ashen.HuntDialogueReady>통신 조건을 충족했습니다. 대화를 마치면 잿빛 군체 어미 사냥 퀘스트를 받습니다.</MF.Debug.Ashen.HuntDialogueReady>
+  <MF.Debug.Ashen.NoMechanitor>이 지도에는 플레이어 메카나이터가 없어 잿빛 군체 어미를 생성하지 않았습니다.</MF.Debug.Ashen.NoMechanitor>
+  <MF.Debug.Ashen.InvalidSpawnCell>선택한 위치 근처에 잿빛 군체 어미를 생성할 유효한 칸이 없습니다.</MF.Debug.Ashen.InvalidSpawnCell>
+  <MF.Debug.Ashen.MissingPawnKind>플레이어 잿빛 군체 어미의 PawnKindDef를 찾을 수 없습니다.</MF.Debug.Ashen.MissingPawnKind>
+  <MF.Debug.Ashen.SpawnedPlayerMech>{0}을(를) 생성하고 {1}을(를) 감독자로 지정했습니다.</MF.Debug.Ashen.SpawnedPlayerMech>
+  <MF.Debug.Ashen.SpawnFailed>플레이어 잿빛 군체 어미 생성 또는 배정에 실패했습니다. 로그를 확인하십시오.</MF.Debug.Ashen.SpawnFailed>
+  <MF.Debug.Menu.AshenClearMap>잿빛 전투 정리 (현재 지도)</MF.Debug.Menu.AshenClearMap>
+  <MF.Debug.Menu.AshenClearAllMaps>잿빛 전투 정리 (모든 지도)</MF.Debug.Menu.AshenClearAllMaps>
+  <MF.Debug.Menu.AshenHuntDialogue>군체 어미 토벌 대화</MF.Debug.Menu.AshenHuntDialogue>
+  <MF.Debug.Menu.AshenSpawnPlayer>아군 군체 어미 생성</MF.Debug.Menu.AshenSpawnPlayer>
+  <MF.Debug.Menu.AshenDestroyGuards>군체 어미 수호기 제거</MF.Debug.Menu.AshenDestroyGuards>
+  <MF.Debug.Menu.AshenAdvanceProgress>군체 어미 진행도 +10%</MF.Debug.Menu.AshenAdvanceProgress>
+  <MF.Debug.Menu.AshenFillProgress>군체 어미 진행도 최대</MF.Debug.Menu.AshenFillProgress>
+  <MF.Debug.Menu.AshenPlayerHit>군체 어미에 플레이어 타격</MF.Debug.Menu.AshenPlayerHit>
+  <MF.Debug.Menu.AshenImperialSupport>제국 지원 호출</MF.Debug.Menu.AshenImperialSupport>
+  <MF.Debug.Menu.PeakDuelUnlock>정점 결투 해금</MF.Debug.Menu.PeakDuelUnlock>
+  <MF.Debug.Menu.PeakDuelWin>정점 결투 승리</MF.Debug.Menu.PeakDuelWin>
+  <MF.Debug.Menu.PeakDuelLose>정점 결투 패배</MF.Debug.Menu.PeakDuelLose>
+  <MF.Debug.Menu.ImperialUnlockContact>제국 연락 해금</MF.Debug.Menu.ImperialUnlockContact>
+  <MF.Debug.Menu.ImperialResetQuestLine>제국 퀘스트 초기화</MF.Debug.Menu.ImperialResetQuestLine>
+  <MF.Debug.Menu.ImperialRepairQuest>제국 퀘스트 성공 처리</MF.Debug.Menu.ImperialRepairQuest>
+  <MF.Debug.Menu.SeedreaperLegacyHunt>구형 시드리퍼 토벌 생성</MF.Debug.Menu.SeedreaperLegacyHunt>
+  <MF.Debug.Menu.SeedreaperPhase>시드리퍼 단계</MF.Debug.Menu.SeedreaperPhase>
+  <MF.Debug.Menu.SeedreaperStrikePass>시드리퍼 타격 비행</MF.Debug.Menu.SeedreaperStrikePass>
+  <MF.Debug.Menu.SeedreaperDestroyFacilities>시드리퍼 시설 파괴</MF.Debug.Menu.SeedreaperDestroyFacilities>
+  <MF.Debug.Menu.SeedreaperSummon>시드리퍼 소환</MF.Debug.Menu.SeedreaperSummon>
+  <MF.Debug.Menu.SeedreaperDropReinforcements>시드리퍼 증원 강하</MF.Debug.Menu.SeedreaperDropReinforcements>
+  <MF.Debug.Menu.SeedreaperKillBoss>시드리퍼 처치 및 토벌 종료</MF.Debug.Menu.SeedreaperKillBoss>
+  <MF.Debug.Menu.SeedreaperOutpost>시드리퍼 전초기지 생성</MF.Debug.Menu.SeedreaperOutpost>
+  <MF.Debug.Menu.SeedreaperNewBattleMap>신형 시드리퍼 전투 지도 생성</MF.Debug.Menu.SeedreaperNewBattleMap>
+  <MF.Debug.Menu.SeedreaperStartBlight>시드리퍼 역병 시작</MF.Debug.Menu.SeedreaperStartBlight>
+  <MF.Debug.Menu.SeedreaperEndBlight>시드리퍼 역병 종료</MF.Debug.Menu.SeedreaperEndBlight>
+  <MF.Debug.Gizmo.ResetAnalysisCooldown>분석 타이머 초기화</MF.Debug.Gizmo.ResetAnalysisCooldown>
+  <MF.Debug.Gizmo.ExpireLifespan>수명 0%</MF.Debug.Gizmo.ExpireLifespan>
+  <MF.Debug.Gizmo.RestoreLifespan>수명 100%</MF.Debug.Gizmo.RestoreLifespan>
+  <MF.Debug.Gizmo.TriggerSpawner>즉시 생성</MF.Debug.Gizmo.TriggerSpawner>
+  <MF.Debug.Gizmo.TriggerSpawnerDesc>생성 절차를 즉시 시작합니다.</MF.Debug.Gizmo.TriggerSpawnerDesc>
+  <MF.Debug.Gizmo.SpawnReinforcements>증원 생성</MF.Debug.Gizmo.SpawnReinforcements>
+  <MF.Debug.Gizmo.SpawnReinforcementsDesc>메카노이드 증원 생성을 시험합니다.</MF.Debug.Gizmo.SpawnReinforcementsDesc>
+  <MF.Debug.Gizmo.TriggerRaid>습격 시작</MF.Debug.Gizmo.TriggerRaid>
+  <MF.Debug.Gizmo.TriggerRaidDesc>메카노이드 습격을 시험합니다.</MF.Debug.Gizmo.TriggerRaidDesc>
+  <MF.Node.SelfDestruct>{0} 후 자폭</MF.Node.SelfDestruct>
+  <MF.Spawner.RequiresMechFaction>이 건물은 메카노이드 세력 소속이어야 합니다.</MF.Spawner.RequiresMechFaction>
+  <MF.Spawner.RequiresPlayerFaction>이 건물은 아군 세력 소속이어야 합니다.</MF.Spawner.RequiresPlayerFaction>
+  <MF.Turret.AutoFillAmount>{0} 자동 보충: {1}</MF.Turret.AutoFillAmount>
+  <MF.Turret.SetAutoFill>클릭하여 자동 보충 수량을 설정합니다.</MF.Turret.SetAutoFill>
+  <MF.Turret.AutoFillHelp>{0}의 {1} 보유량이 설정값보다 적으면 {2} 배치를 위해 보충합니다.</MF.Turret.AutoFillHelp>
+  <MF.Debug.Seedreaper.Status>시드리퍼 시험: {0}. 항공 구조물: {1}. 우두머리: {2}. 증원 차례: {3}. 다음 사건: {4}.</MF.Debug.Seedreaper.Status>
+  <MF.Debug.Seedreaper.FacilitiesDestroyed>항공 구조물 {0}개를 파괴했습니다. 강하 경고가 정상적으로 이어집니다.</MF.Debug.Seedreaper.FacilitiesDestroyed>
+  <MF.Debug.Seedreaper.MissingQuest>시드리퍼 토벌에는 플레이어 지표 지도와 퀘스트 정의가 필요합니다.</MF.Debug.Seedreaper.MissingQuest>
+  <MF.Debug.Seedreaper.AlreadyActive>시드리퍼 토벌이 이미 진행 중입니다.</MF.Debug.Seedreaper.AlreadyActive>
+  <MF.Debug.Seedreaper.Generated>시드리퍼 토벌을 생성했습니다.</MF.Debug.Seedreaper.Generated>
+  <MF.Debug.Seedreaper.PassStarted>시드리퍼 차단 비행을 시작했습니다.</MF.Debug.Seedreaper.PassStarted>
+  <MF.Debug.Seedreaper.PassFailed>현재 단계가 아니거나 다른 비행이 진행 중이거나 강철 식물 한도에 도달해 비행할 수 없습니다.</MF.Debug.Seedreaper.PassFailed>
+  <MF.Debug.Seedreaper.NoFacilities>파괴할 항공 구조물이 없습니다.</MF.Debug.Seedreaper.NoFacilities>
+  <MF.Debug.Seedreaper.DescentStarted>시드리퍼 강하 절차를 시작했습니다.</MF.Debug.Seedreaper.DescentStarted>
+  <MF.Debug.Seedreaper.DescentFailed>시드리퍼가 이미 착륙했거나 퀘스트가 끝났거나 대기 중인 우두머리가 없어 호출할 수 없습니다.</MF.Debug.Seedreaper.DescentFailed>
+  <MF.Debug.Seedreaper.WaveSent>시드리퍼 증원 부대 한 차례가 착륙했습니다.</MF.Debug.Seedreaper.WaveSent>
+  <MF.Debug.Seedreaper.WaveFailed>시드리퍼 전투 중에만 증원이 착륙할 수 있습니다.</MF.Debug.Seedreaper.WaveFailed>
+  <MF.Debug.Seedreaper.Killed>시드리퍼를 처치했습니다. 사망 신호·핵 드롭·퀘스트 완료는 정상적으로 진행됩니다.</MF.Debug.Seedreaper.Killed>
+  <MF.Debug.Seedreaper.MissingBoss>시드리퍼가 아직 지도에 진입하지 않았습니다.</MF.Debug.Seedreaper.MissingBoss>
+  <MF.Debug.Seedreaper.WrongMap>지도에 진행 중인 시드리퍼 시험이 없습니다.</MF.Debug.Seedreaper.WrongMap>
+  <MF.Debug.Seedreaper.Blockade>고고도 봉쇄</MF.Debug.Seedreaper.Blockade>
+  <MF.Debug.Seedreaper.Warning>강하 경고</MF.Debug.Seedreaper.Warning>
+  <MF.Debug.Seedreaper.Battle>시드리퍼 전투</MF.Debug.Seedreaper.Battle>
+  <MF.Debug.Seedreaper.Complete>완료</MF.Debug.Seedreaper.Complete>
+  <MF.Debug.Seedreaper.Unknown>알 수 없음</MF.Debug.Seedreaper.Unknown>
+  <MF.Debug.Seedreaper.NoReserve>예비 개체 없음</MF.Debug.Seedreaper.NoReserve>
+  <MF.Debug.Seedreaper.Dead>사망</MF.Debug.Seedreaper.Dead>
+  <MF.Debug.Seedreaper.Destroyed>파괴됨</MF.Debug.Seedreaper.Destroyed>
+  <MF.Debug.Seedreaper.OnMap>지도 내</MF.Debug.Seedreaper.OnMap>
+  <MF.Debug.Seedreaper.OffMap>지도 밖 대기 중</MF.Debug.Seedreaper.OffMap>
+  <MF_AutoAnalyzeCoreLabel>자동 분석</MF_AutoAnalyzeCoreLabel>
+  <MF_AutoAnalyzeCoreDesc>대기시간이 끝나면 이 지도에서 연구 작업이 허용되고 분석 조건을 충족하는 가용 정착민 중 지능이 가장 높은 사람이 핵을 분석합니다.</MF_AutoAnalyzeCoreDesc>
+  <MF_DiabolusActiveSync_Mechanitor>관리자님, 제국 연결이 동기화되었습니다.</MF_DiabolusActiveSync_Mechanitor>
+  <MF_ImperialProtocolLabel_MechanitorOptimization>프로토콜 I: 메카나이터 최적화</MF_ImperialProtocolLabel_MechanitorOptimization>
+  <MF_ImperialProtocolDesc_MechanitorOptimization>정착지 메카나이터를 선택하십시오. 로열 디아볼루스가 가까이에서 동기화하여 5일간 메카 수리 속도 +50%, 메카 배양 속도 +35%를 부여합니다.</MF_ImperialProtocolDesc_MechanitorOptimization>
+  <MF_ImperialProtocolLabel_CohortLink>프로토콜 II: 부대 연결</MF_ImperialProtocolLabel_CohortLink>
+  <MF_ImperialProtocolDesc_CohortLink>정착지 메카를 선택하십시오. 이 지도에서 정확히 같은 PawnKindDef를 가진 모든 플레이어 메카가 5일간 제국 연결에 참여합니다. 같은 종류의 메카가 새로 생성되면 남은 지속 시간을 부여받습니다. 에너지 소비와 받는 피해를 줄이고 역할에 맞는 소폭의 보너스를 제공합니다.</MF_ImperialProtocolDesc_CohortLink>
+  <MF_ImperialProtocolLabel_TemporaryOverride>프로토콜 III: 임시 통제</MF_ImperialProtocolLabel_TemporaryOverride>
+  <MF_ImperialProtocolDesc_TemporaryOverride>제외 목록에 없는 적대 메카노이드를 선택하여 대역폭 소모 없이 1일간 통제합니다. 분해·양도·융합·진화할 수 없습니다. 수동으로 종료할 수 있으며, 연결 제공자가 죽거나 떠나거나 지도 연결을 잃거나 대상이 수송 상태에 들어가면 즉시 종료됩니다.</MF_ImperialProtocolDesc_TemporaryOverride>
+  <MF_ImperialProtocolGranted>"{0}" 획득. 로열 디아볼루스를 선택하여 대상을 지정하십시오.</MF_ImperialProtocolGranted>
+  <MF_ImperialProtocolInvalidTarget>이 대상에는 현재 제국 프로토콜을 사용할 수 없습니다.</MF_ImperialProtocolInvalidTarget>
+  <MF_ImperialProtocolNeedMechanitor>프로토콜 I에는 정착지 메카나이터가 필요합니다.</MF_ImperialProtocolNeedMechanitor>
+  <MF_ImperialProtocolNeedFriendlyMech>프로토콜 II에는 정착지 메카가 필요합니다.</MF_ImperialProtocolNeedFriendlyMech>
+  <MF_ImperialProtocolNeedHostileMech>프로토콜 III에는 살아 있는 적대 메카노이드가 필요합니다.</MF_ImperialProtocolNeedHostileMech>
+  <MF_ImperialOverrideAlreadyActive>이미 다른 메카를 임시 제국 통제로 제어하고 있습니다.</MF_ImperialOverrideAlreadyActive>
+  <MF_ImperialOverrideBlacklisted>{0}: 통제 제외 목록으로 보호됩니다.</MF_ImperialOverrideBlacklisted>
+  <MF_ImperialOverrideNoInterface>대상에게 제국 연결과 호환되는 메카나이터 통제 인터페이스가 없습니다.</MF_ImperialOverrideNoInterface>
+  <MF_ImperialOverrideNeedOverseer>임시 통제를 유지하려면 로열 디아볼루스에게 메카나이터 감독자가 있어야 합니다.</MF_ImperialOverrideNeedOverseer>
+  <MF_ImperialProtocolCannotStart>로열 디아볼루스가 지금 동기화를 시작할 수 없습니다.</MF_ImperialProtocolCannotStart>
+  <MF_ImperialProtocolInterrupted>제국 동기화가 중단되었습니다. 프로토콜은 소모되지 않았습니다.</MF_ImperialProtocolInterrupted>
+  <MF_ImperialProtocolSynced>제국 연결 동기화 완료</MF_ImperialProtocolSynced>
+  <MF_ImperialOverrideStarted>{0}을(를) 임시 통제합니다.</MF_ImperialOverrideStarted>
+  <MF_ImperialOverrideEnded>{0}의 임시 제국 통제가 종료되었습니다.</MF_ImperialOverrideEnded>
+  <MF_ImperialOverrideLinkLost>제국 연결의 제공자가 사라져 {0}의 통제가 즉시 종료되었습니다.</MF_ImperialOverrideLinkLost>
+  <MF_ImperialOverrideWarningLabel>제국 통제 만료 임박</MF_ImperialOverrideWarningLabel>
+  <MF_ImperialOverrideWarningText>{0}의 임시 통제가 약 6시간 남았습니다. 다시 적대적으로 변했을 때 현재 위치가 위험하다면 미리 종료하십시오.</MF_ImperialOverrideWarningText>
+  <MF_EndImperialOverride>제국 통제 종료</MF_EndImperialOverride>
+  <MF_EndImperialOverrideDesc>{0}의 임시 통제를 종료합니다. 남은 시간: {1}. 대상은 원래 세력으로 돌아가 3초간 기절합니다. 프로토콜은 반환되지 않습니다.</MF_EndImperialOverrideDesc>
+  <MF_EndImperialOverrideConfirm>{0}의 임시 제국 통제를 종료하시겠습니까?</MF_EndImperialOverrideConfirm>
+  <MF_ImperialOverrideCannotDisassemble>{0}: 임시 제국 연결로 유지되므로 분해할 수 없습니다.</MF_ImperialOverrideCannotDisassemble>
+  <MF_ImperialOverrideMaintainedByDiabolus>로열 디아볼루스가 일시 통제하는 메카이므로 양도하거나 연결을 해제할 수 없습니다.</MF_ImperialOverrideMaintainedByDiabolus>
+  <MF_ImperialOverrideCannotTransform>{0}: 임시 통제 중이므로 융합하거나 진화시킬 수 없습니다.</MF_ImperialOverrideCannotTransform>
+  <MF_LegionProtocol>군단 규약 {0} · {1}</MF_LegionProtocol>
+  <MF_LegionProtocolDesc>이 여왕의 무장 규약을 선택합니다. 지도 내 수호기·센추리온은 즉시 재무장하고 이후 배치도 같은 규약을 사용합니다.</MF_LegionProtocolDesc>
+  <MF_LegionMark>우선 표적 지정</MF_LegionMark>
+  <MF_LegionMarkDesc>보이는 적을 지정합니다. 이 여왕의 군단이 우선 공격하며 무기 준비 시간이 25% 감소하고 착탄 시 방어구 관통력이 30%p 증가합니다.</MF_LegionMarkDesc>
+  <MF.Legion.Deploy.Label>최전선 강습 배치</MF.Legion.Deploy.Label>
+  <MF.Legion.Deploy.Desc>엄폐물 너머를 포함한 {0}칸 내 위치에 군단 수호기 최대 {1}기를 배치합니다. 기당 강철 {2}를 소모합니다. 가까운 위치에서는 직접 방출합니다. 배치 후 4초간 받는 피해가 감소합니다.</MF.Legion.Deploy.Desc>
+  <MF.Legion.Deploy.OutOfRange>착륙점은 여왕의 {0}칸 이내여야 합니다.</MF.Legion.Deploy.OutOfRange>
+  <MF.Legion.Assemble.Label>군단 조립</MF.Legion.Assemble.Label>
+  <MF.Legion.Assemble.Desc>반경 {1}칸 내 아군 군단 수호기 {0}기가 있는 조립 지점을 고릅니다. 해당 위치에서 완전히 수리·충전된 전쟁 센추리온으로 합칩니다. 충전량이 낮은 수호기부터 사용하며 같으면 손상이 심한 순입니다.</MF.Legion.Assemble.Desc>
+  <MF.Legion.Assemble.TooFewNearby>조립 지점의 {0}칸 내에 적합한 군단 수호기 {1}기 이상이 필요합니다.</MF.Legion.Assemble.TooFewNearby>
+  <MF.Legion.Assemble.TooFew>지도에 같은 세력의 군단 수호기 {0}기 이상이 있어야 합니다.</MF.Legion.Assemble.TooFew>
+  <MF.Legion.InvalidCell>현재 지도의 걸을 수 있는 착륙 칸을 선택하십시오.</MF.Legion.InvalidCell>
+  <MF.Legion.Clear.Label>전쟁 군단 정지</MF.Legion.Clear.Label>
+  <MF.Legion.Clear.Desc>현재 지도에서 같은 세력의 군단 수호기와 전쟁 센추리온을 모두 정지합니다.</MF.Legion.Clear.Desc>
+  <MF.Legion.Clear.Unavailable>지도에 정지할 군단 수호기나 전쟁 센추리온이 없습니다.</MF.Legion.Clear.Unavailable>
+  <MF_BerserkSource>특이한 에너지 파동이 영혼 깊은 곳의 투쟁심을 자극합니다.</MF_BerserkSource>
+  <MF_BerserkTip>투쟁심 레벨</MF_BerserkTip>
+  <CausedByBerserk>끝없이 커지는 투쟁심을 해소할 곳이 없어 광란에 빠집니다.</CausedByBerserk>
+  <MF_OnlyMechanitorCanUse>메카나이터만 사용할 수 있습니다!</MF_OnlyMechanitorCanUse>
+  <MF_ChameleonPrecisionRefiningOnlyChameleon>카멜레온 메카만 이 작업을 수행할 수 있습니다.</MF_ChameleonPrecisionRefiningOnlyChameleon>
+  <MF_NotEnoughBandwidth>대역폭이 부족하여 {0}이(가) 감독자의 통제에 응할 수 없습니다.</MF_NotEnoughBandwidth>
+  <MF_SuccessfullyUsed>나의 부름에 응하여 속박을 벗어나라, {0}! 평범함을 초월하여 새롭게 진화하라!</MF_SuccessfullyUsed>
+  <MF_SuccessfullyUsedBig>모두를 떨게 하라, {0}! 거다이맥스의 시간이다!</MF_SuccessfullyUsedBig>
+  <MF_EvolutionStoneFinished>오랜 실험과 정리 끝에 {0}이(가) 해당 메카를 안정적으로 진화시키는 능력을 얻었습니다.</MF_EvolutionStoneFinished>
+  <MF_ExtremizationStoneFinished>오랜 실험과 정리 끝에 {0}이(가) 해당 메카를 안정적으로 거다이맥스시키는 능력을 얻었습니다.</MF_ExtremizationStoneFinished>
+  <MF_FusionFinished>오랜 실험과 정리 끝에 {0}이(가) 메카를 안정적으로 융합하는 능력을 얻었습니다.</MF_FusionFinished>
+  <MF_SuperFusionFinished>오랜 실험과 정리 끝에 {0}이(가) 메카를 안정적으로 초월 융합하는 능력을 얻었습니다.</MF_SuperFusionFinished>
+  <MF_NotTech>지식이 부족하여 {0}이(가) 해당 메카노이드를 변형시킬 수 없습니다.</MF_NotTech>
+  <GD.KillAllDiaUrchin>워 어친 정지</GD.KillAllDiaUrchin>
+  <GD.KillAllDiaUrchinDesc>현재 지도에서 아군 지옥불 워 어친을 모두 정지합니다. 과부하 워 어친도 안전하게 정지합니다.</GD.KillAllDiaUrchinDesc>
+  <GD.CanNotKillDiaUrchin>작동 중인 지옥불 워 어친이 없습니다.</GD.CanNotKillDiaUrchin>
+  <GD.KillAllCaretakerUrchin>방패 워 어친 정리</GD.KillAllCaretakerUrchin>
+  <GD.KillAllCaretakerUrchinDesc>지도에서 작동 중인 모든 방패 워 어친에게 정지를 명령합니다.</GD.KillAllCaretakerUrchinDesc>
+  <GD.CanNotKillCaretakerUrchin>작동 중인 방패 워 어친이 없습니다.</GD.CanNotKillCaretakerUrchin>
+  <GD.KillAllSuperWarUrchin>군단 워 어친 정리</GD.KillAllSuperWarUrchin>
+  <GD.KillAllSuperWarUrchinDesc>지도에서 작동 중인 모든 군단 워 어친에게 정지를 명령합니다.</GD.KillAllSuperWarUrchinDesc>
+  <GD.CanNotKillSuperWarUrchin>작동 중인 군단 워 어친이 없습니다.</GD.CanNotKillSuperWarUrchin>
+  <GD.KillAllMiniCentipede>미니 센티피드 정리</GD.KillAllMiniCentipede>
+  <GD.KillAllMiniCentipedeDesc>지도에서 작동 중인 모든 미니 센티피드에게 정지를 명령합니다.</GD.KillAllMiniCentipedeDesc>
+  <GD.CanNotKillMiniCentipede>작동 중인 미니 센티피드가 없습니다.</GD.CanNotKillMiniCentipede>
+  <GD.KillAllBigWarUrchin>거대 워 어친 정리</GD.KillAllBigWarUrchin>
+  <GD.KillAllBigWarUrchinDesc>지도에서 작동 중인 모든 거대 워 어친에게 정지를 명령합니다.</GD.KillAllBigWarUrchinDesc>
+  <GD.CanNotKillBigWarUrchin>작동 중인 거대 워 어친이 없습니다.</GD.CanNotKillBigWarUrchin>
+  <MF.WarCaretakerqueenShield>보호막 활성화</MF.WarCaretakerqueenShield>
+  <MF.WarCaretakerqueenDescShield>보호막 비활성화</MF.WarCaretakerqueenDescShield>
+  <ProjectileInterceptorHighTip>고각 보호막이 날아오는 투사체와 파편을 막습니다. EMP에 맞으면 즉시 꺼집니다.</ProjectileInterceptorHighTip>
+  <MF_ChooseDiffMech>서로 다른 메카를 선택해야 합니다!</MF_ChooseDiffMech>
+  <MF_PawnDeadOrInvalid>선택한 대상이 죽었거나 존재하지 않습니다.</MF_PawnDeadOrInvalid>
+  <MF_PawnKindDefMismatch>{0} + {1}에 해당하는 융합체가 없습니다. 능력 설명에서 전체 조합을 확인하십시오. 테세블레이드에는 로열 디아볼루스와 피닉스 테세론이 필요합니다.</MF_PawnKindDefMismatch>
+  <MF_ImperialEvolutionRequiresEvolution>메카노이드 진화 능력이 필요합니다.</MF_ImperialEvolutionRequiresEvolution>
+  <MF_ImperialEvolutionRequiresResearch>필요한 연구: {0}.</MF_ImperialEvolutionRequiresResearch>
+  <MF_PawnsNotInSameFaction>선택한 대상이 아군 세력에 속하지 않습니다.</MF_PawnsNotInSameFaction>
+  <MF_SuperFusionNeedOneAlly>초월 융합에는 적어도 하나의 아군 메카가 참여해야 합니다!</MF_SuperFusionNeedOneAlly>
+  <MF_FusionComplete>한계를 넘어선 유대, {0}! 융합 완료!</MF_FusionComplete>
+  <MF_SuperFusionComplete>유대가 한계를 넘어 궁극의 힘을 해방한다! {0}, 초월 융합!</MF_SuperFusionComplete>
+  <MF_GiveHediffMechBond>정착민들이 보조 핵과 메카 제어 중추의 연결에 대한 기초 지식을 얻었습니다. 연구를 더 진행할 수 있습니다.</MF_GiveHediffMechBond>
+  <MessageMechanicalBondCompleted>보조 핵과 메카 제어 중추의 연결 연구가 완료되었습니다.</MessageMechanicalBondCompleted>
+  <MF.ImperialCoreAnalysisCompleteTitle>분석 완료</MF.ImperialCoreAnalysisCompleteTitle>
+  <MF.ImperialCoreAnalysisCompleteDesc>제국 제어 핵의 분석이 완료되었습니다.</MF.ImperialCoreAnalysisCompleteDesc>
+  <MF.ImperialCoreReturnedTitle>제국 제어 핵 반환</MF.ImperialCoreReturnedTitle>
+  <MF.ImperialCoreReturnedDesc>제국 제어 핵을 성공적으로 분석하고 양자 전송으로 왕립 메카노이드 집단에 반환했습니다.</MF.ImperialCoreReturnedDesc>
+  <MF.RoyaltyMech.DataCarrier.RecallLabel>소환 메카 회수</MF.RoyaltyMech.DataCarrier.RecallLabel>
+  <MF.RoyaltyMech.DataCarrier.RecallDesc>이 잿빛 군체 어미가 방출한 모든 메카를 즉시 회수합니다. 통제 대역폭과 남은 지속 시간 비율에 따라 데이터를 돌려받으며 소수점 이하는 버립니다.</MF.RoyaltyMech.DataCarrier.RecallDesc>
+  <MF.RoyaltyMech.DataCarrier.RecallSuccess>메카 {0}기를 회수하고 데이터 {1}을 돌려받았습니다.</MF.RoyaltyMech.DataCarrier.RecallSuccess>
+  <MF.RoyaltyMech.DataCarrier.RecallNone>회수할 소환 메카가 없습니다.</MF.RoyaltyMech.DataCarrier.RecallNone>
+  <MF.RoyaltyMech.Imperial.TargetInvalid>대상이 죽었거나 유효하지 않습니다.</MF.RoyaltyMech.Imperial.TargetInvalid>
+  <MF.RoyaltyMech.Imperial.CannotEvolve>이 유닛은 진화할 수 없습니다.</MF.RoyaltyMech.Imperial.CannotEvolve>
+  <MF.RoyaltyMech.Imperial.EvolvedDefNotFound>진화 대상 정의를 찾을 수 없습니다: {0}</MF.RoyaltyMech.Imperial.EvolvedDefNotFound>
+  <MF.RoyaltyMech.Ability.MustSelectTurret>포탑을 대상으로 선택해야 합니다.</MF.RoyaltyMech.Ability.MustSelectTurret>
+  <MF.RoyaltyMech.Ability.OnlyTeleportToTargetTurret>{0}(으)로만 순간이동할 수 있습니다.</MF.RoyaltyMech.Ability.OnlyTeleportToTargetTurret>
+  <MF.RoyaltyMech.Ability.OnlyFriendlyTurret>아군 포탑으로만 순간이동할 수 있습니다.</MF.RoyaltyMech.Ability.OnlyFriendlyTurret>
+  <MF.RoyaltyMech.Ability.NoValidTeleportPosition>포탑 주변에 유효한 순간이동 위치가 없습니다.</MF.RoyaltyMech.Ability.NoValidTeleportPosition>
+  <MF.RoyaltyMech.Ability.CannotFindValidPosition>유효한 순간이동 위치를 찾을 수 없습니다.</MF.RoyaltyMech.Ability.CannotFindValidPosition>
+  <MF.RoyaltyMech.Ability.TeleportSuccess>{0}이(가) 포탑으로 순간이동했습니다.</MF.RoyaltyMech.Ability.TeleportSuccess>
+  <MF.RoyaltyMech.Ability.ConfirmLongDistance>{0}칸 떨어진 포탑으로 순간이동하시겠습니까?</MF.RoyaltyMech.Ability.ConfirmLongDistance>
+  <MF.RoyaltyMech.AutoRelocate.TurretTeleported>포탑이 전술 위치로 자동 순간이동했습니다.</MF.RoyaltyMech.AutoRelocate.TurretTeleported>
+  <MF.RoyaltyMech.AutoRelocate.DevTeleportNow>개발자: 즉시 순간이동</MF.RoyaltyMech.AutoRelocate.DevTeleportNow>
+  <MF.RoyaltyMech.AutoRelocate.DevResetCooldown>개발자: 대기시간 초기화</MF.RoyaltyMech.AutoRelocate.DevResetCooldown>
+  <MF.RoyaltyMech.Artillery.NotEnoughResources>포탑 배치에 필요한 자원이 부족합니다.</MF.RoyaltyMech.Artillery.NotEnoughResources>
+  <MF.RoyaltyMech.Artillery.CooldownTime>재사용 대기시간</MF.RoyaltyMech.Artillery.CooldownTime>
+  <MF.RoyaltyMech.Artillery.DeploySuccess>포탑 {0}기를 배치했습니다.</MF.RoyaltyMech.Artillery.DeploySuccess>
+  <MF.RoyaltyMech.Artillery.NoSuitablePosition>적합한 배치 위치를 찾을 수 없습니다.</MF.RoyaltyMech.Artillery.NoSuitablePosition>
+  <MF.RoyaltyMech.Artillery.DeployLabel>{0} 배치</MF.RoyaltyMech.Artillery.DeployLabel>
+  <MF.RoyaltyMech.Artillery.DeployDesc>{1} {0}기 배치 (포탑당 비용: {3} {2}개)</MF.RoyaltyMech.Artillery.DeployDesc>
+  <MF.RoyaltyMech.Artillery.DevResetCooldown>대기시간 초기화</MF.RoyaltyMech.Artillery.DevResetCooldown>
+  <MF.RoyaltyMech.Artillery.DevFillIngredients>{0} 채우기</MF.RoyaltyMech.Artillery.DevFillIngredients>
+  <MF.RoyaltyMech.Artillery.DevEmptyIngredients>{0} 비우기</MF.RoyaltyMech.Artillery.DevEmptyIngredients>
+  <MF.RoyaltyMech.Weapon.NoAmmo>장전된 탄약이 없습니다.</MF.RoyaltyMech.Weapon.NoAmmo>
+  <MF.RoyaltyMech.Weapon.CurrentAmmo>현재 탄종: {0}</MF.RoyaltyMech.Weapon.CurrentAmmo>
+  <MF.RoyaltyMech.Weapon.StandardAmmo>기계 데이터 소모 없음</MF.RoyaltyMech.Weapon.StandardAmmo>
+  <MF.RoyaltyMech.Weapon.ClickToSwitch>클릭하여 탄종 전환</MF.RoyaltyMech.Weapon.ClickToSwitch>
+  <MF.RoyaltyMech.Weapon.ClickToSelect>클릭하여 탄종 선택</MF.RoyaltyMech.Weapon.ClickToSelect>
+  <MF.RoyaltyMech.Weapon.SwitchedTo>전환 완료: {0}</MF.RoyaltyMech.Weapon.SwitchedTo>
+  <MF.RoyaltyMech.DataCarrier.CooldownTime>재사용 대기시간</MF.RoyaltyMech.DataCarrier.CooldownTime>
+  <MF.RoyaltyMech.DataCarrier.NoRecordedTypes>기록된 메카 종류가 없습니다.</MF.RoyaltyMech.DataCarrier.NoRecordedTypes>
+  <MF.RoyaltyMech.DataCarrier.NotEnoughData>기계 데이터가 부족합니다.</MF.RoyaltyMech.DataCarrier.NotEnoughData>
+  <MF.RoyaltyMech.DataCarrier.NewTypeRecorded>새 메카 종류 기록: {0} (데이터 +{1})</MF.RoyaltyMech.DataCarrier.NewTypeRecorded>
+  <MF.RoyaltyMech.DataCarrier.DataGained>기계 데이터 획득: +{0}</MF.RoyaltyMech.DataCarrier.DataGained>
+  <MF.RoyaltyMech.DataCarrier.MechanoidCannotSwitch>메카노이드 세력의 유닛은 생산 종류가 고정되어 전환할 수 없습니다.</MF.RoyaltyMech.DataCarrier.MechanoidCannotSwitch>
+  <MF.RoyaltyMech.DataCarrier.SwitchTypeDesc>생산 종류 전환</MF.RoyaltyMech.DataCarrier.SwitchTypeDesc>
+  <MF.RoyaltyMech.DataCarrier.Cost>비용: 기계 데이터 {0}</MF.RoyaltyMech.DataCarrier.Cost>
+  <MF.RoyaltyMech.DataCarrier.SpawnLabel>메카 생성</MF.RoyaltyMech.DataCarrier.SpawnLabel>
+  <MF.RoyaltyMech.DataCarrier.SpawnMechanoidDesc>{0} 생성 (메카노이드 전용, 데이터 비용 없음)</MF.RoyaltyMech.DataCarrier.SpawnMechanoidDesc>
+  <MF.RoyaltyMech.DataCarrier.SpawnDesc>수집한 데이터로 기록된 메카 유닛을 생성합니다.</MF.RoyaltyMech.DataCarrier.SpawnDesc>
+  <MF.RoyaltyMech.DataCarrier.MechanoidInfo>메카노이드 세력 유닛 (고정 생산: 로열 디아볼루스)</MF.RoyaltyMech.DataCarrier.MechanoidInfo>
+  <MF.RoyaltyMech.DataCarrier.DataInfo>기계 데이터: {0}\n기록된 종류: {1}\n같은 지도에서 아군이 적대 메카노이드를 처치하면 지도의 모든 아군 잿빛 군체 어미가 대상의 통제 대역폭만큼 데이터를 얻습니다.\n기본적으로 군체 어미가 직접 처치한 대상만 새로운 종류로 기록할 수 있습니다.</MF.RoyaltyMech.DataCarrier.DataInfo>
+  <MF.RoyaltyMech.Weapon.AmmoLabel>탄종: {0}</MF.RoyaltyMech.Weapon.AmmoLabel>
+  <MF.RoyaltyMech.Weapon.NodeRoundShortName>노드 표식탄</MF.RoyaltyMech.Weapon.NodeRoundShortName>
+  <MF.RoyaltyMech.Weapon.None>없음</MF.RoyaltyMech.Weapon.None>
+  <MF.AshenBoss.DialogTitle>제국 메카 군체</MF.AshenBoss.DialogTitle>
+  <MF.AshenBoss.Intro.0>제국 메카 군체: 표적 확인. 메카 군체가 잿빛 군체 어미의 재구성을 완료했습니다. 융합 노드에서 깨어나고 있습니다.</MF.AshenBoss.Intro.0>
+  <MF.AshenBoss.Intro.1>제국 메카 군체: 극도로 높은 정신 밀도 감지. 메카 군체가 잿빛 군체 어미 주변에 정신 보호막을 둘렀습니다. 현재 수단으로는 제거할 수 없습니다.</MF.AshenBoss.Intro.1>
+  <MF.AshenBoss.Intro.2>제국 메카 군체: 잿빛 군체 어미를 파괴해야 합니다. 정신 타격 통로 구축 중... 메카 군체의 정신 간섭이 통로를 방해합니다.</MF.AshenBoss.Intro.2>
+  <MF.AshenBoss.Intro.3>제국 메카 군체: 정신 파동 감지. 메카 군체가 걸작을 보호할 수호기를 도약 전송했습니다.</MF.AshenBoss.Intro.3>
+  <MF.AshenBoss.Intro.4>제국 메카 군체: 전투를 준비하십시오. 지원 병력을 배치하겠습니다.</MF.AshenBoss.Intro.4>
+  <MF.AshenBoss.GuardLink.0>제국 메카 군체: 잿빛 군체 어미의 정신 보호막이 약해지고 있습니다. 방금 파괴한 수호기가 지속적인 정신 연결을 유지하고 있었습니다.</MF.AshenBoss.GuardLink.0>
+  <MF.AshenBoss.GuardLink.1>제국 메카 군체: 수호기들은 육체뿐 아니라 방어 구조 자체를 함께 지탱합니다. 먼저 모두 파괴하십시오. 모든 연결이 끊어지면 군체 어미의 핵이 잠시 노출됩니다.</MF.AshenBoss.GuardLink.1>
+  <MF.AshenBoss.Finale.0>제국 메카 군체: 보정 완료. 표적 고정을 유지하십시오.</MF.AshenBoss.Finale.0>
+  <MF.AshenBoss.Finale.1>제국 메카 군체: 거대한 정신 파동이 도달했습니다. 잿빛 군체 어미를 지워 버리십시오.</MF.AshenBoss.Finale.1>
+  <MF.AshenBoss.PostBattle.0>제국 메카 군체: 잿빛 군체 어미를 노드망에서 완전히 제거했습니다. 메카 군체는 위험한 전쟁 시제품을 잃었고 우리는 삼중 융합의 위협을 재평가할 시간을 얻었습니다.</MF.AshenBoss.PostBattle.0>
+  <MF.AshenBoss.PostBattle.1>제국 메카 군체: 협조에 감사드립니다, {0}. 이번 협력의 결과를 기록했습니다.</MF.AshenBoss.PostBattle.1>
+  <MF.AshenBoss.GuardsReleased>잿빛 군체 어미가 새로운 수호기 무리를 방출했습니다. 한 기라도 남아 있으면 핵에 피해를 줄 수 없습니다.</MF.AshenBoss.GuardsReleased>
+  <MF.AshenBoss.Exposed>모든 수호기가 정지했습니다. 잿빛 군체 어미의 정신 막이 30초간 노출됩니다.</MF.AshenBoss.Exposed>
+  <MF.AshenBoss.SupportArrived>제국 메카 군체 지원 병력이 전장에 도약 전송되었습니다.</MF.AshenBoss.SupportArrived>
+  <MF.AshenBoss.Phase.Introduction>정신 동기화</MF.AshenBoss.Phase.Introduction>
+  <MF.AshenBoss.Phase.Guards>수호기 단계</MF.AshenBoss.Phase.Guards>
+  <MF.AshenBoss.Phase.Exposed>핵 노출</MF.AshenBoss.Phase.Exposed>
+  <MF.AshenBoss.Phase.Finale>제국 정신 타격</MF.AshenBoss.Phase.Finale>
+  <MF.AshenBoss.Inspect>정신 타격 보정: {0} / {1}\n현재 단계: {2}</MF.AshenBoss.Inspect>
+  <MF.AshenBoss.ProgressBar>잿빛 군체 어미  {0} / {1}  [{2}]</MF.AshenBoss.ProgressBar>
+  <MF.AshenBoss.PsychicFilm>정신 막: 현재 받는 피해 계수 {0}</MF.AshenBoss.PsychicFilm>
+  <MF.Debug.Ashen.NoBoss>현재 지도에 최종전 잿빛 군체 어미가 없습니다.</MF.Debug.Ashen.NoBoss>
+  <MF.Debug.Ashen.NoBossGuards>파괴할 활성 수호기가 없습니다.</MF.Debug.Ashen.NoBossGuards>
+  <MF.Debug.Ashen.GuardsDestroyed>현재 차례의 수호기가 모두 파괴되었습니다.</MF.Debug.Ashen.GuardsDestroyed>
+  <MF.Debug.Ashen.ProgressAlreadyFull>우두머리 진행도가 이미 최대이거나 최종전이 시작되었습니다.</MF.Debug.Ashen.ProgressAlreadyFull>
+  <MF.Debug.Ashen.ProgressAdvanced>우두머리 진행도 10% 증가: {0} / {1}.</MF.Debug.Ashen.ProgressAdvanced>
+  <MF.Debug.Ashen.ProgressSetFull>우두머리 진행도를 최댓값으로 설정했습니다: {0}.</MF.Debug.Ashen.ProgressSetFull>
+  <MF.Debug.Ashen.NoPlayerDamageSource>현재 지도에 피해를 가할 플레이어 세력 유닛이 없습니다.</MF.Debug.Ashen.NoPlayerDamageSource>
+  <MF.Debug.Ashen.PlayerDamageBlocked>이 개발자 타격은 우두머리 핵이 노출된 동안만 사용할 수 있습니다.</MF.Debug.Ashen.PlayerDamageBlocked>
+  <MF.Debug.Ashen.PlayerDamageApplied>플레이어 유닛 {0}이(가) 잿빛 군체 어미에게 유효 타격을 한 번 가했습니다.</MF.Debug.Ashen.PlayerDamageApplied>
+  <MF.Debug.Ashen.SupportAlreadyArrived>제국 메카 군체 지원 병력이 이미 도착했거나 현재 생성할 수 없습니다.</MF.Debug.Ashen.SupportAlreadyArrived>
+  <MF.Debug.Ashen.SupportTriggered>제국 메카 군체 지원을 즉시 발동했습니다.</MF.Debug.Ashen.SupportTriggered>
+  <MF_SeedreaperCannotMeleeFlying>대상이 비행 중이므로 지상 근접 유닛은 공격할 수 없습니다.</MF_SeedreaperCannotMeleeFlying>
+  <MF_SeedreaperDevourBlacklisted>{0}이(가) 포식의 심연의 견인에 저항했습니다!</MF_SeedreaperDevourBlacklisted>
+  <MF.SeedreaperWeather.CultivationCommand>계통 파종비</MF.SeedreaperWeather.CultivationCommand>
+  <MF.SeedreaperWeather.CultivationDesc>지도 전체에 계통 촉매 비를 뿌립니다. 모든 식물이 평소의 150%, 시전 시 작물 재구성 견본 식물은 200% 속도로 자랍니다. 모든 강철 식물이 초당 한 번 파동을 내보내고 내구도 25를 회복하며 사거리가 0.8칸 증가합니다.\n\n지속 시간: {0}\n대기시간: {1} (시전 시 시작)\n현재 대상 식물: {2}\n\n이 촉매 비는 이동 속도·사격 명중률을 낮추지 않습니다.</MF.SeedreaperWeather.CultivationDesc>
+  <MF.SeedreaperWeather.CombatCommand>전술 우천 전선</MF.SeedreaperWeather.CombatCommand>
+  <MF.SeedreaperWeather.CombatDesc>지도 전체에 전술 폭우를 일으킵니다. 노출된 비행 불가 유닛의 이동 속도는 50%, 노출된 원거리 공격 명중률은 30%가 됩니다. 비행 유닛과 생태 핵 모사 유닛은 정상 이동 속도를 유지합니다. 모든 강철 식물이 초당 한 번 파동을 내보내고 내구도 25를 회복하며 사거리가 0.8칸 증가합니다.\n\n지속 시간: {0}\n대기시간: {1} (시전 시 시작)</MF.SeedreaperWeather.CombatDesc>
+  <MF.SeedreaperWeather.StopCultivation>계통 파종비 종료</MF.SeedreaperWeather.StopCultivation>
+  <MF.SeedreaperWeather.StopCombat>전술 우천 전선 종료</MF.SeedreaperWeather.StopCombat>
+  <MF.SeedreaperWeather.StopDesc>이 시드리퍼가 발생시킨 날씨를 조기 종료합니다.</MF.SeedreaperWeather.StopDesc>
+  <MF.SeedreaperWeather.AlreadyActive>이미 시드리퍼 날씨 효과가 활성화되어 있습니다: {0}. 두 효과는 동시에 적용하거나 갱신할 수 없습니다.</MF.SeedreaperWeather.AlreadyActive>
+  <MF.SeedreaperWeather.Cooldown>재사용 대기시간: {0}</MF.SeedreaperWeather.Cooldown>
+  <MF.SeedreaperWeather.CultivationStarted>{0}이(가) 계통 파종비를 살포했습니다.</MF.SeedreaperWeather.CultivationStarted>
+  <MF.SeedreaperWeather.CombatStarted>{0}이(가) 전술 폭우를 살포했습니다.</MF.SeedreaperWeather.CombatStarted>
+  <MF.SeedreaperWeather.Stopped>{0} 효과를 조기 종료했습니다.</MF.SeedreaperWeather.Stopped>
+  <MF.SeedreaperWeather.NoSelectedPlant>없음</MF.SeedreaperWeather.NoSelectedPlant>
+  <MF.SeedreaperWeather.SelectedPlant>이번 비의 대상 식물: {0} (성장 속도 200%)</MF.SeedreaperWeather.SelectedPlant>
+  <MF.SeedreaperWeather.TimeRemaining>남은 시간: {0}</MF.SeedreaperWeather.TimeRemaining>
+  <MF.SeedreaperWeather.PlantGrowthLine>계통 재배비: {0}</MF.SeedreaperWeather.PlantGrowthLine>
+  <MF.SeedreaperWeather.Inspect>계통 파종비 대기시간: {0}\n전술 폭우 대기시간: {1}</MF.SeedreaperWeather.Inspect>
+  <MF.Seedreaper.Common.Cooldown>재사용 대기시간: {0}</MF.Seedreaper.Common.Cooldown>
+  <MF.Seedreaper.Common.CannotLaunch>시드리퍼 레비아탄이 지금 이륙할 수 없습니다.</MF.Seedreaper.Common.CannotLaunch>
+  <MF.Seedreaper.Common.Stunned>시드리퍼 레비아탄이 기절했습니다.</MF.Seedreaper.Common.Stunned>
+  <MF.Seedreaper.Common.FuelNeeded>비행 연료가 부족합니다. {0} 필요.</MF.Seedreaper.Common.FuelNeeded>
+  <MF.SeedreaperDevour.TargetGone>대상이 더 이상 지도에 없습니다.</MF.SeedreaperDevour.TargetGone>
+  <MF.SeedreaperDevour.TargetDowned>포식의 심연은 쓰러진 대상을 조준할 수 없습니다.</MF.SeedreaperDevour.TargetDowned>
+  <MF.SeedreaperDevour.CannotDevourSelf>자신을 삼킬 수 없습니다.</MF.SeedreaperDevour.CannotDevourSelf>
+  <MF.SeedreaperDevour.HostileOnly>적대 유닛만 삼킬 수 있습니다.</MF.SeedreaperDevour.HostileOnly>
+  <MF.SeedreaperDevour.TargetTooLarge>대상이 수용실에 들어가기에는 너무 큽니다.</MF.SeedreaperDevour.TargetTooLarge>
+  <MF.SeedreaperDevour.ChamberFull>전투 수용실에 여유 공간이 없습니다.</MF.SeedreaperDevour.ChamberFull>
+  <MF.SeedreaperDevour.RecentlyReleased>방금 수용실에서 배출한 대상이므로 아직 견인 조준을 다시 할 수 없습니다.</MF.SeedreaperDevour.RecentlyReleased>
+  <MF.SeedreaperDevour.EmpRelease>EMP 충격으로 시드리퍼 레비아탄의 수용실이 강제로 비워졌습니다.</MF.SeedreaperDevour.EmpRelease>
+  <MF.SeedreaperDevour.InspectLoad>수용량: {0} / {1}</MF.SeedreaperDevour.InspectLoad>
+  <MF.SeedreaperDevour.OtherTargets>...외 대상 {0}개</MF.SeedreaperDevour.OtherTargets>
+  <MF.SeedreaperDevour.AutoCorpseLaunch>시체 포탄 자동 발사</MF.SeedreaperDevour.AutoCorpseLaunch>
+  <MF.SeedreaperDevour.AutoCorpseLaunchDesc>활성화하면 포식의 심연에 의해 죽은 유닛을 배출할 때 주변 적에게 시체 포탄으로 발사합니다. 안전하고 유효한 표적이 없거나 수용실을 수동으로 비우거나 EMP에 맞거나 시드리퍼가 죽으면 시체는 평소처럼 땅에 떨어집니다.</MF.SeedreaperDevour.AutoCorpseLaunchDesc>
+  <MF.SeedreaperDevour.EmptyChamber>수용실 비우기</MF.SeedreaperDevour.EmptyChamber>
+  <MF.SeedreaperDevour.EmptyChamberDesc>시드리퍼 레비아탄 근처 위치를 선택하여 수용실이 삼킨 모든 유닛을 방출합니다. 일반 승객과 화물에는 영향이 없습니다.</MF.SeedreaperDevour.EmptyChamberDesc>
+  <MF.SeedreaperGenome.NoNutritionalProducts>재구성할 영양 생산물이 없습니다.</MF.SeedreaperGenome.NoNutritionalProducts>
+  <MF.SeedreaperGenome.PlantRecorded>시드리퍼 레비아탄이 식물을 기록했습니다: {0}</MF.SeedreaperGenome.PlantRecorded>
+  <MF.SeedreaperGenome.SelectWarTemplate>전쟁 형판 선택</MF.SeedreaperGenome.SelectWarTemplate>
+  <MF.SeedreaperGenome.SelectWarTemplateDesc>기록된 식물을 전쟁 형판으로 선택합니다. 기록은 소모되지 않습니다. 포식의 심연·날개 칼날·강철 식물을 바꿉니다.\n\n현재: {0}\n{1}</MF.SeedreaperGenome.SelectWarTemplateDesc>
+  <MF.SeedreaperGenome.SelectCropTemplate>작물 재구성 견본 선택</MF.SeedreaperGenome.SelectCropTemplate>
+  <MF.SeedreaperGenome.SelectCropTemplateDesc>시드리퍼 레비아탄이 기록한 식물 하나를 선택합니다. 활성화하면 영양가가 있는 모든 수확물을 총 영양가 기준으로 변환하고 대상 식물의 원래 영양 생산물 비율에 따라 분배합니다. 대상 식물의 비영양 부산물은 복제하지 않습니다.</MF.SeedreaperGenome.SelectCropTemplateDesc>
+  <MF.SeedreaperGenome.NoRecordedNutritionalPlant>영양 수확물을 생산하는 식물이 아직 기록되지 않았습니다.</MF.SeedreaperGenome.NoRecordedNutritionalPlant>
+  <MF.SeedreaperGenome.CropReconstruction>작물 재구성</MF.SeedreaperGenome.CropReconstruction>
+  <MF.SeedreaperGenome.CropReconstructionDesc>활성화하면 시드리퍼 레비아탄이 수확물의 영양 부분을 재구성합니다. 원래 작물의 비영양 부산물은 유지하며 대상 견본의 비영양 부산물은 복제하지 않습니다. 재구성으로 총 영양가가 늘어나지는 않습니다.</MF.SeedreaperGenome.CropReconstructionDesc>
+  <MF.SeedreaperGenome.SelectValidCropTemplate>먼저 유효한 작물 견본을 선택하십시오.</MF.SeedreaperGenome.SelectValidCropTemplate>
+  <MF.SeedreaperGenome.CropMenuEntry>{0} → {1}</MF.SeedreaperGenome.CropMenuEntry>
+  <MF.SeedreaperGenome.NoCropMenuEntries>영양 재구성에 적합한 식물이 기록되지 않았습니다.</MF.SeedreaperGenome.NoCropMenuEntries>
+  <MF.SeedreaperGenome.DefaultWarTemplate>포식 원형 (기본)</MF.SeedreaperGenome.DefaultWarTemplate>
+  <MF.SeedreaperGenome.WarMenuEntry>{0} — {1}</MF.SeedreaperGenome.WarMenuEntry>
+  <MF.SeedreaperGenome.NoneSelected>없음</MF.SeedreaperGenome.NoneSelected>
+  <MF.SeedreaperGenome.Enabled>활성</MF.SeedreaperGenome.Enabled>
+  <MF.SeedreaperGenome.Disabled>비활성</MF.SeedreaperGenome.Disabled>
+  <MF.SeedreaperGenome.Inspect>식물 기록: {0}\n전쟁 형판: {1}\n형판 효과: {2}\n재구성 견본: {3} ({4})</MF.SeedreaperGenome.Inspect>
+  <MF.SeedreaperGenome.Template.Proliferation>양분 흡수형</MF.SeedreaperGenome.Template.Proliferation>
+  <MF.SeedreaperGenome.Template.Binding>속박형</MF.SeedreaperGenome.Template.Binding>
+  <MF.SeedreaperGenome.Template.Woody>목질형</MF.SeedreaperGenome.Template.Woody>
+  <MF.SeedreaperGenome.Template.Spore>독성 포자형</MF.SeedreaperGenome.Template.Spore>
+  <MF.Seedreaper.FiberBoundTakeoff>전쟁 섬유 속박은 도약과 이륙을 막습니다.</MF.Seedreaper.FiberBoundTakeoff>
+  <MF.SeedreaperDevour.RescueWindow>{0}초 후 소화가 시작됩니다. EMP로 포로를 풀어줄 수 있습니다.</MF.SeedreaperDevour.RescueWindow>
+  <MF.SeedreaperGenome.Template.Ecocide>포식 원형</MF.SeedreaperGenome.Template.Ecocide>
+  <MF.SeedreaperGenome.TemplateDesc.Proliferation>강철 식물이 적을 끌어당겨 조준을 끊고, 시들 때 시드리퍼에 에너지·연료를 돌려줍니다. 날개 칼날은 대상을 얽어맵니다. 포식의 심연 조준 시간은 30%, 대기시간은 25% 감소합니다. 소화는 에너지를 회복하고 수용실 내 처치는 시드리퍼 수리와 연료 보충도 제공합니다.</MF.SeedreaperGenome.TemplateDesc.Proliferation>
+  <MF.SeedreaperGenome.TemplateDesc.Binding>강철 식물·날개 칼날이 대상을 속박해 이동 40%·조작 65%, 근접 회피 제거, 조준 시간 ×1.8, 도약·이륙 금지를 적용합니다. 포식의 심연은 대상당 신체 크기 +1·총 수용량 +2를 얻습니다. 조기 배출 시 생존자를 속박하고 기절 시간이 두 배가 됩니다.</MF.SeedreaperGenome.TemplateDesc.Binding>
+  <MF.SeedreaperGenome.TemplateDesc.Woody>강철 식물은 높은 엄폐를 제공하고 장갑 관통 칼날 잎을 쏘며 피격 시 더 많은 잎을 떨어뜨립니다. 날개 칼날은 중장갑과 적대 구조물을 베어냅니다. 소화 파동마다 장갑 관통 절단 피해도 줍니다.</MF.SeedreaperGenome.TemplateDesc.Woody>
+  <MF.SeedreaperGenome.TemplateDesc.Spore>강철 식물·날개 칼날이 부식성 포자를 중첩합니다. 최대치에서 받는 피해가 40% 증가합니다. 날카로움·둔탁함 방어와 시각은 75%, 의식은 85%가 됩니다. 삼킨 대상은 최대 용량에 노출됩니다. 시체 투사기는 착탄 주변에도 포자를 퍼뜨립니다.</MF.SeedreaperGenome.TemplateDesc.Spore>
+  <MF.SeedreaperGenome.TemplateDesc.Ecocide>강철 식물이 주변 적을 벱니다. 모체는 생애 중 한 번 싹을 틔우고 전투에서 파괴되면 체력이 절반인 자손 둘로 나뉩니다. 날개 칼날은 반경 3칸을 휩씁니다. 포식의 심연은 더 빠르게 먹이를 당기고 소화 피해가 35% 증가합니다.</MF.SeedreaperGenome.TemplateDesc.Ecocide>
+  <MF.SeedreaperEcocide.Command>포식 비행 경로</MF.SeedreaperEcocide.Command>
+  <MF.SeedreaperEcocide.CommandDesc>타격 중심과 비행 방향을 선택합니다. 시드리퍼가 지도 밖으로 나갔다가 경로를 가로지르며 고래뼈 배열에서 현재 전쟁 형판의 강철 식물을 투하하고 이륙점으로 돌아옵니다. 식물 기록은 소모되지 않습니다.\n\n대상 영역: 이 지도의 유효한 모든 영역\n강철 식물: 최대 {0}개, 효과 반경: {1}칸\n비행 연료: {2}\n수명: {3}, 대기시간: {4}\n\n현재 형판: {5}\n{6}</MF.SeedreaperEcocide.CommandDesc>
+  <MF.SeedreaperEcocide.Charging>충전 중이거나 휴면 상태에서는 포식 비행을 시작할 수 없습니다.</MF.SeedreaperEcocide.Charging>
+  <MF.SeedreaperEcocide.InvalidRoute>선택한 방향으로 강철 식물 착륙 지점을 네 곳 이상 확보할 수 없습니다.</MF.SeedreaperEcocide.InvalidRoute>
+  <MF.SeedreaperEcocide.LaunchFailed>시드리퍼 레비아탄이 멸종 비행 경로에 진입하지 못했습니다.</MF.SeedreaperEcocide.LaunchFailed>
+  <MF.SeedreaperEcocide.PodInspect>전쟁 형판: {0}\n현재 반경: {1}칸\n남은 시간: {2}\n{3}\n시드리퍼의 비는 영역을 넓히고 초당 한 번 파동을 내보내며 강철 식물을 수리합니다.</MF.SeedreaperEcocide.PodInspect>
+  <MF.SeedreaperBombing.Command>화물칸 폭격</MF.SeedreaperBombing.Command>
+  <MF.SeedreaperBombing.CommandDesc>화물칸의 박격포탄 종류·투하량과 폭격 중심·비행 방향을 선택합니다. 시드리퍼가 지도 밖으로 나갔다가 경로를 따라 지정량을 투하하고 이륙점으로 돌아옵니다. 선택하지 않은 포탄·화물은 다음 사용을 위해 남습니다. 수동으로 내리려면 화물 내리기를 사용하십시오.\n\n탑재량: 최대 {0}발, 착탄 간격: 약 {1}칸\n분산 반경: {2}칸, 비행 연료: {3}\n대기시간: {4}</MF.SeedreaperBombing.CommandDesc>
+  <MF.SeedreaperBombing.NoShells>화물칸에 사용할 수 있는 박격포탄이 없습니다.</MF.SeedreaperBombing.NoShells>
+  <MF.SeedreaperBombing.ShellEntry>{0} (사용 가능: {1})</MF.SeedreaperBombing.ShellEntry>
+  <MF.SeedreaperBombing.LoadCount>이번에 {0} 투하</MF.SeedreaperBombing.LoadCount>
+  <MF.SeedreaperBombing.AntigrainConfirm>화물칸 폭격에 반물질탄 {0}발을 사용하시겠습니까? 아군이 맞을 수 있습니다.</MF.SeedreaperBombing.AntigrainConfirm>
+  <MF.SeedreaperBombing.InsufficientShells>화물칸에 {0} {1}개가 없습니다.</MF.SeedreaperBombing.InsufficientShells>
+  <MF.SeedreaperBombing.InvalidRoute>선택한 방향으로 유효한 폭격 경로를 만들 수 없습니다.</MF.SeedreaperBombing.InvalidRoute>
+  <MF.SeedreaperBombing.LockFailed>일반 화물칸에서 선택한 포탄을 확보하지 못했습니다.</MF.SeedreaperBombing.LockFailed>
+  <MF.SeedreaperBombing.LaunchFailed>시드리퍼 레비아탄이 화물칸 폭격 경로에 진입하지 못했습니다.</MF.SeedreaperBombing.LaunchFailed>
+  <MF.SeedreaperBombing.Charging>충전 중이거나 휴면 상태에서는 화물칸 폭격을 시작할 수 없습니다.</MF.SeedreaperBombing.Charging>
+  <MF.SeedreaperBombing.NoCargoBay>시드리퍼 레비아탄에 사용 가능한 화물칸이 없습니다.</MF.SeedreaperBombing.NoCargoBay>
+  <MF.SeedreaperBombing.LoadingIncomplete>적재가 끝나지 않아 화물칸 폭격을 시작할 수 없습니다.</MF.SeedreaperBombing.LoadingIncomplete>
+  <MF.SeedreaperTransport.Unload>화물 내리기</MF.SeedreaperTransport.Unload>
+  <MF.SeedreaperTransport.UnloadDesc>시드리퍼 레비아탄 화물칸의 모든 물품을 근처에 내립니다. 승객은 착륙 시 자동으로 내립니다.</MF.SeedreaperTransport.UnloadDesc>
+  <MF.SeedreaperTransport.SelfLoad>자체 적재</MF.SeedreaperTransport.SelfLoad>
+  <MF.SeedreaperTransport.SelfLoadDesc>활성화하면 시드리퍼 레비아탄이 화물칸에 지정된 물자를 직접 운반합니다. 승객은 여전히 스스로 탑승합니다.</MF.SeedreaperTransport.SelfLoadDesc>
+  <MF.SeedreaperTransport.Launch>시드리퍼 레비아탄 출발</MF.SeedreaperTransport.Launch>
+  <MF.SeedreaperTransport.LaunchDesc>비행 연료를 소모하여 시드리퍼 레비아탄과 승객·화물을 월드 지도의 목적지로 보냅니다.</MF.SeedreaperTransport.LaunchDesc>
+  <MF.SeedreaperTransport.UnloadedConfirm>지정한 내용물 중 일부를 아직 싣지 못했습니다. 그래도 출발하시겠습니까?</MF.SeedreaperTransport.UnloadedConfirm>
+  <MF.SeedreaperTransport.ConvertFuel>비행 연료 변환</MF.SeedreaperTransport.ConvertFuel>
+  <MF.SeedreaperTransport.ConvertFuelDesc>메카 에너지를 비행 연료로 바꿉니다. 에너지 1당 연료 5를 얻으며 기본 작동을 위해 에너지를 최소 15% 남깁니다.</MF.SeedreaperTransport.ConvertFuelDesc>
+  <MF.SeedreaperTransport.NoEnergyOrTank>변환에 필요한 메카 에너지 또는 연료 탱크가 없습니다.</MF.SeedreaperTransport.NoEnergyOrTank>
+  <MF.SeedreaperTransport.MinimumEnergy>메카 에너지를 최소 15% 남겨야 합니다.</MF.SeedreaperTransport.MinimumEnergy>
+  <MF.SeedreaperTransport.FuelTankFull>비행 연료 탱크가 가득 찼습니다.</MF.SeedreaperTransport.FuelTankFull>
+  <MF.SeedreaperTransport.ConvertAmount>에너지 {0} → 비행 연료 {1} 변환</MF.SeedreaperTransport.ConvertAmount>
+  <MF.SeedreaperTransport.CaravanLaunchDesc>시드리퍼 레비아탄이 상단 전체를 태우고 이륙합니다.</MF.SeedreaperTransport.CaravanLaunchDesc>
+  <MF.SeedreaperTransport.NotEnoughFuel>비행 연료가 부족합니다.</MF.SeedreaperTransport.NotEnoughFuel>
+  <MF.SeedreaperTransport.FlightFuelEstimate>비행 연료 {0} 사용</MF.SeedreaperTransport.FlightFuelEstimate>
+  <MF.SeedreaperTransport.LaunchCooldown>출발 대기시간이 남아 있습니다 ({0}).</MF.SeedreaperTransport.LaunchCooldown>
+  <MF.SeedreaperTrial.CaravanArrivalBlocked>이 시험장은 고층 대기에 있으므로 수송 포드·왕복선·중력선 등 공중 수송 수단으로만 도달할 수 있습니다.</MF.SeedreaperTrial.CaravanArrivalBlocked>
+  <MF.SeedreaperTrial.GravshipLandingBlocked>중앙 멸종 군집이 중력선의 착륙 계산을 방해합니다. 지도 가장자리의 고고도 정박지 네 곳 중 하나를 선택하십시오.</MF.SeedreaperTrial.GravshipLandingBlocked>
+  <MF.SeedreaperTrial.FacilityInspect>비행 경로 보정: 활성\n기계 모기 배치: {0}</MF.SeedreaperTrial.FacilityInspect>
+  <MF.SeedreaperTrial.Initialized>시험장 항공 시설 네 곳이 고고도 비행 경로를 고정합니다. 시드리퍼 레비아탄이 주기적으로 전장에 진입해 강철 식물을 투하합니다.</MF.SeedreaperTrial.Initialized>
+  <MF.SeedreaperTrial.UnlockedTitle>비행 경로 고정 해제</MF.SeedreaperTrial.UnlockedTitle>
+  <MF.SeedreaperTrial.UnlockedBody>시험장 항공 시설 네 곳이 모두 파괴되었습니다. 고고도 신호가 플랫폼 중앙으로 빠르게 모입니다. 약 10초 후 시드리퍼 레비아탄이 내려옵니다.</MF.SeedreaperTrial.UnlockedBody>
+  <MF.SeedreaperTrial.ArrivalTitle>시드리퍼 레비아탄 도착</MF.SeedreaperTrial.ArrivalTitle>
+  <MF.SeedreaperTrial.ArrivalBody>시드리퍼 레비아탄이 구름을 뚫고 멸종 시험장 중앙에 착륙했습니다. 메카노이드 강하 신호가 모이고 있습니다.</MF.SeedreaperTrial.ArrivalBody>
+  <MF.SeedreaperTrial.Reinforcements>메카노이드 지원 병력이 강하 중입니다.</MF.SeedreaperTrial.Reinforcements>
+  <MF_Diabolus_Royalty_sayA>정착지의 인페르누스가 나를 강화할 수 있습니다.</MF_Diabolus_Royalty_sayA>
+  <MF_Diabolus_Royalty_sayB>정착지 메카노이드 탐색 중...</MF_Diabolus_Royalty_sayB>
+  <AwardedMechanoid>수수께끼의 메카 도착</AwardedMechanoid>
+  <AwardedMechanoidDesc>{0}의 남작 승격 후 정착지가 접근하는 미확인 강하 포드를 감지했습니다. 무장한 정착민이 도착하자 수수께끼의 메카가 나와 정착지를 섬기겠다고 제안했습니다.</AwardedMechanoidDesc>
+  <MF_CleanAllFog>궤도의 제국 함선이 이 지역의 완전한 센서 조사 결과를 보냈습니다.</MF_CleanAllFog>
+  <GD.KillAllMiniCentipedeSword>미니 톱날 센티피드 정지</GD.KillAllMiniCentipedeSword>
+  <GD.KillAllMiniCentipedeSwordDesc>현재 지도의 작동 중인 아군 미니 톱날 센티피드를 모두 정지합니다.</GD.KillAllMiniCentipedeSwordDesc>
+  <GD.CanNotKillMiniCentipedeSword>작동 중인 미니 톱날 센티피드가 없습니다.</GD.CanNotKillMiniCentipedeSword>
+  <MF_BuildingLifeLabel>건물 수명</MF_BuildingLifeLabel>
+  <MF_BuildingLifeTooltip>남은 수명: {0}시간\n수명이 끝나면 건물이 파괴됩니다.</MF_BuildingLifeTooltip>
+  <MF_SelectSecondMech>두 번째 메카 선택</MF_SelectSecondMech>
+  <MF_SelectThirdMech>세 번째 메카 선택</MF_SelectThirdMech>
+  <MF_TripleFusionMismatch>이 메카들은 함께 융합할 수 없습니다.</MF_TripleFusionMismatch>
+  <MF_TripleFusionNeedOneAlly>삼중 융합에는 아군 소속 메카가 적어도 하나 필요합니다.</MF_TripleFusionNeedOneAlly>
+  <MF_TripleFusionComplete>삼중 융합으로 {0}이(가) 생성되었습니다.</MF_TripleFusionComplete>
+  <MF_InvalidTarget>유효하지 않은 대상</MF_InvalidTarget>
+  <MF.PeakDuel.Title>정점 결투</MF.PeakDuel.Title>
+  <MF.PeakDuel.Invitation.Label>중심부 번화계에서 온 초대</MF.PeakDuel.Invitation.Label>
+  <MF.PeakDuel.Invitation.Text>정착지의 부와 힘이 마침내 보이지 않는 시청률 기준을 넘었습니다. 중심부 번화계의 제작사가 관심을 갖고 공개 초대장을 보냈습니다.\n\n새 프로그램 “정점 결투”에서는 참가자 한 명이 밀폐 경기장에서 관객을 위해 준비된 메카노이드들과 연이어 싸웁니다. 일반 모드는 죽기 전에 구출하고 결투 전 건강을 복원합니다. 철인 모드는 부상을 유지한 채 귀환하며 집에서 평소처럼 치료합니다. 전사한 참가자는 시체로 돌아옵니다. 승패에 관계없이 경기장에 남은 적 시체도 귀환합니다.\n\n도움 요청도 거래도 아닙니다. 중심부 세계는 변방의 폐허에서 일어난 이들이 어떤 볼거리를 보여 줄지 알고 싶을 뿐입니다.\n\n화면 하단에 “정점 결투” 버튼이 생겼습니다. 참가 여부와 시기는 여러분의 선택입니다.</MF.PeakDuel.Invitation.Text>
+  <MF.PeakDuel.Campaign>{0}회차</MF.PeakDuel.Campaign>
+  <MF.PeakDuel.Mode>도전 모드</MF.PeakDuel.Mode>
+  <MF.PeakDuel.Mode.Campaign>회차 진행</MF.PeakDuel.Mode.Campaign>
+  <MF.PeakDuel.Mode.Free>자유 도전</MF.PeakDuel.Mode.Free>
+  <MF.PeakDuel.AllRounds>모든 라운드</MF.PeakDuel.AllRounds>
+  <MF.PeakDuel.Tier.Beginner>초급</MF.PeakDuel.Tier.Beginner>
+  <MF.PeakDuel.Tier.Intermediate>중급</MF.PeakDuel.Tier.Intermediate>
+  <MF.PeakDuel.Tier.Advanced>고급</MF.PeakDuel.Tier.Advanced>
+  <MF.PeakDuel.Tier.Ultimate>궁극</MF.PeakDuel.Tier.Ultimate>
+  <MF.PeakDuel.Program>경기 규칙</MF.PeakDuel.Program>
+  <MF.PeakDuel.CampaignExplanation>회차 모드에서는 정해진 라운드 순서를 따릅니다. 회차 시작 시 일반·철인을 선택하며 재도전·자유 도전도 같은 규칙을 사용합니다. 패배 후 현재 라운드를 다시 시도할 수 있습니다.\n\n처음 모든 라운드를 마치면 자유 도전이 해금되고 2회차가 시작됩니다. 2회차부터 회차·라운드에 따라 적 능력치가 강화됩니다. 또한 회차마다 서로 다른 GD3 백만 재산 강화가 하나씩 추가되며 최대 아홉 개입니다.</MF.PeakDuel.CampaignExplanation>
+  <MF.PeakDuel.RoundHeader>라운드 {0}: {1}</MF.PeakDuel.RoundHeader>
+  <MF.PeakDuel.Opponents>상대</MF.PeakDuel.Opponents>
+  <MF.PeakDuel.EnemyLine>{0} × {1}</MF.PeakDuel.EnemyLine>
+  <MF.PeakDuel.RuleAndScaling>승리 조건: {0}\n적 강화 수준: {1}%\n추가 백만 재산 강화: 적당 {2}개 (모두 서로 다름)</MF.PeakDuel.RuleAndScaling>
+  <MF.PeakDuel.Participant>참가자</MF.PeakDuel.Participant>
+  <MF.PeakDuel.SelectParticipant>참가자 선택</MF.PeakDuel.SelectParticipant>
+  <MF.PeakDuel.NoParticipantSelected>참가자를 선택하지 않았습니다.</MF.PeakDuel.NoParticipantSelected>
+  <MF.PeakDuel.ParticipantInfo>이름: {0}\n종류: {1}\n현재 위치: {2}</MF.PeakDuel.ParticipantInfo>
+  <MF.PeakDuel.Rewards>라운드 규칙</MF.PeakDuel.Rewards>
+  <MF.PeakDuel.NoReward>일반: 결투 전 건강 상태 복원.\n철인: 부상을 유지하며 집에서 치료합니다. 전사한 참가자와 처치한 적은 시체로 돌아옵니다.</MF.PeakDuel.NoReward>
+  <MF.PeakDuel.Enter>경기장 입장</MF.PeakDuel.Enter>
+  <MF.PeakDuel.Objective.KillAll>등록된 모든 적 처치 (쓰러뜨리기만 해서는 안 됨)</MF.PeakDuel.Objective.KillAll>
+  <MF.PeakDuel.Objective.KillDesignated>지정 대상 처치</MF.PeakDuel.Objective.KillDesignated>
+  <MF.PeakDuel.Objective.Protect>대상을 보호하고 라운드 조건 달성</MF.PeakDuel.Objective.Protect>
+  <MF.PeakDuel.Objective.Survive>{0} 동안 생존</MF.PeakDuel.Objective.Survive>
+  <MF.PeakDuel.Started>{0} 시작. 참가자: {1}.</MF.PeakDuel.Started>
+  <MF.PeakDuel.Victory>{0} 완료. 참가자가 무사히 돌아왔습니다.</MF.PeakDuel.Victory>
+  <MF.PeakDuel.Defeat>{0} 실패. 제작진이 참가자를 죽기 전에 귀환시켰습니다.</MF.PeakDuel.Defeat>
+  <MF.PeakDuel.Active>도전 진행 중\n\n라운드: {0}\n참가자: {1}\n경과 시간: {2}\n\n전투를 계속하려면 경기장 지도로 돌아가십시오.</MF.PeakDuel.Active>
+  <MF.PeakDuel.FirstClear.Label>정점 결투: 전 경기 방송 완료</MF.PeakDuel.FirstClear.Label>
+  <MF.PeakDuel.FirstClear.Text>마지막 라운드의 방송이 끝났습니다. 중심부 세계의 관객은 모든 경기를 보았지만 제작진은 여러분을 은퇴시킬 생각이 없는 듯합니다.\n\n자유 도전이 해금되어 공개된 모든 라운드를 반복할 수 있습니다. 자유 도전에는 회차 강화가 적용되지 않으며 회차 진행도도 오르지 않습니다.\n\n2회차도 첫 라운드부터 시작되었습니다. 상대는 같지만 제작진이 더 강하게 만들 것입니다.</MF.PeakDuel.FirstClear.Text>
+  <MF.PeakDuel.CampaignClear.Label>정점 결투: {0}회차 완료</MF.PeakDuel.CampaignClear.Label>
+  <MF.PeakDuel.CampaignClear.Text>{0}회차를 완료했습니다. 더욱 강력한 적 강화와 함께 {1}회차가 첫 라운드부터 시작됩니다.</MF.PeakDuel.CampaignClear.Text>
+  <MF.PeakDuel.NotUnlocked>정점 결투가 해금되지 않았습니다.</MF.PeakDuel.NotUnlocked>
+  <MF.PeakDuel.AlreadyActive>정점 결투 도전이 이미 진행 중입니다.</MF.PeakDuel.AlreadyActive>
+  <MF.PeakDuel.NoRound>도전 가능한 라운드가 없습니다.</MF.PeakDuel.NoRound>
+  <MF.PeakDuel.FreeLocked>자유 도전을 해금하려면 1회차를 모두 완료하십시오.</MF.PeakDuel.FreeLocked>
+  <MF.PeakDuel.NotCurrentRound>회차 모드에서는 현재 라운드에만 입장할 수 있습니다.</MF.PeakDuel.NotCurrentRound>
+  <MF.PeakDuel.InvalidParticipant>참가자는 일반 지도에 있는 쓰러지지 않은 플레이어 세력 유닛이어야 합니다.</MF.PeakDuel.InvalidParticipant>
+  <MF.PeakDuel.StartFailed>경기장 생성에 실패했습니다. 참가자의 안전한 귀환을 시도했습니다. 개발자 로그를 확인하십시오.</MF.PeakDuel.StartFailed>
+  <MF.PeakDuel.NoEligibleParticipants>참가 가능한 유닛 없음</MF.PeakDuel.NoEligibleParticipants>
+  <MF.PeakDuel.NoManager>정점 결투 관리자를 사용할 수 없습니다.</MF.PeakDuel.NoManager>
+  <MF.PeakDuel.Standard>일반</MF.PeakDuel.Standard>
+  <MF.PeakDuel.Ironman>철인</MF.PeakDuel.Ironman>
+  <MF.PeakDuel.ModeButton>모드: {0}</MF.PeakDuel.ModeButton>
+  <MF.PeakDuel.Victory.Ironman>철인 라운드 {0} 승리. 참가자가 전투 후 상태로 돌아왔습니다.</MF.PeakDuel.Victory.Ironman>
+  <MF.PeakDuel.Defeat.Ironman>철인 라운드 {0} 패배. 회수 가능한 잔해가 돌아왔습니다.</MF.PeakDuel.Defeat.Ironman>
+  <MF.PeakDuel.ReturnFailed.Ironman>철인 귀환 중단. 경기장을 보존하고 로그를 확인한 뒤 다시 불러와 재시도하십시오.</MF.PeakDuel.ReturnFailed.Ironman>
+  <MF.PeakDuel.ChooseCampaignRules>클릭하여 모드를 바꿉니다. 경기장 입장 후에는 다음 회차까지 선택이 고정됩니다.</MF.PeakDuel.ChooseCampaignRules>
+  <MF.PeakDuel.RulesLocked>회차 모드: {0}. 다음 회차에 바꿀 수 있습니다.</MF.PeakDuel.RulesLocked>
+  <MF.PeakDuel.Surrender>항복</MF.PeakDuel.Surrender>
+  <MF.PeakDuel.SurrenderConfirm.Standard>항복하고 귀환하시겠습니까? 결투 전 건강 상태로 돌아옵니다. 이 라운드는 미완료로 남으며 보상·적 시체를 받지 못합니다.</MF.PeakDuel.SurrenderConfirm.Standard>
+  <MF.PeakDuel.SurrenderConfirm.Ironman>항복하고 귀환하시겠습니까? 현재 부상을 유지합니다. 이 라운드는 미완료로 남으며 보상·적 시체를 받지 못합니다.</MF.PeakDuel.SurrenderConfirm.Ironman>
+  <MF.PeakDuel.Surrendered>참가자가 {0}에서 항복하고 귀환했습니다.</MF.PeakDuel.Surrendered>
+  <MF.PeakDuel.SnapshotFailedDetails>{0}의 참가 상태를 저장하지 못해 결투를 취소했습니다. 원인: {1}. 자세한 내용은 개발자 로그를 확인하십시오.</MF.PeakDuel.SnapshotFailedDetails>
+  <MF.PeakDuel.StartFailedDetails>{1}의 정점 결투가 “{0}” 중 실패했습니다. 원인: {2}. 안전한 귀환을 시도했습니다. 개발자 로그를 확인하십시오.</MF.PeakDuel.StartFailedDetails>
+  <MF.PeakDuel.Stage.GenerateArena>경기장 지도 생성</MF.PeakDuel.Stage.GenerateArena>
+  <MF.PeakDuel.Stage.CopyState>참가자 상태 복사</MF.PeakDuel.Stage.CopyState>
+  <MF.PeakDuel.Stage.SpawnParticipant>참가자 배치</MF.PeakDuel.Stage.SpawnParticipant>
+  <MF.PeakDuel.Stage.SpawnEnemies>적·목표 생성</MF.PeakDuel.Stage.SpawnEnemies>
+  <MF.PeakDuel.SnapshotFailed>참가자의 상태를 완전히 저장하지 못해 결투를 취소했습니다. 해당 구성 요소는 로그에서 확인하십시오.</MF.PeakDuel.SnapshotFailed>
+  <MF.PeakDuel.RestoreFailed>복원 실패. 참가자와 원본 상태 기록을 보존했으며 보상은 정산하지 않았습니다. 저장하고 로그의 모드 문제를 해결한 뒤 다시 불러와 복원을 재시도하십시오.</MF.PeakDuel.RestoreFailed>
+  <MF.Debug.ImperialQuest.ContactUnlocked>제국 메카 군체 통신이 해금되었습니다. 메카 통신소에서 연락하십시오. 퀘스트 진행도는 유지됩니다.</MF.Debug.ImperialQuest.ContactUnlocked>
+  <MF.Debug.ImperialQuest.ResetTitle>제국 메카 군체 연속 퀘스트 초기화</MF.Debug.ImperialQuest.ResetTitle>
+  <MF.Debug.ImperialQuest.ResetConfirm>제국 연속 퀘스트를 미발견 상태로 초기화하시겠습니까?\n\n대화·지불·분기 진행도를 지우고 진행 중이거나 미수락한 제국 퀘스트를 종료하며 미배송 제국 물품·보상을 취소합니다. 기존 퀘스트는 기록에 남지만 새 진행에 포함되지 않습니다. 획득한 연구·유닛·물품·전투 해금은 유지하며 정보는 반환하지 않습니다.\n\n초기화 후 설정 → 모드 설정 → MechFusion에서 “파손된 제국 왕복선 생성”을 선택하십시오. 잔해를 파괴해 송수신기를 얻고 지능 8 이상 정착민이 연구 작업대에서 해독하면 군체를 다시 발견합니다.\n\n먼저 별도 저장을 권장합니다.</MF.Debug.ImperialQuest.ResetConfirm>
+  <MF.Debug.ImperialQuest.ResetDone>제국 연속 퀘스트가 미발견 상태로 초기화되었습니다.\n\n지표 정착지에서 설정 → 모드 설정 → MechFusion의 “파손된 제국 왕복선 생성”을 사용하십시오. 파괴해 얻은 송수신기를 지능 8 이상 정착민이 연구 작업대에서 해독하면 다시 시작합니다. 기존 잔해·송수신기도 사용할 수 있습니다.\n\n기존 퀘스트와 미배송 물품은 취소되었으며 획득한 연구·유닛·물품은 유지됩니다.</MF.Debug.ImperialQuest.ResetDone>
+  <MF.Debug.ImperialQuest.NoActiveQuest>복구할 수락된 진행 중 제국 퀘스트가 없습니다.</MF.Debug.ImperialQuest.NoActiveQuest>
+  <MF.Debug.ImperialQuest.Choose>성공 처리 (보상 없음)</MF.Debug.ImperialQuest.Choose>
+  <MF.Debug.ImperialQuest.Completed>“{0}”을(를) 성공 처리했습니다. 제국 메카 군체에 다시 연락하여 대화를 이어가십시오.</MF.Debug.ImperialQuest.Completed>
+  <MF.RoyaltyMech.DeliveryWaiting>제국 보급품이 수령 가능한 정착지나 플레이어 중력선을 기다립니다. 수령할 수 있게 되면 자동 배송합니다.</MF.RoyaltyMech.DeliveryWaiting>
+  <MF.RoyaltyMech.DeliveryUnavailable>제국 물품을 받을 정착지나 플레이어 중력선이 없습니다. 거래를 취소했으며 정보는 소모하지 않았습니다.</MF.RoyaltyMech.DeliveryUnavailable>
+  <MF.Campaign.LocationFailed>목적지를 생성하지 못했습니다. 원격 측정 진행도는 보존되었습니다. 탐색 배열로 다시 시도하십시오.</MF.Campaign.LocationFailed>
+  <MF.Campaign.SignalRecovered>시드리퍼 원격 측정 기록 회수: {0}/{1}.</MF.Campaign.SignalRecovered>
+  <MF.Campaign.ScanProgress>위치 추적 진행도: {0}/{1}</MF.Campaign.ScanProgress>
+  <MF.Campaign.DirectScan>비행 신호 확인. 탐색 배열이 시드리퍼를 직접 찾을 수 있습니다.</MF.Campaign.DirectScan>
+  <MF.Campaign.NeedsOdyssey>오디세이가 필요합니다.</MF.Campaign.NeedsOdyssey>
+  <MF.Campaign.NeedsPower>탐색기에 전력이 필요합니다.</MF.Campaign.NeedsPower>
+  <MF.Campaign.ExistingSite>해당 목표가 이미 존재합니다. 기존 원정을 먼저 완료하십시오.</MF.Campaign.ExistingSite>
+  <MF.Campaign.ScannerCooling>탐색기 대기시간: {0} 남음.</MF.Campaign.ScannerCooling>
+  <MF.Campaign.TerminalReady>플랫폼 방어 병력을 제거했습니다. 원격 측정 기록에 접근할 수 있습니다.</MF.Campaign.TerminalReady>
+  <MF.Campaign.DefensesRemain>플랫폼의 포탑, 가동 중인 메카 배양조, 방어 병력을 먼저 제거하십시오.</MF.Campaign.DefensesRemain>
+  <MF.Campaign.NextWave>다음 기계 모기 배치: {0}</MF.Campaign.NextWave>
+  <MF.Campaign.AffectedPlant>영향받는 식물 종: {0}</MF.Campaign.AffectedPlant>
+  <MF.Campaign.BlightTitle>계통 역병</MF.Campaign.BlightTitle>
+  <MF.Campaign.BlightLetter>시드리퍼의 실험과 연관된 식물 질병이 행성 전체로 퍼지고 있습니다. 재배·야생을 가리지 않고 모든 {0}이(가) 성장과 수확물 생산을 멈추며 서서히 죽습니다. 새로 자란 식물도 영향을 받습니다.\n\n이제 생물 계통 탐색기로 시드리퍼를 직접 찾을 수 있습니다. 격파하거나 플레이어 세력의 시드리퍼를 지도에 진입시키면 질병이 끝납니다. 중력선을 옮겨도 피할 수 없습니다.</MF.Campaign.BlightLetter>
+  <MF.Campaign.Infected>계통 역병: 성장·수확 불가, 시드는 중.</MF.Campaign.Infected>
+  <MF.Settings.ImperialContact.Label>제국 메카 군체 연락 항상 허용 (해독 생략)</MF.Settings.ImperialContact.Label>
+  <MF.Settings.ImperialContact.Tooltip>모든 저장에서 제국 송수신기 해독 없이 메카 통신소로 직접 연락할 수 있습니다. 즉시 적용하며 후속 퀘스트는 정상 순서를 유지합니다.\n\n끄면 각 저장의 기존 발견 상태를 따릅니다. 해독·개발자 해금을 마친 저장은 접근을 유지하고 미발견 저장은 해독이 필요합니다.\n\n기본값은 비활성입니다.</MF.Settings.ImperialContact.Tooltip>
+  <MF.Settings.Title>게임플레이 및 저장 지원</MF.Settings.Title>
+  <MF.Settings.SeedreaperFlight.Title>시드리퍼 월드 이동</MF.Settings.SeedreaperFlight.Title>
+  <MF.Settings.SeedreaperFlight.Distance>비행당 최대 거리 (월드 타일)</MF.Settings.SeedreaperFlight.Distance>
+  <MF.Settings.SeedreaperFlight.Capacity>연료 용량</MF.Settings.SeedreaperFlight.Capacity>
+  <MF.Settings.SeedreaperFlight.FuelPerTile>타일당 연료</MF.Settings.SeedreaperFlight.FuelPerTile>
+  <MF.Settings.SeedreaperFlight.Reset>기본값 복원</MF.Settings.SeedreaperFlight.Reset>
+  <MF.Settings.SeedreaperFlight.Hint>기본값은 비행당 {0}타일, 연료 용량 {1}, 타일당 연료 {2}입니다. 월드 비행은 최소 연료 50을 소모합니다. 저장하면 기존 시드리퍼에도 적용합니다. 용량을 줄이면 새 한도를 넘는 연료는 버립니다.</MF.Settings.SeedreaperFlight.Hint>
+  <MF.Settings.PeakDuelButton.Label>하단 메뉴에 정점 결투 표시</MF.Settings.PeakDuelButton.Label>
+  <MF.Settings.PeakDuelButton.Tooltip>활성화하면 정상 해금 조건을 충족했을 때 하단 메뉴에 정점 결투가 표시됩니다.\n\n끄면 즉시 숨기며 다시 켜면 복원합니다. 저장된 진행도·보상·진행 중 도전은 유지됩니다.\n\n기본값은 활성입니다.</MF.Settings.PeakDuelButton.Tooltip>
+  <MF.Settings.UpdatesTooltip>읽음 상태를 초기화하지 않고 업데이트 안내와 주요 플레이 정보를 다시 봅니다.</MF.Settings.UpdatesTooltip>
+  <MF.Settings.HoverHint>자세한 내용은 옵션·버튼 위에 마우스를 올리십시오.</MF.Settings.HoverHint>
+  <MF.Settings.Raids.Title>잿빛 군체 어미 사냥 이후 메카노이드 습격 종류 확대</MF.Settings.Raids.Title>
+  <MF.Settings.Raids.TriggerLabel>발동 조건</MF.Settings.Raids.TriggerLabel>
+  <MF.Settings.Raids.Trigger>잿빛 군체 어미 사냥 성공 후 적용됩니다.</MF.Settings.Raids.Trigger>
+  <MF.Settings.Raids.IncludedLabel>추가 유닛</MF.Settings.Raids.IncludedLabel>
+  <MF.Settings.Raids.Included>로열 디아볼루스, 시드리퍼 레비아탄, 드래곤로드, 마그네톤, 테세블레이드, 수호 여제, 모나크. 각자의 전투 점수 비용을 사용합니다.</MF.Settings.Raids.Included>
+  <MF.Settings.Raids.ExcludedLabel>제외 대상</MF.Settings.Raids.ExcludedLabel>
+  <MF.Settings.Raids.Excluded>슈퍼·거대화 모델, 잿빛 군체 어미, 카멜레온, 다른 유닛·무기가 생산한 종속 유닛.</MF.Settings.Raids.Excluded>
+  <MF.Settings.Raids.Note>기본 활성. 끄면 이후 습격에 적용되며 완료한 퀘스트는 유지합니다.</MF.Settings.Raids.Note>
+  <MF.Settings.Shuttle.Title>제국 왕복선 회수</MF.Settings.Shuttle.Title>
+  <MF.Settings.Shuttle.Intro>나중에 모드를 추가했거나 제국 퀘스트를 초기화한 저장용 기능입니다. 현재 지표 정착지에 잔해 하나를 추가합니다.</MF.Settings.Shuttle.Intro>
+  <MF.Settings.Shuttle.StepOne>잔해를 파괴해 제국 신호 송수신기를 회수하십시오.</MF.Settings.Shuttle.StepOne>
+  <MF.Settings.Shuttle.StepTwo>지능 8 이상 정착민이 연구 작업대에서 해독하게 하십시오.</MF.Settings.Shuttle.StepTwo>
+  <MF.Settings.Shuttle.StepThree>메카 통신소에서 제국 메카 군체에 연락하십시오.</MF.Settings.Shuttle.StepThree>
+  <MF.Settings.Shuttle.Warning>손상된 동력 핵이 폭발합니다. 정착민을 멀리 두십시오.</MF.Settings.Shuttle.Warning>
+  <MF.Settings.PostHuntRaidExpansion.Label>잿빛 군체 어미 사냥 이후 메카노이드 습격 종류 확대</MF.Settings.PostHuntRaidExpansion.Label>
+  <MF.Settings.PostHuntRaidExpansion.Description>활성화하면 잿빛 군체 어미 사냥을 성공적으로 마친 뒤 일반 적대 메카노이드 습격의 구성이 확장됩니다. 이 모드의 적합한 독립 메카노이드가 전투 점수 비용에 따라 등장합니다. 중국어 원명에 "슈퍼" 또는 "거대"가 포함된 모델, 잿빛 군체 어미, 카멜레온, 다른 메카노이드·투사체·무기 효과가 생성하는 종속 유닛은 일반 습격에 추가하지 않습니다. 비활성화해도 퀘스트 완료 기록은 유지되지만 이후 습격에는 해당 메카노이드가 참여하지 않습니다. 기본값은 활성입니다.</MF.Settings.PostHuntRaidExpansion.Description>
+  <MF.PostHuntRaidExpansion.LetterLabel>메카노이드 증원</MF.PostHuntRaidExpansion.LetterLabel>
+  <MF.PostHuntRaidExpansion.LetterText>잿빛 군체 어미를 파괴했지만 메카 군체는 전투 중 융합 메카노이드에 관한 방대한 전투 데이터를 수집했습니다. 장거리 관측 결과 새로운 독립 전투 모델 여러 종류가 일반 강습 편제에 편입되고 있습니다.\n\n앞으로 적대 메카노이드 습격에 로열 디아볼루스와 융합 메카노이드가 포함될 수 있습니다. 모체가 생성하는 종속 유닛은 일반 습격에 추가되지 않습니다.</MF.PostHuntRaidExpansion.LetterText>
+  <MF.Settings.EmpireShuttle.Button>파손된 제국 왕복선 생성</MF.Settings.EmpireShuttle.Button>
+  <MF.Settings.EmpireShuttle.Description>기존 저장에 이 모드를 추가했는데 지도에 제국 왕복선이 없다면 현재 지표 정착지의 빈 공간에 잔해 하나를 생성합니다. 잔해를 파괴해 제국 신호 송수신기를 회수한 뒤 연구 작업대에서 해독하면 제국 메카 군체 연속 퀘스트가 시작됩니다. 잔해의 동력 핵이 폭발하므로 정착민을 멀리 두십시오. 현재 지도에 잔해가 남아 있으면 추가 생성할 수 없습니다.</MF.Settings.EmpireShuttle.Description>
+  <MF.Settings.EmpireShuttle.Generating>제국 왕복선 잔해 생성 중</MF.Settings.EmpireShuttle.Generating>
+  <MF.Settings.EmpireShuttle.NoMap>저장 파일을 불러온 뒤 잔해가 필요한 정착지 지도로 이동하십시오.</MF.Settings.EmpireShuttle.NoMap>
+  <MF.Settings.EmpireShuttle.SurfaceHomeOnly>행성 지표의 플레이어 정착지에서만 잔해를 생성할 수 있습니다. 지표 기지로 이동하십시오.</MF.Settings.EmpireShuttle.SurfaceHomeOnly>
+  <MF.Settings.EmpireShuttle.MissingDef>제국 왕복선 잔해 정의가 없습니다. 모드가 정상적으로 로드되었는지 확인하십시오.</MF.Settings.EmpireShuttle.MissingDef>
+  <MF.Settings.EmpireShuttle.AlreadyExists>이 지도에 이미 파손된 제국 왕복선이 있습니다. 추가 잔해가 필요하지 않습니다.</MF.Settings.EmpireShuttle.AlreadyExists>
+  <MF.Settings.EmpireShuttle.NoSpace>접근 가능한 야외 공터가 없습니다. 주거·재배 구역 밖에 최소 17×15칸 공간을 마련하고 지붕·건물·설계도·건설 골조를 치운 뒤 다시 시도하십시오.</MF.Settings.EmpireShuttle.NoSpace>
+  <MF.Settings.EmpireShuttle.LetterLabel>제국 왕복선 잔해 생성 완료</MF.Settings.EmpireShuttle.LetterLabel>
+  <MF.Settings.EmpireShuttle.LetterText>현재 정착지의 빈 공간에 파손된 제국 왕복선이 생성되었습니다. 이 알림을 클릭하면 위치를 확인할 수 있습니다.\n\n내부에 제국 신호 송수신기가 남아 있습니다. 잔해를 파괴하여 회수한 뒤 정착민을 선택하고 송수신기를 우클릭하면 연구 작업대에서 해독하여 제국 메카 군체와 연락합니다.\n\n주의: 잔해는 일반적인 해체가 불가능하며 심하게 손상되면 폭발합니다. 정착민을 멀리 두십시오.</MF.Settings.EmpireShuttle.LetterText>
+  <MF.Settings.EmpireShuttle.Failed>제국 왕복선 잔해 생성에 실패했습니다. 자세한 내용은 로그를 확인하십시오.</MF.Settings.EmpireShuttle.Failed>
+  <MF.ImperialCoreRaidTitle>메카노이드 습격</MF.ImperialCoreRaidTitle>
+  <MF.ImperialCoreRaidDesc>분석 중 제국 제어 핵이 혼란스러운 전자기 펄스를 방출하여 근처 메카노이드 분대를 끌어들였습니다. 전투를 준비하십시오.</MF.ImperialCoreRaidDesc>
+  <MF.ImperialCoreBadEvent1Title>불꽃</MF.ImperialCoreBadEvent1Title>
+  <MF.ImperialCoreBadEvent1Desc>분석 중 제국 제어 핵에서 갑자기 불꽃이 튑니다.</MF.ImperialCoreBadEvent1Desc>
+  <MF.ImperialCoreBadEvent2Title>연기</MF.ImperialCoreBadEvent2Title>
+  <MF.ImperialCoreBadEvent2Desc>분석 중 제국 제어 핵에서 갑자기 짙은 연기가 납니다.</MF.ImperialCoreBadEvent2Desc>
+  <MF.ImperialCoreProgress>진행도: {0}/{1}</MF.ImperialCoreProgress>
+  <MF.ImperialCoreCooldown>{0}시간 후 다시 분석할 수 있습니다.</MF.ImperialCoreCooldown>
+  <MF.LevelNotEnoughToAnalyse>지능 수준이 너무 낮아 분석할 수 없습니다.</MF.LevelNotEnoughToAnalyse>
+  <MF.SendImperialCore>수동 반환</MF.SendImperialCore>
+  <MF.SendImperialCoreDesc>제국 제어 핵이 자동 반환되지 않았다면 클릭하십시오.</MF.SendImperialCoreDesc>
+  <MF.RoyaltyMech.Option.Scripts>진행도</MF.RoyaltyMech.Option.Scripts>
+  <MF.RoyaltyMech.Option.NoScripts>(완료)</MF.RoyaltyMech.Option.NoScripts>
+  <MF.RoyaltyMech.Option.Back>뒤로</MF.RoyaltyMech.Option.Back>
+  <MF.RoyaltyMech.Option.Close>닫기</MF.RoyaltyMech.Option.Close>
+  <MF.RoyaltyMech.Option.CommunicateWithRoyal>왕립 메카노이드 집단에 연락...</MF.RoyaltyMech.Option.CommunicateWithRoyal>
+  <MF.RoyaltyMech.Option.RoyalNotDiscovered>(신호 없음)</MF.RoyaltyMech.Option.RoyalNotDiscovered>
+  <MF.RoyaltyMech.Trade.PrimaryDesc>기초 정보 판매: 현재 {0} 보유</MF.RoyaltyMech.Trade.PrimaryDesc>
+  <MF.RoyaltyMech.Trade.AdvancedDesc>고급 정보 판매: 현재 {0} 보유</MF.RoyaltyMech.Trade.AdvancedDesc>
+  <MF.RoyaltyMech.Message.NoScripts>현재 가능한 임무가 없습니다.</MF.RoyaltyMech.Message.NoScripts>
+  <MF.RoyaltyMech.Message.InsufficientIntelligence>정보가 부족합니다.</MF.RoyaltyMech.Message.InsufficientIntelligence>
+  <MF.RoyaltyMech.Message.Returning>주 통신 화면으로 돌아가는 중...</MF.RoyaltyMech.Message.Returning>
+  <MF.RoyaltyMech.Quest.NotAppeared>왕립 메카노이드 집단이 인사하지만 아직 준비 중이어서 맡길 임무가 없다고 합니다.</MF.RoyaltyMech.Quest.NotAppeared>
+  <MF.RoyaltyMech.Quest.Retry>재시도 수락</MF.RoyaltyMech.Quest.Retry>
+  <MF.RoyaltyMech.Quest.RetryDescription>이전 임무를 완료하지 못했습니다. 준비되면 다시 시도하도록 마련할 수 있습니다.</MF.RoyaltyMech.Quest.RetryDescription>
+  <MF.RoyaltyMech.Quest.HuntFailedRetry>이전 토벌을 완료하지 못해 표적이 여전히 위협입니다. 위치를 다시 확인하겠습니다. 준비되면 토벌을 재수락하십시오.</MF.RoyaltyMech.Quest.HuntFailedRetry>
+  <MF.RoyaltyMech.Quest.MustComplete>왕립 메카노이드 집단이 인사하지만 먼저 현재 임무를 완료해야 한다고 합니다.</MF.RoyaltyMech.Quest.MustComplete>
+  <MF.RoyaltyMech.Quest.Failed>왕립 메카노이드 집단이 인사하며 임무 실패에 유감을 표합니다.</MF.RoyaltyMech.Quest.Failed>
+  <MF.RoyaltyMech.Quest.RequiredFailed>왕립 메카노이드 집단이 인사하며 후속 임무는 직접 처리하겠다고 합니다. 정보 거래는 계속할 수 있습니다.</MF.RoyaltyMech.Quest.RequiredFailed>
+  <MF.RoyaltyMech.Station.Title>메카 통신소: 운용</MF.RoyaltyMech.Station.Title>
+  <MF.RoyaltyMech.Station.Description>단순해 보이는 이 장치는 메카노이드 통신의 전자기파를 포착하여 서버까지 추적합니다. 숙련된 연구원이 서버를 해킹하고 정보를 가로채 거래 등에 이용할 수 있습니다.\n메카노이드 정보는 다섯 등급이며 보통 가장 낮은 두 등급만 가로챌 수 있습니다. 3등급부터는 물리적 암호 키가 필요합니다.\n\n현재 기초 정보: {0}\n현재 고급 정보: {1}</MF.RoyaltyMech.Station.Description>
+  <MF.RoyaltyMech.Window.Title>메카 통신소: 왕립 메카노이드 집단</MF.RoyaltyMech.Window.Title>
+  <MF.RoyaltyMech.Window.EstablishingConnection>제국 초월지능이 통제하는 메카 군체로 그 지배하의 모든 항성계에 퍼져 있습니다. 제국과 독립되어 외교 방침에 구애받지 않습니다. 정보를 지불하여 자원으로 교환하거나 제국 귀족의 일부 특권을 누릴 수 있습니다. 다만 시중드는 이들은 모두 메카노이드입니다.</MF.RoyaltyMech.Window.EstablishingConnection>
+  <MF.RoyaltyMech.Window.EstablishingConnection.Unable>아직 이 세력에 대한 지식이 부족합니다.\n진행도를 높여 이 화면의 기능을 해금하십시오.</MF.RoyaltyMech.Window.EstablishingConnection.Unable>
+  <MF.RoyaltyMech.Error.NoResearchBench>사용 가능한 연구 작업대가 없습니다.</MF.RoyaltyMech.Error.NoResearchBench>
+  <MF.RoyaltyMech.Error.AlreadyDiscovered>이미 왕립 메카노이드 집단을 발견했습니다.</MF.RoyaltyMech.Error.AlreadyDiscovered>
+  <MF.RoyaltyMech.Error.IncapableIntellectual>해독할 수 없습니다 (지적 작업 불가).</MF.RoyaltyMech.Error.IncapableIntellectual>
+  <MF.RoyaltyMech.Error.InsufficientIntellectual>지능 레벨이 8 미만입니다.</MF.RoyaltyMech.Error.InsufficientIntellectual>
+  <MF.RoyaltyMech.Letter.DiscoveredTitle>왕립 메카노이드 집단 발견</MF.RoyaltyMech.Letter.DiscoveredTitle>
+  <MF.RoyaltyMech.Letter.DiscoveredDesc>중계기 해독이 완료되었습니다. 특수 통신 대역을 확보하여... 무언가와 연락했습니다. 무엇을 보내든 의미 없는 기계음만 돌아왔습니다. 다른 방법으로 다시 연결할 수 있을지도 모릅니다.\n\n"왕립 메카노이드 집단" 세력을 발견했습니다. 이제 메카 통신소로 연락할 수 있습니다.</MF.RoyaltyMech.Letter.DiscoveredDesc>
+  <MF.RoyaltyMech.Trade.GoodsArrived>왕립 메카노이드 집단의 물품이 도착했습니다.</MF.RoyaltyMech.Trade.GoodsArrived>
+  <MF.RoyaltyMech.Trade.LaborersIncoming>메카노이드 작업자가 강하 포드로 도착합니다. 계약 기간: {0}일.</MF.RoyaltyMech.Trade.LaborersIncoming>
+  <MF.RoyaltyMech.Trade.LaborerContractExpired>메카노이드 작업자 {0}의 계약이 만료되어 회수되었습니다.</MF.RoyaltyMech.Trade.LaborerContractExpired>
+  <MF.RoyaltyMech.DataCarrier.GizmoTitle>기계 데이터</MF.RoyaltyMech.DataCarrier.GizmoTitle>
+  <MF.RoyaltyMech.DataCarrier.GizmoData>기계 데이터: {0} (무제한)</MF.RoyaltyMech.DataCarrier.GizmoData>
+  <MF.RoyaltyMech.DataCarrier.GizmoRecordedTypes>기록된 유닛 종류: {0}</MF.RoyaltyMech.DataCarrier.GizmoRecordedTypes>
+  <MF.RoyaltyMech.DataCarrier.GizmoSelected>선택: {0}</MF.RoyaltyMech.DataCarrier.GizmoSelected>
+  <MF.RoyaltyMech.DataCarrier.GizmoCostPerPawn>유닛당 비용: 기계 데이터 {0}</MF.RoyaltyMech.DataCarrier.GizmoCostPerPawn>
+  <MF.RoyaltyMech.DataCarrier.GizmoCanSpawn>생성 가능: {0}</MF.RoyaltyMech.DataCarrier.GizmoCanSpawn>
+  <MF.AshenSpawner_TimeRemaining>조화 진행: {0}시간 {1}분 남음</MF.AshenSpawner_TimeRemaining>
+  <MF.AshenSpawner_Erupting>융합 에너지가 분출하고 있습니다...</MF.AshenSpawner_Erupting>
+  <MF.AshenSpawner_SpawnComplete>융합 완료! {0}이(가) 등장했습니다!</MF.AshenSpawner_SpawnComplete>
+  <MF.AshenSpawner_MechAssigned>{0}이(가) 메카나이터 {1}의 통제를 받습니다.</MF.AshenSpawner_MechAssigned>
+  <MF.AshenSpawner_Reinforcements>메카노이드 지원군 도착: {0}기 배치!</MF.AshenSpawner_Reinforcements>
+  <MF.AshenSpawner_ReinforcementLetter>메카노이드 강하 지원군</MF.AshenSpawner_ReinforcementLetter>
+  <MF.AshenSpawner_ReinforcementLetterDesc>융합 노드가 메카 군체에 안정적인 고강도 정신 신호를 보냈습니다. 노드를 지키기 위해 대기 중인 메카노이드 강하 부대가 파견되었습니다.</MF.AshenSpawner_ReinforcementLetterDesc>
+  <MF.AshenSpawner_ReinforcementArrival>메카노이드 강하 지원군 도착: {0}기 배치!</MF.AshenSpawner_ReinforcementArrival>
+  <MF.AshenSpawner_NextReinforcement>다음 지원군: {0}시간 {1}분 후</MF.AshenSpawner_NextReinforcement>
+  <MF.AshenSpawner_MechRaid>메카 군체가 정신 파동을 감지했습니다. 습격이 임박했습니다!</MF.AshenSpawner_MechRaid>
+  <MF.AshenSpawner_RaidLetter>메카노이드 강하 토벌대</MF.AshenSpawner_RaidLetter>
+  <MF.AshenSpawner_RaidLetterDesc>메카 군체가 아군 융합 노드의 정신 파동을 포착했습니다. 메카노이드 강하 토벌대가 접근 중이며 이 지역에 직접 착륙할 것입니다.</MF.AshenSpawner_RaidLetterDesc>
+  <MF.AshenSpawner_RaidArrival>메카노이드 강하 토벌대 도착: {0}기 배치!</MF.AshenSpawner_RaidArrival>
+  <MF.AshenSpawner_NextRaid>정신 파동으로 인한 다음 습격: {0}시간 {1}분 후</MF.AshenSpawner_NextRaid>
+  <MF.ChipReward>제국 메카 군체가 잿빛 군체 어미 토벌 보상으로 기억 행렬 칩을 보냅니다.</MF.ChipReward>
+  <MF.PaymentSuccess>메카 군체에 정보를 전달했습니다. 다음 임무를 받으려면 다시 연락하십시오.</MF.PaymentSuccess>
+  <MF.IntNotEnough>정보가 부족합니다.</MF.IntNotEnough>
+  <MF.CantGenerateQuest>퀘스트 수락에 실패했습니다. 정착지 지도 데이터 누락 등의 문제일 수 있습니다. 설정을 확인하십시오.</MF.CantGenerateQuest>
+  <MF.RoyaltyMech.TripleFusionFollowup.LetterLabel>왕립 메카노이드 집단: 융합 실험 보고</MF.RoyaltyMech.TripleFusionFollowup.LetterLabel>
+  <MF.RoyaltyMech.TripleFusionFollowup.LetterText>메카 통신소가 왕립 메카노이드 집단의 지정 통신 요청을 포착했습니다. 새로 형성된 융합 노드를 감지하고 잿빛 군체 어미에 관한 중요한 실험 결과를 공유하려는 듯합니다.\n\n메카 통신소로 왕립 메카노이드 집단에 연락하십시오.</MF.RoyaltyMech.TripleFusionFollowup.LetterText>
+  <MF.RoyaltyMech.Growth.OpenLabel>잿빛 군체 어미 성장 기록</MF.RoyaltyMech.Growth.OpenLabel>
+  <MF.RoyaltyMech.Growth.OpenDesc>이 잿빛 군체 어미의 기계 데이터, 메카 처치 기록, 시련을 확인합니다.</MF.RoyaltyMech.Growth.OpenDesc>
+  <MF.RoyaltyMech.Growth.Title>잿빛 군체 어미 성장 기록</MF.RoyaltyMech.Growth.Title>
+  <MF.RoyaltyMech.Growth.ThreeViews>3면 외형도</MF.RoyaltyMech.Growth.ThreeViews>
+  <MF.RoyaltyMech.Growth.Front>정면</MF.RoyaltyMech.Growth.Front>
+  <MF.RoyaltyMech.Growth.Side>측면</MF.RoyaltyMech.Growth.Side>
+  <MF.RoyaltyMech.Growth.Back>뒤로</MF.RoyaltyMech.Growth.Back>
+  <MF.RoyaltyMech.Growth.UnitName>유닛 이름</MF.RoyaltyMech.Growth.UnitName>
+  <MF.RoyaltyMech.Growth.Overseer>감독자</MF.RoyaltyMech.Growth.Overseer>
+  <MF.RoyaltyMech.Growth.Data>기계 데이터</MF.RoyaltyMech.Growth.Data>
+  <MF.RoyaltyMech.Growth.None>없음</MF.RoyaltyMech.Growth.None>
+  <MF.RoyaltyMech.Growth.DataHint>시련 진행도와 생성 가능한 메카노이드 종류는 모든 잿빛 군체 어미가 공유합니다.</MF.RoyaltyMech.Growth.DataHint>
+  <MF.RoyaltyMech.Growth.Defeated>처치한 메카노이드</MF.RoyaltyMech.Growth.Defeated>
+  <MF.RoyaltyMech.Growth.NoDefeated>아직 메카노이드 처치 기록이 없습니다.</MF.RoyaltyMech.Growth.NoDefeated>
+  <MF.RoyaltyMech.Growth.Bandwidth>통제 대역폭: {0}</MF.RoyaltyMech.Growth.Bandwidth>
+  <MF.RoyaltyMech.Growth.Trials>시련</MF.RoyaltyMech.Growth.Trials>
+  <MF.RoyaltyMech.Growth.TrialRequirement>조건: 플레이어 소속 잿빛 군체 어미 중 하나가 다음 메카노이드를 직접 파괴</MF.RoyaltyMech.Growth.TrialRequirement>
+  <MF.RoyaltyMech.Growth.TrialDiabolus>노드 표식탄 시련</MF.RoyaltyMech.Growth.TrialDiabolus>
+  <MF.RoyaltyMech.Growth.TrialDiabolusReward>보상: 잿빛 군체 어미가 노드 표식탄으로 전환할 수 있습니다.</MF.RoyaltyMech.Growth.TrialDiabolusReward>
+  <MF.RoyaltyMech.Growth.DiabolusChallengeCompleted>{0}이(가) 노드 표식탄 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 노드 표식탄을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.DiabolusChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialApocriton>메카노이드 기록 확장 시련</MF.RoyaltyMech.Growth.TrialApocriton>
+  <MF.RoyaltyMech.Growth.TrialApocritonReward>보상: 잿빛 군체 어미가 방출한 메카도 생성 가능 종류를 새로 기록하고 공유합니다.</MF.RoyaltyMech.Growth.TrialApocritonReward>
+  <MF.RoyaltyMech.Growth.ApocritonChallengeCompleted>{0}이(가) 메카노이드 기록 확장 시련을 완료했습니다. 잿빛 군체 어미가 방출한 메카도 생성 가능 종류를 새로 기록하고 공유합니다.</MF.RoyaltyMech.Growth.ApocritonChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialCorrosion>보조 인격 침식 시련</MF.RoyaltyMech.Growth.TrialCorrosion>
+  <MF.RoyaltyMech.Growth.TrialCorrosionReward>보상: 잿빛 군체 어미가 보조 인격 침식 능력을 얻습니다.</MF.RoyaltyMech.Growth.TrialCorrosionReward>
+  <MF.RoyaltyMech.Growth.CorrosionChallengeCompleted>{0}이(가) 보조 인격 침식 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 보조 인격 침식 능력을 얻었습니다.</MF.RoyaltyMech.Growth.CorrosionChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialSpawnMechanoid>메카노이드 생성 시련</MF.RoyaltyMech.Growth.TrialSpawnMechanoid>
+  <MF.RoyaltyMech.Growth.TrialSpawnMechanoidReward>보상: 잿빛 군체 어미가 메카 생성 기능을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.TrialSpawnMechanoidReward>
+  <MF.RoyaltyMech.Growth.SpawnMechanoidChallengeCompleted>{0}이(가) 메카노이드 생성 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 메카를 생성할 수 있습니다.</MF.RoyaltyMech.Growth.SpawnMechanoidChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialDeployArtillery>잿빛 노드 배치 시련</MF.RoyaltyMech.Growth.TrialDeployArtillery>
+  <MF.RoyaltyMech.Growth.TrialDeployArtilleryReward>보상: 잿빛 군체 어미가 포탑 배치를 사용할 수 있습니다.</MF.RoyaltyMech.Growth.TrialDeployArtilleryReward>
+  <MF.RoyaltyMech.Growth.DeployArtilleryChallengeCompleted>{0}이(가) 잿빛 노드 배치 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 잿빛 노드를 배치할 수 있습니다.</MF.RoyaltyMech.Growth.DeployArtilleryChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialMassResurrection>군체 연결 재부팅 시련</MF.RoyaltyMech.Growth.TrialMassResurrection>
+  <MF.RoyaltyMech.Growth.TrialMassResurrectionReward>보상: 잿빛 군체 어미가 범위 부활 능력인 군체 연결 재부팅을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.TrialMassResurrectionReward>
+  <MF.RoyaltyMech.Growth.MassResurrectionChallengeCompleted>{0}이(가) 군체 연결 재부팅 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 군체 연결 재부팅을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.MassResurrectionChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialPhaseSplinterRound>위상 파편탄 시련</MF.RoyaltyMech.Growth.TrialPhaseSplinterRound>
+  <MF.RoyaltyMech.Growth.TrialPhaseSplinterRoundReward>보상: 잿빛 군체 어미가 위상 파편탄으로 전환할 수 있습니다.</MF.RoyaltyMech.Growth.TrialPhaseSplinterRoundReward>
+  <MF.RoyaltyMech.Growth.PhaseSplinterRoundChallengeCompleted>{0}이(가) 위상 파편탄 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 위상 파편탄을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.PhaseSplinterRoundChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialBlackLegionary>보호막 지원 시련</MF.RoyaltyMech.Growth.TrialBlackLegionary>
+  <MF.RoyaltyMech.Growth.TrialBlackLegionaryReward>보상: 잿빛 군체 어미가 자신이나 아군 메카노이드에게 전이 보호막을 부여하는 보호막 지원 능력을 얻습니다.</MF.RoyaltyMech.Growth.TrialBlackLegionaryReward>
+  <MF.RoyaltyMech.Growth.BlackLegionaryChallengeCompleted>{0}이(가) 검은 리저너리 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 보호막 지원을 사용할 수 있습니다.</MF.RoyaltyMech.Growth.BlackLegionaryChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialBlackTesseron>부유 포대 시련</MF.RoyaltyMech.Growth.TrialBlackTesseron>
+  <MF.RoyaltyMech.Growth.TrialBlackTesseronReward>보상: 잿빛 군체 어미가 충전·지옥불·폭발·EMP 탄약으로 무장한 부유포 네 문을 얻습니다.</MF.RoyaltyMech.Growth.TrialBlackTesseronReward>
+  <MF.RoyaltyMech.Growth.BlackTesseronChallengeCompleted>{0}이(가) 검은 테세론 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미의 부유포 네 문이 활성화되었습니다.</MF.RoyaltyMech.Growth.BlackTesseronChallengeCompleted>
+  <MF.RoyaltyMech.FloatingCannon.ToggleLabel>부유포 자유 사격</MF.RoyaltyMech.FloatingCannon.ToggleLabel>
+  <MF.RoyaltyMech.FloatingCannon.ToggleDesc>부유포 네 문이 자동으로 표적을 찾아 사격할지 설정합니다. 꺼도 이미 발사된 투사체나 진행 중인 연사는 취소되지 않지만 새로운 사격 준비는 중단됩니다.</MF.RoyaltyMech.FloatingCannon.ToggleDesc>
+  <MF.RoyaltyMech.Growth.TrialBroodCannon>잿빛 군체 새끼 발사포 시련</MF.RoyaltyMech.Growth.TrialBroodCannon>
+  <MF.RoyaltyMech.Growth.TrialBroodCannonReward>보상: 군체 어미가 12초마다 적 원거리 유닛에 군체 새끼 한 기를 배치합니다. 새끼는 성장하며 죽으면 지옥불·워 어친·증오의 파동을 방출합니다.</MF.RoyaltyMech.Growth.TrialBroodCannonReward>
+  <MF.RoyaltyMech.Growth.BroodCannonChallengeCompleted>{0}이(가) 군체 새끼 발사포 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미의 발사포가 활성화되었습니다.</MF.RoyaltyMech.Growth.BroodCannonChallengeCompleted>
+  <MF.RoyaltyMech.Growth.TrialReactiveVapourBurst>반응형 증기 폭발 시련</MF.RoyaltyMech.Growth.TrialReactiveVapourBurst>
+  <MF.RoyaltyMech.Growth.TrialReactiveVapourBurstReward>보상: 모든 플레이어 잿빛 군체 어미가 반응형 증기 폭발을 얻습니다. 피격 시 아군·동맹을 해치지 않는 고관통 증기 폭발을 일으킵니다. 근접 피해는 두 배, 근접 관통력은 최소 250%가 됩니다. 증기 폭발도 폭발 반사 방어의 영향을 받습니다.</MF.RoyaltyMech.Growth.TrialReactiveVapourBurstReward>
+  <MF.RoyaltyMech.Growth.TyrantMeleeTraining>강습 폭군 근접 훈련: 피해 ×{0}, 관통력 최소 {1}</MF.RoyaltyMech.Growth.TyrantMeleeTraining>
+  <MF.RoyaltyMech.Growth.ReactiveVapourBurstChallengeCompleted>{0}이(가) 강습 폭군 시련을 완료했습니다. 모든 플레이어 잿빛 군체 어미가 반응형 증기 폭발과 근접 피해·관통력 강화를 얻었습니다.</MF.RoyaltyMech.Growth.ReactiveVapourBurstChallengeCompleted>
+  <MF.RoyaltyMech.BroodCannon.ToggleLabel>잿빛 군체 새끼 자동 배치</MF.RoyaltyMech.BroodCannon.ToggleLabel>
+  <MF.RoyaltyMech.BroodCannon.ToggleDesc>보조포가 적 근처에 군체 새끼를 배치합니다. 활동 중인 새끼의 수는 무제한입니다. 기계 데이터·대역폭을 소모하지 않습니다.</MF.RoyaltyMech.BroodCannon.ToggleDesc>
+  <MF.RoyaltyMech.BroodCannon.StatLabel>잿빛 군체 새끼 발사포</MF.RoyaltyMech.BroodCannon.StatLabel>
+  <MF.RoyaltyMech.BroodCannon.StatDesc>적 사수·포탑을 노리는 일회용 근접 군체 새끼를 자동 배치합니다. 성장할수록 사망 시 핵의 효과가 강해집니다.</MF.RoyaltyMech.BroodCannon.StatDesc>
+  <MF.RoyaltyMech.Ability.TrialLocked>필요한 시련 미완료: {0}</MF.RoyaltyMech.Ability.TrialLocked>
+  <MF.RoyaltyMech.Ability.ShieldSupportInvalidTarget>보호막 지원은 자신 또는 아군 메카노이드만 대상으로 삼을 수 있습니다.</MF.RoyaltyMech.Ability.ShieldSupportInvalidTarget>
+  <MF.RoyaltyMech.Ability.MassResurrectionNoTargets>효과 반경 내 부활 가능한 대상이 하나 이상 있는 아군 일반 메카 잔해를 선택하십시오. 워 어친·미니 센티피드 같은 일회용 파생 메카는 부활시킬 수 없습니다.</MF.RoyaltyMech.Ability.MassResurrectionNoTargets>
+  <MF.RoyaltyMech.Ability.MassResurrectionInsufficientData>기계 데이터가 부족합니다. 범위 내 대상에 필요한 데이터는 {0}, 보유량은 {1}입니다.</MF.RoyaltyMech.Ability.MassResurrectionInsufficientData>
+  <MF.RoyaltyMech.Ability.MassResurrectionTargetSummary>부활 가능: {0}, 기계 데이터 비용: {1}</MF.RoyaltyMech.Ability.MassResurrectionTargetSummary>
+  <MF.RoyaltyMech.Ability.MassResurrectionNoDataCarrier>잿빛 군체 어미에 기계 데이터 저장체가 없습니다.</MF.RoyaltyMech.Ability.MassResurrectionNoDataCarrier>
+  <MF.RoyaltyMech.Ability.MassResurrectionCompleted>메카 {0}기를 부활시키고 기계 데이터 {1}을 소모했습니다.</MF.RoyaltyMech.Ability.MassResurrectionCompleted>
+  <MF.Trial.Chameleon>카멜레온 시련</MF.Trial.Chameleon>
+  <MF.Trial.Chameleon.Reward>소환 메카에 핵을 각인합니다. 기본 대역폭만큼 추가 데이터를 소모합니다.</MF.Trial.Chameleon.Reward>
+  <MF.Trial.Chameleon.Completed>{0}이(가) 카멜레온 변환 칩을 해독했습니다. 이제 군체 어미가 소환 메카에 모사 핵을 각인할 수 있습니다.</MF.Trial.Chameleon.Completed>
+  <MF.Trial.Seedreaper>시드리퍼 레비아탄 시련</MF.Trial.Seedreaper>
+  <MF.Trial.Seedreaper.Reward>지도 전체 식물을 성숙시키거나 시드리퍼로 다른 지도에 메카 최대 세 기를 보냅니다.</MF.Trial.Seedreaper.Reward>
+  <MF.Trial.Seedreaper.Completed>{0}이(가) 시드리퍼 레비아탄을 해독했습니다. 이제 군체 어미가 식물을 성숙시키고 시드리퍼 지원 비행을 보낼 수 있습니다.</MF.Trial.Seedreaper.Completed>
+  <MF.RoyaltyRescue.Truce>수락하면 승객과 호위대는 구조 종료까지 정착지와 휴전에 동의합니다. 다른 제국 병력은 적대 상태를 유지합니다.</MF.RoyaltyRescue.Truce>
+  <MF.Update.Acknowledge>확인 — 게임 계속</MF.Update.Acknowledge>
+  <MF.Update.Reopen>업데이트 안내 보기</MF.Update.Reopen>
+  <MF.WarDiaqueen.Load.Label>주포 장전 ({0}/{1})</MF.WarDiaqueen.Load.Label>
+  <MF.WarDiaqueen.Load.Active>주포 장전 중 ({0}/{1})</MF.WarDiaqueen.Load.Active>
+  <MF.WarDiaqueen.Load.Waiting>탄약 대기 중 ({0}/{1})</MF.WarDiaqueen.Load.Waiting>
+  <MF.WarDiaqueen.Load.Ready>주포 준비 완료 ({0}/{1})</MF.WarDiaqueen.Load.Ready>
+  <MF.WarDiaqueen.Load.Desc>적합한 지옥불 워 어친을 회수하며 쓰러진 유닛 구조를 우선합니다. 모나크는 부족한 탄 한 발당 저장된 강철 {0}으로 보충합니다.</MF.WarDiaqueen.Load.Desc>
+  <MF.WarDiaqueen.Load.CancelDesc>클릭하면 복귀 중인 워 어친을 풀어주고 이미 장전된 탄은 유지합니다.</MF.WarDiaqueen.Load.CancelDesc>
+  <MF.WarDiaqueen.Load.AlreadyReady>주포가 완전히 장전되었습니다.</MF.WarDiaqueen.Load.AlreadyReady>
+  <MF.WarDiaqueen.Load.Unavailable>모나크가 지금 주포를 장전할 수 없습니다.</MF.WarDiaqueen.Load.Unavailable>
+  <MF.WarDiaqueen.Load.Insufficient>회수 가능한 워 어친과 예비 자원으로 필요한 {0}발을 채울 수 없습니다.</MF.WarDiaqueen.Load.Insufficient>
+  <MF.WarDiaqueen.Load.Locked>발사하려면 주포를 완전히 장전해야 합니다 ({0}/{1}).</MF.WarDiaqueen.Load.Locked>
+  <MF.WarDiaqueen.Overload.Label>워 어친 과부하</MF.WarDiaqueen.Overload.Label>
+  <MF.WarDiaqueen.Overload.Desc>현재 지도에서 이 모나크의 이동 가능한 워 어친에게 현 위치에서 돌격을 명령합니다. 부상은 유지하고 원거리 사격을 중단하며 적 접촉·사망·과부하 만료 시 폭발합니다. 장전 회수 중인 워 어친은 계속 약실로 갑니다.</MF.WarDiaqueen.Overload.Desc>
+  <MF.WarDiaqueen.Overload.Unavailable>모나크가 지금 명령할 수 없습니다.</MF.WarDiaqueen.Overload.Unavailable>
+  <MF.WarDiaqueen.Overload.NoGuards>이 모나크에 과부하할 워 어친이 없습니다.</MF.WarDiaqueen.Overload.NoGuards>
+  <MF.WarqueenMatrix.Link.Label>초능력 공동 배치 연결</MF.WarqueenMatrix.Link.Label>
+  <MF.WarqueenMatrix.Link.Desc>아군 워 퀸에게 접근하여 연결합니다. 연결된 여왕을 다시 선택하면 즉시 해제합니다. 같은 모델의 새 여왕을 연결하면 기존 연결을 대체합니다. 같은 지도에서 작동 중인 여왕마다 사거리 3칸을 더하고 준비되면 자체 수호기를 최전선 강습 배치에 보냅니다.</MF.WarqueenMatrix.Link.Desc>
+  <MF.WarqueenMatrix.Range>현재 강습 배치 사거리: {0}칸</MF.WarqueenMatrix.Range>
+  <MF.WarqueenMatrix.StatusLine>{0} ({1})</MF.WarqueenMatrix.StatusLine>
+  <MF.WarqueenMatrix.NoLinks>연결된 워 퀸 없음</MF.WarqueenMatrix.NoLinks>
+  <MF.WarqueenMatrix.OffMap>연결됨, 다른 지도</MF.WarqueenMatrix.OffMap>
+  <MF.WarqueenMatrix.OtherFaction>연결됨, 다른 세력</MF.WarqueenMatrix.OtherFaction>
+  <MF.WarqueenMatrix.Downed>연결됨, 쓰러짐</MF.WarqueenMatrix.Downed>
+  <MF.WarqueenMatrix.Shutdown>연결됨, 정지됨</MF.WarqueenMatrix.Shutdown>
+  <MF.WarqueenMatrix.Ready>사거리 +3, 배치 준비 완료</MF.WarqueenMatrix.Ready>
+  <MF.WarqueenMatrix.NotReady>사거리 +3, 배치 대기 중</MF.WarqueenMatrix.NotReady>
+  <MF.WarqueenMatrix.NotReadyReason>사거리 +3, 배치 대기 중. {0}</MF.WarqueenMatrix.NotReadyReason>
+  <MF.WarqueenMatrix.NoMechData>기계 데이터가 부족합니다.</MF.WarqueenMatrix.NoMechData>
+  <MF.WarqueenMatrix.CannotStart>슈퍼 워 퀸이 지금 연결 명령을 수행할 수 없습니다.</MF.WarqueenMatrix.CannotStart>
+  <MF.WarqueenMatrix.InvalidTarget>현재 지도에서 같은 세력의 적합한 워 퀸을 선택하십시오.</MF.WarqueenMatrix.InvalidTarget>
+  <MF.WarqueenMatrix.AlreadyBound>{0}은(는) 이미 {1}과(와) 연결되었습니다. 먼저 연결을 해제하십시오.</MF.WarqueenMatrix.AlreadyBound>
+  <MF.WarqueenMatrix.Linked>{0}과(와) 초능력 공동 배치 연결을 맺었습니다.</MF.WarqueenMatrix.Linked>
+  <MF.WarqueenMatrix.Replaced>{0}과(와) 초능력 공동 배치 연결을 맺고 {1}을(를) 해제했습니다.</MF.WarqueenMatrix.Replaced>
+  <MF.WarqueenMatrix.Unlinked>{0}과(와) 초능력 공동 배치 연결을 해제했습니다.</MF.WarqueenMatrix.Unlinked>
+  <MF.MM.InterfaceUnavailable>메카노이드 메카나이터 식별 인터페이스를 사용할 수 없습니다. 각성한 유닛을 보호하기 위해 제국 진화와 삼중 융합이 비활성화되었습니다.</MF.MM.InterfaceUnavailable>
+  <MF.MM.AwakenedTarget>각성한 메카노이드 메카나이터는 제국 진화 대상이나 삼중 융합 재료로 사용할 수 없습니다.</MF.MM.AwakenedTarget>
+  <MF.MM.ModuleRequired>먼저 해당 제국 메카 제어 중추 또는 융합 의식 중추를 설치하십시오.</MF.MM.ModuleRequired>
+</LanguageData>
