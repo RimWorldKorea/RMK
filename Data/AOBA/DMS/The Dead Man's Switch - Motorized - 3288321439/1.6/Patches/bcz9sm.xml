@@ -7,7 +7,6 @@
     <match Class="PatchOperationFindMod">
       <mods>
         <li>Combat Extended</li>
-        <li>##packageId##CETeam.CombatExtended_steam</li>
       </mods>
       <match Class="PatchOperationSequence">
         <success>Always</success>
@@ -98,6 +97,23 @@
           </li>
         </operations>
       </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Chelydridae_Tank_Turret_B"]/fireModes/li[1]/label</xpath>
+          <value>
+            <label>단발</label>
+          </value>
+        </li>
+      </operations>
     </match>
   </Operation>
 </Patch>
