@@ -169,6 +169,10 @@
   <!--Original=apoptosis&apos;s combat regulator-->
   <MR_MechLiverApoptosis.label>아포토시스 전투 조절기</MR_MechLiverApoptosis.label>
   <!--Original=A part cut out of a mechanoid and reshaped to fit a person.-->
+  <MR_MechLiverSagittarius.description>메카노이드에게서 잘라낸 뒤 사람에게 맞도록 재구성한 이식물입니다.</MR_MechLiverSagittarius.description>
+  <!--Original=sagittarius&apos;s ion filter-->
+  <MR_MechLiverSagittarius.label>사지타리우스 이온 필터</MR_MechLiverSagittarius.label>
+  <!--Original=A part cut out of a mechanoid and reshaped to fit a person.-->
   <MR_MechKidneyWarEmpress.description>메카노이드에게서 잘라낸 뒤 사람에게 맞도록 재구성한 이식물입니다.</MR_MechKidneyWarEmpress.description>
   <!--Original=war empress&apos;s revitalizer-->
   <MR_MechKidneyWarEmpress.label>워 엠프리스 재활력기</MR_MechKidneyWarEmpress.label>
@@ -206,8 +210,8 @@
   <MR_MechStomachGoliath.label>알파 골리앗 강화 장갑판</MR_MechStomachGoliath.label>
   <!--Original=A part cut out of a mechanoid and reshaped to fit a person.-->
   <MR_MechStomachSagittarius.description>메카노이드에게서 잘라낸 뒤 사람에게 맞도록 재구성한 이식물입니다.</MR_MechStomachSagittarius.description>
-  <!--Original=sagittarius&apos;s hemoprocessor-->
-  <MR_MechStomachSagittarius.label>사지타리우스 혈액 처리기</MR_MechStomachSagittarius.label>
+  <!--Original=sanguinarius&apos;s hemoprocessor-->
+  <MR_MechStomachSagittarius.label>생귀나리우스 혈액 처리기</MR_MechStomachSagittarius.label>
   <!--Original=A part cut out of a mechanoid and reshaped to fit a person.-->
   <MR_MechMuscleStrider.description>메카노이드에게서 잘라낸 뒤 사람에게 맞도록 재구성한 이식물입니다.</MR_MechMuscleStrider.description>
   <!--Original=strider&apos;s frame-->
@@ -470,18 +474,34 @@
   <MR_SuspiciousMeal.description>메카노이드가 남기고 간 영양죽입니다. 겉보기엔 평범해 보이지만, 기계가 그 안에 무엇을 넣었는지는 아무도 모릅니다.</MR_SuspiciousMeal.description>
   <!--Original=rage dart-->
   <MR_Bullet_InducedRage.label>광란 다트</MR_Bullet_InducedRage.label>
+  <!--Original=exostrider-->
+  <MR_Exostrider.label>엑소스트라이더</MR_Exostrider.label>
+  <!--Original=An ancient mechanoid exostrider, rumored to have gone extinct on the rim. This is a massive firing platform carrying a heavy turret on its tail and smaller ones in the middle.\n\nThe exostrider&apos;s parts cannot be repaired in the regular way. It must lie down, and new parts must be built in their specific spots (select the body segment to see them). Once it is reactivated, those parts work again. Parts can be built new or restored from wrecks.\n\nEach time it fires its tail turret, stomps or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually.\n\nVenting needs its heat dispensers: once they are shot off, it can no longer vent.-->
+  <MR_Exostrider.description>변방계에서 활동을 멈추었다고 알려진 고대 메카노이드인 엑소스트라이더입니다. 꼬리에는 대형 포탑, 중앙부에는 소형 포탑들을 탑재한 거대한 포격 플랫폼입니다.\n\n엑소스트라이더의 부위는 일반적인 방식으로는 수리할 수 없습니다. 엑소스트라이더를 눕힌 뒤, 지정된 위치에 새 부위를 건설해 장착해야 합니다. (중앙부를 선택하면 위치 확인 가능) 재기동하면 해당 부위들이 다시 작동합니다. 엑소스트라이더의 부위는 새로 건설하거나 잔해에서 복원할 수 있습니다.\n\n꼬리 포탑을 발사하거나, 발을 구르거나, 도약할 때마다 열이 축적되며 한계에 도달하면 주변으로 열을 자동으로 방출합니다. 이 과정에서 메카노이드 주변에 극심한 열이 발생하므로 주의해야 합니다. 수동으로도 열을 방출할 수 있습니다.\n\n열을 방출하려면 열 방출기가 필요합니다. 열 방출기가 파괴되면 더 이상 열을 방출할 수 없습니다.</MR_Exostrider.description>
+  <!--Original=head-->
+  <MR_Exostrider.tools.0.label>머리</MR_Exostrider.tools.0.label>
+  <!--Original=donatello-->
+  <MR_TurretWalkerSmall.label>도나텔로</MR_TurretWalkerSmall.label>
+  <!--Original=A small version of the walking turret frame. Due to its size it can only carry a mini turret.\n\nIt can pick up any 1x1 turret. Each time it shoots or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually.-->
+  <MR_TurretWalkerSmall.description>보행형 포탑 프레임의 소형 버전입니다. 크기가 작아 소형 포탑만 장착할 수 있습니다.\n\n1x1 크기의 포탑이라면 무엇이든 장착할 수 있습니다. 포탑을 발사하거나, 도약할 때마다 열이 축적되며 한계에 도달하면 주변으로 열을 자동으로 방출합니다. 이 과정에서 메카노이드 주변에 극심한 열이 발생하므로 주의해야 합니다. 수동으로도 열을 방출할 수 있습니다.</MR_TurretWalkerSmall.description>
+  <!--Original=crypt-->
+  <MR_TurretWalkerBig.label>크립트</MR_TurretWalkerBig.label>
+  <!--Original=A big version of the walking turret frame. Due to its size it can only carry a big turret.\n\nIt can pick up any turret bigger than 1x1. Each time it shoots or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually.-->
+  <MR_TurretWalkerBig.description>보행형 포탑 프레임의 대형 버전입니다. 크기가 커서 대형 포탑만 장착할 수 있습니다.\n\n1x1보다 큰 포탑이라면 무엇이든 장착할 수 있습니다. 포탑을 발사하거나, 도약할 때마다 열이 축적되며 한계에 도달하면 주변으로 열을 자동으로 방출합니다. 이 과정에서 메카노이드 주변에 극심한 열이 발생하므로 주의해야 합니다. 수동으로도 열을 방출할 수 있습니다.</MR_TurretWalkerBig.description>
+  <!--Original=head-->
+  <MR_TurretWalkerBig.tools.0.label>머리</MR_TurretWalkerBig.tools.0.label>
   <!--Original=diabolus accelerator-->
   <MR_DiabolusAccelerator.label>디아볼루스 가속기</MR_DiabolusAccelerator.label>
   <!--Original=A rebuilt Diabolus coil acting as a power regulator for a mechanoid recycler.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus.-->
-  <MR_DiabolusAccelerator.description>재조립된 디아볼루스 코일입니다. 메카노이드 재활용기의 전력 조절기 역할을 합니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_DiabolusAccelerator.description>
+  <MR_DiabolusAccelerator.description>재구축한 디아볼루스 코일입니다. 메카노이드 재활용기의 전력 조절기 역할을 합니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_DiabolusAccelerator.description>
   <!--Original=war queen accelerator-->
   <MR_WarQueenAccelerator.label>워 퀸 가속기</MR_WarQueenAccelerator.label>
   <!--Original=A rebuilt War Queen brood tank, reprogrammed to gestate smaller parts and components to repair battle damage on fallen mechanoids.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus.-->
-  <MR_WarQueenAccelerator.description>재조립된 워 퀸의 배양 탱크입니다. 쓰러진 메카노이드의 손상을 수리할 수 있도록 작은 부품과 구성 요소를 배양하도록 재프로그래밍되었습니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_WarQueenAccelerator.description>
+  <MR_WarQueenAccelerator.description>재구축한 워 퀸의 배양 탱크입니다. 쓰러진 메카노이드의 손상을 수리할 수 있도록 작은 부품과 구성 요소를 배양하도록 재프로그래밍되었습니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_WarQueenAccelerator.description>
   <!--Original=apocriton accelerator-->
   <MR_ApocritonAccelerator.label>아포크리톤 가속기</MR_ApocritonAccelerator.label>
   <!--Original=A rebuilt Apocriton command node, used for advanced calculations and mechanoid reprogramming.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus.-->
-  <MR_ApocritonAccelerator.description>재조립된 아포크리톤 지휘 노드입니다. 고급 연산과 메카노이드 재프로그래밍에 사용됩니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_ApocritonAccelerator.description>
+  <MR_ApocritonAccelerator.description>재구축한 아포크리톤 지휘 노드입니다. 고급 연산과 메카노이드 재프로그래밍에 사용됩니다.\n\n메카노이드 변환 속도와 성공률을 크게 높여 줍니다.\n\n메카노이드 재활용기에서 3칸 이내에 설치하세요. 종류별로 가속기 하나만 보너스를 제공합니다.</MR_ApocritonAccelerator.description>
   <!--Original=dexterity calibrator-->
   <MR_DexterityCalibrator.label>민첩성 보정기</MR_DexterityCalibrator.label>
   <!--Original=A singleーuse hacking tool made from a signal chip. It overclocks a mechanoid limb to perform even better than before.-->
@@ -530,6 +550,86 @@
   <MR_IntercomUpgrade.description>두개골에 내장되어 뇌에 직접 연결된 무선 수신기입니다. 손을 사용하지 않고도 기기를 제어하고 통신할 수 있습니다. 설치할 때마다 단거리 통신기 등급이 1단계 상승하며, 최대 3단계까지 상승시킬 수 있습니다.</MR_IntercomUpgrade.description>
   <!--Original=Install shortーrange intercom-->
   <MR_IntercomUpgrade.comps.1.useLabel>단거리 통신기 설치</MR_IntercomUpgrade.comps.1.useLabel>
+  <!--Original=cannon missile-->
+  <MR_Bullet_ExostriderShell.label>캐논 미사일</MR_Bullet_ExostriderShell.label>
+  <!--Original=cannon-->
+  <MR_Gun_ExostriderCannon.label>캐논</MR_Gun_ExostriderCannon.label>
+  <!--Original=A mechanoid cannon firing explosive missiles. It takes time to aim, is not precise and cannot hit anything close to it.-->
+  <MR_Gun_ExostriderCannon.description>폭발성 미사일을 발사하는 메카노이드 캐논입니다. 조준하는 데 시간이 걸리고 명중률이 낮으며, 가까운 거리에 있는 목표물은 공격할 수 없습니다.</MR_Gun_ExostriderCannon.description>
+  <!--Original=cannon-->
+  <MR_Gun_ExostriderCannon.verbs.Verb_Shoot.label>캐논</MR_Gun_ExostriderCannon.verbs.Verb_Shoot.label>
+  <!--Original=wrecked exostrider leg-->
+  <MR_ExostriderLegWreck.label>파손된 엑소스트라이더 다리</MR_ExostriderLegWreck.label>
+  <!--Original=A leg shot off an exostrider. It can be reclaimed and repaired.-->
+  <MR_ExostriderLegWreck.description>엑소스트라이더에서 떨어져 나간 다리입니다. 복구해 수리할 수 있습니다.</MR_ExostriderLegWreck.description>
+  <!--Original=wrecked cannon turret-->
+  <MR_ExostriderCannonWreck.label>파손된 캐논 포탑</MR_ExostriderCannonWreck.label>
+  <!--Original=The cannon turret shot off an exostrider. It can be reclaimed and repaired.-->
+  <MR_ExostriderCannonWreck.description>엑소스트라이더에서 떨어져 나간 캐논 포탑입니다. 복구해 수리할 수 있습니다.</MR_ExostriderCannonWreck.description>
+  <!--Original=wrecked exostrider head-->
+  <MR_ExostriderHeadWreck.label>파손된 엑소스트라이더 머리</MR_ExostriderHeadWreck.label>
+  <!--Original=The destroyed head of an exostrider. It can be reclaimed and repaired.-->
+  <MR_ExostriderHeadWreck.description>파괴된 엑소스트라이더의 머리입니다. 복구해 수리할 수 있습니다.</MR_ExostriderHeadWreck.description>
+  <!--Original=wrecked exostrider midsection-->
+  <MR_ExostriderBodyWreck.label>파손된 엑소스트라이더 중앙부</MR_ExostriderBodyWreck.label>
+  <!--Original=The destroyed midsection of an exostrider. It can be reclaimed and repaired.-->
+  <MR_ExostriderBodyWreck.description>파괴된 엑소스트라이더의 중앙부입니다. 복구해 수리할 수 있습니다.</MR_ExostriderBodyWreck.description>
+  <!--Original=shattered exostrider midsection-->
+  <MR_ExostriderBodyHostileWreck.label>산산조각 난 엑소스트라이더 중앙부</MR_ExostriderBodyHostileWreck.label>
+  <!--Original=The midsection of an enemy exostrider, too damaged to restore. Destroying it frees the mechanoid transponder inside.-->
+  <MR_ExostriderBodyHostileWreck.description>적 엑소스트라이더의 중앙부입니다. 손상이 너무 심해 복구할 수 없습니다. 파괴하면 안에 있는 메카노이드 통신기를 회수할 수 있습니다.</MR_ExostriderBodyHostileWreck.description>
+  <!--Original=exostrider leg-->
+  <MR_ExostriderLegPart.label>엑소스트라이더 다리</MR_ExostriderLegPart.label>
+  <!--Original=A leg of an exostrider, ready to be fitted. An exostrider needs at least three and takes six.-->
+  <MR_ExostriderLegPart.description>장착할 준비가 된 엑소스트라이더의 다리입니다. 엑소스트라이더는 최소 세 개의 다리가 필요하며, 최대 여섯 개의 다리를 장착할 수 있습니다.</MR_ExostriderLegPart.description>
+  <!--Original=A leg of an exostrider, ready to be fitted. An exostrider needs at least three and takes six.-->
+  <MR_ExostriderLegAncient.description>장착할 준비가 된 엑소스트라이더의 다리입니다. 엑소스트라이더는 최소 세 개의 다리가 필요하며, 최대 여섯 개의 다리를 장착할 수 있습니다.</MR_ExostriderLegAncient.description>
+  <!--Original=ancient exostrider leg-->
+  <MR_ExostriderLegAncient.label>고대 엑소스트라이더 다리</MR_ExostriderLegAncient.label>
+  <!--Original=The head of an exostrider, ready to be fitted. An exostrider needs one.-->
+  <MR_ExostriderHeadAncient.description>장착할 준비가 된 엑소스트라이더의 머리입니다. 엑소스트라이더에는 한 개의 머리가 필요합니다.</MR_ExostriderHeadAncient.description>
+  <!--Original=ancient exostrider head-->
+  <MR_ExostriderHeadAncient.label>고대 엑소스트라이더 머리</MR_ExostriderHeadAncient.label>
+  <!--Original=cannon turret-->
+  <MR_ExostriderCannonPart.label>캐논 포탑</MR_ExostriderCannonPart.label>
+  <!--Original=A mechanoid turret firing explosive missiles. It is not precise and cannot fire at targets closer than 5 tiles. It needs no power, but holds 10 missiles and is reloaded with components.\n\nIt is built around an apocriton&apos;s nanostructuring chip, which is lost if the turret is destroyed; deconstructing it gives the chip back.\n\nStanding in the tail turret&apos;s place behind an exostrider midsection, it becomes the exostrider&apos;s tail turret when the midsection is woken.-->
+  <MR_ExostriderCannonPart.description>폭발성 미사일을 발사하는 메카노이드 포탑입니다. 명중률이 낮으며, 5칸 이내의 적은 공격할 수 없습니다. 전력이 필요하지 않지만 미사일을 최대 10발까지 장전할 수 있으며, 부품을 사용해 재장전해야 합니다.\n\n아포크리톤의 나노 구조화 칩을 중심으로 구축되었습니다. 포탑이 파괴되면 나노 구조화 칩도 함께 소실되지만, 해체하면 칩을 회수할 수 있습니다.\n\n엑소스트라이더의 중앙부 뒤쪽에 있는 꼬리 포탑 자리에 배치하면 중앙부를 기동할 때 엑소스트라이더의 꼬리 포탑으로 작동합니다.</MR_ExostriderCannonPart.description>
+  <!--Original=Missiles left-->
+  <MR_ExostriderCannonPart.comps.2.fuelLabel>남은 미사일</MR_ExostriderCannonPart.comps.2.fuelLabel>
+  <!--Original=Missiles-->
+  <MR_ExostriderCannonPart.comps.2.fuelGizmoLabel>미사일</MR_ExostriderCannonPart.comps.2.fuelGizmoLabel>
+  <!--Original=No missiles-->
+  <MR_ExostriderCannonPart.comps.2.outOfFuelMessage>미사일 없음</MR_ExostriderCannonPart.comps.2.outOfFuelMessage>
+  <!--Original=exostrider charge blaster-->
+  <MR_ExostriderBlasterPart.label>엑소스트라이더 차지 블래스터</MR_ExostriderBlasterPart.label>
+  <!--Original=A mechanoid charge blaster taken off an exostrider, ready to be fitted as an exostrider&apos;s tail turret. It cannot be built.-->
+  <MR_ExostriderBlasterPart.description>엑소스트라이더에서 분리한 메카노이드 차지 블래스터입니다. 엑소스트라이더의 꼬리 포탑으로 장착할 수 있도록 준비된 상태입니다. 직접 제작할 수 없습니다.</MR_ExostriderBlasterPart.description>
+  <!--Original=exostrider inferno cannon-->
+  <MR_ExostriderInfernoPart.label>엑소스트라이더 인페르노 캐논</MR_ExostriderInfernoPart.label>
+  <!--Original=A mechanoid inferno cannon taken off an exostrider, ready to be fitted as an exostrider&apos;s tail turret. It cannot be built.-->
+  <MR_ExostriderInfernoPart.description>엑소스트라이더에서 분리한 인페르노 캐논입니다. 엑소스트라이더의 꼬리 포탑으로 장착할 수 있도록 준비된 상태입니다. 직접 제작할 수 없습니다.</MR_ExostriderInfernoPart.description>
+  <!--Original=exostrider head-->
+  <MR_ExostriderHeadPart.label>엑소스트라이더 머리</MR_ExostriderHeadPart.label>
+  <!--Original=The head of an exostrider, ready to be fitted. An exostrider needs one.-->
+  <MR_ExostriderHeadPart.description>장착할 준비가 된 엑소스트라이더의 머리입니다. 엑소스트라이더에는 한 개의 머리가 필요합니다.</MR_ExostriderHeadPart.description>
+  <!--Original=exostrider heat dispensers-->
+  <MR_ExostriderHeatPart.label>엑소스트라이더 열 방출기</MR_ExostriderHeatPart.label>
+  <!--Original=The heat dispensers of an exostrider, ready to be fitted. Without them an exostrider cannot vent its heat.-->
+  <MR_ExostriderHeatPart.description>장착할 준비가 된 엑소스트라이더의 열 방출기입니다. 열 방출기가 없으면 엑소스트라이더는 열을 방출할 수 없습니다.</MR_ExostriderHeatPart.description>
+  <!--Original=exostrider midsection-->
+  <MR_ExostriderBodyPart.label>엑소스트라이더 중앙부</MR_ExostriderBodyPart.label>
+  <!--Original=The midsection of an exostrider. Place an exostrider head and at least three exostrider legs in their places around it (select the midsection to see them), then awake it: a mechanitor with enough free bandwidth takes control of the exostrider.\n\nMore legs (up to six), a tail turret and exostrider heat dispensers are optional. The tail turret is any of your big turrets (cannon turret, autocannon, uranium slug turret, rocketswarm launcher) or a mech gun taken off an exostrider. Your 1x1 turrets in the two places beside the head become its mini turrets. A turret keeps its own gun and looks on the exostrider and needs no ammo or power there.-->
+  <MR_ExostriderBodyPart.description>엑소스트라이더의 중앙부입니다. 머리 하나와 최소 세 개의 다리를 지정된 위치에 배치한 다음(중앙부를 선택하면 위치 확인 가능) 기동하면, 남은 대역폭이 충분한 메카나이터가 엑소스트라이더를 제어하게 됩니다.\n\n추가 다리(최대 여섯 개), 꼬리 포탑, 엑소스트라이더 열 방출기는 선택 사항입니다. 꼬리 포탑으로는 대형 포탑(캐논 포탑, 대형 기관포, 저격포, 로켓탄막 발사기)이나 엑소스트라이더에서 분리한 메카노이드 무기를 장착할 수 있습니다. 머리 양옆의 두 자리에 1x1 크기의 포탑을 배치하면 엑소스트라이더의 소형 포탑으로 작동합니다. 장착된 포탑은 자체 무기를 그대로 사용하며, 엑소스트라이더에 장착된 상태에서는 탄약이나 전력이 필요하지 않습니다.</MR_ExostriderBodyPart.description>
+  <!--Original=The midsection of an exostrider. Place an exostrider head and at least three exostrider legs in their places around it (select the midsection to see them), then awake it: a mechanitor with enough free bandwidth takes control of the exostrider.\n\nMore legs (up to six), a tail turret and exostrider heat dispensers are optional. The tail turret is any of your big turrets (cannon turret, autocannon, uranium slug turret, rocketswarm launcher) or a mech gun taken off an exostrider. Your 1x1 turrets in the two places beside the head become its mini turrets. A turret keeps its own gun and looks on the exostrider and needs no ammo or power there.-->
+  <MR_ExostriderBodyRestored.description>엑소스트라이더의 중앙부입니다. 머리 하나와 최소 세 개의 다리를 지정된 위치에 배치한 다음(중앙부를 선택하면 위치 확인 가능) 기동하면, 남은 대역폭이 충분한 메카나이터가 엑소스트라이더를 제어하게 됩니다.\n\n추가 다리(최대 여섯 개), 꼬리 포탑, 엑소스트라이더 열 방출기는 선택 사항입니다. 꼬리 포탑으로는 대형 포탑(캐논 포탑, 대형 기관포, 저격포, 로켓탄막 발사기)이나 엑소스트라이더에서 분리한 메카노이드 무기를 장착할 수 있습니다. 머리 양옆의 두 자리에 1x1 크기의 포탑을 배치하면 엑소스트라이더의 소형 포탑으로 작동합니다. 장착된 포탑은 자체 무기를 그대로 사용하며, 엑소스트라이더에 장착된 상태에서는 탄약이나 전력이 필요하지 않습니다.</MR_ExostriderBodyRestored.description>
+  <!--Original=ancient exostrider midsection-->
+  <MR_ExostriderBodyRestored.label>고대 엑소스트라이더 중앙부</MR_ExostriderBodyRestored.label>
+  <!--Original=proto relay-->
+  <MR_ProtoRelay.label>초기형 중계기</MR_ProtoRelay.label>
+  <!--Original=A prototype mechーband relay. When activated, it puts out a powerful mech signal pulse, which will attract a feral exostrider and its mechanoid escort. If you can defeat it, it falls apart into wrecked parts, which can be restored into an exostrider of your own.\n\nThis device burns out after one use.-->
+  <MR_ProtoRelay.description>초기형 메카노이드 통신대역 중계기입니다. 사용 시 강력한 메카노이드 신호 파장을 내보내어 제어불가 엑소스트라이더와 그 호위를 유인할 것입니다. 이들을 쓰러트린다면 파손된 부위로 분해되며, 해당 부위들을 복원해 자신만의 엑소스트라이더를 만들 수 있습니다.\n\n이 장치는 한 번 사용하면 타버리므로 이 건물은 한 번만 사용할 수 있습니다.</MR_ProtoRelay.description>
+  <!--Original=Summon exostrider threat-->
+  <MR_ProtoRelay.comps.0.useLabel>엑소스트라이더 위협 호출</MR_ProtoRelay.comps.0.useLabel>
   <!--Original=mechanoid recycler-->
   <MR_MechGestator.label>메카노이드 재활용기</MR_MechGestator.label>
   <!--Original=A heavily modified mechanoid assembly workbench, now reprogrammed to shape mechanoids into something the hivemind never intended them to be.-->
@@ -654,4 +754,48 @@ Three can be threaded into one link, taking it from 14 parts to 20. Requires a m
   <MR_InterfaceUpgradeTertiary.description>가장 정교한 확장 장치로, 표준 격자형 확장 장치가 연결하지 못한 나머지 신경 경로까지 이어 줍니다. 이전의 하위 서브링크와 마찬가지로 메카노이드 이식물을 두 개 더 제어할 수 있도록 확장해 줍니다. 세 번째 장치까지 장착하면 뉴럴링크가 메카노이드 신체 전체를 완전히 제어하게 됩니다. 모든 장기와 사지 등 제어되지 않는 이식물이 단 하나도 없게 됩니다.\n\n하나의 메카노이드 뉴럴링크에 최대 3개를 삽입할 수 있으며, 제어 가능한 이식물 수를 14개에서 최대 20개까지 증가시킬 수 있습니다. 표준 서브링크가 3개 장착되어 있는 메카노이드 뉴럴링크가 필요합니다. 종류별로 순서에 맞춰 설치해야 합니다.</MR_InterfaceUpgradeTertiary.description>
   <!--Original=Install high mechanoid sublink-->
   <MR_InterfaceUpgradeTertiary.comps.1.useLabel>고급 메카노이드 서브링크 설치</MR_InterfaceUpgradeTertiary.comps.1.useLabel>
+  <!--Original=mechanoid miniーslugger turret-->
+  <MR_Turret_MechMini.label>메카노이드 지원 포탑</MR_Turret_MechMini.label>
+  <!--Original=A mechanoid miniーturret rebuilt around a diabolus&apos;s signal chip. It fires a weak but longーranged slugーthrower and needs no power, but its barrel is rearmed with steel. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back.-->
+  <MR_Turret_MechMini.description>디아볼루스의 신호 칩을 중심으로 재구축한 메카노이드 소형 포탑입니다. 약하지만 멀리 발사할 수 있는 투사체 가속기를 발사하며, 전력이 필요하지 않습니다. 다만 강철을 사용해 포신을 재장전해야 합니다. 손상되면 폭발할 수 있습니다.\n\n포탑이 파괴되면 신호 칩도 함께 소실되지만, 해체하면 칩을 회수할 수 있습니다.</MR_Turret_MechMini.description>
+  <!--Original=Shots until barrel change-->
+  <MR_Turret_MechMini.comps.4.fuelLabel>포신 교체 전까지 발사 가능한 횟수</MR_Turret_MechMini.comps.4.fuelLabel>
+  <!--Original=Barrel durability-->
+  <MR_Turret_MechMini.comps.4.fuelGizmoLabel>포신 내구도</MR_Turret_MechMini.comps.4.fuelGizmoLabel>
+  <!--Original=Needs new barrel-->
+  <MR_Turret_MechMini.comps.4.outOfFuelMessage>새 포신 필요</MR_Turret_MechMini.comps.4.outOfFuelMessage>
+  <!--Original=mechanoid charge turret-->
+  <MR_Turret_MechChargeBlaster.label>메카노이드 블래스터 포탑</MR_Turret_MechChargeBlaster.label>
+  <!--Original=A mechanoid turret rebuilt around a war queen&apos;s powerfocus chip. It fires bursts from a charge blaster and needs no power, but is rearmed with components. It cannot sense targets at very short ranges. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back.-->
+  <MR_Turret_MechChargeBlaster.description>워 퀸의 동력집중 칩을 중심으로 재구축한 메카노이드 포탑입니다. 차지 블래스터를 연사하며, 전력이 필요하지 않습니다. 다만 부품을 사용해 재장전해야 합니다. 근거리 대상은 감지할 수 없습니다. 손상되면 폭발할 수 있습니다.\n\n포탑이 파괴되면 동력집중 칩도 함께 소실되지만, 해체하면 칩을 회수할 수 있습니다.</MR_Turret_MechChargeBlaster.description>
+  <!--Original=Bursts until recharge-->
+  <MR_Turret_MechChargeBlaster.comps.4.fuelLabel>재장전까지 남은 연사</MR_Turret_MechChargeBlaster.comps.4.fuelLabel>
+  <!--Original=Charge cells-->
+  <MR_Turret_MechChargeBlaster.comps.4.fuelGizmoLabel>차지 셀</MR_Turret_MechChargeBlaster.comps.4.fuelGizmoLabel>
+  <!--Original=Needs components-->
+  <MR_Turret_MechChargeBlaster.comps.4.outOfFuelMessage>부품 필요</MR_Turret_MechChargeBlaster.comps.4.outOfFuelMessage>
+  <!--Original=mechanoid inferno turret-->
+  <MR_Turret_MechInferno.label>메카노이드 인페르노 포탑</MR_Turret_MechInferno.label>
+  <!--Original=A mechanoid turret rebuilt around a war queen&apos;s powerfocus chip. It fires an inferno cannon and needs no power, but its tank is refilled with chemfuel. It cannot sense targets at very short ranges. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back.-->
+  <MR_Turret_MechInferno.description>워 퀸의 동력집중 칩을 중심으로 재구축한 메카노이드 포탑입니다. 인페르노 캐논을 발사하며, 전력이 필요하지 않습니다. 다만 화학연료를 사용해 연료 탱크를 재보충해야 합니다. 근거리 대상은 감지할 수 없습니다. 손상되면 폭발할 수 있습니다.\n\n포탑이 파괴되면 동력집중 칩도 함께 소실되지만, 해체하면 칩을 회수할 수 있습니다.</MR_Turret_MechInferno.description>
+  <!--Original=Shots until refill-->
+  <MR_Turret_MechInferno.comps.4.fuelLabel>재보충까지 남은 포탄</MR_Turret_MechInferno.comps.4.fuelLabel>
+  <!--Original=Chemfuel tank-->
+  <MR_Turret_MechInferno.comps.4.fuelGizmoLabel>화학연료 탱크</MR_Turret_MechInferno.comps.4.fuelGizmoLabel>
+  <!--Original=Needs chemfuel-->
+  <MR_Turret_MechInferno.comps.4.outOfFuelMessage>화학연료 필요</MR_Turret_MechInferno.comps.4.outOfFuelMessage>
+  <!--Original=mechanoid mortar-->
+  <MR_Turret_MechMortar.label>메카노이드 박격포</MR_Turret_MechMortar.label>
+  <!--Original=A selfーfiring mechanoid mortar rebuilt around an apocriton&apos;s nanostructuring chip. It needs no power and no one to man it: haulers load it with up to 10 shells of the allowed type, and it fires on its own at enemies in range, or where it is aimed. It can hit targets at any distance, over walls, but is quite inaccurate, and it cannot fire from under a roof. Its barrel wears out and is replaced with a reinforced barrel.\n\nThe chip is lost if the mortar is destroyed; deconstructing it gives the chip back.-->
+  <MR_Turret_MechMortar.description>아포크리톤의 나노 구조화 칩을 중심으로 재구축한 자동 발사 메카노이드 박격포입니다. 전력이 필요하지 않으며 조작할 사람도 필요하지 않습니다. 운반 담당자가 허용된 종류의 포탄을 최대 10발까지 장전해 두면 사거리 내의 적이나 지정된 지점을 향해 자동으로 발사합니다. 벽을 넘어 어떤 거리라도 공격할 수 있지만 정확도가 꽤 낮으며, 지붕 아래에서는 발사할 수 없습니다. 포신은 사용할수록 마모되며, 강화 포신으로 교체해야 합니다.\n\n박격포가 파괴되면 나노 구조화 칩도 함께 소실되지만, 해체하면 칩을 회수할 수 있습니다.</MR_Turret_MechMortar.description>
+  <!--Original=Shots until barrel change-->
+  <MR_Turret_MechMortar.comps.4.fuelLabel>포신 교체 전까지 발사 가능한 횟수</MR_Turret_MechMortar.comps.4.fuelLabel>
+  <!--Original=Barrel durability-->
+  <MR_Turret_MechMortar.comps.4.fuelGizmoLabel>포신 내구도</MR_Turret_MechMortar.comps.4.fuelGizmoLabel>
+  <!--Original=Needs new reinforced barrel-->
+  <MR_Turret_MechMortar.comps.4.outOfFuelMessage>새 강화 포신 필요</MR_Turret_MechMortar.comps.4.outOfFuelMessage>
+  <!--Original=mechanoid mortar-->
+  <MR_Artillery_MechMortar.label>메카노이드 박격포</MR_Artillery_MechMortar.label>
+  <!--Original=mechanoid mortar-->
+  <MR_Artillery_MechMortar.verbs.Verb_Shoot.label>메카노이드 박격포</MR_Artillery_MechMortar.verbs.Verb_Shoot.label>
 </LanguageData>

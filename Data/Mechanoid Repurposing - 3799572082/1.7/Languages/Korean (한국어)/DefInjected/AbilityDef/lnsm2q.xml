@@ -1,5 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!--Original=vent heat-->
+  <MR_ExostriderVent.label>열 방출</MR_ExostriderVent.label>
+  <!--Original=Dump the exostrider&apos;s heat through its heat dispensers. It starts at once and cannot be stopped. While it vents, every living creature within 2 tiles overheats and may catch fire. The exostrider stands still until it is done.-->
+  <MR_ExostriderVent.description>열 방출기를 통해 엑소스트라이더에 축적된 열을 방출합니다. 즉시 시작되며 중단할 수 없습니다. 열을 방출하는 동안 2칸 이내의 모든 생명체는 과열되어 불이 붙을 수 있습니다. 엑소스트라이더는 방출이 끝날 때까지 움직이지 않습니다.</MR_ExostriderVent.description>
+  <!--Original=stomp-->
+  <MR_ExostriderStomp.label>발 구르기</MR_ExostriderStomp.label>
+  <!--Original=The exostrider rises on its toes and slams down. The shock wave hits and stuns every creature within 2 tiles. Builds heat.-->
+  <MR_ExostriderStomp.description>엑소스트라이더가 발끝을 세워 일어선 뒤 지면을 강하게 내려찍습니다. 충격파가 발생하여 2칸 이내의 모든 생명체를 타격하고 기절시킵니다. 열이 축적됩니다.</MR_ExostriderStomp.description>
+  <!--Original=jump-->
+  <MR_ExostriderJump.label>도약</MR_ExostriderJump.label>
+  <!--Original=The exostrider crouches and leaps up to 10 tiles. It lands with its stomp&apos;s shock wave. Needs at least 4 legs and builds heat.-->
+  <MR_ExostriderJump.description>엑소스트라이더가 몸을 웅크린 뒤 최대 10칸까지 도약합니다. 착지 시 발 구르기와 동일한 충격파를 발생시킵니다. 최소 4개의 다리가 필요하며 열이 축적됩니다.</MR_ExostriderJump.description>
+  <!--Original=jump-->
+  <MR_ExostriderJump.verbProperties.label>도약</MR_ExostriderJump.verbProperties.label>
   <!--Original=grapple-->
   <MR_ConstrictorGrapple.label>갈고리</MR_ConstrictorGrapple.label>
   <!--Original=Grapple the caster to the selected tile, or move a pawn to the caster.-->
@@ -22,6 +36,26 @@
   <MR_CenturionShield.description>센추리온 보호막을 잠시 동안 활성화합니다. 신체에 부담을 줍니다.</MR_CenturionShield.description>
   <!--Original=biomechanical shield-->
   <MR_CenturionShield.modExtensions.0.label>생체기계 보호막</MR_CenturionShield.modExtensions.0.label>
+  <!--Original=take turret-->
+  <MR_WalkerTakeTurret.label>포탑 탑재</MR_WalkerTakeTurret.label>
+  <!--Original=Walk to one of your turret buildings and take it. The turret leaves the ground and the mech carries it on its back and fires it, with no power or ammunition needed. A small walker takes a turret that fills one tile, a big walker a bigger one. Put it down again with the mech&apos;s put down turret button.-->
+  <MR_WalkerTakeTurret.description>아군 포탑 건물로 이동해 포탑을 탑재합니다. 포탑이 지면에서 들어 올려져 메카노이드의 등에 장착되며, 전력이나 탄약 소모 없이도 포탑을 발사할 수 있습니다. 소형 메카노이드는 1칸 크기의 포탑을, 대형 메카노이드는 그보다 큰 포탑을 장착할 수 있습니다. 메카노이드의 포탑 내려놓기 버튼을 사용하면 다시 지면에 내려놓을 수 있습니다.</MR_WalkerTakeTurret.description>
+  <!--Original=vent heat-->
+  <MR_WalkerVent.label>열 방출</MR_WalkerVent.label>
+  <!--Original=Dump the mech&apos;s heat. It starts at once and cannot be stopped. While it vents, every living creature within 1 tile overheats and may catch fire. The mech stands still until it is done.-->
+  <MR_WalkerVent.description>메카노이드에 축적된 열을 방출합니다. 즉시 시작되며 중단할 수 없습니다. 열을 방출하는 동안 1칸 이내의 모든 생명체는 과열되어 불이 붙을 수 있습니다. 메카노이드는 방출이 끝날 때까지 움직이지 않습니다.</MR_WalkerVent.description>
+  <!--Original=jump-->
+  <MR_WalkerJumpSmall.label>도약</MR_WalkerJumpSmall.label>
+  <!--Original=The mech crouches and leaps up to 7 tiles. Its landing stuns every creature within 1 tile without hurting them. Builds heat.-->
+  <MR_WalkerJumpSmall.description>메카노이드가 몸을 웅크린 뒤 최대 7칸까지 도약합니다. 착지 시 1칸 이내의 모든 생명체에게 피해를 주지 않고 기절시킵니다. 열이 축적됩니다.</MR_WalkerJumpSmall.description>
+  <!--Original=jump-->
+  <MR_WalkerJumpSmall.verbProperties.label>도약</MR_WalkerJumpSmall.verbProperties.label>
+  <!--Original=jump-->
+  <MR_WalkerJumpBig.label>도약</MR_WalkerJumpBig.label>
+  <!--Original=The mech crouches and leaps up to 6 tiles. Its landing stuns every creature within 2 tiles without hurting them. Builds heat.-->
+  <MR_WalkerJumpBig.description>메카노이드가 몸을 웅크린 뒤 최대 6칸까지 도약합니다. 착지 시 2칸 이내의 모든 생명체에게 피해를 주지 않고 기절시킵니다. 열이 축적됩니다.</MR_WalkerJumpBig.description>
+  <!--Original=jump-->
+  <MR_WalkerJumpBig.verbProperties.label>도약</MR_WalkerJumpBig.verbProperties.label>
   <!--Original=hive puppet-->
   <MR_HivePuppet.label>군락의 꼭두각시</MR_HivePuppet.label>
   <!--Original=Seize the target&apos;s mind through the hive for a few seconds and turn it against its own side. The more psychically sensitive the target, the longer it lasts. The psychically deaf are immune.-->

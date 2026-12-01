@@ -90,8 +90,12 @@
   <MR_Tip_DiseaseSlowed>질병 속도 {0} 감소</MR_Tip_DiseaseSlowed>
   <!--English=Wound infection worsens {0} more slowly-->
   <MR_Tip_InfectionSlowed>감염 속도 {0} 감소</MR_Tip_InfectionSlowed>
-  <!--English={0} goes away {1} faster-->
-  <MR_Tip_RecoveryFaster>{0}(이)가 {1} 더 빠르게 사라짐</MR_Tip_RecoveryFaster>
+  <!--English={0} ー{1} every {2}-->
+  <MR_Tip_RecoveryFaster>매{2}마다 {0} -{1}</MR_Tip_RecoveryFaster>
+  <!--English=Drug tolerance and addiction ー{0} every {1}-->
+  <MR_Tip_RecoveryChemicals>약물 내성과 약물 중독 매{1}마다 -{0}</MR_Tip_RecoveryChemicals>
+  <!--English=hour-->
+  <MR_Tip_RecoveryEveryHour>시간</MR_Tip_RecoveryEveryHour>
   <!--English=Hunger rate x{0}-->
   <MR_Tip_HungerRate>굶주림 x{0}</MR_Tip_HungerRate>
   <!--English=Body size x{0}-->
@@ -131,7 +135,7 @@
   <!--English=Atmospheric attunement:-->
   <MR_StatsReport_AtmosphericAttunement>대기 조율:</MR_StatsReport_AtmosphericAttunement>
   <!--English=Ignores {0} of the slowdown from terrain-->
-  <MR_Tip_TerrainSlowdown>지형으로 인한 이동속도 저하 {0} 무시</MR_Tip_TerrainSlowdown>
+  <MR_Tip_TerrainSlowdown>지형으로 인한 이동 속도 저하 {0} 무시</MR_Tip_TerrainSlowdown>
   <!--English=Psyfocus cost of psycasts {0}-->
   <MR_Tip_PsyfocusCost>초능력 사용 시 초집중 비용 {0}</MR_Tip_PsyfocusCost>
   <!--English=Its bite sets the target on fire {0} of the time-->
@@ -252,6 +256,8 @@
   <MR_Settings_TabChimeras>키메라</MR_Settings_TabChimeras>
   <!--English=Mechanoid raid overhaul-->
   <MR_Settings_TabRaids>메카노이드 습격 개편</MR_Settings_TabRaids>
+  <!--English=Debug-->
+  <MR_Settings_TabDebug>디버그</MR_Settings_TabDebug>
   <!--English=Mechanoid raid overhaul-->
   <MR_Settings_RaidOverhaul>메카노이드 습격 개편</MR_Settings_RaidOverhaul>
   <!--English=New mechanoid raids that bring in mechs which never raid on their own, each with a unique role. Every raid has its own target and strategy. These mechs also show up in mech clusters and ancient dangers.-->
@@ -309,11 +315,11 @@
   <!--English=Roulette-->
   <MR_Settings_CraftingModeRoulette>룰렛</MR_Settings_CraftingModeRoulette>
   <!--English=Every assembly is a surprise.\n\nYou order a body part instead of an implant: an arm, a kidney, a shell. Haulers load any mechanoid corpses into the recycler, any mix counted by body size: three lancers or one centipede pay for one assembly. When the assembly succeeds, you get the basic biomechanical part or one of the implants for that body part, each as likely as the others. The basic part&apos;s chance has its own slider.\n\nImplants from every supported mod can come out, even if you don&apos;t have that mod. Implants lose their mechanoid&apos;s name: the lancer&apos;s arm becomes the biomechanical ranger arm.-->
-  <MR_Settings_CraftingModeRouletteDesc>조립할 때마다 뭐가 나올지 알 수 없습니다.\n\n특정 이식물 대신 팔, 신장, 외피같은 신체 부위를 지정하여 조립합니다. 운반자는 모든 종류의 메카노이드 시체를 재활용기에 넣을 수 있으며, 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다. 예를 들어 랜서 시체 3개 또는 센티피드 시체 1개로 조립을 한 번 진행할 수 있습니다. 조립에 성공하면 해당 신체 부위의 기본 생체기계 이식물이나 메카노이드 이식물 중 하나를 얻습니다. 각 이식물이 나올 확률은 동일하며, 기본 이식물 획득 확률은 별도의 슬라이더로 조정할 수 있습니다.\n\n지원되는 모든 모드의 이식물이 해당 모드가 설치되어 있지 않아도 나올 수 있습니다. 이식물에서 메카노이드의 고유 명칭은 사라집니다. 예를 들어 랜서 팔은 생체기계 사수 팔로 변경됩니다.</MR_Settings_CraftingModeRouletteDesc>
+  <MR_Settings_CraftingModeRouletteDesc>조립할 때마다 뭐가 나올지 알 수 없습니다.\n\n특정 이식물 대신 팔, 신장, 외피같은 신체 부위를 지정하여 조립합니다. 운반 담당자는 모든 종류의 메카노이드 시체를 재활용기에 넣을 수 있으며, 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다. 예를 들어 랜서 시체 3개 또는 센티피드 시체 1개로 조립을 한 번 진행할 수 있습니다. 조립에 성공하면 해당 신체 부위의 기본 생체기계 이식물이나 메카노이드 이식물 중 하나를 얻습니다. 각 이식물이 나올 확률은 동일하며, 기본 이식물 획득 확률은 별도의 슬라이더로 조정할 수 있습니다.\n\n지원되는 모든 모드의 이식물이 해당 모드가 설치되어 있지 않아도 나올 수 있습니다. 이식물에서 메카노이드의 고유 명칭은 사라집니다. 예를 들어 랜서 팔은 생체기계 사수 팔로 변경됩니다.</MR_Settings_CraftingModeRouletteDesc>
   <!--English=Any implant-->
   <MR_Settings_CraftingModeAny>모든 이식물</MR_Settings_CraftingModeAny>
   <!--English=Everything, without the other mods.\n\nYou choose any implant from every supported mod, even if you don&apos;t have that mod. Haulers load any mechanoid corpses into the recycler, any mix counted by body size: three lancers or one centipede pay for one assembly.\n\nImplants lose their mechanoid&apos;s name: the lancer&apos;s arm becomes the biomechanical ranger arm.-->
-  <MR_Settings_CraftingModeAnyDesc>다른 모드 없이 모든 이식물을 사용할 수 있습니다.\n\n지원되는 모든 모드의 이식물 중 원하는 것을 자유롭게 선택할 수 있으며, 해당 모드가 설치되어 있지 않아도 됩니다. 운반자는 모든 종류의 메카노이드 시체를 재활용기에 넣을 수 있으며, 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다. 예를 들어 랜서 시체 3개 또는 센티피드 시체 1개로 조립을 한 번 진행할 수 있습니다.\n\n이식물에서 메카노이드의 고유 명칭은 사라집니다. 예를 들어 랜서 팔은 생체기계 사수 팔로 변경됩니다.</MR_Settings_CraftingModeAnyDesc>
+  <MR_Settings_CraftingModeAnyDesc>다른 모드 없이 모든 이식물을 사용할 수 있습니다.\n\n지원되는 모든 모드의 이식물 중 원하는 것을 자유롭게 선택할 수 있으며, 해당 모드가 설치되어 있지 않아도 됩니다. 운반 담당자는 모든 종류의 메카노이드 시체를 재활용기에 넣을 수 있으며, 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다. 예를 들어 랜서 시체 3개 또는 센티피드 시체 1개로 조립을 한 번 진행할 수 있습니다.\n\n이식물에서 메카노이드의 고유 명칭은 사라집니다. 예를 들어 랜서 팔은 생체기계 사수 팔로 변경됩니다.</MR_Settings_CraftingModeAnyDesc>
   <!--English=Basic part chance: {0}-->
   <MR_Settings_RouletteBasic>기본 이식물 확률: {0}</MR_Settings_RouletteBasic>
   <!--English=Chance that a successful roulette assembly gives the basic biomechanical part. Otherwise it is one of the body part&apos;s implants, each as likely as the others.-->
@@ -339,7 +345,7 @@
   <!--English=Autoーload mechanoid bodies-->
   <MR_RecyclerAutoLoad>메카노이드 시체 자동 적재</MR_RecyclerAutoLoad>
   <!--English=Haulers load mechanoid corpses allowed in the corpses tab until the recycler holds enough for one assembly. Any mix counts, by body size.-->
-  <MR_RecyclerAutoLoadDesc>운반자가 이식물 하나를 조립할 수 있을 만큼의 재료가 모일 때까지 시체 탭에서 허용된 메카노이드 시체를 메카노이드 재활용기에 적재합니다. 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다.</MR_RecyclerAutoLoadDesc>
+  <MR_RecyclerAutoLoadDesc>운반 담당자가 이식물 하나를 조립할 수 있을 만큼의 재료가 모일 때까지 시체 탭에서 허용된 메카노이드 시체를 메카노이드 재활용기에 적재합니다. 시체 종류와 관계없이 신체 크기의 합계로 재료를 계산합니다.</MR_RecyclerAutoLoadDesc>
   <!--English=Corpses-->
   <MR_TabRecyclerBodies>시체</MR_TabRecyclerBodies>
   <!--English=Mechanoid skin color-->
@@ -412,6 +418,22 @@
   <MR_Settings_JumpjetExhaust>점프젯 불꽃</MR_Settings_JumpjetExhaust>
   <!--English=Show the flame under the skirmisher&apos;s jumpjet while it flies.-->
   <MR_Settings_JumpjetExhaustDesc>스커미셔 점프젯으로 비행하는 동안 점프젯 아래에 불꽃 이펙트를 표시합니다.</MR_Settings_JumpjetExhaustDesc>
+  <!--English=Draw bionic eyes-->
+  <MR_Settings_DrawBionicEyes>생체공학 눈 표시</MR_Settings_DrawBionicEyes>
+  <!--English=Off: artificial eyes are not drawn on pawns, the mechanoid eyes and vanilla&apos;s bionic and archotech eyes alike. They still work.-->
+  <MR_Settings_DrawBionicEyesDesc>끄기: 폰에게 인공 눈을 표시하지 않습니다. 메카노이드 눈, 바닐라 생체공학 눈과 초월공학 눈 등이 해당됩니다. 눈의 기능은 정상적으로 작동합니다.</MR_Settings_DrawBionicEyesDesc>
+  <!--English=Debug-->
+  <MR_Settings_Debug>디버그</MR_Settings_Debug>
+  <!--English=Regenerate chimera ideoligion-->
+  <MR_Settings_RegenerateChimeraIdeo>키메라 사상 재생성</MR_Settings_RegenerateChimeraIdeo>
+  <!--English=Rebuilds the chimeras&apos; ideoligion the way a new game makes it, with its fixed memes and the styles your current mods give it. Any change made to it is lost. Use it after adding or removing mods midーgame.-->
+  <MR_Settings_RegenerateChimeraIdeoDesc>새 게임을 시작할 때처럼 고정된 가르침과 현재 설치된 모드가 제공하는 양식을 적용하여 키메라 사상을 재생성합니다. 기존 사상에 적용된 변경 사항은 모두 사라집니다. 게임 도중 모드를 추가하거나 제거한 경우 사용하세요.</MR_Settings_RegenerateChimeraIdeoDesc>
+  <!--English=The chimera ideoligion was regenerated.-->
+  <MR_Settings_RegenerateChimeraIdeoDone>키메라 사상이 재생성되었습니다.</MR_Settings_RegenerateChimeraIdeoDone>
+  <!--English=Load a game first.-->
+  <MR_Settings_RegenerateNeedsGame>먼저 게임을 불러오세요.</MR_Settings_RegenerateNeedsGame>
+  <!--English=Needs Ideology.-->
+  <MR_Settings_RegenerateNeedsIdeology>이데올로기가 필요합니다.</MR_Settings_RegenerateNeedsIdeology>
   <!--English=Fuel consumption: x{0}-->
   <MR_Settings_JumpjetFuelConsumption>연료 소모량: x{0}</MR_Settings_JumpjetFuelConsumption>
   <!--English=How fast the skirmisher&apos;s jumpjet and the flamebot&apos;s fuel generator use fuel. 1 is the default, 0.5 half the fuel. Takes effect at once.-->
@@ -662,4 +684,98 @@
 
 {1} / {2}-->
   <MR_FuelTankTipJumpjets>대상의 점프젯이 작동하는데 필요한 {0}입니다.\n\n{1} / {2}</MR_FuelTankTipJumpjets>
+  <!--English=Heat-->
+  <MR_ExostriderHeat>열</MR_ExostriderHeat>
+  <!--English=The tail turret, the stomp and the jump build heat. At full heat the tail turret stops. Heat only leaves through the vent heat ability.-->
+  <MR_ExostriderHeatTip>꼬리 포탑, 발 구르기, 도약은 열을 축적합니다. 열이 가득 차면 꼬리 포탑이 작동을 멈춥니다. 열은 열 방출 능력을 통해서만 배출할 수 있습니다.</MR_ExostriderHeatTip>
+  <!--English=The heat dispensers are destroyed.-->
+  <MR_ExostriderNoDispensers>열 방출기가 없습니다.</MR_ExostriderNoDispensers>
+  <!--English=No heat to vent.-->
+  <MR_ExostriderNoHeat>방출할 열이 없습니다.</MR_ExostriderNoHeat>
+  <!--English=Too hot: vent heat first.-->
+  <MR_ExostriderTooHot>과열 상태입니다. 먼저 열을 방출해야 합니다.</MR_ExostriderTooHot>
+  <!--English=Needs at least {0} legs.-->
+  <MR_ExostriderJumpLegs>최소 {0}개의 다리가 필요합니다.</MR_ExostriderJumpLegs>
+  <!--English={0} is inside the radius of {1}. Use it anyway?-->
+  <MR_ExostriderFriendInRadius>{0}(이)가 {1}의 범위 안에 있습니다. 그래도 사용하시겠습니까?</MR_ExostriderFriendInRadius>
+  <!--English=Reclaim-->
+  <MR_ExostriderReclaim>복구</MR_ExostriderReclaim>
+  <!--English=Turn this wreck into the construction site of an {0}. Your builders bring the missing materials and restore it. Restoring costs less than building new.-->
+  <MR_ExostriderReclaimDesc>이 잔해를 {0} 건설 현장으로 전환합니다. 건설 담당자들이 부족한 재료를 가져와 복원합니다. 새로 건설하는 것보다 비용이 적게 듭니다.</MR_ExostriderReclaimDesc>
+  <!--English=Needs research: {0}.-->
+  <MR_ExostriderNeedsResearch>연구 필요: {0}</MR_ExostriderNeedsResearch>
+  <!--English=Awake-->
+  <MR_ExostriderAwake>기동</MR_ExostriderAwake>
+  <!--English=Assemble the exostrider from this midsection and the parts in their places around it (the list shows which; the missing ones are shown faintly in their places). It needs a head and at least {1} legs. Choose a mechanitor with {0} free bandwidth: they walk over, wake it and take control of it.-->
+  <MR_ExostriderAwakeDesc>이 중앙부와 주변의 지정된 위치에 배치된 부위를 조립하여 엑소스트라이더를 완성합니다. (목록에서 필요한 부위을 확인할 수 있으며 누락된 부위는 해당 위치에 희미하게 표시됨) 조립에는 머리 하나와 최소 {1}개의 다리가 필요합니다. 여유 대역폭이 {0} 이상인 메카나이터를 선택하면, 해당 메카나이터가 해당 위치로 이동해 엑소스트라이더를 기동하고 제어하게 됩니다.</MR_ExostriderAwakeDesc>
+  <!--English=Missing in their places: {0}-->
+  <MR_ExostriderMissingParts>지정된 위치에 누락된 부위: {0}</MR_ExostriderMissingParts>
+  <!--English=installed-->
+  <MR_ExostriderSlotInstalled>장착됨</MR_ExostriderSlotInstalled>
+  <!--English=empty-->
+  <MR_ExostriderSlotEmpty>비어 있음</MR_ExostriderSlotEmpty>
+  <!--English=Connected-->
+  <MR_ExostriderPartConnected>연결됨</MR_ExostriderPartConnected>
+  <!--English=Not connected-->
+  <MR_ExostriderPartNotConnected>연결되지 않음</MR_ExostriderPartNotConnected>
+  <!--English=Tail turret attack-->
+  <MR_ExostriderCannonAttack>꼬리 포탑 공격</MR_ExostriderCannonAttack>
+  <!--English=Order the tail turret to fire at a target. The exostrider keeps facing it and firing while it can, also while it walks: move orders do not stop the attack.-->
+  <MR_ExostriderCannonAttackDesc>꼬리 포탑에 지정된 대상을 공격하도록 명령합니다. 엑소스트라이더는 이동 중일때를 포함해서 공격이 가능한 동안에는 대상이 있는 방향을 보며 계속 공격합니다. 이동 명령을 내려도 공격이 중단되지 않습니다.</MR_ExostriderCannonAttackDesc>
+  <!--English=Cancel tail turret attack-->
+  <MR_ExostriderCannonCancel>꼬리 포탑 공격 취소</MR_ExostriderCannonCancel>
+  <!--English=Drop the tail turret&apos;s ordered target. It picks its own targets again.-->
+  <MR_ExostriderCannonCancelDesc>꼬리 포탑에 지정된 공격 대상을 해제합니다. 이후 포탑이 다시 자체적으로 대상을 선택합니다.</MR_ExostriderCannonCancelDesc>
+  <!--English=Sleep-->
+  <MR_ExostriderSleep>휴면</MR_ExostriderSleep>
+  <!--English=Place a marker (rotate it like a building). The exostrider walks there, turns the way the marker points and lies down as its midsection with its parts around it. Its mechanitor&apos;s bandwidth is freed. Add or swap parts, then awake it again. Repair never brings back a lost part.-->
+  <MR_ExostriderSleepDesc>표식을 배치합니다. (건물처럼 회전 가능) 엑소스트라이더가 해당 위치로 이동해 표식이 향하는 방향으로 몸을 돌린 다음, 중앙부와 부위들을 주변에 배치한 채 눕습니다. 이때 제어하던 메카나이터터의 대역폭이 반환됩니다. 부위를 추가하거나 교체한 뒤 다시 기동할 수 있습니다. 수리로는 잃어버린 부위가 복구되지 않습니다.</MR_ExostriderSleepDesc>
+  <!--English=No room for the exostrider to lie down there.-->
+  <MR_ExostriderNoRoom>해당 위치에 엑소스트라이더가 누울 공간이 없습니다.</MR_ExostriderNoRoom>
+  <!--English=Each burst of the carried turret and each jump build heat. At full heat the turret stops. Heat only leaves through the vent heat ability.-->
+  <MR_CarrierHeatTip>탑재한 포탑의 공격과 도약은 열을 축적합니다. 열이 가득 차면 포탑이 작동을 멈춥니다. 열은 열 방출 능력을 통해서만 배출할 수 있습니다.</MR_CarrierHeatTip>
+  <!--English=Put down turret-->
+  <MR_CarrierPutDown>포탑 내려놓기</MR_CarrierPutDown>
+  <!--English=Choose where to stand the carried {0}. The mech walks there and puts it down.-->
+  <MR_CarrierPutDownDesc>탑재한 {0}(을)를 내려놓을 위치를 선택하세요. 메카노이드가 해당 위치로 이동해 포탑을 내려놓습니다.</MR_CarrierPutDownDesc>
+  <!--English=No room to put the turret down there.-->
+  <MR_CarrierNoRoom>해당 위치에 포탑을 내려놓을 공간이 없습니다.</MR_CarrierNoRoom>
+  <!--English=Already carries a turret: put it down first.-->
+  <MR_CarrierHasTurret>이미 포탑을 탑재하고 있습니다. 먼저 내려놓으십시오.</MR_CarrierHasTurret>
+  <!--English=Must target one of your turrets that fills one tile and fires by itself.-->
+  <MR_CarrierWrongTurret_Mini>1칸 크기이며 자동으로 사격하는 아군 포탑을 대상으로 지정해야 합니다.</MR_CarrierWrongTurret_Mini>
+  <!--English=Must target one of your turrets that is bigger than one tile and fires by itself.-->
+  <MR_CarrierWrongTurret_Big>1칸보다 큰 크기이며 자동으로 사격하는 아군 포탑을 대상으로 지정해야 합니다.</MR_CarrierWrongTurret_Big>
+  <!--English=Must target one of your turrets that fires by itself.-->
+  <MR_CarrierWrongTurret_Any>자동으로 사격하는 아군 포탑을 대상으로 지정해야 합니다.</MR_CarrierWrongTurret_Any>
+  <!--English=Turret attack-->
+  <MR_CarrierTurretAttack>포탑 공격</MR_CarrierTurretAttack>
+  <!--English=Order the carried turret to fire at a target. It keeps firing while it can, also while the mech walks.-->
+  <MR_CarrierTurretAttackDesc>탑재한 포탑에 지정된 대상을 공격하도록 명령합니다. 포탑은 이동 중일때를 포함해서 공격이 가능한 동안에는 대상이 있는 방향을 보며 계속 공격합니다.</MR_CarrierTurretAttackDesc>
+  <!--English=Cancel turret attack-->
+  <MR_CarrierTurretCancel>포탑 공격 취소</MR_CarrierTurretCancel>
+  <!--English=Drop the turret&apos;s ordered target. It picks its own targets again.-->
+  <MR_CarrierTurretCancelDesc>포탑의 지정된 공격 대상을 해제합니다. 이후 포탑이 다시 자체적으로 대상을 선택합니다.</MR_CarrierTurretCancelDesc>
+  <!--English=Needs a mechlink with {0} free bandwidth.-->
+  <MR_ExostriderNoMechanitor>여유 대역폭이 {0} 이상인 메크링크가 필요합니다.</MR_ExostriderNoMechanitor>
+  <!--English=Shells: {0} / {1}-->
+  <MR_MechMortarShells>포탄: {0} / {1}</MR_MechMortarShells>
+  <!--English=No allowed shells.-->
+  <MR_MechMortarNoShells>허용된 포탄 없음</MR_MechMortarNoShells>
+  <!--English={0}: firing at {1}-->
+  <MR_ExoTurretFiring>{0}: {1}에 발사 중</MR_ExoTurretFiring>
+  <!--English={0}: aiming at {1}, fires in {2}-->
+  <MR_ExoTurretAiming>{0}: {1} 조준 중, {2} 후 발사</MR_ExoTurretAiming>
+  <!--English={0}: next shot in {1}-->
+  <MR_ExoTurretCooldown>{0}: 다음 사격까지 {1}</MR_ExoTurretCooldown>
+  <!--English={0}: next shot at {1} in {2}-->
+  <MR_ExoTurretCooldownTarget>{0}: {1}에 다음 사격까지 {2}</MR_ExoTurretCooldownTarget>
+  <!--English={0}: too hot to fire-->
+  <MR_ExoTurretTooHot>{0}: 과열로 발사 불가</MR_ExoTurretTooHot>
+  <!--English={0}: waiting for an attack order-->
+  <MR_ExoTurretAwaitOrder>{0}: 공격 명령 대기 중</MR_ExoTurretAwaitOrder>
+  <!--English={0}: ready, nothing in reach-->
+  <MR_ExoTurretReady>{0}: 준비됨, 사거리 내 대상 없음</MR_ExoTurretReady>
+  <!--English=the ordered spot-->
+  <MR_ExoTurretSpot>지정 위치</MR_ExoTurretSpot>
 </LanguageData>
