@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Beggars_WantThing_Vanilla.questDescriptionRules.rulesStrings>
+    <li>groupLabelPlural-&gt;여행자들</li>
+    <li>groupLabelSingle-&gt;여행자</li>
+    <li>travelerInfo(beggarCount==1)-&gt;이 [groupLabelSingle](은)는</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;이 [groupLabelPlural](은)는</li>
+    <li>beggingForInfo-&gt;[requestedThing_label] [requestedThingCount]개</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;그들</li>
+    <li>requestedThingDefNameSingleOrPlural(requestedThingCount==1)-&gt;[requestedThingDefName]</li>
+    <li>requestedThingDefNameSingleOrPlural(requestedThingCount&gt;=2)-&gt;[requestedThingDefName]들</li>
+    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] 어디에도 소속되지 않았습니다. 아무런 외교적 문제없이 [traverObjective](을)를 죽이거나, 수감하거나, 노예로 팔거나, 장기를 수확할 수 있습니다.</li>
+    <li>approachInfo(beggarCount==1)-&gt;불쌍한 [groupLabelSingle] [beggars0_nameDef](이)가 도움을 요청하기 위해 접근 중입니다.</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;불쌍한 [groupLabelPlural](이)가 도움을 요청하기 위해 접근 중입니다.</li>
+    <li>requestInfo(beggarCount==1)-&gt;[beggars0_nameDef](이)가 [beggingForInfo]를 구걸합니다.</li>
+    <li>requestInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural](이)가 [beggingForInfo]를 구걸합니다.</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)-&gt;[beggars0_nameDef](은)는 [beggars0_objective] 쫒고 있는 해적에게 빚을 갚기 위해 은을 구걸합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)-&gt;[beggars0_nameDef](은)는 근처에서 다친 여행자를 돕기 위해 약을 구걸합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)-&gt;[beggars0_nameDef](은)는 여행 중 다친 [beggars0_possessive] 충성스러운 애완동울을 치료하기위해 약을 구걸합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)-&gt;[beggars0_nameDef](은)는 아픈 친구에게 치명적인 질병에 대한 예방 접종을 하기위해 [requestedThing_label](을)를 구걸합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)-&gt;[beggars0_nameDef](은)는 끔찍한 사고로 동료 여행자를 잃은 뒤 [beggars0_possessive] 슬픔을 술로 달래려 합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Gold)-&gt;[beggars0_nameDef](은)는 다음 정착지에서 금으로 거래하길 원합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Steel)-&gt;[beggars0_nameDef](은)는 강철로 다른 곳에 허름한 마을을 짓고 싶어합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==WoodLog)-&gt;[beggars0_nameDef](은)는 나무로 다른 곳에 은신처를 짓고 싶어합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==ComponentIndustrial)-&gt;[beggars0_nameDef](은)는 [requestedThingDefNameSingleOrPlural](을)를 이용해 그들이 머물고 있는 버려진 정착지의 냉각기를 고치려고 합니다</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Cloth)-&gt;[beggars0_nameDef]는 천으로 새 옷을 만들기를 원합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Silver)-&gt;그들은 최근에 납치된 친구의 몸값을 내기 위해 은을 구걸합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal)-&gt;메카노이드의 공격을 받은 동료 여행자를 치료하기 위해 약이 필요합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineIndustrial)-&gt;습격자들이 공격한 인근 정착지에 있는 친구들을 돕기 위해 약이 필요합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Penoxycyline)-&gt;집이라고 부를 수 있는 새로운 장소를 찾는 동안 안전하게 여행할 수 있도록 [requestedThing_label](을)를 원합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer)-&gt;끔찍한 공격으로 집을 잃은 후 슬픔을 달래기 위해 [requestedThing_label](을)를 원합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Gold)-&gt;그들은 다음 정착지에서 [requestedThing_label]으로 거래하길 원합니다.</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Steel)-&gt;그들은 [requestedThing_label]로 다른 곳에 허름한 마을을 짓고 싶어합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==WoodLog)-&gt;그들은 [requestedThing_label]로 다른 곳에 은신처를 짓고 싶어합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==ComponentIndustrial)-&gt;그들은 [requestedThing_label](을)를 이용해 그들이 머물고 있는 버려진 정착지의 발전기를 고치려고 합니다</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Cloth)-&gt;그들은 [requestedThing_label](을)를 이용해 침낭을 만들고 싶어합니다.</li>
+    <li>interactionInfo(beggarCount==1)-&gt;[beggars0_nameDef]에게 물품을 주려면 정착민을 선택하고 [beggars0_objective] 우클릭하세요.</li>
+    <li>interactionInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural]에게 물품을 주려면 정착민을 선택하고 [beggars0_nameDef](을)를 우클릭하세요.</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef](은)는 [visitDurationTicks_duration] 후 떠납니다.</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural](은)는 [visitDurationTicks_duration] 후 떠납니다.</li>
+  </Beggars_WantThing_Vanilla.questDescriptionRules.rulesStrings>
+</LanguageData>
