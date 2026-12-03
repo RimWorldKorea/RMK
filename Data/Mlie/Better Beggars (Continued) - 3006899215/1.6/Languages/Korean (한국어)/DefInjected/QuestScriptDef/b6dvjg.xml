@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Beggars_Chased.questDescriptionRules.rulesStrings>
+    <li>beggarLabelPlural-&gt;거지들</li>
+    <li>beggarLabelSingle-&gt;거지</li>
+    <li>travelerInfo(beggarCount==1)-&gt;이 [beggarLabelSingle]는</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;이 [beggarLabelPlural]은</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;그들</li>
+    <li>questDescription-&gt;[approachInfo].[chaseInfo].[claimInfo].\n\n[moveOnInfo].\n\n[travelerInfo] 어디에도 소속되지 않았습니다. 아무런 외교적 문제없이 [traverObjective](을)를 죽이거나, 수감하거나, 노예로 팔거나, 장기를 수확할 수 있습니다.</li>
+    <li>approachInfo(beggarCount==1)-&gt;가난한 [beggarLabelSingle] [beggars0_nameDef](이)가 근처에서 연락해 왔습니다</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;가난한 [beggarLabelPlural](이)가 근처에서 연락해 왔습니다</li>
+    <li>chaseInfo(beggarCount==1)-&gt;[beggars0_pronoun]는 [enemyFaction_name]의 [enemyFaction_pawnsPlural]에게 쫒기고 있으며 자신을 지켜달라고 합니다</li>
+    <li>chaseInfo(beggarCount&gt;=2)-&gt;그들은 [enemyFaction_name]의 [enemyFaction_pawnsPlural]에게 쫒기고 있으며 자신들을 지켜달라고 합니다</li>
+    <li>claimInfo(beggarCount==1)-&gt;수락하면, [beggars0_possessive] 뒤를 쫒는 [enemyFaction_pawnsPluralDef](와)과 싸워야 합니다</li>
+    <li>claimInfo(beggarCount&gt;=2)-&gt;수락하면, 그들의 뒤를 쫒는 [enemyFaction_pawnsPluralDef](와)과 싸워야 합니다</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef](은)는 [stayDurationTicks_duration] 동안 머무를 것이며, 이후에 떠날 것입니다</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;[beggarLabelPlural](은)는 [stayDurationTicks_duration] 동안 머무를 것이며, 이후에 떠날 것입니다</li>
+  </Beggars_Chased.questDescriptionRules.rulesStrings>
+</LanguageData>

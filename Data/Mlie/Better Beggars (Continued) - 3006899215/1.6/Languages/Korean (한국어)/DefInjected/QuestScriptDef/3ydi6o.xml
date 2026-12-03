@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Beggars_Chased.questContentRules.rulesStrings>
+    <li>beggarsPronoun(beggarCount==1)-&gt;[beggars0_pronoun]</li>
+    <li>beggarsPronoun(beggarCount&gt;=2)-&gt;그들</li>
+    <li>beggarsObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>beggarsObjective(beggarCount&gt;=2)-&gt;그들</li>
+    <li>hasHave(beggarCount==1)-&gt;</li>
+    <li>hasHave(beggarCount&gt;=2)-&gt;</li>
+    <li>wasWere(beggarCount==1)-&gt;</li>
+    <li>wasWere(beggarCount&gt;=2)-&gt;</li>
+    <li>beggarsLabel-&gt;거지</li>
+    <li>beggarsLabelPlural-&gt;거지들</li>
+    <li>beggarLabelSingleOrPlural(beggarCount==1)-&gt;거지</li>
+    <li>beggarLabelSingleOrPlural(beggarCount&gt;=2)-&gt;거지들</li>
+    <li>charityUnhappy-&gt;이타적 사상을 가진 정착민은 불행해질 것입니다.</li>
+    <li>lastOrNot(beggarCount==1)-&gt;</li>
+    <li>lastOrNot(beggarCount&gt;=2)-&gt;마지막</li>
+    <li>letterLabelBeggarsBetrayed-&gt;[beggarLabelSingleOrPlural](을)를 배신함</li>
+    <li>letterTextBeggarsBetrayed-&gt;당신의 자선을 바라던 [beggarLabelSingleOrPlural](을)를 배신했습니다. 이타적인 정착민은 불행해질 것입니다.</li>
+    <li>beggarsArriveLetterLabel-&gt;[beggarLabelSingleOrPlural] 도착</li>
+    <li>beggarsArriveLetterText-&gt;[beggarLabelSingleOrPlural](이)가 도착했습니다. [enemyFaction_pawnsPlural](이)가 [beggarsObjective](을)를 바짝 쫓고 있습니다. [beggarsPronoun](은)는 [stayDurationTicks_duration] 동안 이곳에 머물며, 그동안 [beggarsPronoun](은)는 휴식을 취하고 일해서 보답할 것입니다.</li>
+    <li>appalledButNoAction-&gt;{PAWNSALIVECOUNT_multiple ? 다른 사람들은 : 마지막 [beggarsLabel](은)는} 경악을 금치 못했지만, 당신의 행동에 반대하진 않습니다.</li>
+    <li>othersWillNotAccept-&gt;{PAWNSALIVECOUNT_multiple ? 다른 사람들은 : 마지막 [beggarsLabel](은)는} 당신의 행동을 용납하지 못하며</li>
+    <li>turnedViolent-&gt;[othersWillNotAccept], {PAWNSALIVECOUNT_multiple ? 함께 : 홀로 } 적대적으로 변했습니다.</li>
+    <li>decidedToLeave-&gt;[othersWillNotAccept], {PAWNSALIVECOUNT_multiple ? 함께 : 홀로 } 떠나기로 결정했습니다.</li>
+    <li>whoAskedToStay-&gt;머물게 해달라고 요청한</li>
+    <li>oneOfThe-&gt;당신이 머물도록 허락한 불쌍한 [beggarFaction_pawnsPlural] 중 한 명인</li>
+    <li>questOver-&gt;퀘스트 '[resolvedQuestName]'(이)가 끝났습니다.</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe] 죽었습니다.</li>
+    <li>beggarDiedMemoryThoughtLetterLabel-&gt;[beggarsLabel] 사망: 분노</li>
+    <li>beggarDiedMemoryThoughtLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarDiedAttackPlayerLetterLabel-&gt;[beggarsLabel] 사망: 복수</li>
+    <li>beggarDiedAttackPlayerLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarDiedLeaveMapLetterLabel-&gt;[beggarsLabel] 사망: 떠남</li>
+    <li>beggarDiedLeaveMapLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllDiedLetterLabel-&gt;임무 실패</li>
+    <li>beggarsAllDiedLetterText-&gt;[whoAskedToStay] [lastOrNot] 불쌍한 [beggarFaction_pawnSingular] {SUBJECT_definite}(이)가 죽었습니다. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroArrested-&gt;[oneOfThe] {SUBJECT_definite}(을)를 체포했습니다.</li>
+    <li>beggarArrestedMemoryThoughtLetterLabel-&gt;[beggarsLabel] 체포: 분노</li>
+    <li>beggarArrestedMemoryThoughtLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarArrestedAttackPlayerLetterLabel-&gt;[beggarsLabel] 체포: 복수</li>
+    <li>beggarArrestedAttackPlayerLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarArrestedLeaveMapLetterLabel-&gt;[beggarsLabel] 체포: 떠남</li>
+    <li>beggarArrestedLeaveMapLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllArrestedLetterLabel-&gt;임무 실패</li>
+    <li>beggarsAllArrestedLetterText-&gt;[whoAskedToStay] 불쌍한 [lastOrNot] [beggarFaction_pawnSingular] {SUBJECT_definite}(을)를 체포했습니다. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroViolated-&gt;[oneOfThe] {SUBJECT_definite}(이)가 무단으로 수술을 당했습니다. 이타적인 정착민은 불행해질 것입니다.</li>
+    <li>beggarViolatedMemoryThoughtLetterLabel-&gt;[beggarsLabel] 위반: 분노</li>
+    <li>beggarViolatedMemoryThoughtLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarViolatedAttackPlayerLetterLabel-&gt;[beggarsLabel] 위반: 복수</li>
+    <li>beggarViolatedAttackPlayerLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarViolatedLeaveMapLetterLabel-&gt;[beggarsLabel] 체포: 떠남</li>
+    <li>beggarViolatedLeaveMapLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsLeavingLetterLabel-&gt;[beggarLabelSingleOrPlural](이)가 떠남</li>
+    <li>beggarsLeavingLetterText-&gt;[beggars0_nameDef](이)가 [stayDurationTicks_duration] 동안 [beggarsObjective](을)를 지켜 주고 [beggarsObjective](이)가 [map_definite]에서 머물도록 해 준 데 감사한다고 합니다. [beggars0_pronoun](은)는 이제 [beggars0_possessive] 사람들과 함께 떠납니다.\n\n[beggars0_nameDef](은)는 [beggars0_pronoun](이)가 이 은혜를 잊지 않겠다고 합니다.</li>
+  </Beggars_Chased.questContentRules.rulesStrings>
+</LanguageData>
