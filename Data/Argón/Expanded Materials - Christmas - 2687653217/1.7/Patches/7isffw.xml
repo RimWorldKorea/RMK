@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Weapons Expanded - Grenades</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EMC_Apparel_ChristmasGrenadesBelt"]/label</xpath>
+          <value>
+            <label>크리스마스 수류탄 벨트</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EMC_Apparel_ChristmasGrenadesBelt"]/description</xpath>
+          <value>
+            <description>크리스마스 트리 장식 방울처럼 생긴 수류탄을 매달아놓은 벨트입니다.\n\n크리스마스 수류탄으로 재장전할 수 있습니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EMC_Apparel_ChristmasGrenadesBelt"]/comps/li[1]/chargeNoun</xpath>
+          <value>
+            <chargeNoun>수류탄</chargeNoun>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EMC_Apparel_ChristmasGrenadesBelt"]/verbs/*[.//*[contains(text(), 'Verb_LaunchProjectileStatic')]]/label</xpath>
+          <value>
+            <label>방울 수류탄 투척</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
