@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <LLLearningTabLessons>수업 계획하기</LLLearningTabLessons>
-  <LLLearningTabPioneering>분야 개척</LLLearningTabPioneering>
+  <LLLearningTabPioneering>독학</LLLearningTabPioneering>
   <LLLearningTabMentoring>멘토링</LLLearningTabMentoring>
-  <RequiredSoftLabel>느슨한 요구 분야</RequiredSoftLabel>
-  <RequiredSoftDesc>느슨한 요구 분야는 숙달되지 못했다고 해서 행위 자체를 금하지는 않습니다. 허나, 이들 중 숙달되지 못한 분야가 있다면 속도나 품질에서 추가적인 페널티가 주어집니다.</RequiredSoftDesc>
+  <RequiredSoftLabel>엄격한 분야 요건</RequiredSoftLabel>
+  <RequiredSoftDesc>엄격한 분야 요건은 해당하는 모든 분야를 완전히 달성하기 전에는 관련된 활동을 완전히 금합니다.</RequiredSoftDesc>
   <UnqualifiedWorkspeedPenaltyLabel>미숙련자 작업 속도</UnqualifiedWorkspeedPenaltyLabel>
   <UnqualifiedWorkspeedPenaltyDesc>정착민이 이 행위에 필요한 모든 능력에 숙달되지 못했다면, 최종 작업 속도에 이 수치가 곱해집니다.</UnqualifiedWorkspeedPenaltyDesc>
   <UnqualifiedQualityCapLabel>미숙련자 최고 품질</UnqualifiedQualityCapLabel>
@@ -28,11 +28,12 @@
   <EarnedByBuilding>건설로 학습 가능:</EarnedByBuilding>
   <RequiredToCraft>다음의 제작에 필요함:</RequiredToCraft>
   <RequiredToBuild>다음의 건설에 필요함:</RequiredToBuild>
+  <UsedBy>사용 중:</UsedBy>                       
   <RequiredToResearch>다음의 연구에 필요함:</RequiredToResearch>
   <EarnedByTeachingLabel>교육받을 수 있음</EarnedByTeachingLabel>
   <EarnedByTeachingDesc>이 능력은 이 내용을 이미 알고 있는 사람을 통해 교육받을 수 있습니다.</EarnedByTeachingDesc>
-  <PioneerableLabel>개척 가능</PioneerableLabel>
-  <PioneerableDesc>이 분야의 지식은 분야 개척 탭을 통해 독학하여 숙달할 수 있습니다.</PioneerableDesc>
+  <PioneerableLabel>독학 가능</PioneerableLabel>
+  <PioneerableDesc>이 분야의 지식은 독학 탭을 통해 독학하여 숙달할 수 있습니다.</PioneerableDesc>
   <GlobalStatModsUnmasteredLabel>미숙달시 능력치 계수:</GlobalStatModsUnmasteredLabel>
   <GlobalStatModsUnmasteredDesc>이 분야에 숙련되지 않았다면 다음의 능력치 계수가 적용됩니다.</GlobalStatModsUnmasteredDesc>
   <GlobalStatModsMasteredLabel>숙달시 능력치 계수:</GlobalStatModsMasteredLabel>
@@ -67,10 +68,8 @@
   <TeacherEffectivenessTooltip>교사의 대화 및 의식에 의해 결정되는 실제 효율성을 나타닙니다.</TeacherEffectivenessTooltip>
   <EffectivenessTooltip>기본 효율성: {0}
 최고 효율 과목 수 제한: {1}
-초과 과목 수에 의한 효율 감소: {2}
-최고 효율 수강생 수 제한: {3}
-초과 수강생 수에 의한 효율 감소: {4}</EffectivenessTooltip>
-  <PioneeringDescribedText>"분야 개척"을 통해, 정착민은 긴 시간 동안 지속적으로 노력하여 새로운 분야의 지식 및 기술을 "발견"할 수 있습니다.\n\n새로운 분야를 개척하도록 할당하면, 정착민은 개척할 분야에 따라 구분된 학습 활동을 매일 수행할 것입니다. 어떤 활동은 소모할 자원을 필요로 하나, 대부분의 활동은 자원을 소모하지 않거나 아예 자원을 필요로 하지 않습니다. 각 활동은 완수될 때마다 약간의 이론적/실무적 경험을 생산하며, 매일 일정 횟수까지만 반복할 수 있습니다. 각 활동은 기본적으로 수행하도록 체크되어 있으며, 원한다면 이 UI에서 체크를 해제하여 수행하지 않도록 제한할 수도 있습니다.\n\n개척 활동에 할당된 정착민은 "연구" 작업을 수행할 수 있어야 합니다. 한 번 조건이 만족되면, 작업대가 존재하는 한 추가로 컨트롤할 필요는 없습니다.\n\n개척은 생소한 지식을 학습하는 한 가지 방법이지만, 매우 느린 방법입니다. 능력별로 존재하는 신경교육혈청을 사용하거나, 다른 정착민에게서 배우거나, 이미 그런 지식을 알고 있는 다른 사람을 고용하는 것이 시간적으로는 더 효율적일 것입니다. 많은 경우, 그저 건물을 해체하거나 레시피를 사용하여 작업을 하는 것만으로도 훨씬 빨리 실무 경험을 쌓을 수 있습니다. 이런 시간 투자가 그럴 가치가 있는지 신중하게 고려하십시오.</PioneeringDescribedText>
+초과 과목 수에 의한 효율 감소: {2}</EffectivenessTooltip>
+  <PioneeringDescribedText>"독학"을 통해, 정착민은 긴 시간 동안 지속적으로 노력하여 새로운 분야의 지식 및 기술을 "발견"할 수 있습니다.\n\n새로운 분야를 개척하도록 할당하면, 정착민은 개척할 분야에 따라 구분된 학습 활동을 매일 수행할 것입니다. 어떤 활동은 소모할 자원을 필요로 하나, 대부분의 활동은 자원을 소모하지 않거나 아예 자원을 필요로 하지 않습니다. 각 활동은 완수될 때마다 약간의 이론적/실무적 경험을 생산하며, 매일 일정 횟수까지만 반복할 수 있습니다. 각 활동은 기본적으로 수행하도록 체크되어 있으며, 원한다면 이 UI에서 체크를 해제하여 수행하지 않도록 제한할 수도 있습니다.\n\n개척 활동에 할당된 정착민은 "연구" 작업을 수행할 수 있어야 합니다. 한 번 조건이 만족되면, 작업대가 존재하는 한 추가로 컨트롤할 필요는 없습니다.\n\n개척은 생소한 지식을 학습하는 한 가지 방법이지만, 매우 느린 방법입니다. 능력별로 존재하는 신경교육혈청을 사용하거나, 다른 정착민에게서 배우거나, 이미 그런 지식을 알고 있는 다른 사람을 고용하는 것이 시간적으로는 더 효율적일 것입니다. 많은 경우, 그저 건물을 해체하거나 레시피를 사용하여 작업을 하는 것만으로도 훨씬 빨리 실무 경험을 쌓을 수 있습니다. 이런 시간 투자가 그럴 가치가 있는지 신중하게 고려하십시오.</PioneeringDescribedText>
   <NoScheduleLabel>스케줄 없음</NoScheduleLabel>
   <ScheduleGizmoDesc>이 방에 수업 스케줄을 할당하세요.</ScheduleGizmoDesc>
   <CancelClassGizmo>수업 취소</CancelClassGizmo>
@@ -81,7 +80,8 @@
   <SettingsBaseXpPerHour_desc>한 시간동안 수업에 참여한 한 명의 수강생이 얻는 XP의 양입니다.</SettingsBaseXpPerHour_desc>
   <SettingsXpPerTeacherLevel>연구 레벨에 따른 XP 보너스</SettingsXpPerTeacherLevel>
   <SettingsXpPerTeacherLevel_desc>7레벨을 기준으로, 강사의 연구 기술 레벨 당 이만큼의 XP가 매 시간마다 추가로 생성됩니다. 반대로, 7레벨보다 낮다면 이만큼의 XP가 레벨 차이마다 덜 생성됩니다.</SettingsXpPerTeacherLevel_desc>
-  <PatchedTooltip>이 Def는 이미 이 모드 혹은 해당 모드에 의해 패치되었습니다.</PatchedTooltip>
+  <SettingsPauseOnUIOpen>UI를 열 때 일시정지</SettingsPauseOnUIOpen>
+  <PatchedTooltip>이 Def는 이미 이 모드 혹은 해당 모드에 의해 패치되었습니다.</PatchedTooltip>                        
   <UnpatchedTooltip>이 Def는 패치되지 않았습니다.</UnpatchedTooltip>
   <TextbookItemLabel>교과서 ({0})</TextbookItemLabel>
   <TextbookItemDescription>어떤 사람들은 교과서가 지식을 전달하는 데에는 낡은 방법이라 여길 수도 있겠지만, 이 책은 개인이 특정 분야에 대한 기초적인 이해를 함양하는 데에 필요한 모든 것을 담고 있습니다. 구체적인 설명, 실무적인 문제와 해답을 향한 힌트, 그리고 그 외의 많은 것들이 포함됩니다.\n\n교실 책장에 보관해두면, 수강생들은 자신이 받고 있는 수업에 맞는 교보재를 알아서 가져가 사용할 것입니다. 이 동안 수업의 효율성이 증가합니다.</TextbookItemDescription>
@@ -109,6 +109,12 @@
   <AttendIfNeededDoctor_desc>부상을 입어 치료가 필요한 정착민이 있는 의사라도 수업에 참여합니다.</AttendIfNeededDoctor_desc>
   <PlanConfig>계획 설정</PlanConfig>
   <CurrentlyTeachingProficiency>현재 {0} 수업 중.</CurrentlyTeachingProficiency>
+  <Search>탐색</Search>
+  <ViewerControlsTooltip>좌우 화살표: 정착민을 선택할 때 사이를 바꿉니다.
+스크롤: 수직 스크롤
+Alt + 스크롤: 수평 스크롤
+Shift + 스크롤: 확대 및 축소</ViewerControlsTooltip>
+  <ProficiencySearchLabel>분야 탐색</ProficiencySearchLabel>             
   <UnqualifiedResearch>연구 자격자 없음</UnqualifiedResearch>
   <UnqualifiedResearchDesc>이 연구를 위해 필요한 분야의 지식을 갖춘 정착민이 없습니다.</UnqualifiedResearchDesc>
   <UnqualifiedBuild>건설 자격자 없음</UnqualifiedBuild>
@@ -251,6 +257,8 @@ Ctrk + V: 현재 복사된 패치를 붙여넣기</LL-PatcherControls>
   <LL-LabelCopyTip>숙련 분야 목록 복사</LL-LabelCopyTip>
   <LL-LabelPasteTip>숙련 분야 목록 붙여넣기</LL-LabelPasteTip>
   <LL-LabelCopyAllTip>필터된 목록의 모든 배경이야기 각각에 숙련 분야 목록을 복사합니다.</LL-LabelCopyAllTip>
+  <LL-LabelExportAllTip>모든 패치를 내보내기</LL-LabelExportAllTip>
+  <LL-LabelExportChangedTip>변경된 패치를 내보내기</LL-LabelExportChangedTip>
   <LL-LabelSearchDesc>Description으로 찾기</LL-LabelSearchDesc>
   <LL-LabelSearchProf>숙련 분야로 찾기</LL-LabelSearchProf>
   <LL-LabelModFilter>모드로 필터링하기</LL-LabelModFilter>
@@ -319,4 +327,6 @@ Ctrk + V: 현재 복사된 패치를 붙여넣기</LL-PatcherControls>
   <LL-XPTypeTheoreticalHalfPractical>이론 1배, 실무 0.5배</LL-XPTypeTheoreticalHalfPractical>
   <LL-WorkspeedStat>작업 속도</LL-WorkspeedStat>
   <LL-EfficiencyStat>효율성</LL-EfficiencyStat>
+  <LL-TemplatesTab>템플릿</LL-TemplatesTab>
+  <LL-TagsTab>태그</LL-TagsTab>
 </LanguageData>
