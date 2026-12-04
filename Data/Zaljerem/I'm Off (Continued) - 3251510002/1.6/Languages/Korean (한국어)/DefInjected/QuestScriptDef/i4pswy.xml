@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDPawnGive.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_faction_name], [askerName]의 정착지에 여분의 침대가 있습니다.\n\n[asker_pronoun]는 정착지에서 &lt;color=#B24BF3&gt;영구적&lt;/color&gt;으로 [action] [colonistCountToLend](을)를 요구합니다.\n\n[willSendShuttle]</li>
+    <li>disease-&gt;독감</li>
+    <li>disease-&gt;흑사병</li>
+    <li>disease-&gt;말라리아</li>
+    <li>disease-&gt;감염</li>
+    <li>action-&gt;이주 할</li>
+    <li>action-&gt;살아갈</li>
+    <li>action-&gt;일 할</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_faction_name]의 [askerName](이)가 [dutyRoyalDescription](을)를 수행할 사람을 &lt;color=#B24BF3&gt;영구적&lt;/color&gt;으로 고용하고자 합니다.\n\n[asker_pronoun]는 이 왕실 의무를 위해 [colonistCountToLend](이)가 [asker_objective] 섬기게 해달라고 요청합니다.\n\n[willSendShuttle]</li>
+    <li>questDescription-&gt;자신의 정착지에 [disease](이)가 발생한 후, [asker_faction_name]의 [askerName](이)가 정착지에 &lt;color=#B24BF3&gt;영구적&lt;/color&gt;으로 [action] [colonistCountToLend](을)를 찾고 있습니다.\n\n[willSendShuttle]</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)-&gt;1 정착민</li>
+    <li>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] 정착민</li>
+    <li>askerName(asker_royalInCurrentFaction==True)-&gt;[asker_royalTitleInCurrentFaction] [asker_nameFull]</li>
+    <li>askerName(asker_factionLeader==True)-&gt;[asker_faction_leaderTitle] [asker_nameFull]</li>
+    <li>willSendShuttle-&gt;[asker_pronoun](이)가 [colonists](을)를 태우기 위해 왕복선을 보냅니다.</li>
+    <li>colonists(colonistsToLendCount==1)-&gt;정착민</li>
+    <li>colonists(colonistsToLendCount&gt;1)-&gt;정착민들</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount==1)-&gt;has</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount&gt;1)-&gt;have</li>
+  </CDPawnGive.questDescriptionRules.rulesStrings>
+</LanguageData>
