@@ -1,0 +1,1044 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeave'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeave'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeave'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch basket weave parquet')]</xpath>
+        <value>
+          <label>자작나무 바스켓 위브 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeave'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark basket weave parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 바스켓 위브 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeaveDouble'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeaveDouble'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeaveDouble'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch double basket weave parquet')]</xpath>
+        <value>
+          <label>자작나무 이중 바스켓 위브 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBasketWeaveDouble'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark double basket weave parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 이중 바스켓 위브 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch brick bond floor')]</xpath>
+        <value>
+          <label>가로 자작나무 브릭 본드 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark brick bond floor')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 브릭 본드 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch brick bond floor mixed')]</xpath>
+        <value>
+          <label>가로 자작나무 브릭 본드 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark brick bond floor mixed')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 브릭 본드 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch brick bond floor mixed')]</xpath>
+        <value>
+          <label>세로 자작나무 브릭 본드 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondMixedV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark brick bond floor mixed')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 브릭 본드 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch brick bond floor')]</xpath>
+        <value>
+          <label>세로 자작나무 브릭 본드 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchBrickBondV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark brick bond floor')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 브릭 본드 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChateau'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChateau'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChateau'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch chateau parquet')]</xpath>
+        <value>
+          <label>자작나무 샤토 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChateau'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark chateau parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 샤토 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevron'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevron'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevron'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch chevron parquet')]</xpath>
+        <value>
+          <label>자작나무 셰브런 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevron'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark chevron parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 셰브런 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevronMixed'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevronMixed'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevronMixed'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch chevron parquet mixed')]</xpath>
+        <value>
+          <label>자작나무 혼합 셰브런 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChevronMixed'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark chevron parquet mixed')]</xpath>
+        <value>
+          <label>짙은색 목재 혼합 셰브런 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChocolateBar'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChocolateBar'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChocolateBar'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch chocolat parquet')]</xpath>
+        <value>
+          <label>자작나무 쇼콜라 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchChocolateBar'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark chocolat parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 쇼콜라 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchCrosshatch'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchCrosshatch'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchCrosshatch'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch crosshatch parquet')]</xpath>
+        <value>
+          <label>자작나무 교차 격자 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchCrosshatch'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark crosshatch parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 교차 격자 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchDiamond'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchDiamond'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchDiamond'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch diamond parquet')]</xpath>
+        <value>
+          <label>자작나무 마름모 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchDiamond'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark diamond parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 마름모 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchEvora'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchEvora'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchEvora'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch evora parquet')]</xpath>
+        <value>
+          <label>자작나무 에보라 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchEvora'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark evora parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 에보라 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringbone'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringbone'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringbone'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch herringbone parquet')]</xpath>
+        <value>
+          <label>자작나무 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringbone'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark herringbone parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDouble'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDouble'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDouble'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch double herringbone parquet')]</xpath>
+        <value>
+          <label>자작나무 이중 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDouble'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark double herringbone parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 이중 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDoubleMixed'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDoubleMixed'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDoubleMixed'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch double herringbone parquet mixed')]</xpath>
+        <value>
+          <label>자작나무 혼합 이중 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneDoubleMixed'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark double herringbone parquet mixed')]</xpath>
+        <value>
+          <label>짙은색 목재 혼합 이중 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneMixed'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneMixed'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneMixed'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch herringbone parquet mixed')]</xpath>
+        <value>
+          <label>자작나무 혼합 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchHerringboneMixed'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark herringbone parquet mixed')]</xpath>
+        <value>
+          <label>짙은색 목재 혼합 헤링본 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchInterlockedDiamond'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchInterlockedDiamond'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchInterlockedDiamond'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch interlocked diamond parquet')]</xpath>
+        <value>
+          <label>자작나무 맞물린 마름모 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchInterlockedDiamond'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark interlocked diamond parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 맞물린 마름모 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchMonticello'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchMonticello'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchMonticello'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch monticello parquet')]</xpath>
+        <value>
+          <label>자작나무 몬티첼로 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchMonticello'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark monticello parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 몬티첼로 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch strip floor')]</xpath>
+        <value>
+          <label>가로 자작나무 띠 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark strip floor')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 띠 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch strip floor mixed')]</xpath>
+        <value>
+          <label>가로 자작나무 띠 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark strip floor mixed')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 띠 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch strip floor mixed')]</xpath>
+        <value>
+          <label>세로 자작나무 띠 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripMixedV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark strip floor mixed')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 띠 바닥 혼합</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch strip floor')]</xpath>
+        <value>
+          <label>세로 자작나무 띠 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchStripV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark strip floor')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 띠 바닥</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch brick bond floor thin')]</xpath>
+        <value>
+          <label>가로 자작나무 브릭 본드 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark brick bond floor thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 브릭 본드 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch brick bond floor mixed thin')]</xpath>
+        <value>
+          <label>가로 자작나무 브릭 본드 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark brick bond floor mixed thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 브릭 본드 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch brick bond floor mixed thin')]</xpath>
+        <value>
+          <label>세로 자작나무 브릭 본드 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondMixedV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark brick bond floor mixed thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 브릭 본드 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch brick bond floor thin')]</xpath>
+        <value>
+          <label>세로 자작나무 브릭 본드 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinBrickBondV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark brick bond floor thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 브릭 본드 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch plank floor thin')]</xpath>
+        <value>
+          <label>가로 자작나무 판자 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark plank floor thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 판자 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch plank floor mixed thin')]</xpath>
+        <value>
+          <label>가로 자작나무 판자 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark plank floor mixed thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 판자 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch plank floor mixed thin')]</xpath>
+        <value>
+          <label>세로 자작나무 판자 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankMixedV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark plank floor mixed thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 판자 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch plank floor thin')]</xpath>
+        <value>
+          <label>세로 자작나무 판자 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinPlankV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark plank floor thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 판자 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch strip floor thin')]</xpath>
+        <value>
+          <label>가로 자작나무 띠 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark strip floor thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 띠 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch strip floor mixed thin')]</xpath>
+        <value>
+          <label>가로 자작나무 띠 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark strip floor mixed thin')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 띠 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch strip floor mixed thin')]</xpath>
+        <value>
+          <label>세로 자작나무 띠 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripMixedV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark strip floor mixed thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 띠 바닥 혼합 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripV'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripV'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripV'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('V birch strip floor thin')]</xpath>
+        <value>
+          <label>세로 자작나무 띠 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinStripV'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('V dark strip floor thin')]</xpath>
+        <value>
+          <label>세로 짙은색 목재 띠 바닥 얇은</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinplankRoughH'][@ParentName='ksWoodEWBirchPlankBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinplankRoughH'][@ParentName='ksWoodEWDarkPlankBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지 바닥입니다. 일반 목재 바닥보다 시공이 조금 느리지만 더 아름답습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinplankRoughH'][@ParentName='ksWoodEWBirchPlankBase']/label[normalize-space(.)=normalize-space('H birch strip floor thin rough')]</xpath>
+        <value>
+          <label>가로 자작나무 띠 바닥 얇은 거친</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchThinplankRoughH'][@ParentName='ksWoodEWDarkPlankBase']/label[normalize-space(.)=normalize-space('H dark strip floor thin rough')]</xpath>
+        <value>
+          <label>가로 짙은색 목재 띠 바닥 얇은 거친</label>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchVersailles'][@ParentName='ksWoodEWBirchParquetBase'][not(description)]</xpath>
+        <value>
+          <description>자작나무 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchVersailles'][@ParentName='ksWoodEWDarkParquetBase'][not(description)]</xpath>
+        <value>
+          <description>짙은색 목재 널빤지를 세련된 무늬로 배치한 마루입니다. 재력을 드러내기에 좋습니다.</description>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchVersailles'][@ParentName='ksWoodEWBirchParquetBase']/label[normalize-space(.)=normalize-space('birch versailles parquet')]</xpath>
+        <value>
+          <label>자작나무 베르사유 파르케</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TerrainDef[defName='KS_WoodEWBirchVersailles'][@ParentName='ksWoodEWDarkParquetBase']/label[normalize-space(.)=normalize-space('dark versailles parquet')]</xpath>
+        <value>
+          <label>짙은색 목재 베르사유 파르케</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
