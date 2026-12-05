@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Wildlife.AnimalCompDef[defName='UIRethemedWildlife_VEFUntameable']/untameableTip[text()="Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed. (You can allow it in the Vanilla Expanded Framework's animal settings.)"]</xpath>
+        <value>
+          <untameableTip>길들일 수 없음: 길들이면 Vanilla Expanded가 조련사를 공격하게 하거나 야생으로 돌려보냅니다. (Vanilla Expanded Framework의 동물 설정에서 허용할 수 있습니다.)</untameableTip>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Wildlife.AnimalCompDef[defName='UIRethemedWildlife_VEFUntameableOld']/untameableTip[text()="Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed."]</xpath>
+        <value>
+          <untameableTip>길들일 수 없음: 길들이면 Vanilla Expanded가 조련사를 공격하게 하거나 야생으로 돌려보냅니다.</untameableTip>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
