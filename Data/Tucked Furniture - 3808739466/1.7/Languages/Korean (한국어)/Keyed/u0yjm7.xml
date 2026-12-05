@@ -5,16 +5,14 @@
   <TuckedFurniture_Common_Off>끔</TuckedFurniture_Common_Off>
   <TuckedFurniture_State_InUse>사용 중</TuckedFurniture_State_InUse>
   <TuckedFurniture_State_Tucked>밀어넣음</TuckedFurniture_State_Tucked>
-  <TuckedFurniture_State_Default>기본</TuckedFurniture_State_Default>
+  <TuckedFurniture_State_Default>기본값</TuckedFurniture_State_Default>
   <TuckedFurniture_AdjustPosition_Label>위치 조정 ({0})</TuckedFurniture_AdjustPosition_Label>
   <TuckedFurniture_AdjustPosition_HideDesc>가구 조정 버튼을 숨깁니다.</TuckedFurniture_AdjustPosition_HideDesc>
   <TuckedFurniture_AdjustPosition_ShowDesc>가구 조정 버튼을 표시합니다.</TuckedFurniture_AdjustPosition_ShowDesc>
-  <TuckedFurniture_OpenSettings_Label>가구 밀어넣기 설정 열기</TuckedFurniture_OpenSettings_Label>
-  <TuckedFurniture_OpenSettings_Desc>가구 밀어넣기 전체 설정을 엽니다.</TuckedFurniture_OpenSettings_Desc>
   <TuckedFurniture_UntuckWhenUsed_Label>사용 중 원위치: {0}</TuckedFurniture_UntuckWhenUsed_Label>
-  <TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>이 가구를 쓰는 동안 그래픽은 기본 위치로 돌아가고, 이동 비용은 밀어넣은 상태를 유지합니다. 클릭하면 그래픽도 밀어넣은 상태로 유지합니다.</TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>
-  <TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>이 가구를 쓰는 동안 그래픽과 이동 비용이 기본값으로 돌아갑니다. 클릭하면 대신 밀어넣은 상태로 유지합니다.</TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>
-  <TuckedFurniture_UntuckWhenUsed_OffDesc>가구는 밀어넣은 상태를 유지하고, 사용하는 폰도 바뀐 표시 위치를 따라갑니다. 클릭하면 대신 사용하는 동안 원위치로 돌립니다.</TuckedFurniture_UntuckWhenUsed_OffDesc>
+  <TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>가구를 쓰는 동안 외형은 원래 위치로 돌아가고 이동 비용은 밀어 넣었을 때와 같습니다. 클릭하면 사용하는 동안에도 가구를 밀어 넣은 위치에 둡니다.</TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>
+  <TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>가구를 쓰는 동안 위치와 이동 비용이 모두 기본값으로 돌아갑니다. 클릭하면 사용하는 동안 가구를 밀어 넣은 상태로 유지합니다.</TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>
+  <TuckedFurniture_UntuckWhenUsed_OffDesc>가구는 사용하는 동안에도 밀어 넣은 위치에 있고, 폰도 그 위치로 이동합니다. 클릭하면 가구를 사용하는 동안 원래 위치로 돌립니다.</TuckedFurniture_UntuckWhenUsed_OffDesc>
   <TuckedFurniture_CopySettings_Label>설정 복사</TuckedFurniture_CopySettings_Label>
   <TuckedFurniture_CopySettings_Desc>이 게임 세션 동안 쓸 수 있도록 이 가구의 조정값을 복사합니다.</TuckedFurniture_CopySettings_Desc>
   <TuckedFurniture_CopySettings_OdysseyDesc>이 게임 세션 동안 쓸 수 있도록 이 가구의 조정값과 숨겨진 중력부양선 회전 오프셋을 복사합니다.</TuckedFurniture_CopySettings_OdysseyDesc>
@@ -22,7 +20,7 @@
   <TuckedFurniture_PasteSettings_Desc>복사한 조정값을 이 가구에 적용합니다.</TuckedFurniture_PasteSettings_Desc>
   <TuckedFurniture_PasteSettings_OdysseyDesc>복사한 조정값과 숨겨진 중력부양선 회전 오프셋을 이 가구에 적용합니다.</TuckedFurniture_PasteSettings_OdysseyDesc>
   <TuckedFurniture_PasteSettings_DisabledReason>먼저 다른 가구에서 설정을 복사하세요.</TuckedFurniture_PasteSettings_DisabledReason>
-  <TuckedFurniture_ResetToDefault_Label>기본값으로 초기화</TuckedFurniture_ResetToDefault_Label>
+  <TuckedFurniture_ResetToDefault_Label>기본값으로 재설정</TuckedFurniture_ResetToDefault_Label>
   <TuckedFurniture_ResetToDefault_Desc>이 가구의 크기와 위치를 기본값으로 되돌립니다.</TuckedFurniture_ResetToDefault_Desc>
   <TuckedFurniture_ResetToDefault_OdysseyDesc>왼쪽 클릭하면 이 가구의 크기와 위치를 기본값으로 되돌립니다. 오른쪽 클릭하면 중력부양선 회전용으로 저장된 숨겨진 오프셋을 지웁니다.</TuckedFurniture_ResetToDefault_OdysseyDesc>
   <TuckedFurniture_MirrorOffsets_Label>반전</TuckedFurniture_MirrorOffsets_Label>
@@ -46,6 +44,14 @@
   <TuckedFurniture_Settings_UntuckBeds_Tooltip>폰이 침대를 쓰는 동안 그래픽을 기본 위치로 되돌립니다. 해당 침대의 버튼으로 따로 바꾼 경우는 예외입니다. 이동 비용 동작은 아래에서 설정합니다.</TuckedFurniture_Settings_UntuckBeds_Tooltip>
   <TuckedFurniture_Settings_KeepPathCost_Label>사용 중 원위치일 때 이동 비용 유지</TuckedFurniture_Settings_KeepPathCost_Label>
   <TuckedFurniture_Settings_KeepPathCost_Tooltip>켜면 사용 중 원위치가 그래픽 위치만 되돌립니다. 이동 비용은 가구를 밀어넣은 상태처럼 계속 분배됩니다. 원위치할 수 있는 모든 가구에 적용됩니다.</TuckedFurniture_Settings_KeepPathCost_Tooltip>
+  <TuckedFurniture_Settings_HidePathCostBar_Label>이동 비용 막대 항상 숨기기</TuckedFurniture_Settings_HidePathCostBar_Label>
+  <TuckedFurniture_Settings_HidePathCostBar_Tooltip>모든 가구의 위치 조정 화면에서 이동 비용 막대를 숨깁니다.</TuckedFurniture_Settings_HidePathCostBar_Tooltip>
+  <TuckedFurniture_Settings_AutoHideZeroPathCostBar_Label>기본 이동 비용이 0인 가구의 막대 숨기기</TuckedFurniture_Settings_AutoHideZeroPathCostBar_Label>
+  <TuckedFurniture_Settings_AutoHideZeroPathCostBar_Tooltip>원래 위치에서 이동 비용이 이미 0인 가구의 막대를 숨깁니다. 위치를 옮겨서 이동 비용이 0이 된 가구는 항상 숨기기를 켜지 않으면 막대가 표시됩니다.</TuckedFurniture_Settings_AutoHideZeroPathCostBar_Tooltip>
+  <TuckedFurniture_Settings_AllowNonMinifiable_Label>해체해 옮길 수 없는 건물 허용</TuckedFurniture_Settings_AllowNonMinifiable_Label>
+  <TuckedFurniture_Settings_AllowNonMinifiable_Tooltip>철거하지 않고 걷어낼 수 없는 가구와 건물에 조정 도구를 활성화합니다. 기본적으로 꺼져 있습니다. 벽, 문, 울타리, 포탑 및 벽 부착물은 제외됩니다. 실시간 렌더링 전용 건물은 지원되는 렌더러나 실험적 실시간 지원이 필요합니다. 즉시 적용됩니다. 끄면 저장한 조정을 보존하면서 원래 동작으로 돌아갑니다.</TuckedFurniture_Settings_AllowNonMinifiable_Tooltip>
+  <TuckedFurniture_Settings_ExperimentalRealtime_Label>실험적 실시간 가구 지원</TuckedFurniture_Settings_ExperimentalRealtime_Label>
+  <TuckedFurniture_Settings_ExperimentalRealtime_Tooltip>더 많은 종류의 가구를 조정할 수 있습니다. 실험 기능으로 일부 가구는 잘못 표시될 수 있습니다. 끄면 원래 모습으로, 다시 켜면 조정한 모습으로 돌아갑니다.</TuckedFurniture_Settings_ExperimentalRealtime_Tooltip>
   <TuckedFurniture_Settings_MaximumOffsetTitle>방향별 최대 오프셋</TuckedFurniture_Settings_MaximumOffsetTitle>
   <TuckedFurniture_Settings_MaximumOffsetDesc>위치 조정으로 가구를 각 방향으로 옮길 수 있는 최대 거리입니다.</TuckedFurniture_Settings_MaximumOffsetDesc>
   <TuckedFurniture_Settings_ZeroPathCostTitle>이동 비용 0 오프셋</TuckedFurniture_Settings_ZeroPathCostTitle>
