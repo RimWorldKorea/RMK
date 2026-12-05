@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Akinci_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='You were born on the frontier.\n\nFor years, you rode where the borders were uncertain. You crossed into enemy lands, took what you could, and returned before the sun rose. You knew no fields, no walls, and no master for long.\n\nBut every raid eventually ends. The frontier changed, and the old life no longer called to you.\n\nNow there are only two of you, two horses, and the open wilderness ahead.\n\nFor the first time, you will fight not for plunder, but for a home.']</xpath>
+        <value>
+          <text>당신은 변경에서 태어났습니다.\n\n수년간 확실한 경계도 없는 땅을 말을 타고 누볐습니다. 적의 땅을 넘어 가져갈 수 있는 것을 챙긴 뒤 해가 뜨기 전에 돌아왔습니다. 농사지을 밭도, 몸을 맡길 성벽도 없었고, 한 주인을 오래 섬기지도 않았습니다.\n\n그러나 약탈에는 언제나 끝이 있습니다. 변경은 달라졌고 옛 생활에는 더는 마음이 가지 않았습니다.\n\n이제 남은 것은 당신들 두 명과 말 두 필, 눈앞에 펼쳐진 황야뿐입니다.\n\n처음으로 전리품 대신 삶의 터전을 위해 싸울 것입니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Janissary_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()="After years of marching in the Sultan's armies, you finally broke away. Taken as a boy, molded into an elite soldier, you were never given a choice. When the battle turned, you seized your chance—deserting your brothers-in-arms and fleeing into the wild.\nNow, far from the barracks and the Sultan’s watchful eye, you are free to shape your own destiny. Yet the mark of betrayal clings to you, and both strangers and kin may see you with suspicion. With nothing but your skills, your will, and the steel you carried from the battlefield, you must carve out a new life. Half fugitive, half pioneer, you will forge your own path at the edge of the world."]</xpath>
+        <value>
+          <text>술탄의 군대와 여러 해를 행군한 끝에 마침내 벗어났습니다. 소년 시절 끌려와 정예병으로 길러지는 동안 선택권은 없었습니다. 전세가 기울자 기회를 잡아 전우들을 버리고 황야로 달아났습니다.\n이제 막사와 술탄의 감시에서 멀리 벗어나 자신의 운명을 정할 수 있습니다. 하지만 배신자의 낙인은 남아 낯선 이도 동족도 당신을 의심할 수 있습니다. 자신이 익힌 기술, 의지, 전장에서 가져온 무기만으로 새 삶을 일궈야 합니다. 도망자이자 개척자로 세상의 끝에서 당신만의 길을 만들어 갈 것입니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_LeopardPelt']/label[text()='leopard pelt']</xpath>
+        <value>
+          <label>표범 가죽 외투</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_LeopardPelt']/description[text()="A warm robust coat sewn from a leopard's fur. Wearing the pelt displays owner's strength, as it is proof that they have slain a ferocious leopard to don the trophy. While intimidating the fearful, the pelt also grants strength and confidence in battle."]</xpath>
+        <value>
+          <description>표범 털가죽으로 지은 따뜻하고 튼튼한 외투입니다. 사나운 표범을 사냥해 전리품을 얻었다는 증거라 입은 사람의 힘을 과시할 수 있습니다. 겁 많은 상대를 위협하고 전투에서 힘과 자신감을 더해 줍니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RecipeDef[defName='BA_MakePelt_Leopard']/description[text()='Craft a leopard pelt.']</xpath>
+        <value>
+          <description>표범 가죽 외투를 만듭니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RecipeDef[defName='BA_MakePelt_Leopard']/jobString[text()='Crafting a leopard pelt.']</xpath>
+        <value>
+          <jobString>표범 가죽 외투 제작 중</jobString>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RecipeDef[defName='BA_MakePelt_Leopard']/label[text()='craft leopard pelt']</xpath>
+        <value>
+          <label>표범 가죽 외투 제작</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
