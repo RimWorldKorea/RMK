@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='VehicleStatus']/yesText[text()='Engine on']</xpath>
+        <value>
+          <yesText>엔진 켜짐</yesText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='VehicleStatus']/noText[text()='Engine off']</xpath>
+        <value>
+          <noText>엔진 꺼짐</noText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='VehicleStatus']/warnText[text()="Can't move"]</xpath>
+        <value>
+          <warnText>이동 불가</warnText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='VehicleCrew']/warnText[text()="It hasn't the crew it needs to move."]</xpath>
+        <value>
+          <warnText>이동에 필요한 승무원이 부족합니다.</warnText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='SmartFarming_EarliestHarvest']/noText[text()='Dies first']</xpath>
+        <value>
+          <noText>먼저 죽음</noText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.ColonistCard.CardBlockDef[defName='ReGrowth_EarliestHarvest']/noText[text()='Dies first']</xpath>
+        <value>
+          <noText>먼저 죽음</noText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
