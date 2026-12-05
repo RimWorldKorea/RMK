@@ -52,10 +52,10 @@
   <TD.SettingAllowHarvesting>재배구역 '수확 허용'전환</TD.SettingAllowHarvesting>
   <TD.SettingAllowHarvestingDesc>수경재배에도 적용됩니다.(금지된 상태는 파종만)</TD.SettingAllowHarvestingDesc>
   <TD.SettingAreaForTypes>정착민/동물에 대해 표시하지 않을 영역을 설정하는 토글을 추가합니다.</TD.SettingAreaForTypes>
-  <TD.SettingAreaForTypesDesc>영역 관리자에 있는 두 개의 확인란. 끄면 해당 영역이 식민지 개척자/동물을 선택할 수 없습니다.</TD.SettingAreaForTypesDesc>
+  <TD.SettingAreaForTypesDesc>영역 관리자에 있는 세 개의 확인란입니다. 끄면 해당 영역을 정착민/메카노이드/동물에게 지정할 수 없습니다.</TD.SettingAreaForTypesDesc>
   <TD.FeatureConditionGreen>이상 없는 신체 상태는 녹색; 전신 표시는 노란색입니다.</TD.FeatureConditionGreen>
   <TD.WhatDropped>떨어진 것들: {0}</TD.WhatDropped>
-  <TD.Deterioration>악화</TD.Deterioration>
+  <TD.Deterioration>훼손</TD.Deterioration>
   <TD.DeteriorationAlert>무언가 악화되고 있으며 점점 약해지고 있습니다. 안전하게 보관하려면 실내에 두십시오.</TD.DeteriorationAlert>
   <TD.Match>일치</TD.Match>
   <TD.MatchDesc>재배구역을 추가할 때 처음 선택한 지형과 일치하는 지형만 추가합니다.</TD.MatchDesc>
@@ -95,6 +95,12 @@
   <TD.SettingBillCountEquippedAnyDesc>무기와 의류는 항상 하지만 인벤토리에서 식사와 약품을 계산하지 않는 이유는 무엇입니까?</TD.SettingBillCountEquippedAnyDesc>
   <TD.SettingTopRightMouseover>마우스가 위치한 타일의 정보가 오른쪽 상단에 표시됩니다.</TD.SettingTopRightMouseover>
   <TD.SettingTopRightMouseoverDesc>무언가 선택되었을 때 나타납니다.\n\n물론 아직 학습 도우미가 있다면 별로 좋은 생각은 아닙니다.</TD.SettingTopRightMouseoverDesc>
+  <TD.SettingMouseOverLocation>마우스를 올린 칸의 정보 위치</TD.SettingMouseOverLocation>
+  <TD.SettingMouseOverLocationDesc>마우스를 올린 칸의 정보를 화면 어디에 표시할지 선택합니다.</TD.SettingMouseOverLocationDesc>
+  <TD.SettingMouseOverLocationOptionTopRight>오른쪽 위</TD.SettingMouseOverLocationOptionTopRight>
+  <TD.SettingMouseOverLocationOptionBottomLeft>왼쪽 아래</TD.SettingMouseOverLocationOptionBottomLeft>
+  <TD.SettingMouseOverLocationOptionMouse>마우스 위치</TD.SettingMouseOverLocationOptionMouse>
+  <TD.SettingFadeMouseover>마우스를 움직이는 동안 칸 정보 희미하게 표시</TD.SettingFadeMouseover>
   <TD.SettingPawnTableHighlightSelected>테이블에서 선택한 폰 표시</TD.SettingPawnTableHighlightSelected>
   <TD.SettingPawnTableHighlightSelectedDesc>워크 탭, 야생 동물 탭, 기타 같은 테이블</TD.SettingPawnTableHighlightSelectedDesc>
   <TD.SettingPawnTableArrowMouseover>테이블의 폰을 가리키는 화살표 표시</TD.SettingPawnTableArrowMouseover>
@@ -109,7 +115,7 @@
   <TD.SettingAlertNoBill>계획서가 설정되지 않은 작업대에 대한 경고</TD.SettingAlertNoBill>
   <TD.SettingMatchGrow>지형과 일치하는 재배 구역을 만드는 도구를 활성화합니다.</TD.SettingMatchGrow>
   <TD.SettingMatchGrowDesc>구역은 비옥도%가 선택된 첫 번째 타일과 일치하는 경우에만 추가됩니다.</TD.SettingMatchGrowDesc>
-  <TD.DropPodWhatDropped>불특정한 화물 포드 추락시 무엇이 떨어졌는지 알림창에 표시합니다.</TD.DropPodWhatDropped>
+  <TD.DropPodWhatDropped>무작위 자원 낙하기 알림에 떨어진 물품을 표시합니다.</TD.DropPodWhatDropped>
   <TD.SarcophagusPreferred>무덤보다 석관을 더 선호</TD.SarcophagusPreferred>
   <TD.SarcophagusPreferredDesc>석관의 기본 설정이 더 중요하므로 무덤보다 먼저 석관을 사용합니다. 설정에 이미 정착민 전용이라도 중요도를 필수로 설정하지 않는다면, 정착민은 대신 가까운 무덤에 묻힐 것입니다</TD.SarcophagusPreferredDesc>
   <TD.NoFrameDecon>청사진은 분해할 수 없고, 취소만 가능합니다</TD.NoFrameDecon>
@@ -146,6 +152,7 @@
   <TD.AlertToxic>정착민이 사소하지 않은 수준의 독성 축적을 가지고 있습니다. 그건 좋은 일이 아닙니다.</TD.AlertToxic>
   <TD.SettingRememberResourceReadout>자원 물품 상태는 게임별로 저장됩니다 (분류 모드).</TD.SettingRememberResourceReadout>
   <TD.SettingNewGameOpenResourceReadout>새로운 게임: 자원 목록은 각 카테고리가 열린 상태에서 시작됩니다.</TD.SettingNewGameOpenResourceReadout>
+  <TD.SettingRememberShape>구상 탭을 닫을 때까지 지시 모양 기억</TD.SettingRememberShape>
   <TD.AlertWindBlocked>풍력 발전기의 바람 차단 경고</TD.AlertWindBlocked>
   <TD.WindBlocked>바람 차단됨</TD.WindBlocked>
   <TD.WindBlockedDesc>바람을 막고 있는 것이 있고, 그것이 바람을 막는 것을 원하지 않을 것입니다</TD.WindBlockedDesc>
@@ -167,7 +174,7 @@
   <TD.Go>시작</TD.Go>
   <TD.SettingReapplyColorVariationsDesc>(이것은 선택 여부에 관계없이 마지막 두 옵션도 적용됩니다)</TD.SettingReapplyColorVariationsDesc>
   <TD.SettingFixColorStuff>재료의 올바른 색상을 사용하도록 수정</TD.SettingFixColorStuff>
-  <TD.SettingFixColorStuffDesc>예를 들어, 흰색의 방탄 조끼는 없어야 합니다. 강철에서 '흰색'을 얻지만 강철은 무기와 마찬가지로 회색이어야 합니다. 천/가죽과 달리 'steel.png' 파일이 이미 채색되어 있기 때문에 '흰색'뿐입니다. 또한: 플라스틸 색상의 강화갑옷이 멋지게 보입니다!</TD.SettingFixColorStuffDesc>
+  <TD.SettingFixColorStuffDesc>예를 들어, 흰색의 방탄 장비는 없어야 합니다. 강철에서 '흰색'을 얻지만 강철은 무기와 마찬가지로 회색이어야 합니다. 천/가죽과 달리 'steel.png' 파일이 이미 채색되어 있기 때문에 '흰색'뿐입니다. 또한: 플라스틸 색상의 해병대 갑옷이 멋지게 보입니다!</TD.SettingFixColorStuffDesc>
   <TD.SettingFixUncoloredStuff>무채색 성분 무시</TD.SettingFixUncoloredStuff>
   <TD.SettingFixUncoloredStuffDesc>일부 흰색 갑옷은 구성 요소에 색상이 전혀 없기 때문입니다. 구성 요소는 구성 요소로 만든 항목에 무색을 부여할 수 없어야 합니다.</TD.SettingFixUncoloredStuffDesc>
   <TD.ShowThisAreaForColonists>이 지역을 정착민을 위해 표시</TD.ShowThisAreaForColonists>
@@ -179,18 +186,9 @@
   <TD.SettingJumpToSelectedItems>선택 정보 패널에서 선택한 항목으로 이동하는 버튼을 표시합니다.</TD.SettingJumpToSelectedItems>
   <TD.SettingStopForcedSlowdown>전투 중 강제 감속을 중지하기 위해 시간 컨트롤을 Shift 키를 누른 상태에서 클릭할 수 있음</TD.SettingStopForcedSlowdown>
   <TD.ConfirmRestoreAllSettings>정말로 모든 설정을 복원하시겠습니까?</TD.ConfirmRestoreAllSettings>
-  <TD.FeatureConfirmRestoreSettings>설정 복원' 버튼을 확인하고 백업을 저장합니다.</TD.FeatureConfirmRestoreSettings>
+  <TD.FeatureConfirmRestoreSettings>'설정 복원' 버튼을 누르면 확인을 요청하고 백업을 저장합니다.</TD.FeatureConfirmRestoreSettings>
   <TD.RotStatDesc>이 아이템이 야외에 방치될 경우 부패하기까지 남은 일수입니다.\n\n냉장 또는 냉동 보관을 통해 부패를 방지할 수 있습니다.</TD.RotStatDesc>
   <TD.CurrentTimeToRot>현재 부패까지 남은 시간</TD.CurrentTimeToRot>
   <TD.ShelfLife>유통기한</TD.ShelfLife>
-  <TD.SizeAndFertile>크기: {0:0} (Fertile: {1:0.0})</TD.SizeAndFertile>
-  <TD.Size>크기: {0}</TD.Size>
-  <TD.CountToSow>남음: {0}</TD.CountToSow>
-  <TD.CountFullyGrown>성장: {0}</TD.CountFullyGrown>
-  <TD.SettingZoneSize>저장구역/재배구역 면적 크기 및 정보 표시</TD.SettingZoneSize>
-  <TD.SettingZoneSizeDesc>재배구역이 비어있거나/성장중인 식물 수가 표시됩니다. "비옥도"는 일반 토지를 100%로 했을 때 성장 배수를 말합니다. (예:140%비옥도를 가진 100개의 타일은 100%의 비옥도를 가진 140개의 타일과 산출량이 동일합니다.)(실제 계산에는 식물의 토지 민감도도 포함되어야 합니다.)</TD.SettingZoneSizeDesc>
-  <TD.PopupMessageRealtime>% 포섭 확률'과 같은 팝업 메시지가 화면에 실시간으로 표시되어 빠른 속도로 사라지지 않습니다.</TD.PopupMessageRealtime>
-  <TD.SettingHeaderGameImprovements>게임 개선</TD.SettingHeaderGameImprovements>
-  <TD.SettingsZoomToMouse>마우스 위치로 확대</TD.SettingsZoomToMouse>
-  <TD.SettingsZoomToMouseDesc>(Shift-줌은 중앙으로 확대됩니다)</TD.SettingsZoomToMouseDesc>
+  <TD.WaitingForMap>지도를 불러오는 중...</TD.WaitingForMap>
 </LanguageData>
