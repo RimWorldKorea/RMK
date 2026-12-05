@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <!--검수용 원본 Core/Patches/Core/ThingDefs_Races/Races_Animal_Lagomorphs.xml-->
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[@Name = "BaseHare"]/tools/li[label='head']/label[normalize-space(.)=normalize-space('head')]</xpath>
+        <value>
+          <label>머리</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <!--검수용 원본 Core/Patches/Core/ThingDefs_Races/Races_Animal_Lagomorphs.xml-->
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[@Name = "BaseHare"]/tools/li[label='Incisors']/label[normalize-space(.)=normalize-space('Incisors')]</xpath>
+        <value>
+          <label>앞니</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

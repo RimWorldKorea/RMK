@@ -2,53 +2,15 @@
 <Patch>
   <Operation Class="PatchOperationFindMod">
     <mods>
-      <li>Alpha Animals</li>
-    </mods>
-    <nomatch Class="PatchOperationSequence">
-      <success>Always</success>
-      <operations>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/ThingDef[defName="Leather_Chitin"]/label</xpath>
-          <value>
-            <label>키틴질</label>
-          </value>
-        </li>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/ThingDef[defName="Leather_Chitin"]/description</xpath>
-          <value>
-            <description>곤충의 키틴질이 단단한 비늘처럼 겹쳐져 있습니다. 전투에서는 매우 튼튼하지만 날씨로부터는 거의 보호해 주지 못합니다.</description>
-          </value>
-        </li>
-      </operations>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
       <li>Biotech</li>
     </mods>
     <match Class="PatchOperationFindMod">
       <mods>
-        <li>lla Animals Expanded — Waste Animals</li>
+        <li>Vanilla Animals Expanded — Waste Animals</li>
       </mods>
       <nomatch Class="PatchOperationSequence">
         <success>Always</success>
         <operations>
-          <li Class="PatchOperationReplace">
-            <success>Always</success>
-            <xpath>/Defs/ThingDef[defName="VAEWaste_ToxicLeather"]/label</xpath>
-            <value>
-              <label>폐기물 가죽</label>
-            </value>
-          </li>
-          <li Class="PatchOperationReplace">
-            <success>Always</success>
-            <xpath>/Defs/ThingDef[defName="VAEWaste_ToxicLeather"]/description</xpath>
-            <value>
-              <description>쉽게 벗겨지는 저품질의 짙은 녹갈색 가죽입니다. 불이 매우 잘 붙습니다.</description>
-            </value>
-          </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/ThingDef[defName="ToxicMeat"]/label</xpath>
@@ -312,42 +274,366 @@
             <label>발톱</label>
           </value>
         </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
         <li Class="PatchOperationReplace">
           <success>Always</success>
-          <xpath>/Defs/ZoologyMod.LifeStagePenetrationDef, ZoologyMod[defName="AnimalBabyTiny"]/label</xpath>
+          <xpath>/Defs/JobDef[defName="Zoology_WildForage"]/reportString</xpath>
           <value>
-            <label>동물 새끼 초소형 관통력 계수</label>
+            <reportString>먹이를 찾는 중</reportString>
           </value>
         </li>
         <li Class="PatchOperationReplace">
           <success>Always</success>
-          <xpath>/Defs/ZoologyMod.LifeStagePenetrationDef, ZoologyMod[defName="AnimalBaby"]/label</xpath>
+          <xpath>/Defs/JobDef[defName="Zoology_FertilizeAmphibianRoe"]/reportString</xpath>
           <value>
-            <label>동물 새끼 관통력 계수</label>
+            <reportString>양서류 알 수정 중</reportString>
           </value>
         </li>
         <li Class="PatchOperationReplace">
           <success>Always</success>
-          <xpath>/Defs/ZoologyMod.LifeStagePenetrationDef, ZoologyMod[defName="AnimalJuvenile"]/label</xpath>
+          <xpath>/Defs/RecipeDef[defName="Zoology_ButcherColossusToadTadpoles"]/label</xpath>
           <value>
-            <label>동물 미성숙체 관통력 계수</label>
+            <label>거대 두꺼비 올챙이 도축</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
           <success>Always</success>
-          <xpath>/Defs/ZoologyMod.LifeStagePenetrationDef, ZoologyMod[defName="EusocialInsectLarva"]/label</xpath>
+          <xpath>/Defs/RecipeDef[defName="Zoology_ButcherColossusToadTadpoles"]/description</xpath>
           <value>
-            <label>사회성 곤충 유충 관통력 계수</label>
+            <description>한 무리의 거대 두꺼비 올챙이를 고기로 손질합니다.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
           <success>Always</success>
-          <xpath>/Defs/ZoologyMod.LifeStagePenetrationDef, ZoologyMod[defName="EusocialInsectJuvenile"]/label</xpath>
+          <xpath>/Defs/RecipeDef[defName="Zoology_ButcherColossusToadTadpoles"]/jobString</xpath>
           <value>
-            <label>사회성 곤충 미성숙체 관통력 계수</label>
+            <jobString>거대 두꺼비 올챙이 도축 중</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EggBullfrogUnfertilized"]/label</xpath>
+          <value>
+            <label>황소개구리 알 (미수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EggBullfrogFertilized"]/label</xpath>
+          <value>
+            <label>황소개구리 알 (수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_BullfrogTadpole"]/label</xpath>
+          <value>
+            <label>황소개구리 올챙이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_BullfrogTadpole"]/description</xpath>
+          <value>
+            <description>차츰 어린 개구리로 자라는 양서류의 수생 유생입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EggColossusToadUnfertilized"]/label</xpath>
+          <value>
+            <label>거대 두꺼비 알 (미수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="EggColossusToadFertilized"]/label</xpath>
+          <value>
+            <label>거대 두꺼비 알 (수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_ColossusToadTadpole"]/label</xpath>
+          <value>
+            <label>거대 두꺼비 올챙이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_ColossusToadTadpole"]/description</xpath>
+          <value>
+            <description>차츰 어린 두꺼비로 자라는 양서류의 수생 유생입니다.</description>
           </value>
         </li>
       </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraAquaticEggUnfertilized"]/label</xpath>
+          <value>
+            <label>메가네우라 알 (미수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraAquaticEggUnfertilized"]/description</xpath>
+          <value>
+            <description>물속에 낳은 알무더기입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraAquaticEggFertilized"]/label</xpath>
+          <value>
+            <label>메가네우라 알 (수정)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraAquaticEggFertilized"]/description</xpath>
+          <value>
+            <description>물속에 낳은 알무더기입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraNymph"]/label</xpath>
+          <value>
+            <label>메가네우라 약충</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Zoology_MeganeuraNymph"]/description</xpath>
+          <value>
+            <description>물속에서 사냥하며 우화하면 날개가 달린 성체가 되는 약충 무리입니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Mastodon"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 마스토돈 가죽입니다. 매우 튼튼하며 추위에 탁월한 단열성을 지닙니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Mastodon"]/label</xpath>
+            <value>
+              <label>마스토돈 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="AnimalShell"]/label</xpath>
+          <value>
+            <label>껍질</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="EyeStalk"]/label</xpath>
+          <value>
+            <label>눈대</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="Gills"]/label</xpath>
+          <value>
+            <label>아가미</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="SnailFoot"]/label</xpath>
+          <value>
+            <label>발</label>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Animals</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/label</xpath>
+            <value>
+              <label>게</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/label</xpath>
+            <value>
+              <label>라바</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/label</xpath>
+            <value>
+              <label>달팽이</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+      <li>Vanilla Animals Expanded — Endangered</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Armadillo"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 아르마딜로 가죽입니다. 튼튼하지만 자연 요소로부터는 거의 보호하지 못합니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Armadillo"]/label</xpath>
+            <value>
+              <label>아르마딜로 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Sealskin"]/description</xpath>
+            <value>
+              <description>물개, 바다사자, 바다코끼리 등 다양한 기각류를 무두질한 가죽입니다. 아주 튼튼하지는 않지만 단열성이 뛰어납니다. 물개 가죽은 촉감이 매우 부드러워 값이 높게 매겨집니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Sealskin"]/label</xpath>
+            <value>
+              <label>물개 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/label</xpath>
+            <value>
+              <label>기각류</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/label</xpath>
+            <value>
+              <label>기각류</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Hippo"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 하마 가죽입니다. 매우 내구성이 뛰어나지만 극한의 날씨로부터는 거의 보호하지 못합니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Hippo"]/label</xpath>
+            <value>
+              <label>하마 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
     </match>
   </Operation>
 </Patch>
