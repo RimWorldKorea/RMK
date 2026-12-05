@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Hussar_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='Once you rode beneath the Kingdom’s banner, your wings gleaming in the sun as enemies broke before your charge. Those days are gone — your comrades scattered, your commanders dead or dishonored. The world you fought for no longer exists. \n\nNow you stand alone, far from the castles and battlefields of your youth. The lance has been replaced by a shovel, the warhorse by weary feet. Yet the habits of a soldier die hard — you still wake before dawn, still watch the horizon for banners that will never rise again. \n\nThis land is untamed, dangerous, and full of promise. Perhaps here, at the edge of civilization, a broken warrior can find peace... or a new war worth fighting.']</xpath>
+        <value>
+          <text>한때 당신은 왕국의 깃발 아래 말을 달렸습니다. 햇빛에 날개가 번쩍이면 적들이 돌격 앞에서 뿔뿔이 흩어졌습니다. 그 시절은 끝났습니다. 전우들은 흩어지고 지휘관들은 죽거나 명예를 잃었습니다. 목숨 걸고 싸웠던 세상은 이제 없습니다. \n\n지금은 젊은 시절의 성과 전장에서 멀리 떨어진 곳에 홀로 서 있습니다. 창 대신 삽을 들고, 군마 대신 피곤한 두 다리로 걷습니다. 그래도 오랜 군인의 습관은 쉽게 사라지지 않습니다. 여전히 새벽 전에 눈을 뜨고, 다시는 오르지 않을 깃발을 찾아 지평선을 바라봅니다. \n\n이 땅은 거칠고 위험하지만 가능성으로 가득합니다. 문명의 끝자락인 이곳에서 상처 입은 전사가 평화를 찾을지도 모릅니다. 아니면 다시 싸울 만한 새로운 전쟁을 찾을지도 모릅니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
