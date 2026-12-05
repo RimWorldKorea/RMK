@@ -1,0 +1,692 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/GeneDef[@Name="BodyFrameBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, ranged dodge chance and self-production genes.')]</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/GeneDef[@Name="BodyFrameBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, ranged dodge chance and self-production genes.')]</xpath>
+        <value>
+          <li>신체 크기는 내구도, 근접 피해량, 식성, 원거리 공격 회피율, 자체 생산 유전자에 영향을 줍니다.</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Races Expanded - Insector</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Factions Expanded - Insectoids 2</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Combat Extended</li>
+        </mods>
+        <nomatch Class="PatchOperationConditional">
+          <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+20% blunt and sharp natural armor')]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+20% blunt and sharp natural armor')]</xpath>
+            <value>
+              <li>타격 및 절단 자연 방어력 +20%</li>
+            </value>
+          </match>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Races Expanded - Insector</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Factions Expanded - Insectoids 2</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Combat Extended</li>
+        </mods>
+        <nomatch Class="PatchOperationConditional">
+          <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+30% additional blunt and sharp natural armor if the health is above 80%')]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+30% additional blunt and sharp natural armor if the health is above 80%')]</xpath>
+            <value>
+              <li>체력이 80%를 넘으면 타격 및 절단 자연 방어력 +30% 추가</li>
+            </value>
+          </match>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Combat Extended</li>
+        </mods>
+        <nomatch Class="PatchOperationConditional">
+          <xpath>/Defs/GeneDef[defName="BS_NaturalArmor_Great"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+40% blunt and sharp natural armor.')]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/GeneDef[defName="BS_NaturalArmor_Great"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+40% blunt and sharp natural armor.')]</xpath>
+            <value>
+              <li>타격 및 절단 자연 방어력 +40%.</li>
+            </value>
+          </match>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/GeneDef[@Name="BodyFrameBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, mining speed, carrying capacity, raid presence, ranged dodge chance and self-production genes.')]</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/GeneDef[@Name="BodyFrameBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, mining speed, carrying capacity, raid presence, ranged dodge chance and self-production genes.')]</xpath>
+        <value>
+          <li>신체 크기는 내구도, 근접 피해량, 식성, 채굴 속도, 운반량, 습격 규모에 반영되는 정도, 원거리 공격 회피율, 자체 생산 유전자에 영향을 줍니다.</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Quests Expanded - Ancients</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="VQEA_Enormous"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Can be stacked with other body size genes.')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="VQEA_Enormous"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Can be stacked with other body size genes.')]</xpath>
+          <value>
+            <li>다른 신체 크기 유전자와 효과가 중첩됩니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Races Expanded - Insector</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_InsectWings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_InsectWings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[@Name="WVC_XenotypesAndGenes_GeneWings_Base"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[@Name="WVC_XenotypesAndGenes_GeneWings_Base"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Hussar</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="VREH_Glidewings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="VREH_Glidewings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mammalia</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMa_HideboundWings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMa_HideboundWings"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mythic</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_DraconicWings" or defName="BTEMy_DraconicWingsNoAurum" or defName="BTEMy_PhoenixWings" or defName="BTEMy_PhoenixWingsNoAurum"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_DraconicWings" or defName="BTEMy_DraconicWingsNoAurum" or defName="BTEMy_PhoenixWings" or defName="BTEMy_PhoenixWingsNoAurum"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>ReSplice: Charmweavers</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="RS_Wing_Batlike"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="RS_Wing_Batlike"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[@Name="BS_FunctionalWingBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[@Name="BS_FunctionalWingBase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Nephilim Xenotype Reborn</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="GS_WingsB"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="GS_WingsB"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Seraphim Xenotype</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="GS_WingsB"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="GS_WingsB"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Colonist will ignore terrain movement costs')]</xpath>
+          <value>
+            <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/GeneDef[defName="AG_DevilsheepHorns" or defName="AG_Drakonori_Horns" or defName="Headbone_MiniHorns" or defName="Headbone_CenterHorn"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>/Defs/GeneDef[defName="AG_DevilsheepHorns" or defName="AG_Drakonori_Horns" or defName="Headbone_MiniHorns" or defName="Headbone_CenterHorn"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <value>
+          <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Biotech Expansion - Mythic</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_DraconicHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_DraconicHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Beliar Xenotype</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BX_ProfaneHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BX_ProfaneHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[@Name="BS_Hornbase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[@Name="BS_Hornbase"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>WVC - Xenotypes and Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[@Name="WVC_XenotypesAndGenes_GeneHeadbone_Base"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[@Name="WVC_XenotypesAndGenes_GeneHeadbone_Base"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Roo's Minotaur Xenotype</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="RBM_BovineHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="RBM_BovineHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Roo's Faun Xenotype</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="RBSF_DeerHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="RBSF_DeerHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Roo's Satyr Xenotype</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="RBSF_GoatHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="RBSF_GoatHorns"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Helltaker Cosmetic Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="LMHornsQueen" or defName="LMHornsQueenAncient" or defName="LMHornsAbyss" or defName="LMHornsAbyssAncient" or defName="LMHornsRegular" or defName="LMHornsRegularAncient" or defName="LMHornsSadistic" or defName="LMHornsSadisticAncient" or defName="LMHornsTiny" or defName="LMHornsTinyAncient" or defName="LMHornsGoat" or defName="LMHornsGoatAncient" or defName="LMHornsJudgment" or defName="LMHornsJudgmentAncient" or defName="LMHornsKrampus" or defName="LMHornsKrampusAncient"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="LMHornsQueen" or defName="LMHornsQueenAncient" or defName="LMHornsAbyss" or defName="LMHornsAbyssAncient" or defName="LMHornsRegular" or defName="LMHornsRegularAncient" or defName="LMHornsSadistic" or defName="LMHornsSadisticAncient" or defName="LMHornsTiny" or defName="LMHornsTinyAncient" or defName="LMHornsGoat" or defName="LMHornsGoatAncient" or defName="LMHornsJudgment" or defName="LMHornsJudgmentAncient" or defName="LMHornsKrampus" or defName="LMHornsKrampusAncient"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Biotech Cosmetic Kit - Horns Halos and More</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="MM_Unihorn" or defName="MMHorns_LittleSideways" or defName="MMHorns_GreatSideways" or defName="MMHorns_GreatCurly" or defName="MMHorns_Wicked" or defName="MMHorns_Matriarch" or defName="MMHorns_Forehead" or defName="MMHorns_PiercedSpiral" or defName="MMHorns_Downturned" or defName="MMHorns_Twirly" or defName="MMHorns_DoubleCrown" or defName="MMHorns_PointyNubs" or defName="MMHorns_GreatScorpio" or defName="MMHorns_Scorpio" or defName="MMHorns_Crescent" or defName="MMHorns_Tall" or defName="MMHorns_Pisces" or defName="MMHorns_Heart" or defName="MMHorns_Random" or defName="MM_UnihornDark" or defName="MMHorns_LittleCurlyDark" or defName="MMHorns_UprightDark" or defName="MMHorns_GreatDark" or defName="MMHorns_AbstractDark" or defName="MMHorns_FrontCurvedHornsDark" or defName="MMHorns_NubbyDark" or defName="MMHorns_LittleSidewaysDark" or defName="MMHorns_GreatSidewaysDark" or defName="MMHorns_GreatCurlyDark" or defName="MMHorns_WickedDark" or defName="MMHorns_MatriarchDark" or defName="MMHorns_ForeheadDark" or defName="MMHorns_PiercedSpiralDark" or defName="MMHorns_DownturnedDark" or defName="MMHorns_TwirlyDark" or defName="MMHorns_DoubleCrownDark" or defName="MMHorns_PointyNubsDark" or defName="MMHorns_GreatScorpioDark" or defName="MMHorns_ScorpioDark" or defName="MMHorns_CrescentDark" or defName="MMHorns_TallDark" or defName="MMHorns_PiscesDark" or defName="MMHorns_HeartDark" or defName="MMHorns_RandomDark" or defName="MM_UnihornKeratin" or defName="MMHorns_LittleCurlyKeratin" or defName="MMHorns_UprightKeratin" or defName="MMHorns_GreatKeratin" or defName="MMHorns_AbstractKeratin" or defName="MMHorns_FrontCurvedHornsKeratin" or defName="MMHorns_NubbyKeratin" or defName="MMHorns_LittleSidewaysKeratin" or defName="MMHorns_GreatSidewaysKeratin" or defName="MMHorns_GreatCurlyKeratin" or defName="MMHorns_WickedKeratin" or defName="MMHorns_MatriarchKeratin" or defName="MMHorns_ForeheadKeratin" or defName="MMHorns_PiercedSpiralKeratin" or defName="MMHorns_DownturnedKeratin" or defName="MMHorns_TwirlyKeratin" or defName="MMHorns_DoubleCrownKeratin" or defName="MMHorns_PointyNubsKeratin" or defName="MMHorns_GreatScorpioKeratin" or defName="MMHorns_ScorpioKeratin" or defName="MMHorns_CrescentKeratin" or defName="MMHorns_TallKeratin" or defName="MMHorns_PiscesKeratin" or defName="MMHorns_HeartKeratin" or defName="MMHorns_RandomKeratin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="MM_Unihorn" or defName="MMHorns_LittleSideways" or defName="MMHorns_GreatSideways" or defName="MMHorns_GreatCurly" or defName="MMHorns_Wicked" or defName="MMHorns_Matriarch" or defName="MMHorns_Forehead" or defName="MMHorns_PiercedSpiral" or defName="MMHorns_Downturned" or defName="MMHorns_Twirly" or defName="MMHorns_DoubleCrown" or defName="MMHorns_PointyNubs" or defName="MMHorns_GreatScorpio" or defName="MMHorns_Scorpio" or defName="MMHorns_Crescent" or defName="MMHorns_Tall" or defName="MMHorns_Pisces" or defName="MMHorns_Heart" or defName="MMHorns_Random" or defName="MM_UnihornDark" or defName="MMHorns_LittleCurlyDark" or defName="MMHorns_UprightDark" or defName="MMHorns_GreatDark" or defName="MMHorns_AbstractDark" or defName="MMHorns_FrontCurvedHornsDark" or defName="MMHorns_NubbyDark" or defName="MMHorns_LittleSidewaysDark" or defName="MMHorns_GreatSidewaysDark" or defName="MMHorns_GreatCurlyDark" or defName="MMHorns_WickedDark" or defName="MMHorns_MatriarchDark" or defName="MMHorns_ForeheadDark" or defName="MMHorns_PiercedSpiralDark" or defName="MMHorns_DownturnedDark" or defName="MMHorns_TwirlyDark" or defName="MMHorns_DoubleCrownDark" or defName="MMHorns_PointyNubsDark" or defName="MMHorns_GreatScorpioDark" or defName="MMHorns_ScorpioDark" or defName="MMHorns_CrescentDark" or defName="MMHorns_TallDark" or defName="MMHorns_PiscesDark" or defName="MMHorns_HeartDark" or defName="MMHorns_RandomDark" or defName="MM_UnihornKeratin" or defName="MMHorns_LittleCurlyKeratin" or defName="MMHorns_UprightKeratin" or defName="MMHorns_GreatKeratin" or defName="MMHorns_AbstractKeratin" or defName="MMHorns_FrontCurvedHornsKeratin" or defName="MMHorns_NubbyKeratin" or defName="MMHorns_LittleSidewaysKeratin" or defName="MMHorns_GreatSidewaysKeratin" or defName="MMHorns_GreatCurlyKeratin" or defName="MMHorns_WickedKeratin" or defName="MMHorns_MatriarchKeratin" or defName="MMHorns_ForeheadKeratin" or defName="MMHorns_PiercedSpiralKeratin" or defName="MMHorns_DownturnedKeratin" or defName="MMHorns_TwirlyKeratin" or defName="MMHorns_DoubleCrownKeratin" or defName="MMHorns_PointyNubsKeratin" or defName="MMHorns_GreatScorpioKeratin" or defName="MMHorns_ScorpioKeratin" or defName="MMHorns_CrescentKeratin" or defName="MMHorns_TallKeratin" or defName="MMHorns_PiscesKeratin" or defName="MMHorns_HeartKeratin" or defName="MMHorns_RandomKeratin"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Adds a 16 stab damage, 3 seconds cooldown melee attack')]</xpath>
+          <value>
+            <li>찌르기 피해 16을 주고 재사용 대기시간이 3초인 근접 공격을 추가합니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Races Expanded - Insector</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Factions Expanded - Insectoids 2</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationConditional">
+          <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Colossal" or defName="VRE_Microsized"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes.')]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Colossal" or defName="VRE_Microsized"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes.')]</xpath>
+            <value>
+              <li>신체 크기는 내구도, 근접 피해량, 식성, 채굴 속도, 원거리 공격 회피율, 자체 생산 유전자에 영향을 줍니다.</li>
+            </value>
+          </match>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="AG_ArmourMedium"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Increased effect when combined with genes preventing wearing armor')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="AG_ArmourMedium"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Increased effect when combined with genes preventing wearing armor')]</xpath>
+          <value>
+            <li>갑옷 착용을 막는 유전자와 함께 있으면 효과가 커집니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="AG_ArmourMedium"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Nearly doubled effect when combined with genes preventing wearing apparel')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="AG_ArmourMedium"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Nearly doubled effect when combined with genes preventing wearing apparel')]</xpath>
+          <value>
+            <li>의복 착용을 막는 유전자와 함께 있으면 효과가 거의 두 배가 됩니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="AG_ArmourMajor"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Increased effect when combined with genes preventing wearing armor')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="AG_ArmourMajor"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Increased effect when combined with genes preventing wearing armor')]</xpath>
+          <value>
+            <li>갑옷 착용을 막는 유전자와 함께 있으면 효과가 커집니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="AG_ArmourMajor"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Nearly doubled effect when combined with genes preventing wearing apparel')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="AG_ArmourMajor"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Nearly doubled effect when combined with genes preventing wearing apparel')]</xpath>
+          <value>
+            <li>의복 착용을 막는 유전자와 함께 있으면 효과가 거의 두 배가 됩니다.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mythic</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+90% sharp natural armour.')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+90% sharp natural armour.')]</xpath>
+          <value>
+            <li>절단 자연 방어력 +90%.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mythic</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+40% blunt natural armour.')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+40% blunt natural armour.')]</xpath>
+          <value>
+            <li>타격 자연 방어력 +40%.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mythic</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+80% heat natural armour.')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('+80% heat natural armour.')]</xpath>
+          <value>
+            <li>열기 자연 방어력 +80%.</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech Expansion - Mythic</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Beauty +1.0')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BTEMy_AdamantScales" or defName="BTEMy_AdamantScalesNoGraphic"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('Beauty +1.0')]</xpath>
+          <value>
+            <li>아름다움 +1.0</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Anomaly Expanded - Insanity</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="BS_SoulPower" or defName="BS_SoulPowerGreat"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('-0.4% sanity per day')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="BS_SoulPower" or defName="BS_SoulPowerGreat"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('-0.4% sanity per day')]</xpath>
+          <value>
+            <li>하루에 정신 안정도 -0.4%</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Anomaly Expanded - Insanity</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationConditional">
+        <xpath>/Defs/GeneDef[defName="AG_GreaterToughspikes" or defName="AG_GreaterFleshWhip" or defName="AG_FleshSpitter"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('-0.4% sanity per day')]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/GeneDef[defName="AG_GreaterToughspikes" or defName="AG_GreaterFleshWhip" or defName="AG_FleshSpitter"]/customEffectDescriptions/li[normalize-space(.)=normalize-space('-0.4% sanity per day')]</xpath>
+          <value>
+            <li>하루에 정신 안정도 -0.4%</li>
+          </value>
+        </match>
+      </match>
+    </match>
+  </Operation>
+</Patch>

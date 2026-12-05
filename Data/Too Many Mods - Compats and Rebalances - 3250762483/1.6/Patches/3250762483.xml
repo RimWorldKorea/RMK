@@ -1,0 +1,1001 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Rim-Gnoblins</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="DregMethamphetamine"]/description[normalize-space(.)=normalize-space(concat('A cocktail of toxic chemical derivatives made from corpse-bile that had been vaporized, crystallized, and then crushed into shivers. Dreg neuters the mind completely; it', "'", 's commonly used out of desperation, or sold as "lowgrade" to shiver-addicts in withdrawal - the method used to cook dreg means it', "'", 's usually associated with the morally corrupt and utterly destitute.\n\nDreg is incredibly crude, and especially dangerous when mixed with other drugs as it often leads to heavy overdosing.'))]</xpath>
+              <value>
+                <description>시체의 담즙을 기화시키고 결정화한 뒤 조각으로 부숴 만든 유독한 화학 파생물 혼합물입니다. 드레그는 정신을 완전히 무디게 합니다. 궁지에 몰렸을 때 사용하거나 금단 증상을 겪는 쉬버 중독자에게 ‘저급품’으로 팝니다. 제조 방식 때문에 흔히 극도의 빈곤과 도덕적 타락의 상징으로 여겨집니다.\n\n드레그는 몹시 조악합니다. 다른 약물과 섞으면 심각한 약물 과다복용을 일으키기 쉬워 특히 위험합니다.</description>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Rim-Gnoblins</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/RimGnoblins.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="DregMethamphetamine"]/description[normalize-space(.)=normalize-space(concat('A cocktail of toxic chemical derivatives made from chemfuel that had been vaporized, crystallized, and then crushed into small shards. Dreg neuters the mind completely; it', "'", 's commonly used out of desperation, or sold as "lowgrade" to shard-addicts in withdrawal - the method used to cook dreg means it', "'", 's usually associated with the morally corrupt and utterly destitute.\n\nDreg is incredibly crude, and especially dangerous when mixed with other drugs as it often leads to heavy overdosing.'))]</xpath>
+              <value>
+                <description>화학연료를 기화시키고 결정화한 뒤 조각으로 부숴 만든 유독한 화학 파생물 혼합물입니다. 드레그는 정신을 완전히 무디게 합니다. 궁지에 몰렸을 때 사용하거나 금단 증상을 겪는 쉬버 중독자에게 ‘저급품’으로 팝니다. 제조 방식 때문에 흔히 극도의 빈곤과 도덕적 타락의 상징으로 여겨집니다.\n\n드레그는 몹시 조악합니다. 다른 약물과 섞으면 심각한 약물 과다복용을 일으키기 쉬워 특히 위험합니다.</description>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Alpha Memes</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4A_CapitalizationFix.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="AM_LacklusterPaste"]/stages/li/label[normalize-space(.)=normalize-space('lackluster funeral')]</xpath>
+              <value>
+                <label>우중충한 장례식</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Alpha Memes</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4A_CapitalizationFix.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="AM_GoodPaste"]/stages/li/label[normalize-space(.)=normalize-space('good funeral')]</xpath>
+              <value>
+                <label>좋은 장례식</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Vanilla Traits Expanded</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4A_CapitalizationFix.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/ThoughtDef[defName="ST_MyRivalsAreCaptured"]/stages/li/label[normalize-space(.)=normalize-space('rival captured')]</xpath>
+                    <value>
+                      <label>경쟁자가 수감됨</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4A_CapitalizationFix.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_SoylentNeed"]/degreeDatas/li/description[normalize-space(.)=normalize-space("{PAWN_nameDef} tasted the green sludge once and can't get enough of it now. {PAWN_pronoun} will prefer to eat from a nutrient paste dispenser over anything else.")]</xpath>
+              <value>
+                <description>{PAWN_nameDef}(은)는 녹색 죽을 한 번 맛본 뒤로 아무리 먹어도 질리지 않습니다. {PAWN_pronoun}(은)는 다른 음식보다 영양죽 배급기의 음식을 먼저 먹으려 합니다.</description>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>WVC - Xenotypes and Genes</li>
+          <li>Nephilim Xenotype Reborn</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Alpha Genes</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/ThoughtDef[defName="AG_Awe"]/stages/li/label[normalize-space(.)=normalize-space('uncannily beautiful colonist')]</xpath>
+                    <value>
+                      <label>섬뜩할 만큼 아름다운 정착민</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="Passioned_Learning"]/degreeDatas/li/label[normalize-space(.)=normalize-space('studious')]</xpath>
+              <value>
+                <label>학구적</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="Very_Passioned_Learning"]/degreeDatas/li/label[normalize-space(.)=normalize-space('very studious')]</xpath>
+              <value>
+                <label>매우 학구적</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BS_AnimalFriend"]/degreeDatas/li/label[normalize-space(.)=normalize-space('animal friend')]</xpath>
+              <value>
+                <label>동물의 친구</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/GeneDef[@Name="BS_Snake_Tail_Shared"]/label[normalize-space(.)=normalize-space('snake tail')]</xpath>
+              <value>
+                <label>뱀 꼬리</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>HarbingerKin - Phytokin</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="myt_corpseeater"]/degreeDatas/li/label[normalize-space(.)=normalize-space('corpse eater')]</xpath>
+              <value>
+                <label>시체 포식자</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_Loves_Sleeping"]/degreeDatas/li/label[normalize-space(.)=normalize-space('sleep lover')]</xpath>
+              <value>
+                <label>잠을 좋아함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_Dysgeusia"]/degreeDatas/li/label[normalize-space(.)=normalize-space('dysgeusia')]</xpath>
+              <value>
+                <label>미각 이상</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_Sadist"]/degreeDatas/li/label[normalize-space(.)=normalize-space('cruel')]</xpath>
+              <value>
+                <label>잔인함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_Pyrophobia"]/degreeDatas/li/label[normalize-space(.)=normalize-space('pyrophobic')]</xpath>
+              <value>
+                <label>공화증</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="ST_HealthNut"]/degreeDatas/li/label[normalize-space(.)=normalize-space('health nut')]</xpath>
+              <value>
+                <label>건강광</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="ST_HugePower"]/degreeDatas/li/description[normalize-space(.)=normalize-space('{PAWN_nameDef} is noted for {PAWN_possessive} incredible strength, increasing melee armor penetration and neolithic weapon range.')]</xpath>
+              <value>
+                <description>{PAWN_nameDef}(은)는 {PAWN_possessive} 놀라운 힘으로 유명합니다. 근접 공격의 방어구 관통력과 신석기 무기의 사거리가 늘어납니다.</description>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Hauts' Added Traits</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="ST_Bookworm"]/degreeDatas/li/label[normalize-space(.)=normalize-space('avid reader')]</xpath>
+                    <value>
+                      <label>독서광</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Highborn Xenotype</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="ST_Manipulative"]/degreeDatas/li/label[normalize-space(.)=normalize-space('scheming')]</xpath>
+                    <value>
+                      <label>책략가</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[DN] Bundle Of Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName="BOT_ChildHate"]/degreeDatas/li/label[normalize-space(.)=normalize-space('child hater')]</xpath>
+              <value>
+                <label>아이를 싫어함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Vanilla Anomaly Expanded - Insanity</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="ST_NonCommital"]/degreeDatas/li/label[normalize-space(.)=normalize-space('avoidant')]</xpath>
+                    <value>
+                      <label>회피적</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>[DN] Bundle Of Traits</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="ST_FamilyOriented"]/degreeDatas/li/label[normalize-space(.)=normalize-space('domestic')]</xpath>
+                    <value>
+                      <label>가정적</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>The Sims Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Det's Xenotypes - Boglegs</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="ST_Materialistic"]/degreeDatas/li/label[normalize-space(.)=normalize-space('consumerist')]</xpath>
+                    <value>
+                      <label>소비지향적</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawBirdMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw raptor meat')]</xpath>
+              <value>
+                <label>날맹금 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedBirdMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked raptor meat')]</xpath>
+              <value>
+                <label>익힌 맹금 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawSivatheriumMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw sivatherium meat')]</xpath>
+              <value>
+                <label>날시바테리움 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedSivatheriumMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked sivatherium meat')]</xpath>
+              <value>
+                <label>익힌 시바테리움 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawDunbearMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw dunbear meat')]</xpath>
+              <value>
+                <label>날던베어 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedDunbearMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked dunbear meat')]</xpath>
+              <value>
+                <label>익힌 던베어 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawSporemoleMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw sporemole meat')]</xpath>
+              <value>
+                <label>날포자두더지 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedSporemoleMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked sporemole meat')]</xpath>
+              <value>
+                <label>익힌 포자두더지 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawGnautBeef"]/stages/li/label[normalize-space(.)=normalize-space('ate raw gnaut beef')]</xpath>
+              <value>
+                <label>날그노트 소고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedGnautBeef"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked gnaut beef')]</xpath>
+              <value>
+                <label>익힌 그노트 소고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawWorhinMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw worhin meat')]</xpath>
+              <value>
+                <label>날워린 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedWorhinMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked worhin meat')]</xpath>
+              <value>
+                <label>익힌 워린 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawDuskhornMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw duskhorn meat')]</xpath>
+              <value>
+                <label>날더스크혼 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedDuskhornMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked duskhorn meat')]</xpath>
+              <value>
+                <label>익힌 더스크혼 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawScarodonMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw scarodon meat')]</xpath>
+              <value>
+                <label>날스카로돈 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedScarodonMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked scarodon meat')]</xpath>
+              <value>
+                <label>익힌 스카로돈 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteRawPlastemmothMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate raw plastemmoth meat')]</xpath>
+              <value>
+                <label>날플라스테모스 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Mythic Ages: Megafauna Bestiary</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="MA_AteCookedPlastemmothMeat"]/stages/li/label[normalize-space(.)=normalize-space('ate cooked plastemmoth meat')]</xpath>
+              <value>
+                <label>익힌 플라스테모스 고기를 먹음</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Rim-Gnoblins</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="ShardHigh"]/stages/li/label[normalize-space(.)=normalize-space('cracked on shiver')]</xpath>
+              <value>
+                <label>쉬버에 취함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Vanilla Genetics Expanded</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>WVC - Xenotypes and Genes</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/AA4C_NameChange.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/ThoughtDef[defName="GR_FeatherdustHigh"]/stages/li/label[normalize-space(.)=normalize-space('high on downpowder')]</xpath>
+                    <value>
+                      <label>솜털가루에 취함</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Big and Small - Genes &amp; More</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationFindMod">
+              <success>Always</success>
+              <mods>
+                <li>Alpha Genes</li>
+              </mods>
+              <match Class="PatchOperationSequence">
+                <success>Always</success>
+                <operations>
+                  <li Class="PatchOperationReplace">
+                    <!--검수용 원본 1.6/Patches/BigAndSmall.xml-->
+                    <success>Always</success>
+                    <xpath>/Defs/TraitDef[defName="BS_Giant"]/degreeDatas/li/label[normalize-space(.)=normalize-space('tough sinews')]</xpath>
+                    <value>
+                      <label>튼튼한 힘줄</label>
+                    </value>
+                  </li>
+                </operations>
+              </match>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[LC] Consolidated Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/ConsolidatedTraits.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="EnvironmentDarkNyctophobe"]/stages/li/label[normalize-space(.)=normalize-space('nycrophobe')]</xpath>
+              <value>
+                <label>어둠을 두려워함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>[LC] Consolidated Traits</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.6/Patches/ConsolidatedTraits.xml-->
+              <success>Always</success>
+              <xpath>/Defs/ThoughtDef[defName="EnvironmentDarkNyctophile"]/stages/li/label[normalize-space(.)=normalize-space('nycrophile')]</xpath>
+              <value>
+                <label>어둠을 좋아함</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

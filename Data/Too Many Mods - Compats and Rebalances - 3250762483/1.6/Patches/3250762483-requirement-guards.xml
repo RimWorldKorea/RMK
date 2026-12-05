@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Combat Extended</li>
+        </mods>
+        <nomatch Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/HediffDef[defName="TMM_BS_ForifiedBody"]/label[normalize-space(.)="fortified body"]</xpath>
+              <value>
+                <label>강화된 신체</label>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/HediffDef[defName="TMM_BS_ForifiedBody"]/description[normalize-space(.)="Fortified skin. This shrugs off attacks as though they were wearing heavily padded riot gear."]</xpath>
+              <value>
+                <description>피부가 단단해져 두꺼운 진압 장비를 착용한 것처럼 공격을 견딥니다.</description>
+              </value>
+            </li>
+          </operations>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Psycasts Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Medieval Overhaul: Royalty</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/PawnKindDef[defName="TMM_Empire_Caster_Staticlord"]/label[normalize-space(.)="staticlord"]</xpath>
+            <value>
+              <label>전격술사</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/PawnKindDef[defName="TMM_Empire_Caster_Frostshaper"]/label[normalize-space(.)="frostshaper"]</xpath>
+            <value>
+              <label>서리술사</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Psycasts Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>VPE - Aeromancer</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Medieval Overhaul: Royalty</li>
+        </mods>
+        <nomatch Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/PawnKindDef[defName="TMM_Empire_Caster_Aeromancer"]/label[normalize-space(.)="aeromancer"]</xpath>
+              <value>
+                <label>바람술사</label>
+              </value>
+            </li>
+          </operations>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Psycasts Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>VPE - Hydromancer</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Medieval Overhaul: Royalty</li>
+        </mods>
+        <nomatch Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/PawnKindDef[defName="TMM_Empire_Caster_Hydromancer"]/label[normalize-space(.)="hydromancer"]</xpath>
+              <value>
+                <label>물술사</label>
+              </value>
+            </li>
+          </operations>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Combat Extended</li>
+        </mods>
+        <nomatch Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="ZygolophodonTusk"]/tools/li[label[normalize-space(.)="point"]]/label[normalize-space(.)="point"]</xpath>
+              <value>
+                <label>끝</label>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="ZygolophodonTusk"]/tools/li[label[normalize-space(.)="base"]]/label[normalize-space(.)="base"]</xpath>
+              <value>
+                <label>뿌리</label>
+              </value>
+            </li>
+          </operations>
+        </nomatch>
+      </match>
+    </match>
+  </Operation>
+</Patch>
