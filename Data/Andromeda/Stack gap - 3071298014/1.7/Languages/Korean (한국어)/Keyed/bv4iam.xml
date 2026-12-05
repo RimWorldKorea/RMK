@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StackGap>수량 제한</StackGap>
+  <StackGapRangeNone>한도를 정하지 않아 저장 시설이 평소대로 동작합니다.</StackGapRangeNone>
+  <StackGapRangeUpper>이 저장 시설에는 물건을 {0}개보다 많이 넣을 수 없습니다.</StackGapRangeUpper>
+  <StackGapRangeLower>물건이 {0}개를 넘으면 폰이 더 가져오지 않습니다. {0}개 이하로 줄면 다시 가져옵니다.</StackGapRangeLower>
+  <StackGapSettingsCategory>Stack gap</StackGapSettingsCategory>
+  <SoftEjection>초과 물건을 폰이 옮김</SoftEjection>
+  <SoftEjectionTooltip>켜면 폰이 초과 물건을 공간이 남은 다른 저장 시설이나 가까운 바닥으로 옮깁니다. 끄면 초과 물건이 즉시 바닥으로 나옵니다.</SoftEjectionTooltip>
+  <DisplayLogFactorInfo>수량 제한 슬라이더는 편의를 위해 각 구간이 비선형적으로 되어있습니다.\n\n비선형도가 낮을수록 슬라이더의 상대적 위치와 수량이 일치하며, 높을수록 낮은 수량 구간에서 더 세밀한 설정이 가능합니다.\n\n설정 (기본값 3.0):</DisplayLogFactorInfo>
+  <DisplayLogFactor>비선형도</DisplayLogFactor>
+  <DisplayLogFactorExample>비선형도에 따른 변화는 다음 슬라이더로 확인해보세요:</DisplayLogFactorExample>
+  <DisplayLogFactorExampleNote>(위 슬라이더는 게임에 영향을 주지 않습니다)</DisplayLogFactorExampleNote>
+  <PressIfStackSizeChangedRuntime>모드 등으로 스택 크기가 바뀐 경우 이 버튼을 눌러서 재설정하세요</PressIfStackSizeChangedRuntime>
+  <PercentageMode>수량 대신 최대 저장 공간에 따른 상대적 비율로 동작</PercentageMode>
+  <LimitSliderMaxValue>수량 제한 최대값 (0으로 설정시 기본값 500):</LimitSliderMaxValue>
+  <StackGap_MultiStackEnabledTooltip>한 칸에 여러 더미를 놓을 때 서로 다른 종류의 물품을 함께 둘 수 있습니다.</StackGap_MultiStackEnabledTooltip>
+  <StackGap_MultiStackDisabledTooltip>한 칸에 여러 더미를 놓을 때는 같은 종류의 물품만 둘 수 있습니다.</StackGap_MultiStackDisabledTooltip>
+  <StackGap_SimilarStacksUnlimited>같은 종류의 더미 수 무제한</StackGap_SimilarStacksUnlimited>
+  <StackGap_OneStackPerStorage>보관소당 같은 종류의 더미 하나</StackGap_OneStackPerStorage>
+  <StackGap_SimilarStacksCount>같은 종류의 더미 x{0}</StackGap_SimilarStacksCount>
+  <StackGap_SimilarStacksTooltip>이 보관소에 물품 종류별로 놓을 수 있는 더미 수를 제한합니다. 예를 들어 x3은 종류별로 더미를 최대 세 개까지 놓을 수 있다는 뜻입니다. ‘같은 종류의 더미 수 무제한’을 선택하면 제한이 해제됩니다.</StackGap_SimilarStacksTooltip>
+  <StackGap_BalancedEnabledTooltip>폰이 이 그룹의 보관소에 물품을 종류별로 고르게 나눠 놓습니다. 재입고 하한은 무시하되 상한은 지킵니다.</StackGap_BalancedEnabledTooltip>
+  <StackGap_BalancedDisabledTooltip>폰이 이 그룹의 보관소 사이에서 재고를 고르게 나누지 않습니다.</StackGap_BalancedDisabledTooltip>
+  <StackGap_HideMultiStackSettings>여러 더미 설정 숨기기</StackGap_HideMultiStackSettings>
+  <StackGap_HideSimilarStackLimitSettings>같은 종류의 더미 수 제한 설정 숨기기</StackGap_HideSimilarStackLimitSettings>
+</LanguageData>
