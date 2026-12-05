@@ -1,0 +1,663 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Scenario_Constantinople']/scenario/parts/li[def='GameStartDialog']/text[text()='The smoke of Constantinople still stains the sky behind you. Once, you toiled beneath the empire’s banners — farmers, craftsmen, servants of a world that has now fallen to flame. You escaped through broken gates and silent harbors, clutching what little you could carry.  Days of flight have brought you here, to a quiet stretch of untamed land far from the sultan’s reach. The ground is rough, but it is yours. There are no emperors here, no soldiers, no marble walls — only earth, wind, and hunger.  As dawn rises over your camp, you look toward the horizon and whisper a vow: \nThe empire may have fallen, but its spirit will endure — in your hands, in your labor, in this fragile new beginning.']</xpath>
+        <value>
+          <text>등 뒤의 하늘에는 아직 콘스탄티노폴리스의 연기가 남아 있습니다. 한때 당신들은 제국의 깃발 아래에서 농부로, 장인으로, 하인으로 살아갔습니다. 그 세계는 이제 불길에 휩싸였습니다. 들고 나올 수 있는 얼마 안 되는 물건을 움켜쥐고 부서진 성문과 고요한 항구를 지나 도망쳤습니다. 며칠을 달아난 끝에 술탄의 손이 닿지 않는 조용한 황무지에 이르렀습니다. 땅은 거칠지만 이제 당신들의 것입니다. 이곳에는 황제도 병사도 대리석 성벽도 없습니다. 흙과 바람, 굶주림만 있습니다. 야영지에 여명이 밝자 당신들은 지평선을 보며 나직이 맹세합니다.\n제국은 무너졌어도 그 정신은 이 두 손과 우리의 노동, 연약한 새 시작 속에 살아남을 것입니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_MedievalZeppelin']/label[text()='bizans zeplini']</xpath>
+        <value>
+          <label>비잔티움 비행선</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_MedievalZeppelin']/description[text()="Dogu Roma Imparatorlugu'nun soylularini, elcilerini ve ordularini tasimak icin kullandigi gorkemli hava zeplini."]</xpath>
+        <value>
+          <description>동로마 제국이 귀족과 사절, 군대를 실어 나르는 데 사용한 위풍당당한 비행선입니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_CrashedMedievalZeppelin']/label[text()='dusmus bizans zeplini']</xpath>
+        <value>
+          <label>추락한 비잔티움 비행선</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_CrashedMedievalZeppelin']/description[text()='Kaza yapmis Bizans hava zeplini enkazi.']</xpath>
+        <value>
+          <description>추락한 비잔티움 비행선의 잔해입니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']/questDescriptionAndNameRules/rulesStrings/li[text()='questName-&gt;Laborers']</xpath>
+        <value>
+          <li>questName-&gt;노동자</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']/questDescriptionAndNameRules/rulesStrings/li[text()='questDescription-&gt;']</xpath>
+        <value>
+          <li>questDescription-&gt;</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']//customLetterLabel[@TKey='LetterLabelLaborersArrived'][text()='Laborers arrived']</xpath>
+        <value>
+          <customLetterLabel TKey="LetterLabelLaborersArrived">노동자 도착</customLetterLabel>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']//customLetterText[@TKey='LetterTextLaborersArrived'][text()='The laborers from [permitFaction_name] have arrived on foot to assist your colony. They will depart in [laborersDurationDays] days.']</xpath>
+        <value>
+          <customLetterText TKey="LetterTextLaborersArrived">[permitFaction_name]의 노동자들이 정착지를 돕기 위해 걸어서 도착했습니다. [laborersDurationDays]일 뒤에 떠납니다.</customLetterText>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']//label[@TKey='LetterLabelLaborersDeparting'][text()='Laborers departing']</xpath>
+        <value>
+          <label TKey="LetterLabelLaborersDeparting">노동자 출발</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/QuestScriptDef[defName='BA_Permit_CallLaborers']//text[@TKey='LetterTextLaborersDeparting'][text()='The laborers from [permitFaction_name] have finished their service and are now departing on foot.']</xpath>
+        <value>
+          <text TKey="LetterTextLaborersDeparting">[permitFaction_name]의 노동자들이 일을 마치고 걸어서 떠납니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_TradeSettlement']/label[text()='trade with settlements']</xpath>
+        <value>
+          <label>정착지와 거래</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_TradeSettlement']/description[text()='Allows trading with Byzantine settlements.']</xpath>
+        <value>
+          <description>비잔티움 정착지와 거래할 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_TradeCaravan']/label[text()='trade with caravans']</xpath>
+        <value>
+          <label>상단과 거래</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_TradeCaravan']/description[text()='Allows trading with Byzantine caravans.']</xpath>
+        <value>
+          <description>비잔티움 상단과 거래할 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_SteelDrop']/label[text()='steel drop']</xpath>
+        <value>
+          <label>강철 투하</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_SteelDrop']/description[text()='Call for a drop of 250 steel.']</xpath>
+        <value>
+          <description>강철 250개를 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_FoodDrop']/label[text()='food drop']</xpath>
+        <value>
+          <label>식량 투하</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_FoodDrop']/description[text()='Call for a drop of 500 pemmican.']</xpath>
+        <value>
+          <description>페미컨 500개를 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_SilverDrop']/label[text()='silver drop']</xpath>
+        <value>
+          <label>은 투하</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_SilverDrop']/description[text()='Call for a drop of 500 silver.']</xpath>
+        <value>
+          <description>은 500개를 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_GlitterMedDrop']/label[text()='herbal medicine drop']</xpath>
+        <value>
+          <label>약초 투하</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_GlitterMedDrop']/description[text()='Call for a drop of 30 herbal medicine.']</xpath>
+        <value>
+          <description>약초 30개를 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallLaborerTeam']/label[text()='call laborer team']</xpath>
+        <value>
+          <label>노동대 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallLaborerTeam']/description[text()='Call a group of 4 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe.']</xpath>
+        <value>
+          <description>4명의 노동자를 호출해 4일간 일하게 합니다. 노동자들은 정착민처럼 다룰 수 있지만 단순 노동만 가능하며, 위협에서 보호해줘야 합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallLaborerGang']/label[text()='call laborer gang']</xpath>
+        <value>
+          <label>증강된 노동대 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallLaborerGang']/description[text()='Call a group of 8 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe.']</xpath>
+        <value>
+          <description>8명의 노동자를 호출해 4일간 일하게 합니다. 노동자들은 정착민처럼 다룰 수 있지만 단순 노동만 가능하며, 위협에서 보호해줘야 합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidSmall']/label[text()='call spathatoi']</xpath>
+        <value>
+          <label>스파타토이 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidSmall']/description[text()='Call a group of 4 spathatoi to aid you in battle.']</xpath>
+        <value>
+          <description>전투를 돕는 스파타토이 4명을 부릅니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidLarge']/label[text()='call varangian guards']</xpath>
+        <value>
+          <label>바랑기아 근위병 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidLarge']/description[text()='Call a group of 4 professional varangians to aid you in battle.']</xpath>
+        <value>
+          <description>전투를 돕는 숙련된 바랑기아 근위병 4명을 부릅니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidGrand']/label[text()='call cataphract squad']</xpath>
+        <value>
+          <label>카타프락토스 분대 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallMilitaryAidGrand']/description[text()='Call a group of 4 heavy cataphracts to aid you in battle.']</xpath>
+        <value>
+          <description>전투를 돕는 중장 카타프락토스 4명을 부릅니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallOrbitalStrike']/label[text()='call cannon bombardment']</xpath>
+        <value>
+          <label>대포 포격 요청</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallOrbitalStrike']/description[text()='Call a single-impact bombardment at a target position.']</xpath>
+        <value>
+          <description>지정한 지점에 한 발의 포격을 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallOrbitalSalvo']/label[text()='call cannon salvo']</xpath>
+        <value>
+          <label>대포 일제 사격 요청</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallOrbitalSalvo']/description[text()='Call a salvo of cannon strikes around a target position.']</xpath>
+        <value>
+          <description>지정한 지점 주변에 여러 발의 포격을 요청합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallTransportShuttle']/label[text()='call transport shuttle']</xpath>
+        <value>
+          <label>왕복선 호출</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitlePermitDef[defName='BA_CallTransportShuttle']/description[text()='Call a shuttle for your own use. It will transport colonists, items, and animals anywhere you like within 70 world tiles.']</xpath>
+        <value>
+          <description>왕복선을 호출하여 정착민, 동물, 물품을 세계 지도 70칸 내 원하는 곳으로 즉시 수송합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Polites']/label[text()='polites']</xpath>
+        <value>
+          <label>폴리테스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Polites']/description[text()='The Imperial title of Polites marks one as a recognized citizen of the Empire, entitled to its protection and expected to uphold its laws. Though possessing little authority, every noble path begins with loyal service to the Empire.']</xpath>
+        <value>
+          <description>폴리테스는 제국의 시민으로 인정받은 사람에게 주어지는 칭호입니다. 제국의 보호를 받을 권리와 법을 준수할 의무가 생깁니다. 권한은 거의 없지만 귀족이 되는 길은 제국을 충실히 섬기는 데서 시작합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Archon']/label[text()='archon']</xpath>
+        <value>
+          <label>아르콘</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Archon']/description[text()="The Imperial title of Archon is granted to trusted local governors and magistrates charged with maintaining order in the Emperor's name. Though their authority is limited, they form the foundation of Imperial administration."]</xpath>
+        <value>
+          <description>아르콘은 황제의 이름으로 질서를 유지하는 신임받는 지방 관리와 재판관에게 주어지는 칭호입니다. 권한은 제한돼 있지만 제국 행정의 바탕을 이룹니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Komes']/label[text()='komes']</xpath>
+        <value>
+          <label>코메스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Komes']/description[text()='The Imperial title of Komes recognizes a noble entrusted with military or administrative responsibilities beyond the local level. Komeses command respect from lesser officials while remaining accountable to their Imperial superiors.']</xpath>
+        <value>
+          <description>코메스는 지방을 넘어서 군사 또는 행정의 책무를 맡은 귀족에게 주어지는 칭호입니다. 아랫사람의 존경을 받으며 황실 상관에게 업무를 보고할 책임이 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Spatharios']/label[text()='spatharios']</xpath>
+        <value>
+          <label>스파타리오스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Spatharios']/description[text()='The Imperial title of Spatharios is reserved for nobles who have distinguished themselves through loyal military service. Once imperial sword-bearers, Spatharioi are expected to defend both the Empire and the honor of the throne.']</xpath>
+        <value>
+          <description>스파타리오스는 충실히 군에 복무해 두각을 보인 귀족에게 주어지는 칭호입니다. 한때 황제의 검을 들던 이들은 제국과 황좌의 명예 모두를 지켜야 합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Protospatharios']/label[text()='protospatharios']</xpath>
+        <value>
+          <label>프로토스파타리오스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Protospatharios']/description[text()='The Imperial title of Protospatharios is bestowed upon senior officers and distinguished courtiers whose loyalty has been proven through years of service. Their influence extends across both military and civil affairs.']</xpath>
+        <value>
+          <description>프로토스파타리오스는 오랜 복무로 충성을 증명한 고급 장교와 저명한 궁정 인사에게 주어지는 칭호입니다. 군사와 민정 양쪽에 영향력을 행사합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Strategos']/label[text()='strategos']</xpath>
+        <value>
+          <label>스트라테고스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Strategos']/description[text()="The Imperial title of Strategos grants command over an Imperial province and its armies. Entrusted with defending the Empire's frontiers, Strategoi wield considerable authority while remaining loyal servants of the throne."]</xpath>
+        <value>
+          <description>스트라테고스는 제국의 한 지방과 그곳의 군대를 지휘하는 칭호입니다. 제국의 변경을 수비하며 큰 권한을 행사하고 황좌를 충실히 섬깁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Magistros']/label[text()='magistros']</xpath>
+        <value>
+          <label>마기스트로스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Magistros']/description[text()="The Imperial title of Magistros is bestowed upon the Empire's most trusted statesmen and senior officials. Renowned for their wisdom, loyalty, and service, Magistri advise the Imperial court and oversee matters of great importance throughout the Empire."]</xpath>
+        <value>
+          <description>마기스트로스는 제국이 가장 신임하는 정치가와 고위 관리에게 주어지는 칭호입니다. 지혜와 충성, 공로로 이름난 이들은 황실에 조언하고 제국 전역의 중요한 일을 감독합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Katepano']/label[text()='katepano']</xpath>
+        <value>
+          <label>카테파노</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Katepano']/description[text()='The Imperial title of Katepano is awarded to nobles entrusted with authority over multiple provinces and their governors. Their decisions shape the security and prosperity of entire regions of the Empire.']</xpath>
+        <value>
+          <description>카테파노는 여러 지방과 그 총독을 거느리는 권한을 맡은 귀족에게 주어지는 칭호입니다. 이들의 결정은 제국의 광범위한 지역의 안보와 번영을 좌우합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Sebastokrator']/label[text()='sebastokrator']</xpath>
+        <value>
+          <label>세바스토크라토르</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Sebastokrator']/description[text()="The Imperial title of Sebastokrator is reserved for members of the Imperial household and the Empire's most powerful nobles. Second only to the throne itself, Sebastokrators exercise immense authority in both court and state."]</xpath>
+        <value>
+          <description>세바스토크라토르는 황족과 제국의 가장 강력한 귀족에게만 주어지는 칭호입니다. 황위 바로 아래에서 궁정과 국정 양쪽에 막대한 권한을 행사합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Basileus']/label[text()='basileus']</xpath>
+        <value>
+          <label>바실레우스</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/RoyalTitleDef[defName='BA_Basileus']/description[text()="The Imperial title of Basileus signifies supreme authority over the Roman Empire, its peoples, provinces, and armies. All nobles swear fealty to the Basileus, while the Basileus answers to no earthly ruler. Yet even the throne rests upon the loyalty of the Empire's servants and subjects."]</xpath>
+        <value>
+          <description>바실레우스는 로마 제국과 그 백성, 영토, 군대에 대한 최고 권위를 나타내는 칭호입니다. 모든 귀족이 바실레우스에게 충성을 맹세하며, 바실레우스는 지상의 어떤 통치자에게도 복종하지 않습니다. 그러나 황좌 역시 제국의 신하와 신민의 충성 위에 놓여 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/TraderKindDef[defName='BA_Trader_Byzantine_Tribute']/label[text()='roman tribute collector']</xpath>
+        <value>
+          <label>로마 조공 징수관</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
