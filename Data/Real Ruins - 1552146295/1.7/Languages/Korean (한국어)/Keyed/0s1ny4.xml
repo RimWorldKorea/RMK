@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RealRuins_ModOptions_Category>- Real Ruins -</RealRuins_ModOptions_Category>
+  <RealRuins_ModOptions_AllowDownloads>데이터베이스에서 유적 다운로드 허용</RealRuins_ModOptions_AllowDownloads>
+  <RealRuins_ModOptions_AllowUploads>당신의 기지를 유적 데이터베이스에 업로드 허용</RealRuins_ModOptions_AllowUploads>
+  <RealRuins_ModOptions_CacheSize>로컬 캐시 크기 제한</RealRuins_ModOptions_CacheSize>
+  <RealRuins_ModOptions_OfflineMode>로컬 모드 전용</RealRuins_ModOptions_OfflineMode>
+  <RealRuins_ModOptions_AllowDownloadsTooltip>이 기능을 끄면 이미 다운로드한 내용은 제거되지 않습니다.</RealRuins_ModOptions_AllowDownloadsTooltip>
+  <RealRuins_ModOptions_AllowUploadsTooltip>다양하고 흥미로운 기지 설계로 데이터베이스를 채우는 데 도움이 되므로 이 기능을 켜 두는 것을 권장합니다. 게임 세션당 사용되는 데이터는 수 메가바이트를 넘지 않습니다.</RealRuins_ModOptions_AllowUploadsTooltip>
+  <RealRuins_ModOptions_CacheSizeTooltip>이 제한에 도달하더라도, 모드는 새로운 청사진을 계속 다운로드하며, 오래된 청사진을 제거할 것입니다.</RealRuins_ModOptions_CacheSizeTooltip>
+  <RealRuins_ModOptions_OfflineModeTooltip>이 모드는 서버에서 다운로드한 모든 캐시 데이터를 삭제하고 이후의 업로드와 다운로드를 차단합니다. 하지만 자신의 기지는 계속 로컬에 저장되며 게임에서 유적을 생성하는 데 사용됩니다.</RealRuins_ModOptions_OfflineModeTooltip>
+  <RealRuins_ModOptions_CurrentCacheSize>현재 로컬 캐시 크기:</RealRuins_ModOptions_CurrentCacheSize>
+  <RealRuins_ModOptions_RemoveAll>캐시 지우기</RealRuins_ModOptions_RemoveAll>
+  <RealRuins_ModOptions_DownloadMore>더 많은 청사진 다운로드</RealRuins_ModOptions_DownloadMore>
+  <RealRuins_ModOptions_CurrentCacheCount>캐시의 청사진:</RealRuins_ModOptions_CurrentCacheCount>
+  <RealRuins_MapOptions_Density>유적 밀도</RealRuins_MapOptions_Density>
+  <RealRuins_MapOptions_Size>최소 조각 크기</RealRuins_MapOptions_Size>
+  <RealRuins_MapOptions_Size_Max>최대 조각 크기</RealRuins_MapOptions_Size_Max>
+  <RealRuins_MapOptions_Deterioration>추가 열화도</RealRuins_MapOptions_Deterioration>
+  <RealRuins_MapOptions_Scavengers>스캐빈저 활동 배율</RealRuins_MapOptions_Scavengers>
+  <RealRuins_MapOptions_CostLimit>물건 하나의 가치 한도 (일반 유적과 온전한 유적)</RealRuins_MapOptions_CostLimit>
+  <RealRuins_MapOptions_DisableHaulables>운반 가능한 물건 없음</RealRuins_MapOptions_DisableHaulables>
+  <RealRuins_MapOptions_WallsAndDoorsOnly>벽과 문만 등장</RealRuins_MapOptions_WallsAndDoorsOnly>
+  <RealRuins_MapOptions_DisableHostiles>일반 유적의 거주자</RealRuins_MapOptions_DisableHostiles>
+  <RealRuins_MapOptions_DensityTT>100x100 지역 안에 등장하는 평균 유적의 수</RealRuins_MapOptions_DensityTT>
+  <RealRuins_MapOptions_SizeTT>유적 크기는 입력한 값의 50~150% 범위에서 무작위로 정해집니다.</RealRuins_MapOptions_SizeTT>
+  <RealRuins_MapOptions_DeteriorationTT>이 값은 타일이 파괴될 추가 확률을 결정하며, 남은 내구도에는 영향을 주지 않습니다. 0이 기본값이며, 최댓값으로 설정하면 유적이 전혀 생성되지 않습니다.</RealRuins_MapOptions_DeteriorationTT>
+  <RealRuins_MapOptions_ScavengersTT>0이면 청사진이 손상되지 않은 채로 적용됩니다.</RealRuins_MapOptions_ScavengersTT>
+  <RealRuins_MapOptions_WealthPerMap>일반 유적, 지도당</RealRuins_MapOptions_WealthPerMap>
+  <RealRuins_MapOptions_WealthPerMapTT>지도 한 곳에 흩어진 유적의 시장 가치 총합입니다(물건과 바닥 포함). 대부분의 지도는 기본 한도에 한참 못 미칩니다. 유난히 값비싼 유적이 있는 지도에서는 한도에 맞을 때까지 비싼 물건부터 제거됩니다. 슬라이더 맨 오른쪽은 무제한입니다. 온전한 유적, 행성 거점, 상단 사건의 주요 유적에는 적용되지 않습니다.</RealRuins_MapOptions_WealthPerMapTT>
+  <RealRuins_MapOptions_WealthScaleWithProximity>정착지까지의 거리에 따라 조정</RealRuins_MapOptions_WealthScaleWithProximity>
+  <RealRuins_MapOptions_WealthScaleWithProximityTT>정착지 가까이에서는 한도를 높이고 멀리서는 낮춥니다. 거리에 따라 늘고 줄어드는 유적 수에 맞춰 유적 하나당 몫을 비슷하게 유지합니다. 끄면 정착지 근처 유적들이 같은 한도를 나눠 쓰므로 밀집한 곳에서 물자가 더 많이 빠집니다. 거리 관련 설정을 켜야 적용됩니다.</RealRuins_MapOptions_WealthScaleWithProximityTT>
+  <RealRuins_MapOptions_WealthIgnoreStructure>벽과 바닥 제외</RealRuins_MapOptions_WealthIgnoreStructure>
+  <RealRuins_MapOptions_WealthIgnoreStructureTT>일반 벽, 문, 바닥(타일당 은 50 이하)은 많고 전리품으로 보기 어려우므로 한도에 들어가지 않으며, 한도를 맞추려고 제거하지도 않습니다. 금 벽, 은 바닥, 자동문 등은 포함됩니다.</RealRuins_MapOptions_WealthIgnoreStructureTT>
+  <RealRuins_MapOptions_WealthCountDamage>손상된 물건의 가치 차감</RealRuins_MapOptions_WealthCountDamage>
+  <RealRuins_MapOptions_WealthCountDamageTT>끄면 수리로 가치가 회복되거나 손상된 상태로도 제 기능을 하는 점을 고려해 모든 물건을 온전한 가격으로 계산합니다. 켜면 생성된 물건의 실제 시장 가치를 적용합니다. 손상은 가치를 낮추고 품질에 따라서도 가치가 달라지므로 같은 한도에 더 많은 물건이 들어갈 수 있습니다.</RealRuins_MapOptions_WealthCountDamageTT>
+  <RealRuins_MapOptions_CostLimitTT>이 값보다 가치가 높은 물건은 일반 유적과 온전한 유적에서 제거됩니다. 상단 유적과 행성의 장소에는 별도의 고정 한도가 적용됩니다. 맨 오른쪽은 제한 없음입니다.</RealRuins_MapOptions_CostLimitTT>
+  <RealRuins_MapOptions_DisableHaulablesTT>운반 가능한 물건은 생성되지 않지만 가구는 나타날 수 있습니다. 일반 유적, 상단 유적, 폐허가 된 행성의 장소에 적용됩니다. 온전한 유적과 손상되지 않은 장소에는 적용되지 않습니다.</RealRuins_MapOptions_DisableHaulablesTT>
+  <RealRuins_MapOptions_WallsAndDoorsOnlyTT>기본 게임의 벽이나 문에 기반한 물체를 제외한 모든 것을 제거합니다. 일반 유적, 상단 유적, 폐허가 된 행성의 장소에 적용됩니다. 온전한 유적과 손상되지 않은 장소에는 적용되지 않습니다.</RealRuins_MapOptions_WallsAndDoorsOnlyTT>
+  <RealRuins_MapOptions_DisableHostilesTT>유적 조각마다 동물(80%) 또는 메카노이드(20%)가 서식할 확률입니다. 다른 유적의 값은 고정입니다. 상단 유적에는 80%, 온전한 유적에는 항상, 행성의 장소에는 등장하지 않습니다. 위협 배율은 모든 유적에 그대로 적용됩니다.</RealRuins_MapOptions_DisableHostilesTT>
+  <RealRuins_MapOptions_EnableProximity>정착지와의 거리 고려</RealRuins_MapOptions_EnableProximity>
+  <RealRuins_MapOptions_EnableProximityTT>정착지와의 거리는 생성 설정에 영향을 줍니다. 도시에 가까울수록 유적은 더 밀집되지만 내부는 더 비어 있습니다.</RealRuins_MapOptions_EnableProximityTT>
+  <RealRuins_MapOptions_StartWithoutRuins>시작지도에 유적 없음</RealRuins_MapOptions_StartWithoutRuins>
+  <RealRuins_MapOptions_StartWithoutRuinsTT>시작지도에 유적이 나타나지 않습니다. 나중에는 유적이 설정에 따라 정상적으로 생성됩니다.</RealRuins_MapOptions_StartWithoutRuinsTT>
+  <RealRuins.CacheSettings.TabCaption>캐시 및 저장소</RealRuins.CacheSettings.TabCaption>
+  <RealRuins.CacheSettings.Caption>캐시 및 저장소</RealRuins.CacheSettings.Caption>
+  <RealRuins.CacheSettings.Description>청사진을 가져오는 곳과 디스크에 저장되는 위치를 설정합니다.</RealRuins.CacheSettings.Description>
+  <RealRuins.CacheSettings.NetworkSection>다운로드 및 업로드</RealRuins.CacheSettings.NetworkSection>
+  <RealRuins_ModOptions_NoLimit>제한 없음</RealRuins_ModOptions_NoLimit>
+  <RealRuins_ModOptions_ClearCacheConfirm>행성 유적 청사진을 포함한 모든 캐시 스냅샷을 지울까요? 이 작업은 되돌릴 수 없습니다.</RealRuins_ModOptions_ClearCacheConfirm>
+  <RealRuins_ModOptions_OfflineModeConfirm>로컬 모드로 전환하면 설정을 닫는 즉시 서버에서 내려받은 유적 설계도가 모두 삭제됩니다. 직접 지은 기지와 행성 유적의 설계도만 남습니다.\n\n나중에 마음이 바뀌면 로컬 모드를 끄고 설계도를 다시 내려받아야 합니다. 몇 분 걸릴 수 있습니다. 그때까지는 직접 지은 기지만 유적으로 생성됩니다.\n\n로컬 모드로 전환할까요?</RealRuins_ModOptions_OfflineModeConfirm>
+  <RealRuins.CacheSettings.PlanetaryCaption>행성 유적 캐시</RealRuins.CacheSettings.PlanetaryCaption>
+  <RealRuins.CacheSettings.PlanetaryDescription>행성 유적에 쓰는 청사진은 세계 시드, 생성 범위 및 지도 크기에 따라 따로 저장됩니다.</RealRuins.CacheSettings.PlanetaryDescription>
+  <RealRuins.CacheSettings.PlanetaryEmpty>저장된 행성 유적 청사진이 없습니다.</RealRuins.CacheSettings.PlanetaryEmpty>
+  <RealRuins.CacheSettings.Seed>초기 시드값</RealRuins.CacheSettings.Seed>
+  <RealRuins.CacheSettings.Coverage>범위</RealRuins.CacheSettings.Coverage>
+  <RealRuins.CacheSettings.MapSize>지도 크기</RealRuins.CacheSettings.MapSize>
+  <RealRuins.CacheSettings.Blueprints>청사진</RealRuins.CacheSettings.Blueprints>
+  <RealRuins.CacheSettings.FolderSize>크기</RealRuins.CacheSettings.FolderSize>
+  <RealRuins.CacheSettings.ClearFolder>지우기</RealRuins.CacheSettings.ClearFolder>
+  <RealRuins.CacheSettings.ClearFolderConfirm>시드 '{0}'에 저장된 행성 유적 청사진 {1}개({2})를 모두 지울까요?\n\n청사진은 자동으로 다시 내려받지 않습니다. 이 세계의 저장 파일을 불러올 때 다운로드가 허용되어 있어야 누락된 청사진을 내려받습니다. 그때까지 이 세계에서 아직 방문하지 않은 유적은 비어 있습니다.</RealRuins.CacheSettings.ClearFolderConfirm>
+  <RealRuins.CacheSettings.ClearLoadedWorldWarning>현재 플레이 중인 세계의 설계도도 포함됩니다. 아직 방문하지 않은 유적은 게임을 저장한 뒤 다시 불러오기 전까지 비어 있게 됩니다.</RealRuins.CacheSettings.ClearLoadedWorldWarning>
+  <RealRuins_ModOptions_DownloadMoreTooltip>서버에서 추가 청사진을 다운로드합니다.</RealRuins_ModOptions_DownloadMoreTooltip>
+  <RealRuins.SpawnSettings.TabCaption>생성 및 기술 수준</RealRuins.SpawnSettings.TabCaption>
+  <RealRuins.SpawnSettings.Caption>생성 및 기술 수준</RealRuins.SpawnSettings.Caption>
+  <RealRuins.SpawnSettings.Description>유적의 수, 크기, 훼손 정도와 나타날 수 있는 물건을 설정합니다. 재산 한도는 '재산 및 균형' 탭에서 설정합니다.</RealRuins.SpawnSettings.Description>
+  <RealRuins.KeepVanillaRuins>바닐라 유적 유지</RealRuins.KeepVanillaRuins>
+  <RealRuins.KeepVanillaRuinsTT>활성화하면 Real Ruins의 유적과 함께 바닐라 RimWorld 유적도 유지됩니다.</RealRuins.KeepVanillaRuinsTT>
+  <RealRuins.PlanetarySettings.Caption>행성 폐허 및 위치</RealRuins.PlanetarySettings.Caption>
+  <RealRuins.PlanetarySettings.Enable>게임 시작 시 행성의 장소 불러오기 제안</RealRuins.PlanetarySettings.Enable>
+  <RealRuins.PlanetarySettings.DownloadLimit>다운로드할 청사진의 최대 개수</RealRuins.PlanetarySettings.DownloadLimit>
+  <RealRuins.PlanetarySettings.TransferLimit>스폰될 위치의 최대 개수</RealRuins.PlanetarySettings.TransferLimit>
+  <RealRuins.PlanetarySettings.ExcludePlain>분류되지 않은 위치(일반 폐허) 제외</RealRuins.PlanetarySettings.ExcludePlain>
+  <RealRuins.PlanetarySettings.AbandonedPercentage>버려진 위치의 수량</RealRuins.PlanetarySettings.AbandonedPercentage>
+  <RealRuins.PlanetarySettings.DisableFriendly>우호 세력 위치 생성 안 함</RealRuins.PlanetarySettings.DisableFriendly>
+  <RealRuins.PlanetarySettings.DisableFriendlyTT>활성화하면 세계 지도 거점은 적대 세력만 차지합니다.</RealRuins.PlanetarySettings.DisableFriendlyTT>
+  <RealRuins.PlanetarySettings.RemoveAll>모든 위치 제거</RealRuins.PlanetarySettings.RemoveAll>
+  <RealRuins.PlanetarySettings.RemoveAllConfirm>Real Ruins에서 생성한 모든 위치를 제거하시겠습니까?</RealRuins.PlanetarySettings.RemoveAllConfirm>
+  <RealRuins.PlanetaryLoader.DisableFriendlyLocations>우호 세력 위치 생성 안 함</RealRuins.PlanetaryLoader.DisableFriendlyLocations>
+  <RealRuins.PlanetaryLoader.DisableFriendlyLocationsTT>활성화하면 세계 지도 거점은 적대 세력만 차지합니다.</RealRuins.PlanetaryLoader.DisableFriendlyLocationsTT>
+  <LetterLabelCaravanEnteredRuins>상단이 유적에 도착</LetterLabelCaravanEnteredRuins>
+  <LetterCaravanEnteredRuins>{0}(이)가 버려진 기지의 유적에 도착했으며 수색을 시작할 준비가 되었습니다.</LetterCaravanEnteredRuins>
+  <RealRuins.CaravanFoundRuins>여행 중 {0}(은)는 근처에서 파괴된 건물들을 발견했습니다. 평소보다 상태가 좋아 보여 귀중품이 아직 남아 있을 가능성이 있습니다. 하지만 야생동물의 소굴이나 메카노이드 기지, 습격자 전초기지일 수도 있습니다. 이 건물들이 손대지 않은 듯 보이는 데에는 이유가 있을 것입니다.</RealRuins.CaravanFoundRuins>
+  <RealRuins.CaravanFoundRuins.Investigate>조사</RealRuins.CaravanFoundRuins.Investigate>
+  <RealRuins.CaravanFoundRuinsTitle>근방에서 작은 유적지를 발견했습니다.</RealRuins.CaravanFoundRuinsTitle>
+  <RealRuins.SmallRuinsInspectString>버려진 작은 건물입니다. 안에 값나가는 물건이 남아 있을지도 모릅니다.</RealRuins.SmallRuinsInspectString>
+  <DeterioratedArtDescription>이 물건은 너무 닳아서 손상되었습니다. 한때는 이것이 아름다운 예술품이었다는 것은 확실히 알 수 있지만, 원래 모습이 무엇이었는지는 거의 짐작도 하기 어렵습니다.</DeterioratedArtDescription>
+  <RealRuins.RuinsWealth>가치:</RealRuins.RuinsWealth>
+  <RealRuins.RuinsActivity>약탈자들 존재:</RealRuins.RuinsActivity>
+  <RealRuins.RuinsWealth.0>거의 없음 (1만 미만)</RealRuins.RuinsWealth.0>
+  <RealRuins.RuinsWealth.1>낮음</RealRuins.RuinsWealth.1>
+  <RealRuins.RuinsWealth.2>중간</RealRuins.RuinsWealth.2>
+  <RealRuins.RuinsWealth.3>높음 (100만 초과)</RealRuins.RuinsWealth.3>
+  <RealRuins.RuinsWealth.4>극도로 높음 (1,000만 초과)</RealRuins.RuinsWealth.4>
+  <RealRuins.RuinsActivity.0>거의 없음</RealRuins.RuinsActivity.0>
+  <RealRuins.RuinsActivity.1>낮음</RealRuins.RuinsActivity.1>
+  <RealRuins.RuinsActivity.2>중간</RealRuins.RuinsActivity.2>
+  <RealRuins.RuinsActivity.3>높음</RealRuins.RuinsActivity.3>
+  <RealRuins.RuinsActivity.4>극도</RealRuins.RuinsActivity.4>
+  <RealRuins.NoMoreEnemies>더 이상 아무도 나타나지 않을 것 같습니다. 안전하게 짐을 챙겨 떠날 수 있습니다.</RealRuins.NoMoreEnemies>
+  <RealRuins.PristineRuinsIncidentRetired.Label>온전한 유적 사건 삭제됨</RealRuins.PristineRuinsIncidentRetired.Label>
+  <RealRuins.PristineRuinsIncidentRetired.Text>‘근처 유적 발견’ 사건이 삭제되어 아무것도 생성되지 않았습니다. 이제 온전한 유적은 퀘스트로 나타납니다. 직접 생성하려면 디버그 동작 → 퀘스트 생성 → RealRuins_AbandonedBase를 선택하세요.</RealRuins.PristineRuinsIncidentRetired.Text>
+  <RealRuins.ReformLockedManual>아직 습격대가 나타날 수 있습니다. 폰들이 들 수 있는 물건을 챙겨 지도 가장자리로 떠나거나, 상황이 잠잠해질 때까지 기다리세요.</RealRuins.ReformLockedManual>
+  <RealRuins.CaptionPOI0>소규모 군사 기지</RealRuins.CaptionPOI0>
+  <RealRuins.CaptionPOI1>군사 전초기지</RealRuins.CaptionPOI1>
+  <RealRuins.CaptionPOI2>임시 야영지</RealRuins.CaptionPOI2>
+  <RealRuins.CaptionPOI3>도시</RealRuins.CaptionPOI3>
+  <RealRuins.CaptionPOI4>공장</RealRuins.CaptionPOI4>
+  <RealRuins.CaptionPOI5>연구소</RealRuins.CaptionPOI5>
+  <RealRuins.CaptionPOI6>발전소</RealRuins.CaptionPOI6>
+  <RealRuins.CaptionPOI7>대규모 군사 기지</RealRuins.CaptionPOI7>
+  <RealRuins.CaptionPOI8>창고</RealRuins.CaptionPOI8>
+  <RealRuins.CaptionPOI9>통신 센터</RealRuins.CaptionPOI9>
+  <RealRuins.CaptionPOI10>폐허</RealRuins.CaptionPOI10>
+  <RealRuins.CaptionPOI11>요새</RealRuins.CaptionPOI11>
+  <RealRuins.CaptionPOI12>마을</RealRuins.CaptionPOI12>
+  <RealRuins.CaptionPOI13>성</RealRuins.CaptionPOI13>
+  <RealRuins.CaptionPOI14>창작마당</RealRuins.CaptionPOI14>
+  <RealRuins.CaptionPOI15>난파선</RealRuins.CaptionPOI15>
+  <RealRuins.DescPOI0>군사 시설로 추정되는 작은 건물군입니다. 아마 무기고나 작은 군사 경유 기지일 것입니다. 고정 무기 몇 기와 병력이 12명에서 24명 정도 있을 수 있습니다.</RealRuins.DescPOI0>
+  <RealRuins.DescPOI1>아주 작은 군사 전초기지로, 방 두세 개, 포탑 두세 개, 병사 두세 명이 있습니다.</RealRuins.DescPOI1>
+  <RealRuins.DescPOI2>자원을 채굴하거나 사냥, 혹은 물자 환적용으로 세워진 임시 야영지입니다.</RealRuins.DescPOI2>
+  <RealRuins.DescPOI3>크고 번영한 도시입니다. 거대한 성벽이나 다수의 고정 무기는 없지만, 공격 시 강력한 지원군을 요청할 수 있습니다.</RealRuins.DescPOI3>
+  <RealRuins.DescPOI4>이 건물들은 많은 작업대와 생산된 물품을 포함하고 있습니다. 공장은 잘 경비되고 있을 가능성이 높습니다.</RealRuins.DescPOI4>
+  <RealRuins.DescPOI5>연구개발 센터는 생산에 집중하지만, 일반 공장보다 더 정교하고 값비싼 물품을 다룹니다. 대부분의 경우 이곳은 잘 경비되어 있으며, 공격을 시도하면 즉시 지원군을 요청할 것입니다.</RealRuins.DescPOI5>
+  <RealRuins.DescPOI6>주로 전력 생산에 초점을 맞춘 건물들입니다.</RealRuins.DescPOI6>
+  <RealRuins.DescPOI7>다수의 고정 무기, 수십 명의 인원, 그리고 대기 중인 지원군을 갖춘 대규모 군사 기지입니다.</RealRuins.DescPOI7>
+  <RealRuins.DescPOI8>멀리서 보면 물품으로 가득 찬 대형 격납고처럼 보입니다. 경비병도 많습니다.</RealRuins.DescPOI8>
+  <RealRuins.DescPOI9>작은 규모의 건물로, 통신 센터처럼 보입니다. 아마도 소수의 병사만 있는 임시 군사 야영지일 것입니다.</RealRuins.DescPOI9>
+  <RealRuins.DescPOI10>몇몇 건물의 잔해, 가구 조각, 망가진 작업대, 파이프와 금속 막대가 남아 있습니다. 예전에 어떤 곳이었는지 알 수 없습니다. 지금은 텅 빈 유적만 남아 있습니다.</RealRuins.DescPOI10>
+  <RealRuins.DescPOI11>강력하게 방어된 요새입니다. 수많은 고정 무기, 병력, 그리고 지원군으로 매우 철저히 방어되어 있습니다.</RealRuins.DescPOI11>
+  <RealRuins.DescPOI12>농부와 장인들이 사는 마을입니다. 집들은 소박하지만 마을 사람들은 마을을 지키려 할 것입니다.</RealRuins.DescPOI12>
+  <RealRuins.DescPOI13>두꺼운 성벽 뒤의 성입니다. 무장한 수비대가 지키고 있으며, 영주는 싸우지 않고 성을 내주지 않을 것입니다.</RealRuins.DescPOI13>
+  <RealRuins.DescPOI14>작업대와 도구, 손으로 만든 완제품이 가득한 작업장입니다. 장인들이 경비 몇 명을 두어 물건을 지킵니다.</RealRuins.DescPOI14>
+  <RealRuins.DescPOI15>중력부양선이 이곳에 착륙한 뒤 다시 이륙하지 못했습니다. 선체에는 선원들이 싣고 있던 물건이 남아 있고, 누군가 들어와 살고 있을 수도 있습니다.</RealRuins.DescPOI15>
+  <RealRuins.POINowRuined>이 {0}(은)는 한때 활기가 넘쳤으나 지금은 버려졌고 그 이유는 아무도 모릅니다. 온갖 위험에 대비하는 편이 좋습니다.</RealRuins.POINowRuined>
+  <RealRuins.POIUselessRuins>과거에는 어떤 곳이었을지 궁금합니다. 지금은 대부분 바위와 잔해뿐입니다.</RealRuins.POIUselessRuins>
+  <RealRuins.EnterPOI>{0}에 진입</RealRuins.EnterPOI>
+  <RealRuins.AttackPOI>{0} 공격</RealRuins.AttackPOI>
+  <RealRuins.CaravanEnteringPOI>{0}에 진입 중</RealRuins.CaravanEnteringPOI>
+  <LetterLabelCaravanEnteredUnownedPOI>상단 도착</LetterLabelCaravanEnteredUnownedPOI>
+  <LetterCaravanEnteredUnownedPOI>{0}(이)가 목적지에 도착했습니다. 신중히 행동하십시오.</LetterCaravanEnteredUnownedPOI>
+  <LetterLabelCaravanAttackedPOI>상단이 공격 중입니다.</LetterLabelCaravanAttackedPOI>
+  <LetterCaravanAttackedPOI>{0}(이)가 다른 세력의 자산을 공격하고 있습니다.</LetterCaravanAttackedPOI>
+  <LetterTransportPodsArrivedInUnownedPOI>수송 포드가 목적지에 도착했습니다.</LetterTransportPodsArrivedInUnownedPOI>
+  <LetterLabelTransportPodsAttackedPOI>수송 포드가 도착했습니다.</LetterLabelTransportPodsAttackedPOI>
+  <LetterTransportPodsAttackedPOI>수송 포드가 목적지에 도착했습니다. 공격이 시작되었습니다.</LetterTransportPodsAttackedPOI>
+  <LetterLabelTransportPodsArrivedAtRuins>수송 포드가 유적에 도착</LetterLabelTransportPodsArrivedAtRuins>
+  <LetterTransportPodsArrivedAtRuins>수송 포드가 폐허에 도착했습니다.</LetterTransportPodsArrivedAtRuins>
+  <RealRuins.PlanetaryLoader.LoadBlueprintsCaption>행성의 설계도 불러오기</RealRuins.PlanetaryLoader.LoadBlueprintsCaption>
+  <RealRuins.PlanetaryLoader.LoadBlueprintsDescription>이 기능은 같은 행성에 정착지를 건설했던 다른 플레이어들의 지도를 불러옵니다. 그들의 정착지는 다른 세력의 정착지나 전초기지, 혹은 버려진 폐허로 생성됩니다. 무작위 폐허와는 달리, 이들은 원래의 위치에 배치됩니다.</RealRuins.PlanetaryLoader.LoadBlueprintsDescription>
+  <RealRuins.PlanetaryLoader.OptionsDescription>이 모드에서는 단계를 하나씩 조정할 수 있습니다. 먼저 행성에서 이용할 수 있는 설계도의 개수만 확인해서 몇 개를 내려받을지 정합니다. 다 내려받으면 그중 몇 개를 가져올지, 어떤 기준으로 걸러낼지 고릅니다. 어느 단계에서든 중단하고 모두 지운 뒤 처음부터 다시 시작할 수 있습니다.</RealRuins.PlanetaryLoader.OptionsDescription>
+  <RealRuins.PlanetaryLoader.MapSizeChangeWarning>경고: 맵 크기를 변경할 예정이라면 지금 닫기를 누르고, 변경 후에 청사진을 다운로드하십시오.</RealRuins.PlanetaryLoader.MapSizeChangeWarning>
+  <RealRuins.PlanetaryLoader.LowCountWarning>설계도가 너무 적습니다. 더 많이 필요하다면 다른 시드나 지도 설정을 선택해 보세요. 설계도가 가장 많은 세계는 https://woolstrand.art/view/maps/topseeds 에서 확인할 수 있습니다.</RealRuins.PlanetaryLoader.LowCountWarning>
+  <RealRuins.PlanetaryLoader.NoBlueprintsWarning.Caption>죄송합니다.</RealRuins.PlanetaryLoader.NoBlueprintsWarning.Caption>
+  <RealRuins.PlanetaryLoader.NoBlueprintsWarning.Text>이 세계에는 지도가 없습니다. 같은 시드와 범위, 지도 크기로 플레이한 사람이 아직 없다는 뜻입니다. 세계 지도에서 거점을 생성하고 싶다면 더 흔한 시드를 선택해 보세요. 설계도가 가장 많은 세계는 https://woolstrand.art/view/maps/topseeds 에서 확인할 수 있습니다.</RealRuins.PlanetaryLoader.NoBlueprintsWarning.Text>
+  <RealRuins.PlanetaryLoader.StartAuto>자동으로 불러오기</RealRuins.PlanetaryLoader.StartAuto>
+  <RealRuins.PlanetaryLoader.GetCount>목록 불러오기</RealRuins.PlanetaryLoader.GetCount>
+  <RealRuins.PlanetaryLoader.MoreOptions>더 많은 옵션...</RealRuins.PlanetaryLoader.MoreOptions>
+  <RealRuins.PlanetaryLoader.StopButtonTitle1>중지</RealRuins.PlanetaryLoader.StopButtonTitle1>
+  <RealRuins.PlanetaryLoader.StopButtonTitle2>그만!</RealRuins.PlanetaryLoader.StopButtonTitle2>
+  <RealRuins.PlanetaryLoader.StopButtonTitle3>그만, 작은 냄비야, 멈춰!!!</RealRuins.PlanetaryLoader.StopButtonTitle3>
+  <RealRuins.PlanetaryLoader.Interrupt>중단</RealRuins.PlanetaryLoader.Interrupt>
+  <RealRuins.PlanetaryLoader.DownloadLimit>다운로드 제한 (0 = 제한 없음):</RealRuins.PlanetaryLoader.DownloadLimit>
+  <RealRuins.PlanetaryLoader.TransferLimit>전송 제한 (0 = 제한 없음):</RealRuins.PlanetaryLoader.TransferLimit>
+  <RealRuins.PlanetaryLoader.AbandonedPercentage>버려진 위치의 비율</RealRuins.PlanetaryLoader.AbandonedPercentage>
+  <RealRuins.PlanetaryLoader.TransferringOptions>전송</RealRuins.PlanetaryLoader.TransferringOptions>
+  <RealRuins.PlanetaryLoader.LoadBlueprints>불러오기만</RealRuins.PlanetaryLoader.LoadBlueprints>
+  <RealRuins.PlanetaryLoader.LoadAndSpawnBlueprints>불러오고 스폰하기</RealRuins.PlanetaryLoader.LoadAndSpawnBlueprints>
+  <RealRuins.PlanetaryLoader.TransferBlueprints>전초기지 생성</RealRuins.PlanetaryLoader.TransferBlueprints>
+  <RealRuins.PlanetaryLoader.RemoveSites>스폰된 모든 위치 제거</RealRuins.PlanetaryLoader.RemoveSites>
+  <RealRuins.PlanetaryLoader.Close>닫기</RealRuins.PlanetaryLoader.Close>
+  <RealRuins.PlanetaryLoader.OpenButton>행성 유적</RealRuins.PlanetaryLoader.OpenButton>
+  <RealRuins.PlanetaryLoader.Searching>청사진 검색 중...</RealRuins.PlanetaryLoader.Searching>
+  <RealRuins.PlanetaryLoader.Loading>청사진 불러오는 중:</RealRuins.PlanetaryLoader.Loading>
+  <RealRuins.PlanetaryLoader.Transferring>청사진 전송 중:</RealRuins.PlanetaryLoader.Transferring>
+  <RealRuins.PlanetaryLoader.Processing>청사진 처리 중:</RealRuins.PlanetaryLoader.Processing>
+  <RealRuins.PlanetaryLoader.Completed>완료됨</RealRuins.PlanetaryLoader.Completed>
+  <RealRuins.PlanetaryLoader.LoadedAmount>서버에는 이 행성에 대한 청사진이 {0}개 있습니다.</RealRuins.PlanetaryLoader.LoadedAmount>
+  <RealRuins.PlanetaryLoader.TooManyBlueprints.Load.Title>설계도가 아주 많은 것 같습니다!</RealRuins.PlanetaryLoader.TooManyBlueprints.Load.Title>
+  <RealRuins.PlanetaryLoader.TooManyBlueprints.Load.Text>서버에 이 세계의 설계도가 {0}개 있습니다. 다운로드와 처리에 시간이 걸리고 세계 지도가 복잡해질 수 있습니다. 이 모드를 처음 사용한다면 설계도 수에 제한을 두는 것을 권장합니다.</RealRuins.PlanetaryLoader.TooManyBlueprints.Load.Text>
+  <RealRuins.PlanetaryLoader.TooManyBlueprints.GetAll>그래도 전부 불러오기</RealRuins.PlanetaryLoader.TooManyBlueprints.GetAll>
+  <RealRuins.PlanetaryLoader.TooManyBlueprints.ShowOptions>고급 설정을 표시하고 직접 결정하기</RealRuins.PlanetaryLoader.TooManyBlueprints.ShowOptions>
+  <RealRuins.PlanetaryLoader.TooManyBlueprints.Get500>500개만 불러오기</RealRuins.PlanetaryLoader.TooManyBlueprints.Get500>
+  <RealRuins.PlanetaryLoader.BiomeFiltering>바이옴 필터링</RealRuins.PlanetaryLoader.BiomeFiltering>
+  <RealRuins.PlanetaryLoader.BiomeFilteringTT>누락되었거나 불일치하는 바이옴의 맵 제외</RealRuins.PlanetaryLoader.BiomeFilteringTT>
+  <RealRuins.PlanetaryLoader.CostFiltering>비용 필터링</RealRuins.PlanetaryLoader.CostFiltering>
+  <RealRuins.PlanetaryLoader.CostFilteringTT>평균 “빈” 맵보다 비용이 너무 낮은 맵 제외</RealRuins.PlanetaryLoader.CostFilteringTT>
+  <RealRuins.PlanetaryLoader.AreaFiltering>영역 및 아이템 필터링</RealRuins.PlanetaryLoader.AreaFiltering>
+  <RealRuins.PlanetaryLoader.AreaFilteringTT>영역이 너무 작고 아이템 수가 너무 적은 맵 제외</RealRuins.PlanetaryLoader.AreaFilteringTT>
+  <RealRuins.PlanetaryLoader.DiscardAbandoned>분류되지 않은 지도 모두 제외</RealRuins.PlanetaryLoader.DiscardAbandoned>
+  <RealRuins.PlanetaryLoader.DiscardAbandonedTT>특정 관심 지점 유형으로 분류할 수 없는 지도는 모두 제외합니다. 보통 전체 지도의 절반 가까이가 제외됩니다.</RealRuins.PlanetaryLoader.DiscardAbandonedTT>
+  <RealRuins.PlanetaryLoader.UsedMaps>사용된 맵:</RealRuins.PlanetaryLoader.UsedMaps>
+  <RealRuins.PlanetaryLoader.DroppedMaps>제외된 맵:</RealRuins.PlanetaryLoader.DroppedMaps>
+  <RealRuins.PlanetarySettings.MapsModuleButton>지금 다운로드하고 스폰하기</RealRuins.PlanetarySettings.MapsModuleButton>
+  <RealRuins.PlanetaryLoader.NeedsGameInProgress>이 메뉴를 사용하려면 진행 중인 게임에 있어야 합니다.</RealRuins.PlanetaryLoader.NeedsGameInProgress>
+  <RealRuins.CaravanReformType>온전한 유적에서 상단 재편성</RealRuins.CaravanReformType>
+  <RealRuins.Reform.Automatic>자동</RealRuins.Reform.Automatic>
+  <RealRuins.Reform.Instant>즉시</RealRuins.Reform.Instant>
+  <RealRuins.Reform.Manual>수동</RealRuins.Reform.Manual>
+  <RealRuins.CaravanReformTooltip>온전한 유적을 떠나는 방식을 정합니다.\n\n자동: 본거지 지도에서 상단을 꾸릴 때와 같은 방식입니다.\n\n즉시: 주변에 적이 없으면 세계 지도에서 버튼을 눌러 즉시 상단을 재편성합니다.\n\n수동: 습격이 끝날 때까지 상단을 재편성할 수 없습니다. 물건을 직접 주워 지도 가장자리로 떠나야 합니다.</RealRuins.CaravanReformTooltip>
+  <RealRuins.ForceMultiplier>위협 배율 (모든 유적)</RealRuins.ForceMultiplier>
+  <RealRuins.AbsoluteWealthCap>온전한 유적</RealRuins.AbsoluteWealthCap>
+  <RealRuins.ForceMultiplierTT>Real Ruins가 만드는 모든 위협의 규모를 조정합니다. 일반 유적의 동물과 메카노이드, 상단 유적의 습격자, 온전한 유적의 습격과 습격 발동 장치 및 초기 병력이 포함됩니다. 0으로 설정하면 거주자, 습격자, 습격 발동 장치가 나타나지 않습니다.</RealRuins.ForceMultiplierTT>
+  <RealRuins.AbsoluteWealthCapTT>퀘스트로 발견하는 온전한 유적의 최대 재산 가치를 설정합니다. 상단 유적에는 별도의 한도가 적용됩니다. 나무 벽과 문은 재산에 포함되지 않습니다.</RealRuins.AbsoluteWealthCapTT>
+  <RealRuins.UseForcesGenerationV2>소규모 습격 지속 (온전한 유적)</RealRuins.UseForcesGenerationV2>
+  <RealRuins.UseForcesGenerationV2TT>온전한 유적에 머무는 동안 대규모 습격에 더해 적의 소규모 무리가 조금씩 계속 도착합니다. 남은 전리품이 많을수록 더 많은 적이 몰려오고, 전리품을 가져갈수록 줄어듭니다. 끄면 대규모 습격만 발생합니다.</RealRuins.UseForcesGenerationV2TT>
+  <RealRuins.DisableFriendlyRaids>우호 세력 습격 비활성화</RealRuins.DisableFriendlyRaids>
+  <RealRuins.DisableFriendlyRaidsTT>활성화하면 유적 이벤트 중 적대 세력만 습격하며, 우호 세력의 습격은 발생하지 않습니다.</RealRuins.DisableFriendlyRaidsTT>
+  <RealRuins.SpawnRoofs>지붕 생성</RealRuins.SpawnRoofs>
+  <RealRuins.SpawnRoofsTT>끄면 관심 지점과 버려진 기지를 비롯한 모든 유적이 지붕 없이 생성됩니다. 노후화로 무너진 지붕은 이 설정과 관계없이 복구되지 않습니다.</RealRuins.SpawnRoofsTT>
+  <RealRuins.SpawnBlacklist>아이템 생성 차단 목록</RealRuins.SpawnBlacklist>
+  <RealRuins.SpawnBlacklistTT>생성에서 제외할 아이템 Def 이름을 쉼표로 구분해 입력합니다.</RealRuins.SpawnBlacklistTT>
+  <RealRuins.MaterialBlacklist>재료 차단 목록</RealRuins.MaterialBlacklist>
+  <RealRuins.MaterialBlacklistTT>생성에서 제외할 재료를 쉼표로 구분해 입력합니다. 차단된 재료로 만든 물건이 발견되면 대체 재료로 교체됩니다.</RealRuins.MaterialBlacklistTT>
+  <RealRuins.FallbackMaterial>대체 재료</RealRuins.FallbackMaterial>
+  <RealRuins.FallbackMaterialTT>차단된 재료가 발견될 때 사용할 재료입니다. 기본값은 목재입니다. 값이 올바르지 않거나 비어 있으면 차단된 재료로 만든 아이템은 폐기됩니다.</RealRuins.FallbackMaterialTT>
+  <RealRuins.Unlimited>제한 없음</RealRuins.Unlimited>
+  <RealRuins.AdvancedSettings>이벤트 및 고급 설정</RealRuins.AdvancedSettings>
+  <RealRuins.TechLimit.Caption>기술 수준</RealRuins.TechLimit.Caption>
+  <RealRuins.TechLimit.Enabled>기술 수준 제한</RealRuins.TechLimit.Enabled>
+  <RealRuins.TechLimit.EnabledTT>선택한 수준보다 앞선 물건은 유적에서 제거됩니다. 물건의 기술 수준은 자체 기술 수준과 건설·제작에 필요한 연구 및 재료를 바탕으로 정해집니다. 한도를 초과한 벽과 문은 일반 돌벽과 나무문으로 바뀝니다. 기술 수준이 설정되어 있지 않은 물건은 항상 남습니다.</RealRuins.TechLimit.EnabledTT>
+  <RealRuins.TechLimit.MaxLevel>최대 기술 수준</RealRuins.TechLimit.MaxLevel>
+  <RealRuins.TechLimit.MaxLevelTT>유적에 나타날 수 있는 물건의 최대 기술 수준입니다.</RealRuins.TechLimit.MaxLevelTT>
+  <RealRuins.TechLimit.Strategy>상한 적용 방식</RealRuins.TechLimit.Strategy>
+  <RealRuins.TechLimit.StrategyTT>엄격: 상한을 초과한 물건은 나타나지 않습니다. 본격적인 중세나 판타지 플레이에 적합합니다.\n\n제한: 상한을 초과한 물건을 과거의 희귀한 유물로 남깁니다. 한 단계 위 물건은 10%, 두 단계 위는 1%가 남는 식입니다. 기술 수준이 낮은 종말 이후의 세계에 적합합니다.</RealRuins.TechLimit.StrategyTT>
+  <RealRuins.TechLimit.Strict>엄격</RealRuins.TechLimit.Strict>
+  <RealRuins.TechLimit.Limited>제한</RealRuins.TechLimit.Limited>
+  <RealRuins.TechLimit.AppliesTo>적용 대상:</RealRuins.TechLimit.AppliesTo>
+  <RealRuins.TechLimit.Ruins>일반 유적</RealRuins.TechLimit.Ruins>
+  <RealRuins.TechLimit.RuinsTT>새로 생성되는 지도에 흩어져 있는 유적입니다.</RealRuins.TechLimit.RuinsTT>
+  <RealRuins.TechLimit.POIs>행성 거점</RealRuins.TechLimit.POIs>
+  <RealRuins.TechLimit.POIsTT>새 게임을 시작할 때 다른 플레이어의 기지를 바탕으로 만드는 거점입니다. 버려져 있거나 누군가 살고 있습니다. 기술 수준 제한을 적용한 뒤 거점 유형을 정하고, 허용된 기술 수준의 세력이 그곳을 차지합니다. 유형과 거주자는 거점을 만들 때 정해지므로 이미 생성된 거점은 내부 물건만 바뀝니다.</RealRuins.TechLimit.POIsTT>
+  <RealRuins.TechLimit.Events>사건 및 퀘스트</RealRuins.TechLimit.Events>
+  <RealRuins.TechLimit.EventsTT>온전한 유적과 상단이 발견한 작은 유적입니다.</RealRuins.TechLimit.EventsTT>
+  <RealRuins.FactionOwnedStartTile>타일이 점유되어 있습니다.</RealRuins.FactionOwnedStartTile>
+  <RealRuins.FactionOwnedStartTileDesc>다른 세력의 정착지가 있는 타일에 진입하려고 합니다. 그 정착지를 폐허로 만들어 정착하거나, 소유권을 주장하거나, 시작 파티로 공격할 수 있습니다.</RealRuins.FactionOwnedStartTileDesc>
+  <RealRuins.FactionOwnedStartTile.MakeAbandoned>폐허로 만들고 정착</RealRuins.FactionOwnedStartTile.MakeAbandoned>
+  <RealRuins.FactionOwnedStartTile.CaptureUntouched>이 타일을 소유하고 정착</RealRuins.FactionOwnedStartTile.CaptureUntouched>
+  <RealRuins.FactionOwnedStartTile.Attack>시작 파티로 공격</RealRuins.FactionOwnedStartTile.Attack>
+  <RealRuins.FactionOwnedStartTile.Cancel>취소</RealRuins.FactionOwnedStartTile.Cancel>
+  <RealRuins.DebugSettings.Caption>디버그 설정</RealRuins.DebugSettings.Caption>
+  <RealRuins.DebugSettings.LogLevel>로그 수준</RealRuins.DebugSettings.LogLevel>
+  <RealRuins.DebugSettings.LogLevelAll>모든 메시지</RealRuins.DebugSettings.LogLevelAll>
+  <RealRuins.DebugSettings.LogLevelWarnings>경고 및 오류</RealRuins.DebugSettings.LogLevelWarnings>
+  <RealRuins.DebugSettings.LogLevelErrors>오류만</RealRuins.DebugSettings.LogLevelErrors>
+  <RealRuins.DebugSettings.DebugCategories>디버그 범주</RealRuins.DebugSettings.DebugCategories>
+  <RealRuins.DebugSettings.ResetSettings>모든 설정 초기화</RealRuins.DebugSettings.ResetSettings>
+  <RealRuins.DebugSettings.ResetSettingsConfirm>모든 설정을 기본값으로 초기화하시겠습니까?</RealRuins.DebugSettings.ResetSettingsConfirm>
+  <RealRuins.DebugSettings.KeepSnapshotsAfterUpload>업로드 후 스냅샷 파일 유지</RealRuins.DebugSettings.KeepSnapshotsAfterUpload>
+  <RealRuins.DebugSettings.KeepSnapshotsAfterUploadTooltip>활성화하면 스냅샷 파일을 업로드한 뒤 삭제하지 않고 임시 디렉터리에 보관합니다. 업로드 문제를 디버깅할 때 유용합니다.</RealRuins.DebugSettings.KeepSnapshotsAfterUploadTooltip>
+  <RealRuins.DebugSettings.LogRuinsWealth>유적 자산 기록</RealRuins.DebugSettings.LogRuinsWealth>
+  <RealRuins.DebugSettings.LogRuinsWealthTooltip>활성화하면 생성되는 모든 유적에 대해 새 방식과 기존 방식으로 추산한 자산 및 실제로 생성된 물건의 시장 가치를 기록하고, 유적이 흩어진 지도마다 요약을 남깁니다. 로그 수준과 관계없이 기록합니다. 개발자 모드의 디버그 동작 메뉴(RealRuins)에서도 설정할 수 있습니다.</RealRuins.DebugSettings.LogRuinsWealthTooltip>
+  <RealRuins.DebugSettings.UseStagingEnvironment>스테이징 환경 사용</RealRuins.DebugSettings.UseStagingEnvironment>
+  <RealRuins.DebugSettings.UseStagingEnvironmentTooltip>활성화하면 모든 API 요청이 staging.woolstrand.art로 전송되고 청사진이 스테이징 버킷(realruins-staging, sfo3)에 저장됩니다. 일반 플레이에서는 비활성화하십시오.</RealRuins.DebugSettings.UseStagingEnvironmentTooltip>
+  <RealRuins.DebugSettings.ManualUpload>청사진 캡처 수동 실행</RealRuins.DebugSettings.ManualUpload>
+  <RealRuins.DebugSettings.ManualUploadTooltip>현재 지도의 청사진 캡처와 업로드를 수동으로 실행합니다. 업로드 기능을 테스트할 때 유용합니다.</RealRuins.DebugSettings.ManualUploadTooltip>
+  <RealRuins.DebugSettings.UploadTriggered>청사진 캡처가 실행되었습니다. 자세한 내용은 로그를 확인하십시오.</RealRuins.DebugSettings.UploadTriggered>
+  <RealRuins.DebugSettings.NoMap>사용 가능한 지도가 없습니다. 먼저 게임을 불러오십시오.</RealRuins.DebugSettings.NoMap>
+  <RealRuins.EnableAbandonedRuinsFoundEvent>온전한 유적 퀘스트</RealRuins.EnableAbandonedRuinsFoundEvent>
+  <RealRuins.EnableAbandonedRuinsFoundEventTT>활성화하면 근처의 대규모 온전한 유적에 관한 퀘스트를 받을 수 있습니다. 유적은 손상되지 않았고 전리품이 풍부하나 습격자들도 노리고 있습니다.</RealRuins.EnableAbandonedRuinsFoundEventTT>
+  <RealRuins.EnableCaravanFoundRuinsEvent>"상단이 작은 유적 발견" 이벤트 활성화</RealRuins.EnableCaravanFoundRuinsEvent>
+  <RealRuins.EnableCaravanFoundRuinsEventTT>활성화하면 이동 중인 상단이 근처의 작은 유적을 발견하고 조사할 수 있습니다.</RealRuins.EnableCaravanFoundRuinsEventTT>
+  <RealRuins.ScaleWithColonyWealth>정착지 자산에 따라 모든 한도 조정</RealRuins.ScaleWithColonyWealth>
+  <RealRuins.ScaleWithColonyWealthTT>모든 유적 자산 한도에 정착지 자산을 아래 기준값으로 나눈 비율을 곱합니다. 부유한 정착지는 더 값비싼 유적을, 가난한 정착지는 더 가난한 유적을 찾습니다. 다만 한도는 설정값의 절반 아래로 내려가지 않습니다. 설정값을 넘을 수 있으며, 무제한 유적의 한도는 그대로 무제한입니다. 정착지 자산은 이야기꾼과 같은 방식으로 정착지 지도와 상단의 자산을 합산합니다.</RealRuins.ScaleWithColonyWealthTT>
+  <RealRuins.ReferenceColonyWealth>한도의 기준이 되는 정착지 자산</RealRuins.ReferenceColonyWealth>
+  <RealRuins.ReferenceColonyWealthTT>정착지 자산이 이 값이면 모든 유적 자산 한도가 설정값 그대로 적용됩니다. 정착지 자산이 이 값의 두 배라면 한도도 두 배가 됩니다.</RealRuins.ReferenceColonyWealthTT>
+  <RealRuins.POIRuinsCostCap>버려진 행성 거점</RealRuins.POIRuinsCostCap>
+  <RealRuins.POIRuinsCostCapTT>버려진 행성 거점 하나의 최대 자산 가치입니다. 대부분의 거점은 이보다 가치가 낮습니다.</RealRuins.POIRuinsCostCapTT>
+  <RealRuins.CaravanRuinsCostCap>상단이 발견한 유적</RealRuins.CaravanRuinsCostCap>
+  <RealRuins.CaravanRuinsCostCapTT>상단이 발견한 유적 하나의 최대 자산 가치입니다. 한도에 맞을 때까지 비싼 물건부터 제거됩니다. 유적에 나타나는 습격대의 규모는 남은 자산에 따라 달라집니다.</RealRuins.CaravanRuinsCostCapTT>
+  <RealRuins.Settings.ExportSettings>설정 내보내기</RealRuins.Settings.ExportSettings>
+  <RealRuins.Settings.ImportSettings>설정 가져오기</RealRuins.Settings.ImportSettings>
+  <RealRuins.Settings.ExportTitle>설정 내보내기</RealRuins.Settings.ExportTitle>
+  <RealRuins.Settings.ImportTitle>설정 가져오기</RealRuins.Settings.ImportTitle>
+  <RealRuins.Settings.CopyToClipboard>클립보드에 복사</RealRuins.Settings.CopyToClipboard>
+  <RealRuins.Settings.CopiedToClipboard>설정 문자열을 클립보드에 복사했습니다.</RealRuins.Settings.CopiedToClipboard>
+  <RealRuins.Settings.ImportApply>가져오기</RealRuins.Settings.ImportApply>
+  <RealRuins.Settings.ImportSuccess>설정을 성공적으로 가져왔습니다.</RealRuins.Settings.ImportSuccess>
+  <RealRuins.Settings.ImportFailed>설정을 가져오지 못했습니다. 문자열이 올바르지 않거나 손상되었을 수 있습니다.</RealRuins.Settings.ImportFailed>
+  <RealRuins.Presets.TabCaption>사전설정</RealRuins.Presets.TabCaption>
+  <RealRuins.Presets.Caption>사전설정</RealRuins.Presets.Caption>
+  <RealRuins.Presets.Description>자주 쓰는 플레이 방식에 맞춰 빠르게 설정합니다. 각 사전 설정은 관련 항목만 바꿉니다. 캐시, 네트워크, 디버그 설정과 물품 제외 목록은 그대로 유지됩니다. 플레이 방식과 기술 수준 사전 설정은 서로 영향을 주지 않습니다.</RealRuins.Presets.Description>
+  <RealRuins.Presets.PlayStyle>플레이 방식</RealRuins.Presets.PlayStyle>
+  <RealRuins.Presets.TechLevel>기술 수준</RealRuins.Presets.TechLevel>
+  <RealRuins.Presets.SettingsSection>전체 설정</RealRuins.Presets.SettingsSection>
+  <RealRuins.Presets.Current>현재</RealRuins.Presets.Current>
+  <RealRuins.Presets.Custom>사용자 지정</RealRuins.Presets.Custom>
+  <RealRuins.Presets.Default>기본값</RealRuins.Presets.Default>
+  <RealRuins.Presets.DefaultTT>제작자가 의도한 기본 방식입니다. 유적은 곳곳에 있지만 오래전에 약탈당해 대개 값나가는 것이 없습니다. 가끔 운이 좋으면 무언가를 건질 수 있습니다. 온전한 유적 퀘스트의 자산과 전투 규모에는 제한이 없습니다.</RealRuins.Presets.DefaultTT>
+  <RealRuins.Presets.Nomadic>유랑 생활</RealRuins.Presets.Nomadic>
+  <RealRuins.Presets.NomadicTT>영구 정착지 없이도 유적에서 얻는 자원으로 살아갈 만큼 유적이 풍족합니다. 지도마다 더 크고 풍족한 유적이 더 많이 나오며, 약탈당한 물자도 적습니다. 행성에는 세력이 차지한 거점보다 버려진 곳이 더 많습니다.</RealRuins.Presets.NomadicTT>
+  <RealRuins.Presets.Balanced>보통</RealRuins.Presets.Balanced>
+  <RealRuins.Presets.BalancedTT>정착지의 성장에 따라 오르는 엄격한 자산 한도와, 낡고 철저히 털린 유적을 적용합니다. 정말 쓸 만한 물건 하나 건지려면 정착민 절반을 희생할 각오를 해야 합니다.</RealRuins.Presets.BalancedTT>
+  <RealRuins.Presets.Dense>유적 밀집</RealRuins.Presets.Dense>
+  <RealRuins.Presets.DenseTT>지도 곳곳에 유적을 배치합니다. 정착지에서 멀리 떨어진 곳에서도 더 크고 많은 잔해가 나오며, 적당한 자산 한도를 적용합니다.</RealRuins.Presets.DenseTT>
+  <RealRuins.Presets.CustomTT>직접 지정한 설정입니다. 어느 사전 설정과도 일치하지 않으면 자동으로 선택되고 그 상태를 기억합니다. 다른 사전 설정을 적용한 뒤 이 항목을 선택하면 자신의 설정으로 돌아갑니다.</RealRuins.Presets.CustomTT>
+  <RealRuins.Presets.TechNormal>일반</RealRuins.Presets.TechNormal>
+  <RealRuins.Presets.TechNormalTT>기술 수준을 제한하지 않습니다. 기존 기지에 있던 물건이 모두 나타날 수 있습니다.</RealRuins.Presets.TechNormalTT>
+  <RealRuins.Presets.TechNeolithic>본격 신석기</RealRuins.Presets.TechNeolithic>
+  <RealRuins.Presets.TechNeolithicTT>어떤 유적이나 거점에서도 신석기 수준보다 앞선 물건은 나타나지 않습니다.</RealRuins.Presets.TechNeolithicTT>
+  <RealRuins.Presets.TechMedieval>본격 중세</RealRuins.Presets.TechMedieval>
+  <RealRuins.Presets.TechMedievalTT>중세나 판타지 세계입니다. 어떤 유적이나 거점에서도 중세 수준보다 앞선 물건은 나타나지 않습니다.</RealRuins.Presets.TechMedievalTT>
+  <RealRuins.Presets.TechPostApocalyptic>종말 이후의 중세</RealRuins.Presets.TechPostApocalyptic>
+  <RealRuins.Presets.TechPostApocalypticTT>대재앙을 겪은 중세 세계입니다. 문명은 중세로 물러났지만 산업 시대와 우주 시대의 희귀한 유물이 가끔 발견됩니다.</RealRuins.Presets.TechPostApocalypticTT>
+  <RealRuins.Presets.ResetAllTT>캐시, 네트워크, 디버그 설정을 포함해 Real Ruins의 모든 설정을 기본값으로 되돌립니다. 기본 플레이 방식 사전 설정은 플레이 방식에 관한 설정만 초기화합니다.</RealRuins.Presets.ResetAllTT>
+  <RealRuins.WealthSettings.TabCaption>자산 및 균형</RealRuins.WealthSettings.TabCaption>
+  <RealRuins.WealthSettings.Caption>자산 및 균형</RealRuins.WealthSettings.Caption>
+  <RealRuins.WealthSettings.Description>지도 유적의 최대 자산 가치와 위험도를 설정합니다. 균형은 주로 한도로 조정합니다. 다른 설정과 관계없이 유적은 한도를 넘지 않습니다.</RealRuins.WealthSettings.Description>
+  <RealRuins.WealthSettings.Limits>한도</RealRuins.WealthSettings.Limits>
+  <RealRuins.WealthSettings.Scaling>비례 조정</RealRuins.WealthSettings.Scaling>
+  <RealRuins.WealthSettings.Threats>위협 및 난이도</RealRuins.WealthSettings.Threats>
+  <RealRuins.Settings.RegularLimitCounting>일반 유적 한도 계산 방식</RealRuins.Settings.RegularLimitCounting>
+  <RealRuins.SpawnSettings.Common>모든 유적 및 거점</RealRuins.SpawnSettings.Common>
+  <RealRuins.SpawnSettings.Regular>일반 유적</RealRuins.SpawnSettings.Regular>
+  <RealRuins.SpawnSettings.Events>사건 (온전한 유적, 상단이 발견한 유적)</RealRuins.SpawnSettings.Events>
+  <RealRuins.SpawnSettings.Planetary>행성 거점</RealRuins.SpawnSettings.Planetary>
+  <RealRuins.TechLimit.AppliesHere>이곳에 기술 수준 제한 적용</RealRuins.TechLimit.AppliesHere>
+  <RealRuins.TechLimit.AppliesHereTT>이 페이지 위쪽에서 설정하는 기술 수준 제한의 일부입니다. 제한을 켜야 적용됩니다.</RealRuins.TechLimit.AppliesHereTT>
+  <RealRuins.GameplaySettings.TabCaption>게임플레이 및\n행성 유적</RealRuins.GameplaySettings.TabCaption>
+  <RealRuins.GameplaySettings.Caption>게임 시작</RealRuins.GameplaySettings.Caption>
+  <RealRuins.GameplaySettings.Description>게임에 어떤 특별한 장소가 나타나고, 그곳과 어떻게 상호작용할지 설정합니다.</RealRuins.GameplaySettings.Description>
+  <RealRuins.GameplaySettings.Events>사건 및 퀘스트</RealRuins.GameplaySettings.Events>
+  <RealRuins.GameplaySettings.Planetary>행성 거점</RealRuins.GameplaySettings.Planetary>
+  <RealRuins.CacheSettings.StagingWarning>테스트 서버가 켜져 있습니다(디버그 탭). 평소에는 끄고 플레이하세요.</RealRuins.CacheSettings.StagingWarning>
+  <RealRuins.DebugSettings.Description>로그 및 개발자 도구입니다. 버그를 제보할 때만 필요합니다.</RealRuins.DebugSettings.Description>
+  <RealRuins_RuinsScan_Enabled>활성 상태: {0}</RealRuins_RuinsScan_Enabled>
+  <RealRuins_RuinsScan_Locating>발견한 유적의 위치를 찾는 중</RealRuins_RuinsScan_Locating>
+  <RealRuins_RuinsScan_NotEnoughBlueprints>내려받은 유적 설계도가 아직 부족합니다</RealRuins_RuinsScan_NotEnoughBlueprints>
+  <RealRuins_RuinsScan_SkillTooLow>연구 {0} 필요</RealRuins_RuinsScan_SkillTooLow>
+  <RealRuins_RuinsScan_IncapableOfIntellectual>{PAWN_nameDef}(은)는 지적노동을 할 수 없습니다</RealRuins_RuinsScan_IncapableOfIntellectual>
+  <RealRuins_RuinsScan_SignalLost>유적의 위치를 특정하기 전에 단서가 끊겼습니다.</RealRuins_RuinsScan_SignalLost>
+  <RealRuins_RuinsScan_UnknownScanner>정착지 연구원</RealRuins_RuinsScan_UnknownScanner>
+  <RealRuins_RuinsScan_UnknownBuilding>작업대</RealRuins_RuinsScan_UnknownBuilding>
+  <RealRuins.WhatsNew.Title>Real Ruins 새 소식</RealRuins.WhatsNew.Title>
+  <RealRuins.WhatsNew.OpenSettings>Real Ruins 설정 열기</RealRuins.WhatsNew.OpenSettings>
+  <RealRuins.WhatsNew.SkipText>모드에 큰 변경 사항이 있습니다. 실수로 창을 닫았다면 돌아가서 간단한 변경 내용을 읽을 수 있습니다. 창을 닫고 그대로 진행할 수도 있습니다.</RealRuins.WhatsNew.SkipText>
+  <RealRuins.WhatsNew.SkipConfirm>그대로 닫기</RealRuins.WhatsNew.SkipConfirm>
+  <RealRuins.WhatsNew.SkipBack>변경 내용으로 돌아가기</RealRuins.WhatsNew.SkipBack>
+</LanguageData>
