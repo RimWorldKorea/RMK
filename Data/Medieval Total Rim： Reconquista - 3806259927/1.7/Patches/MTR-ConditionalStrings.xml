@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Reconquista_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()="You have fought for years beneath your lord's banner.\n\nYou have crossed battlefields, stormed walls, and watched kingdoms change hands. For all those victories, no castle was ever truly yours.\n\nUntil now.\n\nThe land before you is wild and unclaimed. There is no manor waiting for you, no village already built, and no garrison to call upon.\n\nYour lord has given you a chance to make something of this place.\n\nSo you ride into the wilderness leaving your companions behind.\n\nThere is no castle here yet. You will have to build it."]</xpath>
+        <value>
+          <text>당신은 여러 해 동안 영주의 깃발 아래 싸웠습니다.\n\n전장을 가로지르고 성벽을 공격했으며 왕국의 주인이 바뀌는 모습을 지켜봤습니다. 그렇게 승리를 거듭했어도 당신의 성은 하나도 없었습니다.\n\n적어도 지금까지는 그랬습니다.\n\n눈앞의 땅은 거칠고 주인이 없습니다. 당신을 기다리는 장원도, 이미 지어 놓은 마을도, 부를 수 있는 수비대도 없습니다.\n\n영주는 이곳에 무엇인가를 일굴 기회를 주었습니다.\n\n그리하여 동료를 뒤에 두고 말을 몰아 황야로 향합니다.\n\n이곳에는 아직 성이 없습니다. 당신이 직접 세워야 합니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Iberian_Muslim_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='The mountains taught you how to survive.\n\nYou learned to sleep beneath cold stone, to travel without roads, and to fight when the path ahead was blocked. For years, war followed you from valley to valley.\n\nBut the old lands are no longer safe. Enemies press from every direction, and the banners you once fought beneath cannot protect you forever.\n\nSo you left.\n\nNow you stand in a wilderness with no familiar mountains on the horizon and no army behind you.\n\nYour old life is gone. Whatever comes next, you will build with your own hands.']</xpath>
+        <value>
+          <text>산은 살아남는 법을 가르쳐 줬습니다.\n\n차가운 바위 아래에서 잠들고, 길 없는 곳을 지나고, 앞길이 막히면 싸우는 법을 배웠습니다. 여러 해 동안 골짜기에서 골짜기로 옮겨 다니는 당신을 전쟁이 따라왔습니다.\n\n옛 땅은 이제 안전하지 않습니다. 사방에서 적이 밀려오고, 한때 당신이 그 아래서 싸웠던 깃발도 영원히 당신을 지켜 줄 수는 없습니다.\n\n그래서 떠났습니다.\n\n이제 눈앞의 지평선에 익숙한 산이 하나도 없고 등 뒤에도 군대가 없는 황야에 서 있습니다.\n\n옛 삶은 사라졌습니다. 앞으로 펼쳐질 삶은 두 손으로 직접 만들어야 합니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
