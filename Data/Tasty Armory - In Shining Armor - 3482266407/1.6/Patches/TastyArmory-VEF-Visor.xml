@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Expanded Framework</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="TA_Armet" or defName="TA_Bascinet" or defName="TA_VisorSallet"]/comps/li[@Class="VEF.Apparels.CompProperties_SwitchApparel" and translate(@MayRequire,"ABCDEFGHIJKLMNOPQRSTUVWXYZ","abcdefghijklmnopqrstuvwxyz")="oskarpotocki.vanillafactionsexpanded.core"]/Label[normalize-space(.)="open visor"]</xpath>
+          <value>
+            <Label>가리개 올리기</Label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="TA_ArmetUp" or defName="TA_BascinetOpen" or defName="TA_VisorSalletUp"]/comps/li[@Class="VEF.Apparels.CompProperties_SwitchApparel" and translate(@MayRequire,"ABCDEFGHIJKLMNOPQRSTUVWXYZ","abcdefghijklmnopqrstuvwxyz")="oskarpotocki.vanillafactionsexpanded.core"]/Label[normalize-space(.)="close visor"]</xpath>
+          <value>
+            <Label>가리개 내리기</Label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
