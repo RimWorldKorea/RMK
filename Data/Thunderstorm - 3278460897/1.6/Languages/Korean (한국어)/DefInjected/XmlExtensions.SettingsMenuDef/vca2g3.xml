@@ -3,7 +3,7 @@
   <NTS_SettingsMenuDef.label>- Thunderstorm -</NTS_SettingsMenuDef.label>
   <NTS_SettingsMenuDef.settings.1.text>교체할 소리를 선택할 수 있습니다. 소리 교체 설정은 게임을 재시작해야 적용되지만, 음량 조절은 즉시 적용됩니다.</NTS_SettingsMenuDef.settings.1.text>
   <NTS_SettingsMenuDef.settings.3.label>사용자 지정 C# 로직 사용</NTS_SettingsMenuDef.settings.3.label>
-  <NTS_SettingsMenuDef.settings.3.tooltip>고급 C# 로직과 간단한 XML 기반 처리 중에서 선택할 수 있습니다. C# 모드에서는 실내·실외 동적 필터링과 환경 조건 제한 기능을 사용할 수 있습니다.\n\n이 설정을 꺼도 동적 음량 제어와 스테레오 지원은 적용됩니다.</NTS_SettingsMenuDef.settings.3.tooltip>
+  <NTS_SettingsMenuDef.settings.3.tooltip>고급 C# 처리와 간단한 XML 처리 중 하나를 선택할 수 있습니다. C# 모드에서는 실내와 실외에 따라 소리를 동적으로 걸러내고 환경에 따라 재생을 제한합니다.\n\n이 설정을 꺼도 동적 음량 조절과 스테레오 지원은 적용됩니다.\n\n* 변경을 적용하려면 게임을 다시 시작해야 합니다.</NTS_SettingsMenuDef.settings.3.tooltip>
   <NTS_SettingsMenuDef.settings.4.label>추가 설정 표시</NTS_SettingsMenuDef.settings.4.label>
   <NTS_SettingsMenuDef.settings.4.tooltip>추가 설정 항목을 표시하거나 숨깁니다.</NTS_SettingsMenuDef.settings.4.tooltip>
   <NTS_SettingsMenuDef.settings.8.text>비</NTS_SettingsMenuDef.settings.8.text>
@@ -11,9 +11,11 @@
   <NTS_SettingsMenuDef.settings.16.text>눈</NTS_SettingsMenuDef.settings.16.text>
   <NTS_SettingsMenuDef.settings.20.text>우주</NTS_SettingsMenuDef.settings.20.text>
   <NTS_SettingsMenuDef.settings.24.text>천둥</NTS_SettingsMenuDef.settings.24.text>
-  <NTS_SettingsMenuDef.settings.28.text>낮</NTS_SettingsMenuDef.settings.28.text>
-  <NTS_SettingsMenuDef.settings.32.text>밤</NTS_SettingsMenuDef.settings.32.text>
-  <NTS_SettingsMenuDef.settings.36.text>정글</NTS_SettingsMenuDef.settings.36.text>
+  <NTS_SettingsMenuDef.settings.28.text>밤</NTS_SettingsMenuDef.settings.28.text>
+  <NTS_SettingsMenuDef.settings.32.text>정글</NTS_SettingsMenuDef.settings.32.text>
+  <NTS_SettingsMenuDef.settings.36.text>아노말리 (DLC)</NTS_SettingsMenuDef.settings.36.text>
+  <NTS_SettingsMenuDef.settings.40.text>MultiFloors / As above, So below (모드)</NTS_SettingsMenuDef.settings.40.text>
+  <NTS_SettingsMenuDef.settings.44.text>ReGrowth 2 (모드)</NTS_SettingsMenuDef.settings.44.text>
   <NTS_SettingsMenuDef.settings.9.settings.0.label>비</NTS_SettingsMenuDef.settings.9.settings.0.label>
   <NTS_SettingsMenuDef.settings.9.settings.0.tooltip>비 소리입니다.</NTS_SettingsMenuDef.settings.9.settings.0.tooltip>
   <NTS_SettingsMenuDef.settings.9.settings.2.label>폭우</NTS_SettingsMenuDef.settings.9.settings.2.label>
@@ -21,594 +23,68 @@
   <NTS_SettingsMenuDef.settings.13.settings.0.label>바람 &gt; 맑음</NTS_SettingsMenuDef.settings.13.settings.0.label>
   <NTS_SettingsMenuDef.settings.13.settings.0.tooltip>맑은 날씨에 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.0.tooltip>
   <NTS_SettingsMenuDef.settings.13.settings.2.label>바람 &gt; 안개</NTS_SettingsMenuDef.settings.13.settings.2.label>
-  <NTS_SettingsMenuDef.settings.13.settings.2.tooltip>안개가 끼거나 흐린 날씨에 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.4.label>바람 &gt; 강풍</NTS_SettingsMenuDef.settings.13.settings.4.label>
-  <NTS_SettingsMenuDef.settings.13.settings.4.tooltip>바람이 강한 날씨에 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.4.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.6.label>바람 &gt; 폭풍</NTS_SettingsMenuDef.settings.13.settings.6.label>
-  <NTS_SettingsMenuDef.settings.13.settings.6.tooltip>폭풍이 부는 날씨에 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.6.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.8.label>바람 &gt; 모래폭풍</NTS_SettingsMenuDef.settings.13.settings.8.label>
-  <NTS_SettingsMenuDef.settings.13.settings.8.tooltip>모래폭풍이 부는 날씨에 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.8.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.10.label>바람 &gt; 고지대</NTS_SettingsMenuDef.settings.13.settings.10.label>
-  <NTS_SettingsMenuDef.settings.13.settings.10.tooltip>고도가 높은 곳에서 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.10.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.2.tooltip>안개가 낄 때 나는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.2.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.4.label>바람 &gt; 흐림</NTS_SettingsMenuDef.settings.13.settings.4.label>
+  <NTS_SettingsMenuDef.settings.13.settings.4.tooltip>흐릴 때 나는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.4.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.6.label>바람 &gt; 강풍</NTS_SettingsMenuDef.settings.13.settings.6.label>
+  <NTS_SettingsMenuDef.settings.13.settings.6.tooltip>바람이 많이 불 때 나는 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.6.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.8.label>바람 &gt; 폭풍</NTS_SettingsMenuDef.settings.13.settings.8.label>
+  <NTS_SettingsMenuDef.settings.13.settings.8.tooltip>폭풍이 몰아칠 때 나는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.8.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.10.label>바람 &gt; 모래폭풍</NTS_SettingsMenuDef.settings.13.settings.10.label>
+  <NTS_SettingsMenuDef.settings.13.settings.10.tooltip>모래폭풍이 몰아칠 때 나는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.10.tooltip>
+  <NTS_SettingsMenuDef.settings.13.settings.12.label>바람 &gt; 고지대</NTS_SettingsMenuDef.settings.13.settings.12.label>
+  <NTS_SettingsMenuDef.settings.13.settings.12.tooltip>높은 고도에서 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.13.settings.12.tooltip>
   <NTS_SettingsMenuDef.settings.17.settings.0.label>눈 &gt; 약함</NTS_SettingsMenuDef.settings.17.settings.0.label>
   <NTS_SettingsMenuDef.settings.17.settings.0.tooltip>눈이 약하게 내릴 때 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.17.settings.0.tooltip>
   <NTS_SettingsMenuDef.settings.17.settings.2.label>눈 &gt; 강함</NTS_SettingsMenuDef.settings.17.settings.2.label>
   <NTS_SettingsMenuDef.settings.17.settings.2.tooltip>눈이 세차게 내릴 때 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.17.settings.2.tooltip>
   <NTS_SettingsMenuDef.settings.17.settings.4.label>눈 &gt; 눈보라</NTS_SettingsMenuDef.settings.17.settings.4.label>
   <NTS_SettingsMenuDef.settings.17.settings.4.tooltip>눈보라가 칠 때 들리는 바람 소리입니다.</NTS_SettingsMenuDef.settings.17.settings.4.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.0.label>지하 (MultiFloors)</NTS_SettingsMenuDef.settings.21.settings.0.label>
-  <NTS_SettingsMenuDef.settings.21.settings.0.tooltip>MultiFloors의 지하 구역에 환경음을 추가합니다.</NTS_SettingsMenuDef.settings.21.settings.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.2.label>우주 &gt; 맵 내부</NTS_SettingsMenuDef.settings.21.settings.2.label>
-  <NTS_SettingsMenuDef.settings.21.settings.2.tooltip>폰이 보이는 맵 내부에서 재생되는 우주 환경음입니다.</NTS_SettingsMenuDef.settings.21.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.4.label>우주 &gt; 세계 지도</NTS_SettingsMenuDef.settings.21.settings.4.label>
-  <NTS_SettingsMenuDef.settings.21.settings.4.tooltip>기지가 보이는 세계 지도에서 재생되는 우주 환경음입니다.</NTS_SettingsMenuDef.settings.21.settings.4.tooltip>
+  <NTS_SettingsMenuDef.settings.21.settings.0.label>우주 &gt; 맵 내부</NTS_SettingsMenuDef.settings.21.settings.0.label>
+  <NTS_SettingsMenuDef.settings.21.settings.0.tooltip>폰을 볼 수 있는 우주 지역 지도에서 들리는 환경음입니다.</NTS_SettingsMenuDef.settings.21.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.21.settings.2.label>우주 &gt; 세계 지도</NTS_SettingsMenuDef.settings.21.settings.2.label>
+  <NTS_SettingsMenuDef.settings.21.settings.2.tooltip>기지를 볼 수 있는 우주 세계 지도에서 들리는 환경음입니다.</NTS_SettingsMenuDef.settings.21.settings.2.tooltip>
   <NTS_SettingsMenuDef.settings.25.settings.0.label>천둥 &gt; 낙뢰</NTS_SettingsMenuDef.settings.25.settings.0.label>
   <NTS_SettingsMenuDef.settings.25.settings.0.tooltip>맵에 번개가 떨어질 때 들리는 큰 천둥소리입니다.</NTS_SettingsMenuDef.settings.25.settings.0.tooltip>
   <NTS_SettingsMenuDef.settings.25.settings.2.label>천둥 &gt; 원거리 울림</NTS_SettingsMenuDef.settings.25.settings.2.label>
   <NTS_SettingsMenuDef.settings.25.settings.2.tooltip>맵 바깥 먼 곳에서 울려오는 천둥소리입니다.</NTS_SettingsMenuDef.settings.25.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.0.label>낮 &gt; 뻐꾸기</NTS_SettingsMenuDef.settings.29.settings.0.label>
-  <NTS_SettingsMenuDef.settings.29.settings.0.tooltip>아침에 들리는 뻐꾸기 울음소리입니다.</NTS_SettingsMenuDef.settings.29.settings.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.2.label>낮 &gt; 비둘기</NTS_SettingsMenuDef.settings.29.settings.2.label>
-  <NTS_SettingsMenuDef.settings.29.settings.2.tooltip>낮에 들리는 비둘기 울음소리입니다.</NTS_SettingsMenuDef.settings.29.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.4.label>황혼 &gt; 까마귀</NTS_SettingsMenuDef.settings.29.settings.4.label>
-  <NTS_SettingsMenuDef.settings.29.settings.4.tooltip>황혼에 들리는 까마귀 울음소리입니다.</NTS_SettingsMenuDef.settings.29.settings.4.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.6.label>하루 종일 &gt; 항공기</NTS_SettingsMenuDef.settings.29.settings.6.label>
-  <NTS_SettingsMenuDef.settings.29.settings.6.tooltip>멀리서 항공기가 지나가는 소리입니다.</NTS_SettingsMenuDef.settings.29.settings.6.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.0.label>밤 &gt; 귀뚜라미</NTS_SettingsMenuDef.settings.33.settings.0.label>
-  <NTS_SettingsMenuDef.settings.33.settings.0.tooltip>밤에 들리는 벌레 울음소리입니다.</NTS_SettingsMenuDef.settings.33.settings.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.2.label>밤 &gt; 올빼미</NTS_SettingsMenuDef.settings.33.settings.2.label>
-  <NTS_SettingsMenuDef.settings.33.settings.2.tooltip>밤에 들리는 올빼미 울음소리입니다.</NTS_SettingsMenuDef.settings.33.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.4.label>밤 &gt; 늑대</NTS_SettingsMenuDef.settings.33.settings.4.label>
-  <NTS_SettingsMenuDef.settings.33.settings.4.tooltip>밤에 들리는 늑대 울음소리입니다.</NTS_SettingsMenuDef.settings.33.settings.4.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.0.label>정글 &gt; 낮</NTS_SettingsMenuDef.settings.37.settings.0.label>
-  <NTS_SettingsMenuDef.settings.37.settings.0.tooltip>낮에 재생되는 정글 환경음입니다.</NTS_SettingsMenuDef.settings.37.settings.0.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.2.label>정글 &gt; 밤</NTS_SettingsMenuDef.settings.37.settings.2.label>
-  <NTS_SettingsMenuDef.settings.37.settings.2.tooltip>밤에 재생되는 정글 환경음입니다.</NTS_SettingsMenuDef.settings.37.settings.2.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.0.text>변형</NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.0.text>
-  <NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.0.label>낮은 울림</NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.0.label>
-  <NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.0.tooltip>낮은 주파수의 대기 울림입니다. 바닐라와 비슷한 느낌입니다.</NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.1.label>명상</NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.1.label>
-  <NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.1.tooltip>차분하고 평화로운 화음 중심의 소리 풍경입니다.</NTS_SettingsMenuDef.settings.21.settings.5.caseTrue.1.settings.1.buttons.1.tooltip>
-  <NTS_SettingsMenuDef.settings.6.label>설정 초기화</NTS_SettingsMenuDef.settings.6.label>
-  <NTS_SettingsMenuDef.settings.6.message>정말 초기화하시겠습니까?\n\n(어떤 이유인지 재생 간격은 제대로 초기화되지 않는 것 같습니다. 죄송합니다!)</NTS_SettingsMenuDef.settings.6.message>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.9.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.9.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.6.tag>RSE, IgnoreMusic</NTS_SettingsMenuDef.settings.13.settings.6.tag>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.7.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.9.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.13.settings.11.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.17.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.17.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.17.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.21.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.2.tag>RSE, UI</NTS_SettingsMenuDef.settings.21.settings.2.tag>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.5.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.5.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.5.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.0.settings.5.caseTrue.0.tooltip>
+  <NTS_SettingsMenuDef.settings.29.settings.0.label>밤 &gt; 귀뚜라미</NTS_SettingsMenuDef.settings.29.settings.0.label>
+  <NTS_SettingsMenuDef.settings.29.settings.0.tooltip>밤에 들리는 벌레 울음소리입니다.</NTS_SettingsMenuDef.settings.29.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.33.settings.0.label>정글 &gt; 낮</NTS_SettingsMenuDef.settings.33.settings.0.label>
+  <NTS_SettingsMenuDef.settings.33.settings.0.tooltip>낮에 들리는 밀림 환경음입니다.</NTS_SettingsMenuDef.settings.33.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.33.settings.2.label>정글 &gt; 밤</NTS_SettingsMenuDef.settings.33.settings.2.label>
+  <NTS_SettingsMenuDef.settings.33.settings.2.tooltip>밤에 들리는 밀림 환경음입니다.</NTS_SettingsMenuDef.settings.33.settings.2.tooltip>
+  <NTS_SettingsMenuDef.settings.37.settings.0.label>아노말리 &gt; 잿빛 안개</NTS_SettingsMenuDef.settings.37.settings.0.label>
+  <NTS_SettingsMenuDef.settings.37.settings.0.tooltip>재와 안개가 지도를 뒤덮어 폰의 기분을 떨어뜨립니다.</NTS_SettingsMenuDef.settings.37.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.37.settings.2.label>아노말리 &gt; 죽음의 안개</NTS_SettingsMenuDef.settings.37.settings.2.label>
+  <NTS_SettingsMenuDef.settings.37.settings.2.tooltip>시체를 공격적인 휘청이는 자로 되살리는 초능력 기상 현상입니다.</NTS_SettingsMenuDef.settings.37.settings.2.tooltip>
+  <NTS_SettingsMenuDef.settings.37.settings.4.label>아노말리 &gt; 지하동굴 (붕괴 전)</NTS_SettingsMenuDef.settings.37.settings.4.label>
+  <NTS_SettingsMenuDef.settings.37.settings.4.tooltip>우두머리를 처치하기 전 지하 통로 내부의 동굴 환경음입니다.</NTS_SettingsMenuDef.settings.37.settings.4.tooltip>
+  <NTS_SettingsMenuDef.settings.37.settings.6.label>아노말리 &gt; 부자연스러운 어둠 (1단계)</NTS_SettingsMenuDef.settings.37.settings.6.label>
+  <NTS_SettingsMenuDef.settings.37.settings.6.tooltip>게임 중반의 습격이나 위기 때 들리는 어둠의 환경음입니다.</NTS_SettingsMenuDef.settings.37.settings.6.tooltip>
+  <NTS_SettingsMenuDef.settings.37.settings.8.label>아노말리 &gt; 부자연스러운 어둠 (2단계)</NTS_SettingsMenuDef.settings.37.settings.8.label>
+  <NTS_SettingsMenuDef.settings.37.settings.8.tooltip>게임 중반의 습격이나 위기 때 들리는 어둠의 환경음입니다.</NTS_SettingsMenuDef.settings.37.settings.8.tooltip>
+  <NTS_SettingsMenuDef.settings.41.settings.0.label>지하</NTS_SettingsMenuDef.settings.41.settings.0.label>
+  <NTS_SettingsMenuDef.settings.41.settings.0.tooltip>지하 지역에 환경음을 추가합니다.</NTS_SettingsMenuDef.settings.41.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.45.settings.0.label>비 &gt; 이슬비</NTS_SettingsMenuDef.settings.45.settings.0.label>
+  <NTS_SettingsMenuDef.settings.45.settings.0.tooltip>약한 비가 내리는 소리입니다. (ReGrowth 2 생물군계에서만 재생됩니다.)</NTS_SettingsMenuDef.settings.45.settings.0.tooltip>
+  <NTS_SettingsMenuDef.settings.45.settings.2.label>바람 &gt; 산들바람</NTS_SettingsMenuDef.settings.45.settings.2.label>
+  <NTS_SettingsMenuDef.settings.45.settings.2.tooltip>일정하게 부는 바람 소리입니다. (ReGrowth 2 생물군계에서만 재생됩니다.)</NTS_SettingsMenuDef.settings.45.settings.2.tooltip>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.3.text>설정값</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.3.text>
+  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.0.text>변형</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.0.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.0.label>정밀한 안뜰 감지</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.0.label>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.1.text>차폐 시작 고도</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.1.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.6.text>차폐 끝 고도</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.6.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.11.text>차폐 시작 반경</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.11.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.16.text>차폐 끝 반경</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.16.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.21.text>필터 최저 주파수 (Hz)</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.21.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.26.text>필터 최고 주파수 (Hz)</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.26.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.31.text>고도 보간 속도</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.31.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.36.text>차폐 보간 속도</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.36.text>
+  <NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.41.text>지붕 아래에서의 실외 소리 가중치</NTS_SettingsMenuDef.settings.46.caseTrue.0.caseTrue.4.settings.41.text>
   <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.0.label>낮은 울림</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.0.label>
   <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.0.tooltip>낮은 주파수의 대기 울림입니다. 바닐라와 비슷한 느낌입니다.</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.0.tooltip>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.label>명상</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.label>
-  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.tooltip>차분하고 평화로운 화음 중심의 소리 풍경입니다.</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.25.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.25.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.0.tag>AR, Interval</NTS_SettingsMenuDef.settings.29.settings.0.tag>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.29.settings.1.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.2.tag>AR, Interval</NTS_SettingsMenuDef.settings.29.settings.2.tag>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.29.settings.3.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.4.tag>AR, Interval</NTS_SettingsMenuDef.settings.29.settings.4.tag>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.29.settings.5.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.6.tag>AR, Interval</NTS_SettingsMenuDef.settings.29.settings.6.tag>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.29.settings.7.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.33.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.2.tag>AR, Interval</NTS_SettingsMenuDef.settings.33.settings.2.tag>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.33.settings.3.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.4.tag>AR, Interval</NTS_SettingsMenuDef.settings.33.settings.4.tag>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.cachedText>재생 간격 (초)</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.text>재생 간격 (초)</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>최솟값과 최댓값 사이에서 무작위 값을 선택하여 재생 간격을 결정합니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.7.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.7.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.7.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.33.settings.5.caseTrue.0.settings.7.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.37.settings.1.caseTrue.0.settings.6.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.0.cachedText>음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.0.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.0.text>음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.0.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>실내 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>실내 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>카메라가 밀폐된 방 안에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.0.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>지붕 아래 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>밀폐된 방은 아니지만 지붕 아래에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.5.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>실외 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>실외 최대 음량</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>카메라가 실외에 있을 때의 최대 음량입니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.10.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>최대 음량 높이</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>최대 음량 높이</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>이 소리가 최대 음량에 도달하는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.15.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>음량이 0이 되는 고도</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>이 소리가 완전히 음소거되는 카메라 높이입니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.20.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>음량 곡선 지수</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.cachedText>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>음량 곡선 지수</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.text>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>두 높이 사이에서 음량 곡선의 형태를 조절합니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.5.caseTrue.0.caseTrue.25.tooltip>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.6.caseTrue.0.label>음악 재생 중 음소거</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.6.caseTrue.0.label>
-  <NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>음악이 재생되는 동안 음소거합니다.</NTS_SettingsMenuDef.settings.37.settings.3.caseTrue.0.settings.6.caseTrue.0.tooltip>
+  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.label>SF</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.label>
+  <NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.tooltip>부드럽고 편안한 우주 환경음입니다.</NTS_SettingsMenuDef.settings.21.settings.3.caseTrue.1.settings.1.buttons.1.tooltip>
+  <NTS_SettingsMenuDef.settings.6.message>초기화하시겠습니까?\n\n(간격 설정이 제대로 초기화되지 않을 수 있습니다. 죄송합니다!)</NTS_SettingsMenuDef.settings.6.message>
 </LanguageData>
