@@ -1,0 +1,613 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedWork_ModName>- UI Rethemed - Work -</UIRethemedWork_ModName>
+  <UIRethemedWork_Title>작업</UIRethemedWork_Title>
+  <UIRethemedWork_TabPart>작업 탭</UIRethemedWork_TabPart>
+  <UIRethemedWork_BulkNoneTip>변경할 수 있는 정착민이 화면에 없습니다.</UIRethemedWork_BulkNoneTip>
+  <UIRethemedWork_PickAll>{0} 전원 선택</UIRethemedWork_PickAll>
+  <UIRethemedWork_PickAllTip>한꺼번에 변경할 수 있도록 화면에 표시된 모든 정착민을 선택합니다.</UIRethemedWork_PickAllTip>
+  <UIRethemedWork_Bulk_Auto>자동 배정</UIRethemedWork_Bulk_Auto>
+  <UIRethemedWork_Bulk_AutoTip>기술과 열정을 기준으로 각 정착민에게 가장 알맞은 작업 구성을 배정합니다. 특정 작업에 인원이 몰리지 않도록 나누어 배정하며, 직접 만든 작업 구성도 사용합니다.</UIRethemedWork_Bulk_AutoTip>
+  <UIRethemedWork_Bulk_Priorities>우선순위</UIRethemedWork_Bulk_Priorities>
+  <UIRethemedWork_Bulk_PrioritiesTip>모든 작업의 순서를 한 단계 앞당기거나 미루고, 작업 구성의 우선순위를 복원하거나, 복사한 값을 붙여 넣거나, 모든 작업을 끕니다.</UIRethemedWork_Bulk_PrioritiesTip>
+  <UIRethemedWork_Bulk_Template>작업 구성</UIRethemedWork_Bulk_Template>
+  <UIRethemedWork_Bulk_TemplateTip>작업 구성을 배정하고 할 수 있는 모든 작업의 우선순위를 구성에 맞춥니다.</UIRethemedWork_Bulk_TemplateTip>
+  <UIRethemedWork_ClearPicked>선택 해제</UIRethemedWork_ClearPicked>
+  <UIRethemedWork_ClearPickedTip>모든 정착민의 선택을 해제합니다.</UIRethemedWork_ClearPickedTip>
+  <UIRethemedWork_MenuColonists>정착민 {0}명</UIRethemedWork_MenuColonists>
+  <UIRethemedWork_AutoDone>자동 배정으로 정착민 {0}명에게 작업 구성을 배정했습니다. {1}.</UIRethemedWork_AutoDone>
+  <UIRethemedWork_AutoGave>{0}: {1}</UIRethemedWork_AutoGave>
+  <UIRethemedWork_AutoNoFit>선택한 정착민 중 자동 배정에 사용할 수 있는 작업 구성에 적합한 사람이 없습니다.</UIRethemedWork_AutoNoFit>
+  <UIRethemedWork_AutoNoTemplates>자동 배정에 사용할 수 있는 작업 구성이 없습니다. 작업 구성의 「자동 배정에 사용」을 켜거나 숨겨진 작업 구성을 표시하세요.</UIRethemedWork_AutoNoTemplates>
+  <UIRethemedWork_AutoNote>가장 알맞은 작업 구성</UIRethemedWork_AutoNote>
+  <UIRethemedWork_PickTick>선택</UIRethemedWork_PickTick>
+  <UIRethemedWork_PickTickTip>목록 아래의 일괄 변경에서 함께 변경할 정착민을 선택합니다. Shift를 누른 채 클릭하면 범위를 선택합니다. 확인란을 따라 아래로 드래그하면 여러 명을 선택합니다.</UIRethemedWork_PickTickTip>
+  <UIRethemedWork_PickAllTick>표시된 정착민 모두 선택</UIRethemedWork_PickAllTick>
+  <UIRethemedWork_PickAllTickTip>표시된 모든 정착민을 선택합니다. 이미 모두 선택되어 있으면 선택을 해제합니다.</UIRethemedWork_PickAllTickTip>
+  <UIRethemedWork_BatchChanges>일괄 변경</UIRethemedWork_BatchChanges>
+  <UIRethemedWork_BatchPicked>{0}명 선택</UIRethemedWork_BatchPicked>
+  <UIRethemedWork_BatchNonePicked>함께 변경할 정착민을 선택하세요</UIRethemedWork_BatchNonePicked>
+  <UIRethemedWork_BatchOpenTip>클릭하면 칸이 있는 행을 접습니다. 버튼으로 선택한 정착민의 설정을 계속 바꿀 수 있습니다.</UIRethemedWork_BatchOpenTip>
+  <UIRethemedWork_BatchFoldedTip>클릭하면 선택한 모든 정착민의 작업을 변경할 수 있는 칸이 펼쳐집니다.</UIRethemedWork_BatchFoldedTip>
+  <UIRethemedWork_BatchRow>선택한 {0}명 모두 설정</UIRethemedWork_BatchRow>
+  <UIRethemedWork_BatchRowTip>정착민의 작업 칸과 같은 방식으로 이 칸을 바꾸면, 선택한 정착민 가운데 해당 작업을 할 수 있는 사람 모두에게 적용됩니다. Ctrl+Z로 되돌릴 수 있습니다.</UIRethemedWork_BatchRowTip>
+  <UIRethemedWork_BatchBoxTitle>선택한 {1}명의 {0}</UIRethemedWork_BatchBoxTitle>
+  <UIRethemedWork_BatchBoxCant>작업 불가: {0}</UIRethemedWork_BatchBoxCant>
+  <UIRethemedWork_BatchBoxNone>선택한 정착민 중 이 작업을 할 수 있는 사람이 없습니다.</UIRethemedWork_BatchBoxNone>
+  <UIRethemedWork_BatchBoxHint>값을 바꾸면 모든 선택 인원에게 적용합니다.</UIRethemedWork_BatchBoxHint>
+  <UIRethemedWork_Settings_BatchChanges>일괄 변경</UIRethemedWork_Settings_BatchChanges>
+  <UIRethemedWork_Settings_BatchChangesTip>각 정착민의 행에 확인란을, 목록 아래에 일괄 변경 영역을 표시합니다. 확인란으로 선택한 사람의 작업을 동시에 변경할 수 있습니다. 행의 칸으로 모두에게 같은 작업을 설정하거나, 버튼으로 작업 구성을 배정하고 자동 배정하거나, 모든 작업의 순서를 한 단계씩 조정할 수 있습니다.\n\n끄면 확인란과 일괄 변경 영역이 사라지고 정착민의 행만 표시됩니다.</UIRethemedWork_Settings_BatchChangesTip>
+  <UIRethemedWork_BatchOnTip>켜짐: 정착민을 선택한 뒤 목록 아래 일괄 변경에서 함께 바꿀 수 있습니다. 클릭하면 확인란과 일괄 변경 영역을 숨깁니다.</UIRethemedWork_BatchOnTip>
+  <UIRethemedWork_BatchOffTip>꺼짐: 표에 정착민의 행만 표시됩니다. 클릭하면 정착민을 선택해 목록 아래의 일괄 변경에서 함께 바꿀 수 있습니다.</UIRethemedWork_BatchOffTip>
+  <UIRethemedWork_Undo>실행 취소</UIRethemedWork_Undo>
+  <UIRethemedWork_UndoTip>이 탭에서 마지막으로 바꾼 내용을 되돌립니다(Ctrl+Z).</UIRethemedWork_UndoTip>
+  <UIRethemedWork_UndoNoneTip>아직 되돌릴 변경 사항이 없습니다. 이 탭의 변경 사항은 Ctrl+Z로 되돌릴 수 있습니다.</UIRethemedWork_UndoNoneTip>
+  <UIRethemedWork_Undone>{0}의 마지막 변경을 되돌렸습니다.</UIRethemedWork_Undone>
+  <UIRethemedWork_NothingToUndo>되돌릴 변경 사항이 없습니다.</UIRethemedWork_NothingToUndo>
+  <UIRethemedWork_CannotTitle>{0}: 작업 불가</UIRethemedWork_CannotTitle>
+  <UIRethemedWork_Off>끔</UIRethemedWork_Off>
+  <UIRethemedWork_On>켬</UIRethemedWork_On>
+  <UIRethemedWork_PassionMajor>큰 열정</UIRethemedWork_PassionMajor>
+  <UIRethemedWork_PassionMinor>열정</UIRethemedWork_PassionMinor>
+  <UIRethemedWork_PriorityN>우선순위 {0}</UIRethemedWork_PriorityN>
+  <UIRethemedWork_ColonistCount>정착민 {0}명</UIRethemedWork_ColonistCount>
+  <UIRethemedWork_Colonists>정착민</UIRethemedWork_Colonists>
+  <UIRethemedWork_GroupCellTip>{2} 그룹에서 이 작업을 할 수 있는 {1}명 중 {0}명에게 켜져 있습니다.\n\n클릭하면 해당 인원 모두의 작업을 설정합니다.</UIRethemedWork_GroupCellTip>
+  <UIRethemedWork_GroupChanged>{0}명 변경</UIRethemedWork_GroupChanged>
+  <UIRethemedWork_GroupSize>({0})</UIRethemedWork_GroupSize>
+  <UIRethemedWork_GroupRowTip>클릭하면 그룹을 접거나 펼칩니다. 작업 열의 인원 수를 클릭하면 그룹 전원의 작업을 설정합니다.</UIRethemedWork_GroupRowTip>
+  <UIRethemedWork_ByTheHour>시간대별: {0}</UIRethemedWork_ByTheHour>
+  <UIRethemedWork_HourControls>클릭하면 이 시간을 선택합니다. Ctrl을 누른 채 클릭하면 선택에 추가하거나 제외합니다. Shift를 누른 채 클릭하면 마지막으로 선택한 시간부터 범위를 선택합니다. 드래그로 여러 시간을 선택할 수도 있습니다.</UIRethemedWork_HourControls>
+  <UIRethemedWork_Hours>시간대</UIRethemedWork_Hours>
+  <UIRethemedWork_HoursAll>하루 종일</UIRethemedWork_HoursAll>
+  <UIRethemedWork_HoursAllNone>모든 시간이 이미 선택되어 있습니다.</UIRethemedWork_HoursAllNone>
+  <UIRethemedWork_HoursAllTip>하루 전체에 변경 사항을 적용할 수 있도록 모든 시간을 선택합니다.</UIRethemedWork_HoursAllTip>
+  <UIRethemedWork_HoursNow>현재, 이 지도 기준</UIRethemedWork_HoursNow>
+  <UIRethemedWork_HoursSetsDay>여기서 바꾸면 하루 종일 적용되며 시간대 지정이 해제됩니다.</UIRethemedWork_HoursSetsDay>
+  <UIRethemedWork_HoursClockClick>시계를 클릭하면 표시줄에서 이 시간대를 선택합니다.</UIRethemedWork_HoursClockClick>
+  <UIRethemedWork_HoursSetsPicked>여기서 바꾸면 {0}에 적용됩니다.</UIRethemedWork_HoursSetsPicked>
+  <UIRethemedWork_HoursTip>이제 우선순위 변경은 각 정착민의 시간에 따라 {0}에 적용됩니다. 칸에는 선택한 첫 시간이 표시됩니다. 칸에 시계가 있으면 해당 작업에 별도의 시간대가 지정되어 있습니다. 시계를 클릭하면 여기서 그 시간대를 선택합니다.</UIRethemedWork_HoursTip>
+  <UIRethemedWork_Timed>시간대별 우선순위</UIRethemedWork_Timed>
+  <UIRethemedWork_TimedOffTip>꺼짐: 우선순위가 하루 종일 같습니다.\n\n켜면 정착민 목록 아래 표시줄에서 시간을 골라 그 시간대만 우선순위를 설정할 수 있습니다. 예를 들어 오전에 수확하고 오후에 씨를 뿌리거나, 낮과 밤에 서로 다른 작업을 할 수 있습니다.</UIRethemedWork_TimedOffTip>
+  <UIRethemedWork_TimedOnTip>켜짐: 지금 설정하는 우선순위는 정착민 목록 아래 표시줄에서 선택한 시간에 적용됩니다. 이 설정과 관계없이 정착민은 항상 각자 지정된 작업 시간을 따릅니다.\n\n끄면 하루 전체의 우선순위를 보고 설정할 수 있습니다.</UIRethemedWork_TimedOnTip>
+  <UIRethemedWork_RemoveHours>작업 시간대 지정 해제</UIRethemedWork_RemoveHours>
+  <UIRethemedWork_RemoveHoursNote>현재 시간의 우선순위를 하루 종일 적용</UIRethemedWork_RemoveHoursNote>
+  <UIRethemedWork_RemoveHoursConfirm>{1}의 {0} 시간대 지정을 해제할까요? 각 정착민에게 현재 시간의 우선순위가 하루 종일 적용되며 지정한 작업 시간대가 사라집니다.</UIRethemedWork_RemoveHoursConfirm>
+  <UIRethemedWork_EveryJob>모든 작업</UIRethemedWork_EveryJob>
+  <UIRethemedWork_CombineAddNote>기존 구성 뒤에 추가</UIRethemedWork_CombineAddNote>
+  <UIRethemedWork_CombineNote>정착민 한 명에게 여러 구성을 배정할 수 있습니다. 각 작업은 구성 중 가장 앞선 우선순위를 따릅니다.</UIRethemedWork_CombineNote>
+  <UIRethemedWork_CombineSummary>작업별로 가장 앞선 순위 적용</UIRethemedWork_CombineSummary>
+  <UIRethemedWork_CombineTakeNote>이 구성만 제거하고 나머지 유지</UIRethemedWork_CombineTakeNote>
+  <UIRethemedWork_CombineTemplates>작업 구성 추가 또는 제거...</UIRethemedWork_CombineTemplates>
+  <UIRethemedWork_ConfirmAddTemplate>{1}에게 {0} 작업 구성을 추가할까요? 각 작업에 구성 중 가장 앞선 우선순위가 적용됩니다. 구성 하나라도 해당 작업을 켰으면 작업이 켜집니다. 직접 바꾼 설정은 사라집니다.</UIRethemedWork_ConfirmAddTemplate>
+  <UIRethemedWork_ConfirmTakeTemplate>{1}에게 배정된 {0} 작업 구성을 제거할까요? 남아 있는 작업 구성에 맞춰 우선순위를 다시 설정합니다. 남은 구성이 없으면 현재 우선순위를 유지합니다.</UIRethemedWork_ConfirmTakeTemplate>
+  <UIRethemedWork_TagManyTip>구성이 여러 개면 작업마다 가장 앞선 우선순위를 따릅니다. 태그 색과 목록의 그룹 분류 및 정렬은 첫 번째 구성을 따릅니다.</UIRethemedWork_TagManyTip>
+  <UIRethemedWork_FoldedFiltersActiveTip>정착민 {1}명 중 {0}명 표시. 클릭하면 펼칩니다.</UIRethemedWork_FoldedFiltersActiveTip>
+  <UIRethemedWork_BelowMinSkillCard>작업 구성의 최소 기술은 {0}입니다. 해당 기준에 미달해 {1}에서 {2}로 설정되어 현재 상태는 {3}입니다.</UIRethemedWork_BelowMinSkillCard>
+  <UIRethemedWork_BelowMinSkill_Last>가장 낮은 우선순위</UIRethemedWork_BelowMinSkill_Last>
+  <UIRethemedWork_BelowMinSkill_LastNote>우선순위 {0}: 다른 할 일이 없을 때 수행</UIRethemedWork_BelowMinSkill_LastNote>
+  <UIRethemedWork_BelowMinSkill_Off>끔</UIRethemedWork_BelowMinSkill_Off>
+  <UIRethemedWork_BelowMinSkill_OffNote>작업을 수행하지 않음</UIRethemedWork_BelowMinSkill_OffNote>
+  <UIRethemedWork_Settings_BelowMinSkill>최소 기술 미달 작업</UIRethemedWork_Settings_BelowMinSkill>
+  <UIRethemedWork_Settings_BelowMinSkillTip>정착민의 기술이 최소 기술에 미달할 때 작업 구성의 해당 작업을 어떻게 설정할지 정합니다.</UIRethemedWork_Settings_BelowMinSkillTip>
+  <UIRethemedWork_Settings_MinSkill>최소 기술</UIRethemedWork_Settings_MinSkill>
+  <UIRethemedWork_Settings_MinSkillOff>없음</UIRethemedWork_Settings_MinSkillOff>
+  <UIRethemedWork_Settings_MinSkillTip>자동 배정, 직접 배정, 기존 구성 복원 시 이 기준보다 기술이 낮은 작업은 구성에 적힌 값 대신 아래 설정에 따라 가장 낮은 우선순위로 바뀌거나 꺼집니다. 운반처럼 기술이 없는 작업은 구성의 값을 그대로 적용합니다. 이 경우에도 정착민은 작업 구성을 따르는 것으로 표시됩니다. 다음에 작업 구성을 배정할 때부터 적용됩니다.</UIRethemedWork_Settings_MinSkillTip>
+  <UIRethemedWork_Name>이름</UIRethemedWork_Name>
+  <UIRethemedWork_NoColonists>작업을 배정할 정착민이 없습니다.</UIRethemedWork_NoColonists>
+  <UIRethemedWork_NoneShown>검색어와 필터에 맞는 정착민이 없습니다.</UIRethemedWork_NoneShown>
+  <UIRethemedWork_PickGroup>그룹 선택</UIRethemedWork_PickGroup>
+  <UIRethemedWork_PickGroupTip>{0} 그룹 전원을 선택합니다. 이미 전원이 선택돼 있으면 그룹의 선택을 해제합니다.</UIRethemedWork_PickGroupTip>
+  <UIRethemedWork_RowTip>클릭하면 이 정착민만 선택합니다. Ctrl을 누른 채 클릭하면 한 명씩 선택하거나 해제하고, Shift를 누른 채 클릭하면 범위를 선택합니다. 두 번 클릭하면 정착민의 위치로 이동합니다. 마우스 오른쪽 버튼으로 메뉴를 엽니다.</UIRethemedWork_RowTip>
+  <UIRethemedWork_RowPickedTip>클릭하면 선택을 해제합니다. Ctrl을 누른 채 클릭하면 이 정착민만 선택을 해제하고, Shift를 누른 채 클릭하면 범위를 추가합니다. 두 번 클릭하면 정착민의 위치로 이동합니다. 마우스 오른쪽 버튼으로 메뉴를 엽니다.</UIRethemedWork_RowPickedTip>
+  <UIRethemedWork_ShownOf>{1}명 중 {0}명 표시</UIRethemedWork_ShownOf>
+  <UIRethemedWork_SortNameTip>이름순으로 정렬합니다. 다시 클릭하면 역순으로, 세 번째 클릭하면 기본 순서로 돌아갑니다.</UIRethemedWork_SortNameTip>
+  <UIRethemedWork_TagChangedTip>{0}에게 {1} 구성을 배정한 뒤 우선순위가 바뀌었습니다. 클릭하면 구성의 우선순위를 복원합니다.</UIRethemedWork_TagChangedTip>
+  <UIRethemedWork_TagRightClick>마우스 오른쪽 버튼으로 클릭하면 작업 구성을 변경하거나, 만들거나, 제거할 수 있습니다.</UIRethemedWork_TagRightClick>
+  <UIRethemedWork_TagMenu_Change>작업 구성 변경</UIRethemedWork_TagMenu_Change>
+  <UIRethemedWork_TagMenu_ChangeNote>다른 작업 구성으로 교체</UIRethemedWork_TagMenu_ChangeNote>
+  <UIRethemedWork_TagMenu_New>새 작업 구성</UIRethemedWork_TagMenu_New>
+  <UIRethemedWork_TagMenu_Remove>작업 구성 제거</UIRethemedWork_TagMenu_Remove>
+  <UIRethemedWork_TagMenu_RemoveAll>모든 작업 구성 제거</UIRethemedWork_TagMenu_RemoveAll>
+  <UIRethemedWork_TagMenu_RemoveOne>{0} 제거</UIRethemedWork_TagMenu_RemoveOne>
+  <UIRethemedWork_TagMenu_RemoveOneNote>남은 작업 구성에 따라 우선순위 적용</UIRethemedWork_TagMenu_RemoveOneNote>
+  <UIRethemedWork_TagFollowsTip>{0}(은)는 {1} 구성을 따릅니다. 오른쪽에서 구성을 바꾸면 이 정착민의 작업도 바뀝니다.</UIRethemedWork_TagFollowsTip>
+  <UIRethemedWork_BackToTemplate>{0} 복원</UIRethemedWork_BackToTemplate>
+  <UIRethemedWork_BackToTemplates>기존 작업 구성 복원</UIRethemedWork_BackToTemplates>
+  <UIRethemedWork_BackToTemplatesNote>배정받은 뒤 우선순위가 바뀐 인원 {0}명</UIRethemedWork_BackToTemplatesNote>
+  <UIRethemedWork_Copy>우선순위 복사</UIRethemedWork_Copy>
+  <UIRethemedWork_CopyNote>다른 정착민에게 붙여 넣을 수 있도록 {0}의 우선순위 복사</UIRethemedWork_CopyNote>
+  <UIRethemedWork_EveryMinusOne>모든 작업 우선순위 -1</UIRethemedWork_EveryMinusOne>
+  <UIRethemedWork_EveryOff>모든 작업 끄기</UIRethemedWork_EveryOff>
+  <UIRethemedWork_EveryOffNote>작업을 다시 켤 때까지 아무 작업도 하지 않음</UIRethemedWork_EveryOffNote>
+  <UIRethemedWork_EveryPlusOne>모든 작업 우선순위 +1</UIRethemedWork_EveryPlusOne>
+  <UIRethemedWork_GiveTemplateNote>수행 가능한 모든 작업에 구성의 우선순위 적용</UIRethemedWork_GiveTemplateNote>
+  <UIRethemedWork_Hide>{0} 숨기기</UIRethemedWork_Hide>
+  <UIRethemedWork_HideNote>다시 표시할 때까지 목록에서 제외</UIRethemedWork_HideNote>
+  <UIRethemedWork_InfoCard>정보 카드</UIRethemedWork_InfoCard>
+  <UIRethemedWork_InfoCardTip>{0}의 정보 카드를 엽니다.</UIRethemedWork_InfoCardTip>
+  <UIRethemedWork_Locate>정착민 위치로 이동</UIRethemedWork_Locate>
+  <UIRethemedWork_Menu_CanDo>{1}명 중 {0}명 가능</UIRethemedWork_Menu_CanDo>
+  <UIRethemedWork_Menu_Clipboard>복사한 우선순위</UIRethemedWork_Menu_Clipboard>
+  <UIRethemedWork_Menu_EveryJob>모든 작업</UIRethemedWork_Menu_EveryJob>
+  <UIRethemedWork_Menu_List>목록</UIRethemedWork_Menu_List>
+  <UIRethemedWork_Menu_SetTo>설정할 값</UIRethemedWork_Menu_SetTo>
+  <UIRethemedWork_Menu_Sort>정렬</UIRethemedWork_Menu_Sort>
+  <UIRethemedWork_Menu_Step>한 단계 조정</UIRethemedWork_Menu_Step>
+  <UIRethemedWork_Menu_Templates>작업 구성</UIRethemedWork_Menu_Templates>
+  <UIRethemedWork_Menu_WorkFor>{0}의 작업</UIRethemedWork_Menu_WorkFor>
+  <UIRethemedWork_MinusOne>우선순위 -1</UIRethemedWork_MinusOne>
+  <UIRethemedWork_MinusOneNote>순서를 앞당깁니다. 예를 들어 3이 2가 됩니다. 꺼진 작업과 우선순위 1인 작업은 그대로입니다.</UIRethemedWork_MinusOneNote>
+  <UIRethemedWork_NewFromColonist>현재 우선순위로 새 구성</UIRethemedWork_NewFromColonist>
+  <UIRethemedWork_NewFromColonistNote>{0}의 현재 우선순위를 작업 구성으로 저장</UIRethemedWork_NewFromColonistNote>
+  <UIRethemedWork_NobodyCan>이 정착민들은 모두 {0} 작업을 할 수 없습니다.</UIRethemedWork_NobodyCan>
+  <UIRethemedWork_NoneChanged>작업 구성을 배정받은 뒤 우선순위가 바뀐 정착민이 없습니다.</UIRethemedWork_NoneChanged>
+  <UIRethemedWork_Paste>우선순위 붙여넣기</UIRethemedWork_Paste>
+  <UIRethemedWork_PasteNote>복사한 우선순위를 {0}에게 적용</UIRethemedWork_PasteNote>
+  <UIRethemedWork_PasteNothing>먼저 정착민의 행에서 복사 버튼을 눌러 우선순위를 복사하세요</UIRethemedWork_PasteNothing>
+  <UIRethemedWork_PasteRowTip>{0}의 우선순위를 {1}에게 적용합니다.</UIRethemedWork_PasteRowTip>
+  <UIRethemedWork_PlusOne>우선순위 +1</UIRethemedWork_PlusOne>
+  <UIRethemedWork_PlusOneNote>순서를 미룹니다. 예를 들어 2가 3이 됩니다. 꺼진 작업과 마지막 순위의 작업은 그대로입니다.</UIRethemedWork_PlusOneNote>
+  <UIRethemedWork_ShowOnly>{0}만 표시</UIRethemedWork_ShowOnly>
+  <UIRethemedWork_ShowOnlyNote>다시 표시할 때까지 다른 모든 정착민을 숨김</UIRethemedWork_ShowOnlyNote>
+  <UIRethemedWork_TakeOff>배정된 작업 구성 제거</UIRethemedWork_TakeOff>
+  <UIRethemedWork_TakeOffNote>현재 우선순위 유지</UIRethemedWork_TakeOffNote>
+  <UIRethemedWork_ManualOffTip>꺼짐: 켜진 작업을 왼쪽부터 오른쪽으로 게임의 기본 순서에 따라 수행합니다. 클릭하면 각 정착민의 작업을 가장 먼저 하는 1부터 마지막인 {0}까지 숫자로 정렬합니다.</UIRethemedWork_ManualOffTip>
+  <UIRethemedWork_ManualOnTip>켜짐: 각 정착민의 작업을 가장 먼저 하는 1부터 마지막인 {0}까지 숫자순으로 수행합니다. 같은 숫자의 작업은 왼쪽부터 오른쪽으로 수행합니다. 클릭하면 끕니다.</UIRethemedWork_ManualOnTip>
+  <UIRethemedWork_Search>검색</UIRethemedWork_Search>
+  <UIRethemedWork_SearchFound>{0}명 검색됨</UIRethemedWork_SearchFound>
+  <UIRethemedWork_SearchHint>정착민 검색...</UIRethemedWork_SearchHint>
+  <UIRethemedWork_SearchTip>이름이나 작업 구성으로 정착민을 찾습니다.</UIRethemedWork_SearchTip>
+  <UIRethemedWork_Stat_Changed>직접 변경됨</UIRethemedWork_Stat_Changed>
+  <UIRethemedWork_Stat_ChangedTip>구성을 배정한 뒤 정착민의 우선순위가 바뀌면 태그가 노란색으로 표시됩니다. 태그를 클릭하면 작업 구성대로 복원합니다.</UIRethemedWork_Stat_ChangedTip>
+  <UIRethemedWork_Stat_Colonists>정착민</UIRethemedWork_Stat_Colonists>
+  <UIRethemedWork_Stat_ColonistsTip>숨겨진 정착민을 포함해 작업 탭에 표시되는 전체 인원입니다.</UIRethemedWork_Stat_ColonistsTip>
+  <UIRethemedWork_Stat_Templates>작업 구성 배정됨</UIRethemedWork_Stat_Templates>
+  <UIRethemedWork_Stat_TemplatesTip>작업 구성을 배정받은 정착민입니다.</UIRethemedWork_Stat_TemplatesTip>
+  <UIRethemedWork_Stat_Uncovered>담당자가 없는 작업</UIRethemedWork_Stat_Uncovered>
+  <UIRethemedWork_Stat_UncoveredNone>수행할 수 있는 작업마다 활성화한 정착민이 있습니다.</UIRethemedWork_Stat_UncoveredNone>
+  <UIRethemedWork_Stat_UncoveredTip>할 수 있는 사람은 있지만 아무도 활성화하지 않은 작업:\n{0}\n\n해당 작업의 열 제목 아래에 빨간 줄이 표시됩니다.</UIRethemedWork_Stat_UncoveredTip>
+  <UIRethemedWork_GroupBy_Kind>유형</UIRethemedWork_GroupBy_Kind>
+  <UIRethemedWork_GroupBy_None>그룹 사용 안 함</UIRethemedWork_GroupBy_None>
+  <UIRethemedWork_GroupBy_Role>작업 구성</UIRethemedWork_GroupBy_Role>
+  <UIRethemedWork_GroupByTip>목록에서 정착민을 어떤 기준으로 묶을지 정합니다.</UIRethemedWork_GroupByTip>
+  <UIRethemedWork_GroupBy_KindTip>정착민, 노예, 손님(난민 포함), 수감자를 각 그룹에 표시합니다.</UIRethemedWork_GroupBy_KindTip>
+  <UIRethemedWork_NoGroup>그룹 없음</UIRethemedWork_NoGroup>
+  <UIRethemedWork_UnnamedGroup>이름 없는 그룹</UIRethemedWork_UnnamedGroup>
+  <UIRethemedWork_GroupBySource>{0} 기준으로 묶기</UIRethemedWork_GroupBySource>
+  <UIRethemedWork_GroupsOnTip>{0}\n\n클릭하면 이전 그룹 분류로 돌아갑니다.</UIRethemedWork_GroupsOnTip>
+  <UIRethemedWork_GroupsOffTip>{0}\n\n클릭하면 이 기준으로 묶습니다. 그룹은 개별적으로 접을 수 있습니다.</UIRethemedWork_GroupsOffTip>
+  <UIRethemedWork_GroupsManyTip>클릭하면 목록의 그룹 분류 기준을 고를 수 있습니다.</UIRethemedWork_GroupsManyTip>
+  <UIRethemedWork_GroupByMenu>정착민 그룹 분류</UIRethemedWork_GroupByMenu>
+  <UIRethemedWork_Sort_JobPriority>{0}: 우선순위</UIRethemedWork_Sort_JobPriority>
+  <UIRethemedWork_Sort_JobPriorityTip>{0} 작업의 우선순위가 높은 사람, 작업을 끈 사람, 작업을 할 수 없는 사람 순으로 정렬합니다.</UIRethemedWork_Sort_JobPriorityTip>
+  <UIRethemedWork_Sort_Jobs>켜진 작업 수</UIRethemedWork_Sort_Jobs>
+  <UIRethemedWork_Sort_JobSkill>{0}: 기술</UIRethemedWork_Sort_JobSkill>
+  <UIRethemedWork_Sort_JobSkillTip>{0} 작업의 기술이 높은 사람부터 표시합니다.</UIRethemedWork_Sort_JobSkillTip>
+  <UIRethemedWork_Sort_JobsTip>켜진 작업이 많은 사람부터 표시합니다.</UIRethemedWork_Sort_JobsTip>
+  <UIRethemedWork_Sort_Name>이름</UIRethemedWork_Sort_Name>
+  <UIRethemedWork_Sort_Role>작업 구성</UIRethemedWork_Sort_Role>
+  <UIRethemedWork_Sort_Usual>기본 순서</UIRethemedWork_Sort_Usual>
+  <UIRethemedWork_Sort_UsualTip>정착민 막대와 같은 순서입니다.</UIRethemedWork_Sort_UsualTip>
+  <UIRethemedWork_SortButtonTip>{0}, {1} 기준으로 정렬하고 {2} 기준으로 그룹을 나눴습니다. 작업 열 제목을 클릭하면 해당 작업 기준으로 정렬합니다.</UIRethemedWork_SortButtonTip>
+  <UIRethemedWork_SortMenu>정착민 정렬</UIRethemedWork_SortMenu>
+  <UIRethemedWork_Chip_Changed>변경됨</UIRethemedWork_Chip_Changed>
+  <UIRethemedWork_Chip_ChangedTip>작업 구성을 배정받은 뒤 우선순위가 바뀐 정착민입니다.</UIRethemedWork_Chip_ChangedTip>
+  <UIRethemedWork_Chip_NoTemplate>작업 구성 없음</UIRethemedWork_Chip_NoTemplate>
+  <UIRethemedWork_Chip_NoTemplateTip>작업 구성을 배정받지 않은 정착민입니다.</UIRethemedWork_Chip_NoTemplateTip>
+  <UIRethemedWork_Chip_PickedOnly>선택한 인원만</UIRethemedWork_Chip_PickedOnly>
+  <UIRethemedWork_Chip_PickedOnlyTip>한꺼번에 몇 명씩 작업을 설정할 수 있도록 선택한 정착민만 표시합니다.</UIRethemedWork_Chip_PickedOnlyTip>
+  <UIRethemedWork_Chip_ShowHidden>숨긴 인원 표시</UIRethemedWork_Chip_ShowHidden>
+  <UIRethemedWork_Chip_ShowHiddenTip>숨김 설정을 유지한 채 숨긴 정착민을 잠시 표시합니다.</UIRethemedWork_Chip_ShowHiddenTip>
+  <UIRethemedWork_Filters>필터</UIRethemedWork_Filters>
+  <UIRethemedWork_Group_Focus>대상</UIRethemedWork_Group_Focus>
+  <UIRethemedWork_Group_Kinds>유형</UIRethemedWork_Group_Kinds>
+  <UIRethemedWork_Group_Templates>작업 구성</UIRethemedWork_Group_Templates>
+  <UIRethemedWork_Kind_Colonist>정착민</UIRethemedWork_Kind_Colonist>
+  <UIRethemedWork_Kind_ColonistTip>소속 정착민입니다.</UIRethemedWork_Kind_ColonistTip>
+  <UIRethemedWork_Kind_Guest>손님</UIRethemedWork_Kind_Guest>
+  <UIRethemedWork_Kind_GuestTip>난민 등 임무 때문에 한동안 머물며 작업하는 인원입니다.</UIRethemedWork_Kind_GuestTip>
+  <UIRethemedWork_Kind_Prisoner>수감자</UIRethemedWork_Kind_Prisoner>
+  <UIRethemedWork_Kind_PrisonerTip>모드로 작업을 할 수 있게 된 소속 수감자입니다.</UIRethemedWork_Kind_PrisonerTip>
+  <UIRethemedWork_Kind_Slave>노예</UIRethemedWork_Kind_Slave>
+  <UIRethemedWork_Kind_SlaveTip>소속 노예입니다.</UIRethemedWork_Kind_SlaveTip>
+  <UIRethemedWork_NoTemplate>작업 구성 없음</UIRethemedWork_NoTemplate>
+  <UIRethemedWork_ResetFilters>필터 초기화</UIRethemedWork_ResetFilters>
+  <UIRethemedWork_ResetFiltersTip>검색과 모든 필터를 지우고 숨긴 인원을 모두 표시합니다.</UIRethemedWork_ResetFiltersTip>
+  <UIRethemedWork_TemplateChipTip>{0} 작업 구성을 따르는 정착민입니다.</UIRethemedWork_TemplateChipTip>
+  <UIRethemedWork_Unhide>숨긴 정착민 {0}명 다시 표시</UIRethemedWork_Unhide>
+  <UIRethemedWork_UnhideTip>숨긴 정착민을 모두 다시 표시합니다.</UIRethemedWork_UnhideTip>
+  <UIRethemedWork_CopyOf>{0} (사본)</UIRethemedWork_CopyOf>
+  <UIRethemedWork_Delete>삭제</UIRethemedWork_Delete>
+  <UIRethemedWork_DeleteConfirm>{0} 작업 구성을 삭제할까요? 이 구성을 따르던 정착민의 우선순위는 유지됩니다.</UIRethemedWork_DeleteConfirm>
+  <UIRethemedWork_DeleteTip>직접 만든 이 작업 구성을 삭제합니다. 이 구성을 따르던 정착민의 우선순위는 유지됩니다.</UIRethemedWork_DeleteTip>
+  <UIRethemedWork_Duplicate>복제</UIRethemedWork_Duplicate>
+  <UIRethemedWork_DuplicateTip>이 작업 구성을 바탕으로 새 구성을 만듭니다.</UIRethemedWork_DuplicateTip>
+  <UIRethemedWork_Edit>편집</UIRethemedWork_Edit>
+  <UIRethemedWork_EditTip>이름, 아이콘, 우선순위를 바꿉니다. 이 구성을 그대로 따르는 정착민의 설정에도 반영됩니다.</UIRethemedWork_EditTip>
+  <UIRethemedWork_FitMany>평균 적합도 {0}</UIRethemedWork_FitMany>
+  <UIRethemedWork_FitMore>외 {0}명</UIRethemedWork_FitMore>
+  <UIRethemedWork_FitOne>적합도 {0}</UIRethemedWork_FitOne>
+  <UIRethemedWork_FitTip>{0}의 {1} 작업 구성 적합도: {2}. 우선 처리하도록 설정된 작업의 기술을 기준으로 계산합니다. 열정이 있으면 점수가 높아지고, 할 수 없는 작업이 있으면 점수가 낮아집니다. 자동 배정은 각 정착민에게 가장 적합한 작업 구성을 배정합니다.</UIRethemedWork_FitTip>
+  <UIRethemedWork_GiveTo>{0}에게 배정</UIRethemedWork_GiveTo>
+  <UIRethemedWork_GiveToTip>{1}에게 {0} 작업 구성을 배정하고, 할 수 있는 모든 작업의 우선순위를 구성에 맞춥니다.</UIRethemedWork_GiveToTip>
+  <UIRethemedWork_HideTemplate>숨기기</UIRethemedWork_HideTemplate>
+  <UIRethemedWork_HideTemplateTip>메뉴와 자동 배정에서 숨깁니다. 이곳에는 흐리게 남으므로 다시 표시할 수 있습니다.</UIRethemedWork_HideTemplateTip>
+  <UIRethemedWork_NewTemplate>새 작업 구성</UIRethemedWork_NewTemplate>
+  <UIRethemedWork_NewTemplateName>새 작업 구성</UIRethemedWork_NewTemplateName>
+  <UIRethemedWork_NewTemplateTip>직접 사용할 작업 구성을 만듭니다. 작업 구성은 모드 설정에 저장되므로 모든 게임에서 사용할 수 있습니다.</UIRethemedWork_NewTemplateTip>
+  <UIRethemedWork_NoTemplates>작업 구성이 없습니다. 위의 + 버튼으로 만드세요.</UIRethemedWork_NoTemplates>
+  <UIRethemedWork_ResetConfirm>{0} 작업 구성을 기본값으로 되돌릴까요? 지금까지 바꾼 내용은 사라집니다.</UIRethemedWork_ResetConfirm>
+  <UIRethemedWork_ResetTemplate>초기화</UIRethemedWork_ResetTemplate>
+  <UIRethemedWork_ResetTemplateNoneTip>이미 기본 설정입니다.</UIRethemedWork_ResetTemplateNoneTip>
+  <UIRethemedWork_ResetTemplateTip>바꾼 내용을 지우고 기본값으로 되돌립니다.</UIRethemedWork_ResetTemplateTip>
+  <UIRethemedWork_ShowTemplate>표시</UIRethemedWork_ShowTemplate>
+  <UIRethemedWork_ShowTemplateTip>메뉴와 자동 배정에 다시 표시합니다.</UIRethemedWork_ShowTemplateTip>
+  <UIRethemedWork_TemplateCardTip>클릭하면 구성에 들어 있는 작업, 적합한 정착민, 사용 가능한 기능을 볼 수 있습니다.</UIRethemedWork_TemplateCardTip>
+  <UIRethemedWork_TemplateFits>적합도</UIRethemedWork_TemplateFits>
+  <UIRethemedWork_TemplateFitsTip>일괄 변경 대상인 각 정착민의 적합도를 높은 순으로 표시합니다. 클릭하면 접습니다.</UIRethemedWork_TemplateFitsTip>
+  <UIRethemedWork_TemplateHidden>숨겨짐</UIRethemedWork_TemplateHidden>
+  <UIRethemedWork_TemplateJobs>작업</UIRethemedWork_TemplateJobs>
+  <UIRethemedWork_TemplateJobsTip>켜는 작업을 우선순위별로 한 줄씩 표시합니다. 먼저 처리하는 작업부터 나옵니다. 클릭하면 접습니다.</UIRethemedWork_TemplateJobsTip>
+  <UIRethemedWork_TemplateNoJobs>켜는 작업이 없습니다.</UIRethemedWork_TemplateNoJobs>
+  <UIRethemedWork_TemplateOf>{0}의 작업</UIRethemedWork_TemplateOf>
+  <UIRethemedWork_Templates>작업 구성</UIRethemedWork_Templates>
+  <UIRethemedWork_Unnamed>이름 없음</UIRethemedWork_Unnamed>
+  <UIRethemedWork_AutoAllowed>자동 배정에 사용</UIRethemedWork_AutoAllowed>
+  <UIRethemedWork_AutoAllowedTip>자동 배정으로 이 작업 구성을 정착민에게 줄 수 있는지 정합니다. 누구나 쓸 예비 구성처럼 직접 배정하려는 구성은 끄세요.</UIRethemedWork_AutoAllowedTip>
+  <UIRethemedWork_CancelTip>모든 변경을 저장하지 않고 닫습니다.</UIRethemedWork_CancelTip>
+  <UIRethemedWork_CopyFrom>{0}의 설정 복사</UIRethemedWork_CopyFrom>
+  <UIRethemedWork_CopyFromTip>모든 작업을 {0}의 현재 우선순위에 맞춥니다.</UIRethemedWork_CopyFromTip>
+  <UIRethemedWork_EditorHint>1이 가장 먼저, {0}(이)가 가장 나중입니다. 우선순위가 같은 작업은 게임 순서를 따라 여기 표시된 위에서 아래로 진행합니다.</UIRethemedWork_EditorHint>
+  <UIRethemedWork_EditTemplateTitle>작업 구성 편집</UIRethemedWork_EditTemplateTitle>
+  <UIRethemedWork_NewTemplateTitle>새 작업 구성</UIRethemedWork_NewTemplateTitle>
+  <UIRethemedWork_Save>저장</UIRethemedWork_Save>
+  <UIRethemedWork_SaveNoName>먼저 이름을 입력하세요.</UIRethemedWork_SaveNoName>
+  <UIRethemedWork_SaveTip>작업 구성을 저장합니다. 이 구성을 그대로 따르는 정착민에게 변경 사항이 적용됩니다. 직접 변경한 정착민은 개별 설정을 유지합니다.</UIRethemedWork_SaveTip>
+  <UIRethemedWork_TemplateDescriptionHint>간단한 설명(선택 사항)</UIRethemedWork_TemplateDescriptionHint>
+  <UIRethemedWork_TemplateIcon>아이콘</UIRethemedWork_TemplateIcon>
+  <UIRethemedWork_TemplateIconTip>클릭하면 다른 아이콘을 선택할 수 있습니다.</UIRethemedWork_TemplateIconTip>
+  <UIRethemedWork_TemplateNameHint>이름</UIRethemedWork_TemplateNameHint>
+  <UIRethemedWork_Settings_DefaultPriority>기본 우선순위</UIRethemedWork_Settings_DefaultPriority>
+  <UIRethemedWork_Settings_DefaultPriorityTip>수동 우선순위를 끈 상태에서 클릭해 작업을 켤 때나 새 정착민이 합류할 때 적용하는 우선순위입니다. 열정이 있는 작업은 아래 설정을 따릅니다. 기본 게임은 4단계 중 3입니다. 수동 우선순위를 켜면 기본 게임과 마찬가지로 빈 칸을 왼쪽 클릭할 때 가장 낮은 우선순위를, 오른쪽 클릭할 때 1을 적용합니다.</UIRethemedWork_Settings_DefaultPriorityTip>
+  <UIRethemedWork_Settings_BurningStart>큰 열정</UIRethemedWork_Settings_BurningStart>
+  <UIRethemedWork_Settings_BurningStartTip>새 정착민이 해당 기술에 큰 열정을 보일 때 처음 적용할 작업 우선순위입니다. 해당 작업을 더 먼저 하게 할 수 있습니다. 게임이 처음부터 켠 작업에만 적용합니다. 모드에서 추가한 열정은 학습 속도로 판단합니다.</UIRethemedWork_Settings_BurningStartTip>
+  <UIRethemedWork_Settings_InterestedStart>열정 있음</UIRethemedWork_Settings_InterestedStart>
+  <UIRethemedWork_Settings_InterestedStartTip>새 정착민이 해당 기술에 열정을 보일 때 처음 적용할 작업 우선순위입니다. 게임이 처음부터 켠 작업에만 적용합니다. 모드에서 추가한 열정은 학습 속도로 판단합니다.</UIRethemedWork_Settings_InterestedStartTip>
+  <UIRethemedWork_Settings_Filters>필터 패널</UIRethemedWork_Settings_Filters>
+  <UIRethemedWork_Settings_FiltersTip>탭 왼쪽에 필터를 표시합니다. 창이 너무 좁으면 패널이 자동으로 사라집니다.</UIRethemedWork_Settings_FiltersTip>
+  <UIRethemedWork_Settings_MaxPriority>가장 낮은 우선순위</UIRethemedWork_Settings_MaxPriority>
+  <UIRethemedWork_Settings_MaxPriorityTip>우선순위의 단계 수입니다. 기본 게임의 4부터 {0}까지 지정할 수 있습니다. 단계 수를 바꾸면 현재 게임의 모든 정착민에게 기존 순서를 유지한 채 새 단계를 적용합니다. 예를 들어 4단계 중 4는 9단계 중 9가 됩니다. 단계 수가 다른 저장 파일은 불러올 때 변환합니다.</UIRethemedWork_Settings_MaxPriorityTip>
+  <UIRethemedWork_Settings_OtherMods>다른 모드에서 기본 작업 탭을 패치합니다: {0}. 테마가 계속 적용되므로 해당 모드에서 작업 탭에 추가한 기능이 표시되지 않을 수 있습니다. 테마가 적용된 작업 탭을 끄면 기본 작업 탭을 볼 수 있습니다.</UIRethemedWork_Settings_OtherMods>
+  <UIRethemedWork_Settings_Priorities>우선순위</UIRethemedWork_Settings_Priorities>
+  <UIRethemedWork_Settings_TabName>작업 탭</UIRethemedWork_Settings_TabName>
+  <UIRethemedWork_Settings_Templates>작업 구성 패널</UIRethemedWork_Settings_Templates>
+  <UIRethemedWork_Settings_TemplatesTip>탭 오른쪽에 작업 구성을 표시합니다. 패널을 꺼도 일괄 변경 표시줄의 메뉴에서 작업 구성을 사용할 수 있습니다.</UIRethemedWork_Settings_TemplatesTip>
+  <UIRethemedWork_Settings_WorkTab>작업 탭에 테마 적용</UIRethemedWork_Settings_WorkTab>
+  <UIRethemedWork_Settings_Crosshair>십자 강조</UIRethemedWork_Settings_Crosshair>
+  <UIRethemedWork_Settings_CrosshairTip>표에서 마우스 아래의 행과 열을 밝힙니다. 어느 정착민의 어떤 작업 칸인지 쉽게 볼 수 있습니다.</UIRethemedWork_Settings_CrosshairTip>
+  <UIRethemedWork_Settings_MarkSelected>지도에서 선택된 인원 강조</UIRethemedWork_Settings_MarkSelected>
+  <UIRethemedWork_Settings_MarkSelectedTip>지도에서 선택한 정착민의 행을 밝히고, 목록을 열 때 해당 행까지 자동으로 스크롤합니다.</UIRethemedWork_Settings_MarkSelectedTip>
+  <UIRethemedWork_Settings_MarkDoing>현재 작업 강조</UIRethemedWork_Settings_MarkDoing>
+  <UIRethemedWork_Settings_MarkDoingTip>각 정착민이 지금 하는 작업 칸에 초록색 테두리를 표시하고 카드에 현재 행동을 적습니다. 각 행동이 어느 작업 유형에 속하는지 알 수 있습니다.</UIRethemedWork_Settings_MarkDoingTip>
+  <UIRethemedWork_Settings_BoldHeadings>작업 유형 이름을 굵게</UIRethemedWork_Settings_BoldHeadings>
+  <UIRethemedWork_Settings_BoldHeadingsTip>작업 유형 이름을 열 제목에 굵게 표시해 세부 작업과 쉽게 구별하게 합니다. 세부 작업 이름은 보통 굵기로 표시합니다.</UIRethemedWork_Settings_BoldHeadingsTip>
+  <UIRethemedWork_Settings_HideCantDo>할 수 없는 작업 숨기기</UIRethemedWork_Settings_HideCantDo>
+  <UIRethemedWork_Settings_HideCantDoTip>특성, 출신 배경, 나이 때문에 정착민이 해당 작업을 전혀 할 수 없으면 칸을 비워 둡니다. 마우스를 올리면 사유를 볼 수 있습니다. 끄면 칸에 빗금을 표시합니다.</UIRethemedWork_Settings_HideCantDoTip>
+  <UIRethemedWork_DoingNow>현재 행동: {0}</UIRethemedWork_DoingNow>
+  <UIRethemedWork_Settings_WheelSteps>휠로 우선순위 변경</UIRethemedWork_Settings_WheelSteps>
+  <UIRethemedWork_Settings_WheelStepsTip>우선순위 칸에 마우스를 올리고 휠을 굴려 설정합니다. 위로 굴리면 1까지 순서를 앞당기고, 아래로 굴리면 순서를 늦추다가 마지막 단계에서 작업을 끕니다. 다른 곳에서는 휠로 목록을 스크롤합니다. Shift를 누른 채 휠을 굴리면 작업 열을 좌우로 스크롤합니다.\n\n끄면 어디서나 휠로 목록을 스크롤하고, Ctrl을 누른 채 휠을 굴려 칸을 변경합니다.</UIRethemedWork_Settings_WheelStepsTip>
+  <UIRethemedWork_Settings_NumberKeys>숫자 키로 우선순위 변경</UIRethemedWork_Settings_NumberKeys>
+  <UIRethemedWork_Settings_NumberKeysTip>우선순위 칸에 마우스를 올린 상태에서 1~9를 누르면 순위를 설정합니다. 0, Delete, Backspace를 누르면 작업을 끕니다.\n\n끄면 숫자 키가 게임의 기본 단축키로 작동합니다.</UIRethemedWork_Settings_NumberKeysTip>
+  <UIRethemedWork_Settings_PriorityColours>우선순위 색상</UIRethemedWork_Settings_PriorityColours>
+  <UIRethemedWork_Settings_PriorityColoursTip>칸의 숫자에 쓸 색입니다. 테마에 관계없이 게임의 기본 색상인 초록색(1), 노란색, 황갈색, 회색(마지막) 순으로 이어집니다. 1~4단계에서는 게임과 같으며, 단계 수가 많으면 같은 색을 전체 범위에 나눠 적용합니다. 게임과 같이 기술에 따라 칸의 색이 바뀌며, 체크 표시는 항상 흰색입니다.</UIRethemedWork_Settings_PriorityColoursTip>
+  <UIRethemedWork_PriorityColours_Single>공통 색상</UIRethemedWork_PriorityColours_Single>
+  <UIRethemedWork_PriorityColours_SingleNote>모든 작업에 아래에서 고른 최고 순위 색부터 노란색과 황갈색을 거쳐 최저 순위 색까지 적용</UIRethemedWork_PriorityColours_SingleNote>
+  <UIRethemedWork_PriorityColours_Column>열별 색상</UIRethemedWork_PriorityColours_Column>
+  <UIRethemedWork_PriorityColours_ColumnNote>작업마다 해당 열의 색을 더 밝게 적용합니다. 열에 색을 지정하지 않으면 공통 색상을 씁니다.</UIRethemedWork_PriorityColours_ColumnNote>
+  <UIRethemedWork_Settings_HighColour>최고 순위(우선순위 1)</UIRethemedWork_Settings_HighColour>
+  <UIRethemedWork_Settings_HighColourTip>우선순위 1의 색입니다. 게임의 노란색과 황갈색을 거쳐 마지막 순위의 색으로 이어집니다. 공통 색상에서는 모든 작업에, 열별 색상에서는 열에 색을 지정하지 않은 작업에 적용합니다.</UIRethemedWork_Settings_HighColourTip>
+  <UIRethemedWork_Settings_LowColour>최저 순위(우선순위 {0})</UIRethemedWork_Settings_LowColour>
+  <UIRethemedWork_Settings_LowColourTip>마지막 우선순위의 색입니다. 중간 단계는 최고 순위의 색에서 게임의 노란색과 황갈색을 거쳐 이 색으로 이어집니다. 열별 색상에서도 마지막 단계에 이 색을 씁니다.</UIRethemedWork_Settings_LowColourTip>
+  <UIRethemedWork_DefaultColour>기본값</UIRethemedWork_DefaultColour>
+  <UIRethemedWork_PickHighColour>최고 우선순위 색상</UIRethemedWork_PickHighColour>
+  <UIRethemedWork_PickLowColour>최저 우선순위 색상</UIRethemedWork_PickLowColour>
+  <UIRethemedWork_ResetColours>색상 초기화</UIRethemedWork_ResetColours>
+  <UIRethemedWork_ResetColoursTip>최고·최저 우선순위 색상을 기본값으로 되돌립니다.</UIRethemedWork_ResetColoursTip>
+  <UIRethemedWork_ResetColoursNone>이미 기본 색상입니다.</UIRethemedWork_ResetColoursNone>
+  <UIRethemedWork_ResetColoursConfirm>최고·최저 우선순위 색상을 기본값으로 되돌릴까요? 직접 고른 색상이 사라집니다.</UIRethemedWork_ResetColoursConfirm>
+  <UIRethemedWork_Settings_ConfirmBulk>일괄 변경 전 확인</UIRethemedWork_Settings_ConfirmBulk>
+  <UIRethemedWork_Settings_ConfirmBulkTip>작업 구성 배정, 자동 배정, 붙여넣기, 기존 구성 복원, 모든 작업의 순위 조정 또는 끄기, 열 제목 메뉴로 여러 정착민의 작업을 바꾸기 전에 확인합니다. 초기화할 때는 항상 확인합니다. 선택한 인원의 일괄 설정 행에서 바꿀 때는 즉시 적용되며, Ctrl+Z로 되돌릴 수 있습니다.</UIRethemedWork_Settings_ConfirmBulkTip>
+  <UIRethemedWork_ConfirmTemplate>{1}에게 {0} 작업 구성을 배정할까요? 기존 작업 구성과 우선순위가 이 구성의 값으로 교체됩니다.</UIRethemedWork_ConfirmTemplate>
+  <UIRethemedWork_ConfirmAuto>{0}에게 작업 구성을 자동 배정할까요? 각 정착민에게 가장 알맞은 작업 구성이 배정되며 현재 우선순위가 교체됩니다.</UIRethemedWork_ConfirmAuto>
+  <UIRethemedWork_ConfirmBackToTemplate>{0}에게 {1} 구성을 복원할까요? 그동안 직접 바꾼 내용이 사라집니다.</UIRethemedWork_ConfirmBackToTemplate>
+  <UIRethemedWork_ConfirmBackToTemplates>{0}에게 각자의 작업 구성을 복원할까요? 그동안 직접 바꾼 내용이 사라집니다.</UIRethemedWork_ConfirmBackToTemplates>
+  <UIRethemedWork_ConfirmEverySooner>{0}의 모든 작업을 한 단계 앞당길까요?</UIRethemedWork_ConfirmEverySooner>
+  <UIRethemedWork_ConfirmEveryLater>{0}의 모든 작업을 한 단계 미룰까요?</UIRethemedWork_ConfirmEveryLater>
+  <UIRethemedWork_ConfirmEveryOff>{0}의 모든 작업을 끌까요? 현재 우선순위 설정이 사라집니다.</UIRethemedWork_ConfirmEveryOff>
+  <UIRethemedWork_ConfirmPaste>{0}에게 복사한 우선순위를 붙여 넣을까요? 현재 설정을 덮어씁니다.</UIRethemedWork_ConfirmPaste>
+  <UIRethemedWork_ConfirmTakeOff>{0}에게 배정된 작업 구성을 제거할까요? 현재 우선순위는 유지됩니다.</UIRethemedWork_ConfirmTakeOff>
+  <UIRethemedWork_ConfirmSetJob>{2}의 {0} 작업을 {1}(으)로 설정할까요?</UIRethemedWork_ConfirmSetJob>
+  <UIRethemedWork_ConfirmJobSooner>{1}의 {0} 작업을 한 단계 앞당길까요?</UIRethemedWork_ConfirmJobSooner>
+  <UIRethemedWork_ConfirmJobLater>{1}의 {0} 작업을 한 단계 미룰까요?</UIRethemedWork_ConfirmJobLater>
+  <UIRethemedWork_TemplateOwn>직접 만든 작업 구성</UIRethemedWork_TemplateOwn>
+  <UIRethemedWork_TemplateBuiltIn>모드에 포함된 작업 구성</UIRethemedWork_TemplateBuiltIn>
+  <UIRethemedWork_TrayOnIt>배정된 인원</UIRethemedWork_TrayOnIt>
+  <UIRethemedWork_TrayOnItTip>정착민 {0}명에게 이 작업 구성이 배정되어 있습니다.</UIRethemedWork_TrayOnItTip>
+  <UIRethemedWork_TrayChanged>직접 변경됨</UIRethemedWork_TrayChanged>
+  <UIRethemedWork_TrayChangedTip>구성을 배정한 뒤 직접 변경된 정착민이 {0}명 있습니다. 태그에 연필 표시가 붙습니다. 클릭하면 우선순위를 작업 구성의 값으로 되돌립니다.</UIRethemedWork_TrayChangedTip>
+  <UIRethemedWork_TemplateColour>색상</UIRethemedWork_TemplateColour>
+  <UIRethemedWork_TemplateColourTip>작업 구성의 카드, 태그, 그룹에 적용되는 색입니다.</UIRethemedWork_TemplateColourTip>
+  <UIRethemedWork_PickTemplateColour>{0}의 색상</UIRethemedWork_PickTemplateColour>
+  <UIRethemedWork_PickIcon>{0}의 아이콘</UIRethemedWork_PickIcon>
+  <UIRethemedWork_IconPage_Icons>아이콘</UIRethemedWork_IconPage_Icons>
+  <UIRethemedWork_IconPage_IconsTip>UI Rethemed - Core의 모든 아이콘입니다.</UIRethemedWork_IconPage_IconsTip>
+  <UIRethemedWork_IconPage_Jobs>작업과 기술</UIRethemedWork_IconPage_Jobs>
+  <UIRethemedWork_IconPage_JobsTip>다른 모드가 추가한 것을 포함해 작업과 기술의 아이콘을 표시합니다.</UIRethemedWork_IconPage_JobsTip>
+  <UIRethemedWork_IconPage_Buildings>건물</UIRethemedWork_IconPage_Buildings>
+  <UIRethemedWork_IconPage_BuildingsTip>건설할 수 있는 물건을 각자의 모습으로 표시합니다. 예를 들어 요리사에게는 스토브, 연구원에게는 연구 작업대를 쓸 수 있습니다.</UIRethemedWork_IconPage_BuildingsTip>
+  <UIRethemedWork_IconSearchHint>아이콘 검색...</UIRethemedWork_IconSearchHint>
+  <UIRethemedWork_IconSkill>{0} (기술)</UIRethemedWork_IconSkill>
+  <UIRethemedWork_NoIcons>검색어에 맞는 아이콘이 없습니다.</UIRethemedWork_NoIcons>
+  <UIRethemedWork_UseDefaultIcon>기본 아이콘 사용</UIRethemedWork_UseDefaultIcon>
+  <UIRethemedWork_UseDefaultIconTip>기본 아이콘으로 되돌립니다.</UIRethemedWork_UseDefaultIconTip>
+  <UIRethemedWork_UseDefaultIconNone>이미 기본 아이콘을 사용 중입니다.</UIRethemedWork_UseDefaultIconNone>
+  <UIRethemedWork_Settings_PrioritiesSummary>1~{0}, 새 작업은 {1}</UIRethemedWork_Settings_PrioritiesSummary>
+  <UIRethemedWork_Settings_Colours>우선순위 색상</UIRethemedWork_Settings_Colours>
+  <UIRethemedWork_Settings_Table>표</UIRethemedWork_Settings_Table>
+  <UIRethemedWork_Settings_Panels>패널</UIRethemedWork_Settings_Panels>
+  <UIRethemedWork_Settings_PanelsSummary>{1}명 중 {0}명 표시</UIRethemedWork_Settings_PanelsSummary>
+  <UIRethemedWork_Settings_Window>창</UIRethemedWork_Settings_Window>
+  <UIRethemedWork_Settings_WindowSummary>{0} × {1}</UIRethemedWork_Settings_WindowSummary>
+  <UIRethemedWork_Settings_WindowFitSummary>{0} × 정착민 수에 맞춤</UIRethemedWork_Settings_WindowFitSummary>
+  <UIRethemedWork_Settings_FitToColonists>높이를 정착민 수에 맞춤</UIRethemedWork_Settings_FitToColonists>
+  <UIRethemedWork_Settings_FitToColonistsTip>게임의 기본 작업 탭처럼 정착민 목록에 필요한 높이만큼만 작업 탭을 표시합니다. 하단 메뉴 막대에 붙으며, 정착민이 합류하면 위로 커지고 떠나면 줄어듭니다. 위에서 지정한 높이까지 커지며 그 이상은 목록을 스크롤합니다.\n\n검색, 필터, 그룹 접기로는 높이가 바뀌지 않아 마우스 아래 항목이 갑자기 움직이지 않습니다.</UIRethemedWork_Settings_FitToColonistsTip>
+  <UIRethemedWork_Settings_Headings>작업 열 제목</UIRethemedWork_Settings_Headings>
+  <UIRethemedWork_Settings_HeadingsTip>작업 열 위에 이름을 표시하는 방식을 정합니다.</UIRethemedWork_Settings_HeadingsTip>
+  <UIRethemedWork_Headings_Classic>기본형</UIRethemedWork_Headings_Classic>
+  <UIRethemedWork_Headings_ClassicNote>게임 기본 표시처럼 이름을 두 줄에 걸쳐 표시</UIRethemedWork_Headings_ClassicNote>
+  <UIRethemedWork_Headings_Slanted>기울임</UIRethemedWork_Headings_Slanted>
+  <UIRethemedWork_Headings_SlantedNote>오른쪽 위로 기울여 이름 표시</UIRethemedWork_Headings_SlantedNote>
+  <UIRethemedWork_Headings_Vertical>세로</UIRethemedWork_Headings_Vertical>
+  <UIRethemedWork_Headings_VerticalNote>아래에서 위로 이름을 읽는 가장 좁은 표시 방식</UIRethemedWork_Headings_VerticalNote>
+  <UIRethemedWork_Headings_Icons>아이콘</UIRethemedWork_Headings_Icons>
+  <UIRethemedWork_Headings_IconsNote>작업 아이콘을 큰 칸에 표시하고 마우스를 올리면 이름 표시</UIRethemedWork_Headings_IconsNote>
+  <UIRethemedWork_Columns>작업 열</UIRethemedWork_Columns>
+  <UIRethemedWork_ColumnsHint>작업 탭에 왼쪽부터 나오는 작업 목록입니다. 행의 손잡이를 드래그하거나 화살표를 눌러 위치를 바꾸고, 아이콘으로 이미지를 바꾸고, 색상환으로 열을 물들이고, 눈 아이콘으로 열을 숨깁니다. 작업의 표시 순서만 바뀝니다. 우선순위가 같으면 정착민은 게임의 기본 작업 순서를 따릅니다. 숨긴 작업도 우선순위가 유지되어 정착민이 계속 수행합니다. 다른 모드가 추가한 작업도 이곳에 자동으로 표시됩니다.</UIRethemedWork_ColumnsHint>
+  <UIRethemedWork_ResetColumns>작업 열 초기화</UIRethemedWork_ResetColumns>
+  <UIRethemedWork_ResetColumnsTip>모든 작업을 게임의 기본 순서와 아이콘으로 복원하고, 색상을 없애고, 화면에 다시 표시합니다.</UIRethemedWork_ResetColumnsTip>
+  <UIRethemedWork_ResetColumnsNone>이미 모든 열이 게임의 기본 순서대로 표시되며 지정한 색상이 없습니다.</UIRethemedWork_ResetColumnsNone>
+  <UIRethemedWork_ResetColumnsConfirm>모든 작업을 게임의 기본 순서로 되돌리고, 색상을 지우고, 화면에 다시 표시할까요? 지정한 순서와 아이콘, 색상, 숨김 설정이 사라집니다.</UIRethemedWork_ResetColumnsConfirm>
+  <UIRethemedWork_Drag>드래그</UIRethemedWork_Drag>
+  <UIRethemedWork_DragTip>누른 채 드래그해 작업을 다른 위치로 옮깁니다.</UIRethemedWork_DragTip>
+  <UIRethemedWork_MoveLeft>왼쪽으로 이동</UIRethemedWork_MoveLeft>
+  <UIRethemedWork_MoveLeftTip>탭에서 왼쪽으로 한 칸 옮깁니다. Ctrl을 누른 채 클릭하면 맨 앞으로 옮깁니다.</UIRethemedWork_MoveLeftTip>
+  <UIRethemedWork_MoveRight>오른쪽으로 이동</UIRethemedWork_MoveRight>
+  <UIRethemedWork_MoveRightTip>탭에서 오른쪽으로 한 칸 옮깁니다. Ctrl을 누른 채 클릭하면 맨 뒤로 옮깁니다.</UIRethemedWork_MoveRightTip>
+  <UIRethemedWork_HideColumn>숨기기</UIRethemedWork_HideColumn>
+  <UIRethemedWork_ShowColumn>표시</UIRethemedWork_ShowColumn>
+  <UIRethemedWork_ChangeJobIcon>아이콘 변경</UIRethemedWork_ChangeJobIcon>
+  <UIRethemedWork_ChangeJobIconTip>{0}의 이미지를 고릅니다. 일반 아이콘, 작업이나 기술의 아이콘, 건설할 수 있는 물건의 이미지를 사용할 수 있습니다. 고른 아이콘은 열 제목의 아이콘 표시 방식, 정착민 카드, 이 화면에 표시됩니다.</UIRethemedWork_ChangeJobIconTip>
+  <UIRethemedWork_ColumnColour>색상</UIRethemedWork_ColumnColour>
+  <UIRethemedWork_ColumnColourTip>탭에서 작업 열에 색을 입혀 표의 아래쪽까지 따라가기 쉽게 합니다.</UIRethemedWork_ColumnColourTip>
+  <UIRethemedWork_PickColumnColour>{0}의 색상</UIRethemedWork_PickColumnColour>
+  <UIRethemedWork_NoColour>색상 없음</UIRethemedWork_NoColour>
+  <UIRethemedWork_NoColourTip>색상 지정을 해제합니다. 열과 작업 구성은 색이 사라지며, 우선순위 색상은 테마의 기본값으로 돌아갑니다.</UIRethemedWork_NoColourTip>
+  <UIRethemedWork_HideColumnTip>탭에서 작업 열을 표시하거나 숨깁니다. 숨긴 작업의 우선순위는 유지되며 정착민은 해당 작업을 계속 수행합니다.</UIRethemedWork_HideColumnTip>
+  <UIRethemedWork_Card>정착민 카드</UIRethemedWork_Card>
+  <UIRethemedWork_CardTip>한곳에서 {0}의 모든 우선순위를 설정합니다. 다시 클릭하면 닫습니다.</UIRethemedWork_CardTip>
+  <UIRethemedWork_CardLocateTip>탭을 닫고 지도에서 {0}의 위치로 이동합니다.</UIRethemedWork_CardLocateTip>
+  <UIRethemedWork_CardJobs>작업</UIRethemedWork_CardJobs>
+  <UIRethemedWork_CardJobsTip>할 수 있는 모든 작업을 기술 및 우선순위와 함께 표시합니다. 클릭하면 접거나 펼칩니다.</UIRethemedWork_CardJobsTip>
+  <UIRethemedWork_CardNoJobs>할 수 있는 작업이 없습니다.</UIRethemedWork_CardNoJobs>
+  <UIRethemedWork_CardCannot>작업 불가</UIRethemedWork_CardCannot>
+  <UIRethemedWork_CardCannotTip>전혀 할 수 없는 작업입니다. 마우스를 올리면 이유를 볼 수 있습니다. 클릭하면 접거나 펼칩니다.</UIRethemedWork_CardCannotTip>
+  <UIRethemedWork_Help>도움말</UIRethemedWork_Help>
+  <UIRethemedWork_HelpTip>탭에 쓰이는 클릭 동작, 키, 표식을 설명합니다.</UIRethemedWork_HelpTip>
+  <UIRethemedWork_HelpTitle>작업 탭 도움말</UIRethemedWork_HelpTitle>
+  <UIRethemedWork_Help_PageBoxes>작업 칸</UIRethemedWork_Help_PageBoxes>
+  <UIRethemedWork_Help_PageColonists>정착민</UIRethemedWork_Help_PageColonists>
+  <UIRethemedWork_Help_PageJobs>작업</UIRethemedWork_Help_PageJobs>
+  <UIRethemedWork_Help_PageTemplates>작업 구성</UIRethemedWork_Help_PageTemplates>
+  <UIRethemedWork_Help_PageGeneral>일반</UIRethemedWork_Help_PageGeneral>
+  <UIRethemedWork_Help_Controls>마우스와 키보드 조작</UIRethemedWork_Help_Controls>
+  <UIRethemedWork_Help_Marks>화면 표시</UIRethemedWork_Help_Marks>
+  <UIRethemedWork_Help_OnRows>각 행의 기능</UIRethemedWork_Help_OnRows>
+  <UIRethemedWork_Help_Batch>일괄 변경</UIRethemedWork_Help_Batch>
+  <UIRethemedWork_Help_Keys>키</UIRethemedWork_Help_Keys>
+  <UIRethemedWork_Help_Switches>토글</UIRethemedWork_Help_Switches>
+  <UIRethemedWork_Help_Panels>패널</UIRethemedWork_Help_Panels>
+  <UIRethemedWork_Help_FoldTip>클릭하면 접거나 펼칩니다.</UIRethemedWork_Help_FoldTip>
+  <UIRethemedWork_Help_Wheel>휠</UIRethemedWork_Help_Wheel>
+  <UIRethemedWork_Help_CtrlWheel>Ctrl + 휠</UIRethemedWork_Help_CtrlWheel>
+  <UIRethemedWork_Help_BoxLeft>왼쪽 클릭</UIRethemedWork_Help_BoxLeft>
+  <UIRethemedWork_Help_BoxLeftDoes>한 단계 앞당깁니다. 빈 칸은 가장 낮은 순위에서 시작하며 1에서 클릭하면 꺼집니다.</UIRethemedWork_Help_BoxLeftDoes>
+  <UIRethemedWork_Help_BoxRight>오른쪽 클릭</UIRethemedWork_Help_BoxRight>
+  <UIRethemedWork_Help_BoxRightDoes>한 단계 미룹니다. 빈 칸은 1에서 시작하며 가장 낮은 순위에서 클릭하면 꺼집니다.</UIRethemedWork_Help_BoxRightDoes>
+  <UIRethemedWork_Help_BoxNumbers>1~9</UIRethemedWork_Help_BoxNumbers>
+  <UIRethemedWork_Help_BoxNumbersDoes>마우스 아래의 칸에 해당 순위를 적용합니다. 「숫자 키로 우선순위 변경」을 켜야 합니다.</UIRethemedWork_Help_BoxNumbersDoes>
+  <UIRethemedWork_Help_BoxZero>0, Delete 또는 Backspace</UIRethemedWork_Help_BoxZero>
+  <UIRethemedWork_Help_BoxZeroDoes>마우스 아래의 작업을 끕니다.</UIRethemedWork_Help_BoxZeroDoes>
+  <UIRethemedWork_Help_BoxWheelDoes>칸 위에서 휠을 위로 굴리면 순서를 앞당기고 아래로 굴리면 미룹니다. 1에서 멈추며 가장 낮은 순위에서 더 내리면 작업을 끕니다.</UIRethemedWork_Help_BoxWheelDoes>
+  <UIRethemedWork_Help_BoxDrag>드래그</UIRethemedWork_Help_BoxDrag>
+  <UIRethemedWork_Help_BoxDragDoes>드래그하는 경로의 모든 칸에 같은 우선순위를 적용합니다.</UIRethemedWork_Help_BoxDragDoes>
+  <UIRethemedWork_Help_BoxOnOff>수동 우선순위 꺼짐</UIRethemedWork_Help_BoxOnOff>
+  <UIRethemedWork_Help_BoxOnOffDoes>어느 마우스 버튼으로든 클릭해 작업을 켜거나 끕니다.</UIRethemedWork_Help_BoxOnOffDoes>
+  <UIRethemedWork_Help_BoxClock>칸의 시계 클릭</UIRethemedWork_Help_BoxClock>
+  <UIRethemedWork_Help_BoxClockDoes>시간대 표시줄에서 해당 작업의 시간을 선택합니다.</UIRethemedWork_Help_BoxClockDoes>
+  <UIRethemedWork_Help_ScrollAcross>Shift + 휠</UIRethemedWork_Help_ScrollAcross>
+  <UIRethemedWork_Help_ScrollAcrossDoes>작업 열을 좌우로 스크롤합니다.</UIRethemedWork_Help_ScrollAcrossDoes>
+  <UIRethemedWork_Help_Shade>칸의 밝기</UIRethemedWork_Help_Shade>
+  <UIRethemedWork_Help_ShadeDoes>정착민의 작업 기술입니다. 밝을수록 기술이 높습니다.</UIRethemedWork_Help_ShadeDoes>
+  <UIRethemedWork_Help_GoldEdge>금색 테두리</UIRethemedWork_Help_GoldEdge>
+  <UIRethemedWork_Help_GoldEdgeDoes>정착민의 기술이 8 이상입니다. 기술이 높을수록 금색이 진해집니다.</UIRethemedWork_Help_GoldEdgeDoes>
+  <UIRethemedWork_Help_RedEdge>빨간 테두리</UIRethemedWork_Help_RedEdge>
+  <UIRethemedWork_Help_RedEdgeDoes>신체 상태 때문에 당장 작업할 수 없거나, 작업이 켜져 있지만 기술이 2 이하입니다.</UIRethemedWork_Help_RedEdgeDoes>
+  <UIRethemedWork_Help_NumberColour>숫자 색상</UIRethemedWork_Help_NumberColour>
+  <UIRethemedWork_Help_NumberColourDoes>우선순위입니다. 1은 초록색이고, 노란색과 황갈색을 거쳐 최저 순위는 회색입니다.</UIRethemedWork_Help_NumberColourDoes>
+  <UIRethemedWork_Help_Flames>왼쪽 위의 불꽃</UIRethemedWork_Help_Flames>
+  <UIRethemedWork_Help_FlamesDoes>정착민의 해당 작업에 대한 열정입니다.</UIRethemedWork_Help_FlamesDoes>
+  <UIRethemedWork_Help_SkillNumber>오른쪽 아래의 숫자</UIRethemedWork_Help_SkillNumber>
+  <UIRethemedWork_Help_SkillNumberDoes>정착민의 기술 등급입니다. 낮을 때는 빨간색이고, 그 다음은 노란색, 8부터는 초록색입니다. 「기술 등급」을 켜야 합니다.</UIRethemedWork_Help_SkillNumberDoes>
+  <UIRethemedWork_Help_EmptyBox>빈 칸</UIRethemedWork_Help_EmptyBox>
+  <UIRethemedWork_Help_EmptyBoxDoes>정착민이 전혀 할 수 없는 작업입니다. 마우스를 올리면 이유를 볼 수 있습니다.</UIRethemedWork_Help_EmptyBoxDoes>
+  <UIRethemedWork_Help_Hatched>빗금</UIRethemedWork_Help_Hatched>
+  <UIRethemedWork_Help_HatchedDoes>정착민이 전혀 할 수 없는 작업입니다. 마우스를 올리면 이유를 볼 수 있습니다.</UIRethemedWork_Help_HatchedDoes>
+  <UIRethemedWork_Help_RedDot>빨간 점</UIRethemedWork_Help_RedDot>
+  <UIRethemedWork_Help_RedDotDoes>정착민의 사상에서 해당 작업을 꺼립니다.</UIRethemedWork_Help_RedDotDoes>
+  <UIRethemedWork_Help_TaskDot>오른쪽 위의 점</UIRethemedWork_Help_TaskDot>
+  <UIRethemedWork_Help_TaskDotDoes>일부 세부 작업에 별도 우선순위가 지정되어 있습니다.</UIRethemedWork_Help_TaskDotDoes>
+  <UIRethemedWork_Help_BoxTimer>왼쪽 아래의 시계</UIRethemedWork_Help_BoxTimer>
+  <UIRethemedWork_Help_BoxTimerDoes>시간대에 따라 우선순위가 바뀝니다.</UIRethemedWork_Help_BoxTimerDoes>
+  <UIRethemedWork_Help_Ring>칸을 둘러싼 테두리</UIRethemedWork_Help_Ring>
+  <UIRethemedWork_Help_RingDoes>정착민이 지금 하는 작업입니다.</UIRethemedWork_Help_RingDoes>
+  <UIRethemedWork_Help_RowClick>행 클릭</UIRethemedWork_Help_RowClick>
+  <UIRethemedWork_Help_RowClickDoes>해당 정착민만 선택합니다. 이미 선택된 행을 클릭하면 선택을 해제합니다.</UIRethemedWork_Help_RowClickDoes>
+  <UIRethemedWork_Help_RowCtrl>Ctrl + 클릭</UIRethemedWork_Help_RowCtrl>
+  <UIRethemedWork_Help_RowCtrlDoes>해당 정착민을 선택에 추가하거나 뺍니다.</UIRethemedWork_Help_RowCtrlDoes>
+  <UIRethemedWork_Help_RowShift>Shift + 클릭</UIRethemedWork_Help_RowShift>
+  <UIRethemedWork_Help_RowShiftDoes>마지막으로 클릭한 정착민부터 범위 전체를 선택합니다.</UIRethemedWork_Help_RowShiftDoes>
+  <UIRethemedWork_Help_RowDouble>두 번 클릭</UIRethemedWork_Help_RowDouble>
+  <UIRethemedWork_Help_RowDoubleDoes>지도에서 해당 정착민의 위치로 이동합니다.</UIRethemedWork_Help_RowDoubleDoes>
+  <UIRethemedWork_Help_RowRight>이름을 오른쪽 클릭</UIRethemedWork_Help_RowRight>
+  <UIRethemedWork_Help_RowRightDoes>해당 정착민의 메뉴를 엽니다. 작업 구성, 복사와 붙여넣기, 숨기기 등을 사용할 수 있습니다.</UIRethemedWork_Help_RowRightDoes>
+  <UIRethemedWork_Help_RowTick>행 앞의 확인란</UIRethemedWork_Help_RowTick>
+  <UIRethemedWork_Help_RowTickDoes>해당 정착민을 선택합니다. 아래로 드래그하면 여러 명을 선택하며 열 제목의 확인란을 누르면 모두 선택합니다.</UIRethemedWork_Help_RowTickDoes>
+  <UIRethemedWork_Help_RowTag>노란 태그</UIRethemedWork_Help_RowTag>
+  <UIRethemedWork_Help_RowTagDoes>작업 구성을 배정한 뒤 우선순위를 직접 바꾼 상태입니다. 클릭하면 구성의 우선순위를 복원합니다.</UIRethemedWork_Help_RowTagDoes>
+  <UIRethemedWork_Help_RowTagRight>작업 구성 태그를 오른쪽 클릭</UIRethemedWork_Help_RowTagRight>
+  <UIRethemedWork_Help_RowTagRightDoes>작업 구성을 바꾸거나, 현재 설정으로 새 구성을 만들거나, 배정된 구성을 제거합니다.</UIRethemedWork_Help_RowTagRightDoes>
+  <UIRethemedWork_Help_GroupHeading>그룹 제목 클릭</UIRethemedWork_Help_GroupHeading>
+  <UIRethemedWork_Help_GroupHeadingDoes>그룹의 정착민을 접거나 펼칩니다. 작업 열의 인원 수를 클릭하면 그룹 전원의 작업을 설정합니다. 일괄 변경이 켜져 있으면 그룹 확인란으로 전원을 선택합니다.</UIRethemedWork_Help_GroupHeadingDoes>
+  <UIRethemedWork_Help_IconInfo>정보</UIRethemedWork_Help_IconInfo>
+  <UIRethemedWork_Help_IconInfoDoes>게임의 정보 카드를 엽니다.</UIRethemedWork_Help_IconInfoDoes>
+  <UIRethemedWork_Help_IconIdeo>사상</UIRethemedWork_Help_IconIdeo>
+  <UIRethemedWork_Help_IconIdeoDoes>해당 사상을 사상 탭에서 엽니다.</UIRethemedWork_Help_IconIdeoDoes>
+  <UIRethemedWork_Help_IconXeno>인종형</UIRethemedWork_Help_IconXeno>
+  <UIRethemedWork_Help_IconXenoDoes>마우스를 올리면 정착민의 인종형을 볼 수 있습니다.</UIRethemedWork_Help_IconXenoDoes>
+  <UIRethemedWork_Help_IconCopy>복사</UIRethemedWork_Help_IconCopy>
+  <UIRethemedWork_Help_IconCopyDoes>정착민의 우선순위를 복사합니다.</UIRethemedWork_Help_IconCopyDoes>
+  <UIRethemedWork_Help_IconPaste>붙여넣기</UIRethemedWork_Help_IconPaste>
+  <UIRethemedWork_Help_IconPasteDoes>복사한 우선순위를 정착민에게 적용합니다.</UIRethemedWork_Help_IconPasteDoes>
+  <UIRethemedWork_Help_IconCard>정착민 카드</UIRethemedWork_Help_IconCard>
+  <UIRethemedWork_Help_IconCardDoes>한곳에서 정착민의 모든 우선순위를 설정합니다.</UIRethemedWork_Help_IconCardDoes>
+  <UIRethemedWork_Help_BatchRow>일괄 변경 칸</UIRethemedWork_Help_BatchRow>
+  <UIRethemedWork_Help_BatchRowDoes>선택된 사람 전원의 해당 작업을 설정합니다.</UIRethemedWork_Help_BatchRowDoes>
+  <UIRethemedWork_Help_BatchHeading>일괄 변경 제목의 버튼</UIRethemedWork_Help_BatchHeading>
+  <UIRethemedWork_Help_BatchHeadingDoes>선택한 정착민에게 작업 구성을 배정하거나, 자동 배정하거나, 모든 작업을 한꺼번에 바꿉니다.</UIRethemedWork_Help_BatchHeadingDoes>
+  <UIRethemedWork_Help_BatchFold>일괄 변경 제목 클릭</UIRethemedWork_Help_BatchFold>
+  <UIRethemedWork_Help_BatchFoldDoes>작업 칸 행을 접거나 펼칩니다.</UIRethemedWork_Help_BatchFoldDoes>
+  <UIRethemedWork_Help_BatchOwn>각 정착민의 작업 칸</UIRethemedWork_Help_BatchOwn>
+  <UIRethemedWork_Help_BatchOwnDoes>해당 정착민의 설정만 바꿉니다.</UIRethemedWork_Help_BatchOwnDoes>
+  <UIRethemedWork_Help_HeadClick>작업 열 제목 클릭</UIRethemedWork_Help_HeadClick>
+  <UIRethemedWork_Help_HeadClickDoes>기술이 높은 순서로 정렬합니다. 한 번 더 클릭하면 역순으로, 세 번째 클릭하면 기본 순서로 돌아갑니다.</UIRethemedWork_Help_HeadClickDoes>
+  <UIRethemedWork_Help_HeadRight>작업 열 제목을 오른쪽 클릭</UIRethemedWork_Help_HeadRight>
+  <UIRethemedWork_Help_HeadRightDoes>작업의 메뉴를 엽니다. 모두에게 적용하거나, 우선순위로 정렬하거나, 시간대와 세부 작업을 설정할 수 있습니다.</UIRethemedWork_Help_HeadRightDoes>
+  <UIRethemedWork_Help_HeadShift>Shift + 클릭</UIRethemedWork_Help_HeadShift>
+  <UIRethemedWork_Help_HeadShiftDoes>선택된 인원 전원의 작업을 한 단계 앞당깁니다. 선택된 인원이 없으면 화면에 표시된 전원에게 적용합니다.</UIRethemedWork_Help_HeadShiftDoes>
+  <UIRethemedWork_Help_HeadShiftRight>Shift + 오른쪽 클릭</UIRethemedWork_Help_HeadShiftRight>
+  <UIRethemedWork_Help_HeadShiftRightDoes>선택된 인원 전원의 작업을 한 단계 미룹니다. 선택된 인원이 없으면 화면에 표시된 전원에게 적용합니다.</UIRethemedWork_Help_HeadShiftRightDoes>
+  <UIRethemedWork_Help_HeadWheelDoes>작업 열 제목에 마우스를 올리고 휠을 굴리면 선택된 전원의 작업을 한 단계 앞당기거나 미룹니다. 선택된 인원이 없으면 화면에 표시된 전원에게 적용합니다.</UIRethemedWork_Help_HeadWheelDoes>
+  <UIRethemedWork_Help_HeadCtrl>Ctrl + 클릭</UIRethemedWork_Help_HeadCtrl>
+  <UIRethemedWork_Help_HeadCtrlDoes>세부 작업을 펼치거나 접습니다. 「세부 작업」을 켜야 합니다.</UIRethemedWork_Help_HeadCtrlDoes>
+  <UIRethemedWork_Help_HeadCaret>작업 열 제목 위의 화살표</UIRethemedWork_Help_HeadCaret>
+  <UIRethemedWork_Help_HeadCaretDoes>해당 작업의 세부 작업을 펼칩니다. 이름 위에 「모두 펼치기」와 「모두 접기」가 있습니다.</UIRethemedWork_Help_HeadCaretDoes>
+  <UIRethemedWork_Help_LineGreen>초록 줄</UIRethemedWork_Help_LineGreen>
+  <UIRethemedWork_Help_LineGreenDoes>작업을 켠 정착민이 있습니다.</UIRethemedWork_Help_LineGreenDoes>
+  <UIRethemedWork_Help_LineRed>빨간 줄</UIRethemedWork_Help_LineRed>
+  <UIRethemedWork_Help_LineRedDoes>작업을 할 수 있는 정착민 중 아무도 해당 작업을 켜지 않았습니다.</UIRethemedWork_Help_LineRedDoes>
+  <UIRethemedWork_Help_LineFaint>흐린 줄</UIRethemedWork_Help_LineFaint>
+  <UIRethemedWork_Help_LineFaintDoes>현재 목록에 해당 작업을 할 수 있는 정착민이 없습니다.</UIRethemedWork_Help_LineFaintDoes>
+  <UIRethemedWork_Help_HeadTimer>제목 위의 시계</UIRethemedWork_Help_HeadTimer>
+  <UIRethemedWork_Help_HeadTimerDoes>해당 작업에 별도 시간대를 지정한 정착민이 있습니다.</UIRethemedWork_Help_HeadTimerDoes>
+  <UIRethemedWork_Help_Crosshair>밝게 표시된 행과 열</UIRethemedWork_Help_Crosshair>
+  <UIRethemedWork_Help_CrosshairDoes>마우스가 가리키는 위치입니다.</UIRethemedWork_Help_CrosshairDoes>
+  <UIRethemedWork_Help_TemplateCard>작업 구성 클릭</UIRethemedWork_Help_TemplateCard>
+  <UIRethemedWork_Help_TemplateCardDoes>해당 작업 구성을 별도 창에서 엽니다. 다시 클릭하면 닫습니다.</UIRethemedWork_Help_TemplateCardDoes>
+  <UIRethemedWork_Help_TemplateButtons>작업 구성 창의 버튼</UIRethemedWork_Help_TemplateButtons>
+  <UIRethemedWork_Help_TemplateButtonsDoes>선택한 정착민에게 배정하거나, 편집하거나, 복제하거나, 숨기거나, 초기화하거나, 삭제합니다.</UIRethemedWork_Help_TemplateButtonsDoes>
+  <UIRethemedWork_Help_TemplateGive>일괄 변경의 작업 구성</UIRethemedWork_Help_TemplateGive>
+  <UIRethemedWork_Help_TemplateGiveDoes>선택한 모든 정착민에게 작업 구성을 배정합니다.</UIRethemedWork_Help_TemplateGiveDoes>
+  <UIRethemedWork_Help_TemplateMany>작업 구성 추가 또는 제거...</UIRethemedWork_Help_TemplateMany>
+  <UIRethemedWork_Help_TemplateManyDoes>정착민의 메뉴에서 작업 구성을 여러 개 배정합니다. 각 작업에는 구성 중 가장 앞선 우선순위가 적용됩니다.</UIRethemedWork_Help_TemplateManyDoes>
+  <UIRethemedWork_Help_TemplateAuto>자동 배정</UIRethemedWork_Help_TemplateAuto>
+  <UIRethemedWork_Help_TemplateAutoDoes>각 정착민의 기술과 열정에 가장 알맞은 작업 구성을 배정합니다.</UIRethemedWork_Help_TemplateAutoDoes>
+  <UIRethemedWork_Help_TemplateFollow>작업 구성 변경</UIRethemedWork_Help_TemplateFollow>
+  <UIRethemedWork_Help_TemplateFollowDoes>해당 구성을 그대로 따르는 모든 정착민에게 변경 사항을 반영합니다.</UIRethemedWork_Help_TemplateFollowDoes>
+  <UIRethemedWork_Help_Undo>Ctrl + Z</UIRethemedWork_Help_Undo>
+  <UIRethemedWork_Help_UndoDoes>마지막 변경을 되돌립니다. 정착민 수 옆의 실행 취소 버튼으로도 되돌릴 수 있습니다.</UIRethemedWork_Help_UndoDoes>
+  <UIRethemedWork_Help_Escape>Esc</UIRethemedWork_Help_Escape>
+  <UIRethemedWork_Help_EscapeDoes>맨 위의 창부터 닫고, 창이 없으면 탭을 닫습니다.</UIRethemedWork_Help_EscapeDoes>
+  <UIRethemedWork_Help_Search>검색창 클릭</UIRethemedWork_Help_Search>
+  <UIRethemedWork_Help_SearchDoes>이름이나 작업 구성으로 정착민을 찾습니다. 검색창을 클릭하기 전에는 키 입력이 게임에 전달됩니다.</UIRethemedWork_Help_SearchDoes>
+  <UIRethemedWork_Help_SwitchManual>수동 우선순위</UIRethemedWork_Help_SwitchManual>
+  <UIRethemedWork_Help_SwitchManualDoes>게임의 기본 확인란과 마찬가지로 숫자에 따라 작업 순서를 정합니다.</UIRethemedWork_Help_SwitchManualDoes>
+  <UIRethemedWork_Help_SwitchTimed>시간대별 우선순위</UIRethemedWork_Help_SwitchTimed>
+  <UIRethemedWork_Help_SwitchTimedDoes>시간대 표시줄을 엽니다. 표시줄에서 시간을 선택하면 변경 사항이 선택한 시간에만 적용됩니다.</UIRethemedWork_Help_SwitchTimedDoes>
+  <UIRethemedWork_Help_SwitchTasks>세부 작업</UIRethemedWork_Help_SwitchTasks>
+  <UIRethemedWork_Help_SwitchTasksDoes>작업을 개별 우선순위가 있는 세부 작업으로 나누어 펼칩니다.</UIRethemedWork_Help_SwitchTasksDoes>
+  <UIRethemedWork_Help_SwitchSkills>기술 등급</UIRethemedWork_Help_SwitchSkills>
+  <UIRethemedWork_Help_SwitchSkillsDoes>각 정착민의 기술을 작업 칸 모서리에 표시합니다.</UIRethemedWork_Help_SwitchSkillsDoes>
+  <UIRethemedWork_Help_SwitchNumbers>숫자 키</UIRethemedWork_Help_SwitchNumbers>
+  <UIRethemedWork_Help_SwitchNumbersDoes>1~9 키로 마우스 아래의 작업 칸을 설정합니다. 끄면 숫자 키가 게임의 기본 단축키로 작동합니다.</UIRethemedWork_Help_SwitchNumbersDoes>
+  <UIRethemedWork_Help_SwitchBatch>일괄 변경</UIRethemedWork_Help_SwitchBatch>
+  <UIRethemedWork_Help_SwitchBatchDoes>정착민을 선택하는 확인란과 한꺼번에 설정을 바꾸는 행을 추가합니다.</UIRethemedWork_Help_SwitchBatchDoes>
+  <UIRethemedWork_Help_SwitchGroups>정착민 막대 그룹</UIRethemedWork_Help_SwitchGroups>
+  <UIRethemedWork_Help_SwitchGroupsDoes>다른 모드의 그룹 기준으로 목록을 나누거나 원래 분류로 되돌립니다. 예를 들어 Colonist Portrait의 정착민 막대에서 만든 그룹을 사용할 수 있습니다. 해당 모드를 불러왔을 때만 표시됩니다.</UIRethemedWork_Help_SwitchGroupsDoes>
+  <UIRethemedWork_Help_Sort>정렬 버튼</UIRethemedWork_Help_Sort>
+  <UIRethemedWork_Help_SortDoes>목록을 정렬하고 그룹을 나눕니다.</UIRethemedWork_Help_SortDoes>
+  <UIRethemedWork_Help_Hours>시간대 표시줄</UIRethemedWork_Help_Hours>
+  <UIRethemedWork_Help_HoursDoes>클릭하거나, Ctrl 또는 Shift를 누른 채 클릭하거나, 드래그해 시간을 선택합니다. 「하루 종일」은 모든 시간을 선택합니다.</UIRethemedWork_Help_HoursDoes>
+  <UIRethemedWork_Help_Fold>측면 패널의 화살표</UIRethemedWork_Help_Fold>
+  <UIRethemedWork_Help_FoldDoes>필터나 작업 구성 패널을 접습니다. 남은 세로 띠를 클릭하면 다시 펼칩니다.</UIRethemedWork_Help_FoldDoes>
+  <UIRethemedWork_Help_Gear>톱니바퀴</UIRethemedWork_Help_Gear>
+  <UIRethemedWork_Help_GearDoes>탭 설정을 엽니다. 색상은 Core 설정에 있습니다.</UIRethemedWork_Help_GearDoes>
+  <UIRethemedWork_Settings_WorkTabTip>작업 탭에 테마를 적용하고 작업 구성, 자동 배정, 필터, 일괄 변경 기능을 표시합니다. 끄면 게임의 기본 작업 탭이 열리며 우선순위 1~9는 계속 사용할 수 있습니다.</UIRethemedWork_Settings_WorkTabTip>
+  <UIRethemedWork_Tasks>세부 작업</UIRethemedWork_Tasks>
+  <UIRethemedWork_TasksOffTip>꺼짐: 작업 유형 하나가 열 하나로 표시됩니다. 켜면 작업 유형을 건설, 수리, 해체 등의 세부 작업으로 나눠 각각 우선순위를 지정할 수 있습니다. 건축가에게 해체를 맡기지 않거나, 의사에게 치료만 맡기고 수술을 제외하는 식입니다.\n\n별도 우선순위를 정해 둔 세부 작업은 이 옵션을 꺼도 설정이 유지되며 정착민은 그 순위를 따릅니다.</UIRethemedWork_TasksOffTip>
+  <UIRethemedWork_TasksOnTip>켜짐: 열 제목 위의 화살표, 「모두 펼치기」, 또는 Ctrl을 누른 채 열 제목 클릭으로 세부 작업을 펼칩니다. 별도 우선순위를 지정할 때까지 세부 작업은 상위 작업의 순위를 따릅니다. 상위 작업을 끄면 그 아래의 세부 작업도 모두 꺼집니다.\n\n끄면 표시줄과 모든 세부 작업 열을 숨깁니다. 정착민은 세부 작업에 지정된 우선순위를 계속 따릅니다.</UIRethemedWork_TasksOnTip>
+  <UIRethemedWork_HeadOpen>Ctrl + 클릭: 세부 작업 표시</UIRethemedWork_HeadOpen>
+  <UIRethemedWork_HeadClose>Ctrl + 클릭: 세부 작업 숨기기</UIRethemedWork_HeadClose>
+  <UIRethemedWork_TaskOf>{0}의 세부 작업입니다.</UIRethemedWork_TaskOf>
+  <UIRethemedWork_TaskEmergency>긴급 작업({0})입니다.</UIRethemedWork_TaskEmergency>
+  <UIRethemedWork_TaskJobOff>{0}(을)를 끄면 함께 꺼집니다.</UIRethemedWork_TaskJobOff>
+  <UIRethemedWork_TaskFollows>{0}의 우선순위인 {1}(을)를 따릅니다.</UIRethemedWork_TaskFollows>
+  <UIRethemedWork_TaskOwn>별도 우선순위입니다. {0}의 우선순위는 {1}입니다.</UIRethemedWork_TaskOwn>
+  <UIRethemedWork_TaskAsJob>{0}의 설정 따름</UIRethemedWork_TaskAsJob>
+  <UIRethemedWork_BoxOwnTasks>별도로 지정된 우선순위: {0}. Ctrl을 누른 채 열 제목을 클릭하면 세부 작업을 볼 수 있습니다.</UIRethemedWork_BoxOwnTasks>
+  <UIRethemedWork_BoxOwnTasksOff>별도로 지정된 우선순위: {0}. 시계 옆에서 「세부 작업」을 켜면 볼 수 있습니다.</UIRethemedWork_BoxOwnTasksOff>
+  <UIRethemedWork_Menu_Tasks>세부 작업</UIRethemedWork_Menu_Tasks>
+  <UIRethemedWork_ShowTasks>세부 작업 표시</UIRethemedWork_ShowTasks>
+  <UIRethemedWork_ShowTasksNote>개별 우선순위를 설정할 수 있는 세부 작업 {0}개</UIRethemedWork_ShowTasksNote>
+  <UIRethemedWork_HideTasks>세부 작업 숨기기</UIRethemedWork_HideTasks>
+  <UIRethemedWork_HideTasksNote>우선순위는 유지</UIRethemedWork_HideTasksNote>
+  <UIRethemedWork_TaskBack>{0}의 우선순위로 복원</UIRethemedWork_TaskBack>
+  <UIRethemedWork_TaskBackNote>하루 종일 다시 {0}의 우선순위로 수행</UIRethemedWork_TaskBackNote>
+  <UIRethemedWork_TasksBackNote>모든 세부 작업을 하루 종일 다시 {0}의 우선순위로 수행</UIRethemedWork_TasksBackNote>
+  <UIRethemedWork_TaskBackNone>이 세부 작업에 별도의 우선순위를 지정한 사람이 없습니다. {0}의 우선순위로 수행합니다.</UIRethemedWork_TaskBackNone>
+  <UIRethemedWork_EveryTaskOf>{0}의 모든 세부 작업</UIRethemedWork_EveryTaskOf>
+  <UIRethemedWork_SkillLevels>기술 등급</UIRethemedWork_SkillLevels>
+  <UIRethemedWork_SkillLevelsOffTip>꺼짐: 작업 칸에 마우스를 올리면 정착민의 해당 기술을 볼 수 있습니다. 클릭하면 모든 칸의 오른쪽 아래에 숫자로 표시합니다. 2 이하는 빨간색, 5까지는 노란색, 그보다 높으면 초록색입니다.</UIRethemedWork_SkillLevelsOffTip>
+  <UIRethemedWork_NumberKeysOnTip>켜짐: 마우스를 작업 칸에 올리고 1~9를 눌러 우선순위를 설정하거나, 0, Delete, Backspace를 눌러 작업을 끕니다. 클릭하면 숫자 키를 게임의 기본 단축키로 사용할 수 있습니다.</UIRethemedWork_NumberKeysOnTip>
+  <UIRethemedWork_NumberKeysOffTip>꺼짐: 숫자 키가 게임의 기본 단축키로 작동합니다. 클릭하면 마우스 아래의 작업 칸에 1~9로 우선순위를 지정하고, 0, Delete, Backspace로 작업을 끌 수 있습니다.</UIRethemedWork_NumberKeysOffTip>
+  <UIRethemedWork_SkillLevelsOnTip>켜짐: 작업 칸의 오른쪽 아래에 정착민의 해당 기술을 숫자로 표시합니다. 2 이하는 빨간색, 5까지는 노란색, 그보다 높으면 초록색입니다. 기술 두 가지가 필요한 작업은 게임의 기본 표시처럼 두 기술의 평균을 표시합니다. 클릭하면 숫자를 숨깁니다.</UIRethemedWork_SkillLevelsOnTip>
+  <UIRethemedWork_ExpandAll>모두 펼치기</UIRethemedWork_ExpandAll>
+  <UIRethemedWork_ExpandAllTip>모든 작업의 세부 작업을 펼칩니다.</UIRethemedWork_ExpandAllTip>
+  <UIRethemedWork_ExpandAllNote>모든 작업의 세부 작업 펼치기</UIRethemedWork_ExpandAllNote>
+  <UIRethemedWork_ExpandAllNone>이미 모든 작업을 펼쳤습니다.</UIRethemedWork_ExpandAllNone>
+  <UIRethemedWork_CollapseAll>모두 접기</UIRethemedWork_CollapseAll>
+  <UIRethemedWork_CollapseAllTip>모든 작업을 접어 작업마다 열 하나만 표시합니다. 세부 작업의 우선순위는 유지됩니다.</UIRethemedWork_CollapseAllTip>
+  <UIRethemedWork_CollapseAllNote>우선순위를 유지하며 작업마다 열 하나로 복원</UIRethemedWork_CollapseAllNote>
+  <UIRethemedWork_CollapseAllNone>펼쳐진 작업이 없습니다.</UIRethemedWork_CollapseAllNone>
+  <UIRethemedWork_StripCount>세부 작업 {0}개</UIRethemedWork_StripCount>
+  <UIRethemedWork_StripOpenTip>각기 우선순위를 설정할 수 있는 세부 작업 {0}개를 펼쳤습니다. 클릭하면 우선순위를 유지한 채 숨깁니다.</UIRethemedWork_StripOpenTip>
+  <UIRethemedWork_StripClosedTip>클릭하면 각기 우선순위를 설정할 수 있는 세부 작업 {0}개를 표시합니다.</UIRethemedWork_StripClosedTip>
+  <UIRethemedWork_Settings_ColumnOutlines>열 경계선</UIRethemedWork_Settings_ColumnOutlines>
+  <UIRethemedWork_Settings_ColumnOutlinesTip>작업 열 제목 사이에 위쪽 표시줄까지 닿는 흐린 사선을 표시합니다. 이름과 화살표가 어느 열에 속하는지 알아보기 쉽습니다. 기울임 제목에서만 적용됩니다.</UIRethemedWork_Settings_ColumnOutlinesTip>
+  <UIRethemedWork_Settings_PaddingDown>위아래 여백</UIRethemedWork_Settings_PaddingDown>
+  <UIRethemedWork_Settings_PaddingDownTip>작업 탭의 우선순위 칸 위아래 여백을 정합니다. 줄이면 각 행의 높이가 낮아져 스크롤하기 전까지 정착민을 더 많이 표시할 수 있습니다.</UIRethemedWork_Settings_PaddingDownTip>
+  <UIRethemedWork_Settings_PaddingAcross>좌우 여백</UIRethemedWork_Settings_PaddingAcross>
+  <UIRethemedWork_Settings_PaddingAcrossTip>작업 탭의 우선순위 칸 좌우 여백을 정합니다. 줄이면 열이 좁아져 가로로 스크롤하기 전까지 작업을 더 많이 표시할 수 있습니다.</UIRethemedWork_Settings_PaddingAcrossTip>
+  <UIRethemedWork_Settings_PaddingValue>{0} px</UIRethemedWork_Settings_PaddingValue>
+  <UIRethemedWork_ConfirmTaskBack>{2}의 {0} 작업을 {1}의 우선순위로 되돌릴까요? 이 작업에 별도로 지정한 우선순위와 시간대가 사라집니다.</UIRethemedWork_ConfirmTaskBack>
+</LanguageData>
