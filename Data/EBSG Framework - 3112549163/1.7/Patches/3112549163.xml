@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="EMPResistance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_EMPResistanceOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="EMPResistance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_EMPResistanceFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="WorkSpeedGlobal"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_WorkSpeedGlobalFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="BandwidthCost"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_BandwidthCostOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="BandwidthCost"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_BandwidthCostFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="IncomingDamageFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_IncomingDamageFactorOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="IncomingDamageFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_IncomingDamageFactorFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MechEnergyLossPerHP"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_MechEnergyLossPerHPOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MechEnergyLossPerHP"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_MechEnergyLossPerHPFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeDamageFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_MeleeDamageFactorOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeDamageFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_MeleeDamageFactorFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeHitChance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_MeleeHitChanceOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeHitChance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_MeleeHitChanceFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeDodgeChance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_MeleeDodgeChanceOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MeleeDodgeChance"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_MeleeDodgeChanceFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ShootingAccuracyPawn"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_ShootingAccuracyPawnOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ShootingAccuracyPawn"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_ShootingAccuracyPawnFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="AimingDelayFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_AimingDelayFactorOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="AimingDelayFactor"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_AimingDelayFactorFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MoveSpeed"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_MoveSpeedOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="MoveSpeed"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_MoveSpeedFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="WastepacksPerRecharge"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_WastepacksPerRechargeOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="WastepacksPerRecharge"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_WastepacksPerRechargeFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ArmorRating_Blunt"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_ArmorRating_BluntOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ArmorRating_Blunt"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_ArmorRating_BluntFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ArmorRating_Sharp"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatOffset' and stat='EBSG_ArmorRating_SharpOffsetMech']/label[normalize-space(.)=normalize-space('Offset from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터 영향</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationFindMod">
+        <success>Always</success>
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <!--검수용 원본 1.7/Biotech/Patches/EBSG_MechanitorPatch.xml-->
+              <success>Always</success>
+              <xpath>/Defs/StatDef[defName="ArmorRating_Sharp"]/parts/li[@Class='EBSGFramework.StatPart_OverseerStatFactor' and stat='EBSG_ArmorRating_SharpFactorMech']/label[normalize-space(.)=normalize-space('Factor from mechanitor')]</xpath>
+              <value>
+                <label>메카나이터의 배율</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

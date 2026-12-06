@@ -1,0 +1,966 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="left eye"]]/customLabel[normalize-space(.)="left eye"]</xpath>
+            <value>
+              <customLabel>왼쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="right eye"]]/customLabel[normalize-space(.)="right eye"]</xpath>
+            <value>
+              <customLabel>오른쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="left eye"]]/customLabel[normalize-space(.)="left eye"]</xpath>
+            <value>
+              <customLabel>왼쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="right eye"]]/customLabel[normalize-space(.)="right eye"]</xpath>
+            <value>
+              <customLabel>오른쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Tusk"][customLabel[normalize-space(.)="left tusk"]]/customLabel[normalize-space(.)="left tusk"]</xpath>
+            <value>
+              <customLabel>왼쪽 엄니</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Neck"]/parts/li[def="HeadWithEarHoles"]/parts/li[def="Tusk"][customLabel[normalize-space(.)="right tusk"]]/customLabel[normalize-space(.)="right tusk"]</xpath>
+            <value>
+              <customLabel>오른쪽 엄니</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left forelimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="front left flipper"]</xpath>
+            <value>
+              <customLabel>왼쪽 앞발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right forelimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="front right flipper"]</xpath>
+            <value>
+              <customLabel>오른쪽 앞발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left hindlimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="rear left flipper"]</xpath>
+            <value>
+              <customLabel>왼쪽 뒷발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right hindlimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="rear right flipper"]</xpath>
+            <value>
+              <customLabel>오른쪽 뒷발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left forelimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="front left flipper"]</xpath>
+            <value>
+              <customLabel>왼쪽 앞발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right forelimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="front right flipper"]</xpath>
+            <value>
+              <customLabel>오른쪽 앞발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left hindlimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="rear left flipper"]</xpath>
+            <value>
+              <customLabel>왼쪽 뒷발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right hindlimb"]]/parts/li[def="Paw"]/customLabel[normalize-space(.)="rear right flipper"]</xpath>
+            <value>
+              <customLabel>오른쪽 뒷발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Lung"][customLabel[normalize-space(.)="left lung"]]/customLabel[normalize-space(.)="left lung"]</xpath>
+            <value>
+              <customLabel>왼쪽 폐</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Lung"][customLabel[normalize-space(.)="right lung"]]/customLabel[normalize-space(.)="right lung"]</xpath>
+            <value>
+              <customLabel>오른쪽 폐</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="left kidney"]]/customLabel[normalize-space(.)="left kidney"]</xpath>
+            <value>
+              <customLabel>왼쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="right kidney"]]/customLabel[normalize-space(.)="right kidney"]</xpath>
+            <value>
+              <customLabel>오른쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left forelimb"]]/customLabel[normalize-space(.)="left forelimb"]</xpath>
+            <value>
+              <customLabel>왼쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right forelimb"]]/customLabel[normalize-space(.)="right forelimb"]</xpath>
+            <value>
+              <customLabel>오른쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left hindlimb"]]/customLabel[normalize-space(.)="left hindlimb"]</xpath>
+            <value>
+              <customLabel>왼쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right hindlimb"]]/customLabel[normalize-space(.)="right hindlimb"]</xpath>
+            <value>
+              <customLabel>오른쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Lung"][customLabel[normalize-space(.)="left lung"]]/customLabel[normalize-space(.)="left lung"]</xpath>
+            <value>
+              <customLabel>왼쪽 폐</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Lung"][customLabel[normalize-space(.)="right lung"]]/customLabel[normalize-space(.)="right lung"]</xpath>
+            <value>
+              <customLabel>오른쪽 폐</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="left kidney"]]/customLabel[normalize-space(.)="left kidney"]</xpath>
+            <value>
+              <customLabel>왼쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="right kidney"]]/customLabel[normalize-space(.)="right kidney"]</xpath>
+            <value>
+              <customLabel>오른쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left forelimb"]]/customLabel[normalize-space(.)="left forelimb"]</xpath>
+            <value>
+              <customLabel>왼쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right forelimb"]]/customLabel[normalize-space(.)="right forelimb"]</xpath>
+            <value>
+              <customLabel>오른쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="left hindlimb"]]/customLabel[normalize-space(.)="left hindlimb"]</xpath>
+            <value>
+              <customLabel>왼쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/corePart/parts/li[def="Leg"][customLabel[normalize-space(.)="right hindlimb"]]/customLabel[normalize-space(.)="right hindlimb"]</xpath>
+            <value>
+              <customLabel>오른쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="left fist"]]/labelNoLocation[normalize-space(.)="fist"]</xpath>
+            <value>
+              <labelNoLocation>주먹</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="right fist"]]/labelNoLocation[normalize-space(.)="fist"]</xpath>
+            <value>
+              <labelNoLocation>주먹</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="rear left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="rear right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="left hoof"]]/labelNoLocation[normalize-space(.)="hoof"]</xpath>
+            <value>
+              <labelNoLocation>발굽</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="right hoof"]]/labelNoLocation[normalize-space(.)="hoof"]</xpath>
+            <value>
+              <labelNoLocation>발굽</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="left hoof"]]/labelNoLocation[normalize-space(.)="hoof"]</xpath>
+            <value>
+              <labelNoLocation>발굽</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="right hoof"]]/labelNoLocation[normalize-space(.)="hoof"]</xpath>
+            <value>
+              <labelNoLocation>발굽</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="left fist"]]/label[normalize-space(.)="left fist"]</xpath>
+            <value>
+              <label>왼쪽 주먹</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="right fist"]]/label[normalize-space(.)="right fist"]</xpath>
+            <value>
+              <label>오른쪽 주먹</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="rear left claw"]]/label[normalize-space(.)="rear left claw"]</xpath>
+            <value>
+              <label>왼쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="rear right claw"]]/label[normalize-space(.)="rear right claw"]</xpath>
+            <value>
+              <label>오른쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[label[normalize-space(.)="beak"]]/label[normalize-space(.)="beak"]</xpath>
+            <value>
+              <label>부리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Hippopotamus"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Hippopotamus"]/tools/li[label[normalize-space(.)="teeth"]]/label[normalize-space(.)="teeth"]</xpath>
+            <value>
+              <label>이빨</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="left claw"]]/label[normalize-space(.)="left claw"]</xpath>
+            <value>
+              <label>왼쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="right claw"]]/label[normalize-space(.)="right claw"]</xpath>
+            <value>
+              <label>오른쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Seal"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Seal"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Walrus"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Walrus"]/tools/li[label[normalize-space(.)="tusk"]]/label[normalize-space(.)="tusk"]</xpath>
+            <value>
+              <label>엄니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Porcupine"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Porcupine"]/tools/li[label[normalize-space(.)="Incisors"]]/label[normalize-space(.)="Incisors"]</xpath>
+            <value>
+              <label>앞니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="left claw"]]/label[normalize-space(.)="left claw"]</xpath>
+            <value>
+              <label>왼쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="right claw"]]/label[normalize-space(.)="right claw"]</xpath>
+            <value>
+              <label>오른쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="left hoof"]]/label[normalize-space(.)="left hoof"]</xpath>
+            <value>
+              <label>왼쪽 발굽</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="right hoof"]]/label[normalize-space(.)="right hoof"]</xpath>
+            <value>
+              <label>오른쪽 발굽</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[label[normalize-space(.)="antler"]]/label[normalize-space(.)="antler"]</xpath>
+            <value>
+              <label>가지뿔</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="left hoof"]]/label[normalize-space(.)="left hoof"]</xpath>
+            <value>
+              <label>왼쪽 발굽</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="right hoof"]]/label[normalize-space(.)="right hoof"]</xpath>
+            <value>
+              <label>오른쪽 발굽</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[label[normalize-space(.)="horn"]]/label[normalize-space(.)="horn"]</xpath>
+            <value>
+              <label>뿔</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="left claw"]]/label[normalize-space(.)="left claw"]</xpath>
+            <value>
+              <label>왼쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="right claw"]]/label[normalize-space(.)="right claw"]</xpath>
+            <value>
+              <label>오른쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Alligator"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Alligator"]/tools/li[label[normalize-space(.)="teeth"]]/label[normalize-space(.)="teeth"]</xpath>
+            <value>
+              <label>이빨</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Animals</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="Pronotum"]/parts/li[def="InsectHead"]/parts/li[def="Eye"][customLabel[normalize-space(.)="left eye"]]/customLabel[normalize-space(.)="left eye"]</xpath>
+            <value>
+              <customLabel>왼쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="Pronotum"]/parts/li[def="InsectHead"]/parts/li[def="Eye"][customLabel[normalize-space(.)="right eye"]]/customLabel[normalize-space(.)="right eye"]</xpath>
+            <value>
+              <customLabel>오른쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="Pronotum"]/parts/li[def="InsectHead"]/parts/li[def="Antenna"][customLabel[normalize-space(.)="left antenna"]]/customLabel[normalize-space(.)="left antenna"]</xpath>
+            <value>
+              <customLabel>왼쪽 더듬이</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="Pronotum"]/parts/li[def="InsectHead"]/parts/li[def="Antenna"][customLabel[normalize-space(.)="right antenna"]]/customLabel[normalize-space(.)="right antenna"]</xpath>
+            <value>
+              <customLabel>오른쪽 더듬이</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="left eye"]]/customLabel[normalize-space(.)="left eye"]</xpath>
+            <value>
+              <customLabel>왼쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="HeadWithEarHoles"]/parts/li[def="Eye"][customLabel[normalize-space(.)="right eye"]]/customLabel[normalize-space(.)="right eye"]</xpath>
+            <value>
+              <customLabel>오른쪽 눈</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/corePart/parts/li[def="Head"]/parts/li[def="EyeStalk"][customLabel[normalize-space(.)="left eyestalk"]]/customLabel[normalize-space(.)="left eyestalk"]</xpath>
+            <value>
+              <customLabel>왼쪽 눈대</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/corePart/parts/li[def="Head"]/parts/li[def="EyeStalk"][customLabel[normalize-space(.)="right eyestalk"]]/customLabel[normalize-space(.)="right eyestalk"]</xpath>
+            <value>
+              <customLabel>오른쪽 눈대</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="Arm"][customLabel[normalize-space(.)="left claw"]]/customLabel[normalize-space(.)="left claw"]</xpath>
+            <value>
+              <customLabel>왼쪽 집게발</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="Arm"][customLabel[normalize-space(.)="right claw"]]/customLabel[normalize-space(.)="right claw"]</xpath>
+            <value>
+              <customLabel>오른쪽 발톱</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="left first leg"]]/customLabel[normalize-space(.)="left first leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 첫 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="right first leg"]]/customLabel[normalize-space(.)="right first leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 첫 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="left second leg"]]/customLabel[normalize-space(.)="left second leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 두 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="right second leg"]]/customLabel[normalize-space(.)="right second leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 두 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="left third leg"]]/customLabel[normalize-space(.)="left third leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 세 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="right third leg"]]/customLabel[normalize-space(.)="right third leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 세 번째 다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="left swimming leg"]]/customLabel[normalize-space(.)="left swimming leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 헤엄다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="right swimming leg"]]/customLabel[normalize-space(.)="right swimming leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 헤엄다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="front left leg"]]/customLabel[normalize-space(.)="front left leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="front right leg"]]/customLabel[normalize-space(.)="front right leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 앞다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="middle left leg"]]/customLabel[normalize-space(.)="middle left leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 가운뎃다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="middle right leg"]]/customLabel[normalize-space(.)="middle right leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 가운뎃다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="rear left leg"]]/customLabel[normalize-space(.)="rear left leg"]</xpath>
+            <value>
+              <customLabel>왼쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/corePart/parts/li[def="InsectLeg"][customLabel[normalize-space(.)="rear right leg"]]/customLabel[normalize-space(.)="rear right leg"]</xpath>
+            <value>
+              <customLabel>오른쪽 뒷다리</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="left nephridia"]]/customLabel[normalize-space(.)="left nephridia"]</xpath>
+            <value>
+              <customLabel>왼쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/corePart/parts/li[def="Kidney"][customLabel[normalize-space(.)="right nephridia"]]/customLabel[normalize-space(.)="right nephridia"]</xpath>
+            <value>
+              <customLabel>오른쪽 신장</customLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/corePart/parts/li[def="Liver"]/customLabel[normalize-space(.)="hepatopancreas"]</xpath>
+            <value>
+              <customLabel>간췌장</customLabel>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded — Endangered</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="left claw"]]/label[normalize-space(.)="left claw"]</xpath>
+            <value>
+              <label>왼쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="right claw"]]/label[normalize-space(.)="right claw"]</xpath>
+            <value>
+              <label>오른쪽 발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Panda"]/tools/li[label[normalize-space(.)="canines"]]/label[normalize-space(.)="canines"]</xpath>
+            <value>
+              <label>송곳니</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded — Royal Animals</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="rear left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="rear right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="rear left claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="rear right claw"]]/labelNoLocation[normalize-space(.)="claw"]</xpath>
+            <value>
+              <labelNoLocation>발톱</labelNoLocation>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Quail"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Quail"]/tools/li[label[normalize-space(.)="beak"]]/label[normalize-space(.)="beak"]</xpath>
+            <value>
+              <label>부리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="rear left claw"]]/label[normalize-space(.)="rear left claw"]</xpath>
+            <value>
+              <label>왼쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="rear right claw"]]/label[normalize-space(.)="rear right claw"]</xpath>
+            <value>
+              <label>오른쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Peacock"]/tools/li[label[normalize-space(.)="beak"]]/label[normalize-space(.)="beak"]</xpath>
+            <value>
+              <label>부리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="head"]]/label[normalize-space(.)="head"]</xpath>
+            <value>
+              <label>머리</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="rear left claw"]]/label[normalize-space(.)="rear left claw"]</xpath>
+            <value>
+              <label>왼쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="rear right claw"]]/label[normalize-space(.)="rear right claw"]</xpath>
+            <value>
+              <label>오른쪽 뒷발톱</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="VAERoy_Swan"]/tools/li[label[normalize-space(.)="beak"]]/label[normalize-space(.)="beak"]</xpath>
+            <value>
+              <label>부리</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

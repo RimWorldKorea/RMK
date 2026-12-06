@@ -51,4 +51,570 @@
   <ModernBioTab.Settings.CachedPawnsTip>얼마나 많은 폰이 사전 구축된 데이터 스냅샷을 메모리에 유지하여 정착민 사이를 순환하면서 재구축을 건너뛸 수 있는지입니다. 높을수록 약간 더 많은 메모리를 사용합니다.</ModernBioTab.Settings.CachedPawnsTip>
   <ModernBioTab.Settings.SnapshotFresh>스냅샷 재사용 창: {0}</ModernBioTab.Settings.SnapshotFresh>
   <ModernBioTab.Settings.SnapshotFreshTip>최근 본 폰으로 이 시간 안에 돌아가면 캐시된 스냅샷을 그대로 재사용하고, 더 오래된 스냅샷은 다시 만듭니다. 값을 높이면 정착민 전환 시 성능 부담이 줄고, 낮추면 특성이나 성장 환경 변경을 더 빨리 반영합니다.</ModernBioTab.Settings.SnapshotFreshTip>
+  <ModernBioTab.Align.Order>질서</ModernBioTab.Align.Order>
+  <ModernBioTab.Align.Chaos>혼돈</ModernBioTab.Align.Chaos>
+  <ModernBioTab.Align.Good>상급</ModernBioTab.Align.Good>
+  <ModernBioTab.Align.Evil>악</ModernBioTab.Align.Evil>
+  <ModernBioTab.Era.Childhood>유년기</ModernBioTab.Era.Childhood>
+  <ModernBioTab.Era.Youth>청소년기</ModernBioTab.Era.Youth>
+  <ModernBioTab.Era.YoungAdult>성년 초기</ModernBioTab.Era.YoungAdult>
+  <ModernBioTab.Era.Adulthood>성년기</ModernBioTab.Era.Adulthood>
+  <ModernBioTab.Era.LostYears>잃어버린 세월</ModernBioTab.Era.LostYears>
+  <ModernBioTab.Era.WithColony>정착지에서</ModernBioTab.Era.WithColony>
+  <ModernBioTab.Era.Ages>{0}세~{1}세</ModernBioTab.Era.Ages>
+  <ModernBioTab.Era.LostWhen>무엇을 했는지 알 수 없는 기간</ModernBioTab.Era.LostWhen>
+  <ModernBioTab.Era.ColonyWhen>도착한 뒤부터</ModernBioTab.Era.ColonyWhen>
+  <ModernBioTab.Ev.Born>태어남</ModernBioTab.Ev.Born>
+  <ModernBioTab.Ev.BornTo>{0}의 자식</ModernBioTab.Ev.BornTo>
+  <ModernBioTab.Ev.Cryptosleep>동면에 듦</ModernBioTab.Ev.Cryptosleep>
+  <ModernBioTab.Ev.CryptosleepSub>다시는 돌려받을 수 없는 {0}년. {1}에 동면에 들었습니다.</ModernBioTab.Ev.CryptosleepSub>
+  <ModernBioTab.Ev.Joined>정착지에 합류함</ModernBioTab.Ev.Joined>
+  <ModernBioTab.Ev.Diary>일기를 씀</ModernBioTab.Ev.Diary>
+  <ModernBioTab.Ev.ArcActive>진행 중인 이야기 · {0}</ModernBioTab.Ev.ArcActive>
+  <ModernBioTab.Ev.ArcsDone>이야기의 장 {0}개를 마침</ModernBioTab.Ev.ArcsDone>
+  <ModernBioTab.Ev.Rituals>의식 {0}회에 참여함</ModernBioTab.Ev.Rituals>
+  <ModernBioTab.Ev.Epithet>{0}(이)라는 이름을 얻음</ModernBioTab.Ev.Epithet>
+  <ModernBioTab.Ev.StillToCome>아직 오지 않았습니다.</ModernBioTab.Ev.StillToCome>
+  <ModernBioTab.Ev.Birthday>{0}세가 됨</ModernBioTab.Ev.Birthday>
+  <ModernBioTab.Ev.BirthdayIn>{0}일 뒤입니다.</ModernBioTab.Ev.BirthdayIn>
+  <ModernBioTab.Ev.GrudgeSworn>{0}에게 복수하겠다고 맹세함</ModernBioTab.Ev.GrudgeSworn>
+  <ModernBioTab.Ev.GrudgeSettled>{0}에게 앙갚음함</ModernBioTab.Ev.GrudgeSettled>
+  <ModernBioTab.Ev.GrudgeSettledSub>원한을 갚고 이 일에 마침표를 찍었습니다.</ModernBioTab.Ev.GrudgeSettledSub>
+  <ModernBioTab.Ev.OutThere>{0}(은)는 어딘가에 살아 있음</ModernBioTab.Ev.OutThere>
+  <ModernBioTab.Ev.OutThereSub>언젠가 돌아올 수도 있는 옛 동료입니다.</ModernBioTab.Ev.OutThereSub>
+  <ModernBioTab.Ev.Courtship>{0}에게 구애하기 시작함</ModernBioTab.Ev.Courtship>
+  <ModernBioTab.Ev.CourtshipSub>두 사람 모두 첫 설렘을 느꼈습니다.</ModernBioTab.Ev.CourtshipSub>
+  <ModernBioTab.Ev.Engaged>{0}(와)과 약혼함</ModernBioTab.Ev.Engaged>
+  <ModernBioTab.Ev.EngagedSub>모두가 지켜보는 앞에서 한 약속입니다.</ModernBioTab.Ev.EngagedSub>
+  <ModernBioTab.Ev.Anniversary>{0}(와)과의 결혼기념일</ModernBioTab.Ev.Anniversary>
+  <ModernBioTab.Ev.AnniversaryIn>{0}일 뒤입니다.</ModernBioTab.Ev.AnniversaryIn>
+  <ModernBioTab.Tl.Viewing>{0} 전 보기</ModernBioTab.Tl.Viewing>
+  <ModernBioTab.Tl.AsItWas>그때의 모습을 보여 줍니다</ModernBioTab.Tl.AsItWas>
+  <ModernBioTab.Tl.BackToNow>현재로 돌아가기</ModernBioTab.Tl.BackToNow>
+  <ModernBioTab.Tl.AgeThen>당시 {0}</ModernBioTab.Tl.AgeThen>
+  <ModernBioTab.Tl.TipRecorded>당시 기록 레벨 {0}. 현재 {1}.</ModernBioTab.Tl.TipRecorded>
+  <ModernBioTab.Tl.TipInferred>당시 추정 레벨 {0}. 기록 이전 기간은 같은 값으로 추정합니다. 현재 {1}.</ModernBioTab.Tl.TipInferred>
+  <ModernBioTab.Cfg.TimeTravelHead>시간 여행</ModernBioTab.Cfg.TimeTravelHead>
+  <ModernBioTab.Cfg.TimeTravel>선택한 시점에 맞춰 화면 바꾸기</ModernBioTab.Cfg.TimeTravel>
+  <ModernBioTab.Cfg.TimeTravelNote>날짜가 있는 사건을 고르면 인물 탭 전체가 그 시점의 모습을 보여 줍니다. 제목 표시줄에는 당시 나이, 옆쪽 목록에는 당시 기록한 기술 레벨이 표시됩니다. 그때까지 일어나지 않은 사건에는 '이후' 표시가 붙습니다. 기술 이력은 이 업데이트 이후 해당 폰을 처음 확인한 시점부터 기록합니다. 그 이전 값은 추정값으로 흐리게 표시합니다.</ModernBioTab.Cfg.TimeTravelNote>
+  <ModernBioTab.Menu.TimeTravel>시간 여행 · 선택한 시점에 맞춰 화면 바꾸기</ModernBioTab.Menu.TimeTravel>
+  <ModernBioTab.Ev.Aspiration>열망을 품었습니다.</ModernBioTab.Ev.Aspiration>
+  <ModernBioTab.Ev.NextLevel>레벨 {0}에 도달함</ModernBioTab.Ev.NextLevel>
+  <ModernBioTab.Filter.All>모든 사건</ModernBioTab.Filter.All>
+  <ModernBioTab.Filter.Turning>전환점</ModernBioTab.Filter.Turning>
+  <ModernBioTab.Filter.Stages>인생 단계</ModernBioTab.Filter.Stages>
+  <ModernBioTab.Filter.Hardship>시련</ModernBioTab.Filter.Hardship>
+  <ModernBioTab.Filter.Diary>일기</ModernBioTab.Filter.Diary>
+  <ModernBioTab.Tl.Life>연표</ModernBioTab.Tl.Life>
+  <ModernBioTab.Tl.Now>현재</ModernBioTab.Tl.Now>
+  <ModernBioTab.Tl.Today>오늘</ModernBioTab.Tl.Today>
+  <ModernBioTab.Tl.AheadShort>앞으로</ModernBioTab.Tl.AheadShort>
+  <ModernBioTab.Tl.Ahead>아직 오지 않은 일</ModernBioTab.Tl.Ahead>
+  <ModernBioTab.Tl.WhoToday>오늘의 모습</ModernBioTab.Tl.WhoToday>
+  <ModernBioTab.Tl.AllPromoted>모두 제목 표시줄에 있음</ModernBioTab.Tl.AllPromoted>
+  <ModernBioTab.Tl.NPromoted>{0}개를 위에 표시함</ModernBioTab.Tl.NPromoted>
+  <ModernBioTab.Tl.NothingHere>현재 상태에 관한 정보를 모두 제목 표시줄로 옮겼습니다.</ModernBioTab.Tl.NothingHere>
+  <ModernBioTab.Tl.NoEvents>기록한 사건이 아직 없습니다.</ModernBioTab.Tl.NoEvents>
+  <ModernBioTab.Tl.NoneOfKind>이 종류의 기록이 없습니다.</ModernBioTab.Tl.NoneOfKind>
+  <ModernBioTab.Tl.NothingChapter>이 장의 기록이 없습니다.</ModernBioTab.Tl.NothingChapter>
+  <ModernBioTab.Tl.NothingAhead>예정된 내용 없음</ModernBioTab.Tl.NothingAhead>
+  <ModernBioTab.Tl.Nothing>기록 없음</ModernBioTab.Tl.Nothing>
+  <ModernBioTab.Tl.NEvents>사건 {0}건</ModernBioTab.Tl.NEvents>
+  <ModernBioTab.Tl.ChaptersOpen>장 {1}개 중 {0}개 열림</ModernBioTab.Tl.ChaptersOpen>
+  <ModernBioTab.Tl.OpenChapter>이 장을 엽니다.</ModernBioTab.Tl.OpenChapter>
+  <ModernBioTab.Tl.CloseChapter>이 장을 닫습니다.</ModernBioTab.Tl.CloseChapter>
+  <ModernBioTab.Tl.Ago>{0} 전</ModernBioTab.Tl.Ago>
+  <ModernBioTab.Tl.ClickToRead>클릭하여 글을 읽습니다.</ModernBioTab.Tl.ClickToRead>
+  <ModernBioTab.Tl.Collapse>이 글 닫기</ModernBioTab.Tl.Collapse>
+  <ModernBioTab.Tl.DiaryTip>폰이 직접 쓴 글만 표시합니다. 클릭하면 전체를 읽을 수 있습니다.</ModernBioTab.Tl.DiaryTip>
+  <ModernBioTab.Tl.Configure>설정</ModernBioTab.Tl.Configure>
+  <ModernBioTab.Tl.ConfigureTip>제목 표시줄의 슬롯, 현재 정보, 모드 연동 및 이 화면의 구성을 설정합니다.</ModernBioTab.Tl.ConfigureTip>
+  <ModernBioTab.Tl.EmptySlot>빈 슬롯</ModernBioTab.Tl.EmptySlot>
+  <ModernBioTab.Tl.InSlotN>슬롯 {0}에 있음. 클릭하여 교체</ModernBioTab.Tl.InSlotN>
+  <ModernBioTab.Tl.Key>범례</ModernBioTab.Tl.Key>
+  <ModernBioTab.Tl.KeyTip>각 아이콘의 의미를 봅니다. 접혀 있으면 가리키고 있는 아이콘의 이름을 표시합니다.</ModernBioTab.Tl.KeyTip>
+  <ModernBioTab.Glyph.back>현재로 돌아가기</ModernBioTab.Glyph.back>
+  <ModernBioTab.Glyph.viewing>과거 보기</ModernBioTab.Glyph.viewing>
+  <ModernBioTab.Glyph.pin>정보 고정</ModernBioTab.Glyph.pin>
+  <ModernBioTab.Glyph.all>모든 순간</ModernBioTab.Glyph.all>
+  <ModernBioTab.Glyph.turning>전환점</ModernBioTab.Glyph.turning>
+  <ModernBioTab.Glyph.stage>성장 단계</ModernBioTab.Glyph.stage>
+  <ModernBioTab.Glyph.hardship>시련</ModernBioTab.Glyph.hardship>
+  <ModernBioTab.Glyph.diary>일기 기록</ModernBioTab.Glyph.diary>
+  <ModernBioTab.Glyph.later>이 시점 이후</ModernBioTab.Glyph.later>
+  <ModernBioTab.Glyph.race>종류</ModernBioTab.Glyph.race>
+  <ModernBioTab.Glyph.holding>어떻게 버텨 내는지</ModernBioTab.Glyph.holding>
+  <ModernBioTab.Glyph.comfort>무엇이 위로가 되는지</ModernBioTab.Glyph.comfort>
+  <ModernBioTab.Glyph.psyche>무엇을 위해 움직이는지</ModernBioTab.Glyph.psyche>
+  <ModernBioTab.Glyph.dossier>인물 기록 접기</ModernBioTab.Glyph.dossier>
+  <ModernBioTab.Glyph.story>이야기</ModernBioTab.Glyph.story>
+  <ModernBioTab.Glyph.standing>평판과 지위</ModernBioTab.Glyph.standing>
+  <ModernBioTab.Glyph.body>신체</ModernBioTab.Glyph.body>
+  <ModernBioTab.Glyph.expertise>전문 분야</ModernBioTab.Glyph.expertise>
+  <ModernBioTab.Glyph.life>인생 연표</ModernBioTab.Glyph.life>
+  <ModernBioTab.Glyph.warn>주의가 필요한 내용</ModernBioTab.Glyph.warn>
+  <ModernBioTab.Glyph.sex>성생활 기록</ModernBioTab.Glyph.sex>
+  <ModernBioTab.Glyph.workhist>작업 이력</ModernBioTab.Glyph.workhist>
+  <ModernBioTab.Glyph.edu>교육</ModernBioTab.Glyph.edu>
+  <ModernBioTab.Glyph.align>정렬</ModernBioTab.Glyph.align>
+  <ModernBioTab.Glyph.isekai>이세계 성장</ModernBioTab.Glyph.isekai>
+  <ModernBioTab.Glyph.skillhist>기술 이력</ModernBioTab.Glyph.skillhist>
+  <ModernBioTab.Glyph.chron>연대기</ModernBioTab.Glyph.chron>
+  <ModernBioTab.Glyph.karma>업보</ModernBioTab.Glyph.karma>
+  <ModernBioTab.Glyph.integrity>정신적 온전함</ModernBioTab.Glyph.integrity>
+  <ModernBioTab.Glyph.trauma>트라우마</ModernBioTab.Glyph.trauma>
+  <ModernBioTab.Glyph.abilities>능력</ModernBioTab.Glyph.abilities>
+  <ModernBioTab.Glyph.techlevel>기술 수준</ModernBioTab.Glyph.techlevel>
+  <ModernBioTab.Glyph.skills>기술 · 클릭하여 열정 있는 기술만 표시</ModernBioTab.Glyph.skills>
+  <ModernBioTab.Glyph.traits>특성</ModernBioTab.Glyph.traits>
+  <ModernBioTab.Glyph.trait>특성</ModernBioTab.Glyph.trait>
+  <ModernBioTab.Tl.PassionsOnly>열정 있는 기술만 표시합니다. 아이콘을 클릭하면 모든 기술을 봅니다.</ModernBioTab.Tl.PassionsOnly>
+  <ModernBioTab.Tl.AllSkills>모든 기술을 표시합니다. 아이콘을 클릭하면 열정 있는 기술만 봅니다.</ModernBioTab.Tl.AllSkills>
+  <ModernBioTab.Tl.BoardBack>연표로 돌아가기</ModernBioTab.Tl.BoardBack>
+  <ModernBioTab.Tl.HostPsyche>성격</ModernBioTab.Tl.HostPsyche>
+  <ModernBioTab.Tl.HostSexHistory>성생활 기록</ModernBioTab.Tl.HostSexHistory>
+  <ModernBioTab.Board.Life>인생</ModernBioTab.Board.Life>
+  <ModernBioTab.Board.Personality>성격</ModernBioTab.Board.Personality>
+  <ModernBioTab.Board.SexHistory>성생활 기록</ModernBioTab.Board.SexHistory>
+  <ModernBioTab.Board.Wayfarers>여행자</ModernBioTab.Board.Wayfarers>
+  <ModernBioTab.Board.SkillHistory>기술 이력</ModernBioTab.Board.SkillHistory>
+  <ModernBioTab.Board.WorkHistory>작업 이력</ModernBioTab.Board.WorkHistory>
+  <ModernBioTab.Board.Alignment>정렬</ModernBioTab.Board.Alignment>
+  <ModernBioTab.Board.Comforts>편안함</ModernBioTab.Board.Comforts>
+  <ModernBioTab.Board.Satisfied>충족됨</ModernBioTab.Board.Satisfied>
+  <ModernBioTab.Board.NOfM>{1}개 중 {0}개</ModernBioTab.Board.NOfM>
+  <ModernBioTab.Board.Unmet>미충족</ModernBioTab.Board.Unmet>
+  <ModernBioTab.Board.Likes>좋아함</ModernBioTab.Board.Likes>
+  <ModernBioTab.Board.WontTouch>손대지 않음</ModernBioTab.Board.WontTouch>
+  <ModernBioTab.Board.Acquired>습득함</ModernBioTab.Board.Acquired>
+  <ModernBioTab.Board.Schooling>{0} 교육을 받았습니다.</ModernBioTab.Board.Schooling>
+  <ModernBioTab.Board.ResearchCap>연구 상한 {0}.</ModernBioTab.Board.ResearchCap>
+  <ModernBioTab.Board.SchoolingCard>교육</ModernBioTab.Board.SchoolingCard>
+  <ModernBioTab.Rail.OpenBoard>클릭하여 {0} 게시판을 봅니다.</ModernBioTab.Rail.OpenBoard>
+  <ModernBioTab.Board.TrackUnavailable>이 게임에서는 가르치지 않습니다. Progression: Education의 설정에서 이 과정이 꺼져 있거나 필요한 모드가 없습니다.</ModernBioTab.Board.TrackUnavailable>
+  <ModernBioTab.Board.TraumaIntegrity>트라우마와 정신적 온전함</ModernBioTab.Board.TraumaIntegrity>
+  <ModernBioTab.TI.Gains>처치 +{0} · 정신붕괴 +{1} · 부상 +{2} (모드 설정)</ModernBioTab.TI.Gains>
+  <ModernBioTab.TI.NoteInnocent>아직 세상에 크게 상처 입지 않았습니다. 증가량 {0}.</ModernBioTab.TI.NoteInnocent>
+  <ModernBioTab.TI.NoteDisturbed>50을 넘겨 계속 쌓이는 중입니다. {0}. 100이 되면 마음에 흔적이 남습니다.</ModernBioTab.TI.NoteDisturbed>
+  <ModernBioTab.TI.NoteTempered>트라우마가 100에 도달해 사고방식으로 굳어졌습니다. 위 특성은 그 흔적입니다. 장기 치료로 100 미만이 되면 둘 다 없어집니다.</ModernBioTab.TI.NoteTempered>
+  <ModernBioTab.TI.NoteIntegrity>처음부터 우리 편이 아니었을 확률 {0}%. 합류할 때 한 번만 비밀리에 결정됩니다. 배신자는 최대 10년을 기다린 뒤 배신하고 2.5배 규모의 습격을 부르거나, 고백하고 남습니다 (5분의 1 확률).</ModernBioTab.TI.NoteIntegrity>
+  <ModernBioTab.TI.NoteIntegrityClean>합류할 때 결과가 정해졌습니다. 이 사람은 충성스럽습니다.</ModernBioTab.TI.NoteIntegrityClean>
+  <ModernBioTab.TI.NoteIntegrityUnread>포섭 시 결과가 정해지지만 아직 이 폰의 결과는 확인되지 않았습니다.</ModernBioTab.TI.NoteIntegrityUnread>
+  <ModernBioTab.TI.LoyalOdds>충성 확률 {0}%</ModernBioTab.TI.LoyalOdds>
+  <ModernBioTab.TI.Unread>확인 전</ModernBioTab.TI.Unread>
+  <ModernBioTab.TI.Scar>흔적 {0}</ModernBioTab.TI.Scar>
+  <ModernBioTab.Align.Coords>질서 {0} · 선 {1}</ModernBioTab.Align.Coords>
+  <ModernBioTab.Align.Compass>성향 나침반</ModernBioTab.Align.Compass>
+  <ModernBioTab.Align.Factors>요인</ModernBioTab.Align.Factors>
+  <ModernBioTab.Align.Record>활동 기록</ModernBioTab.Align.Record>
+  <ModernBioTab.Align.Deeds>최근 행동</ModernBioTab.Align.Deeds>
+  <ModernBioTab.Align.Ledger>기록부</ModernBioTab.Align.Ledger>
+  <ModernBioTab.Align.Guilty>죄책감</ModernBioTab.Align.Guilty>
+  <ModernBioTab.Align.NoFactors>아직 기록된 요인이 없습니다.</ModernBioTab.Align.NoFactors>
+  <ModernBioTab.Align.NoDeeds>아직 도덕적 사건이 기록되지 않았습니다.</ModernBioTab.Align.NoDeeds>
+  <ModernBioTab.Align.JumpDeed>클릭하여 연표에서 이 사건으로 이동합니다.</ModernBioTab.Align.JumpDeed>
+  <ModernBioTab.Align.Karma>업보</ModernBioTab.Align.Karma>
+  <ModernBioTab.Align.KarmaVal>업보 {0}</ModernBioTab.Align.KarmaVal>
+  <ModernBioTab.Sex.Acts>행위 {0}회</ModernBioTab.Sex.Acts>
+  <ModernBioTab.Sex.Across>상대 {0}명</ModernBioTab.Sex.Across>
+  <ModernBioTab.Sex.Prefers>{0}(을)를 선호함</ModernBioTab.Sex.Prefers>
+  <ModernBioTab.Sex.Favours>{0}(을)를 더 좋아함</ModernBioTab.Sex.Favours>
+  <ModernBioTab.Sex.Banner>성폭력 기록 {0}건</ModernBioTab.Sex.Banner>
+  <ModernBioTab.Sex.BannerDetail>피해 {0}건 · 가해 {1}건</ModernBioTab.Sex.BannerDetail>
+  <ModernBioTab.Sex.Hide>숨기기</ModernBioTab.Sex.Hide>
+  <ModernBioTab.Sex.HiddenRow>민감한 기록 숨김 · 표시하기</ModernBioTab.Sex.HiddenRow>
+  <ModernBioTab.Sex.First>첫 상대</ModernBioTab.Sex.First>
+  <ModernBioTab.Sex.Favourite>가장 좋아하는 상대</ModernBioTab.Sex.Favourite>
+  <ModernBioTab.Sex.Latest>최근 상대</ModernBioTab.Sex.Latest>
+  <ModernBioTab.Sex.Meta>{0}회 · 최근 {1} · 만족도 {2}</ModernBioTab.Sex.Meta>
+  <ModernBioTab.Sex.ForceThem>상대가 강요함</ModernBioTab.Sex.ForceThem>
+  <ModernBioTab.Sex.ForceThis>이 폰이 강요함</ModernBioTab.Sex.ForceThis>
+  <ModernBioTab.Sex.Appetites>욕망</ModernBioTab.Sex.Appetites>
+  <ModernBioTab.Sex.Violations>성폭력</ModernBioTab.Sex.Violations>
+  <ModernBioTab.Sex.Ledger>기록부</ModernBioTab.Sex.Ledger>
+  <ModernBioTab.Sex.VioHead>피해 {0}건 · 가해 {1}건</ModernBioTab.Sex.VioHead>
+  <ModernBioTab.Sex.ByThem>가해자</ModernBioTab.Sex.ByThem>
+  <ModernBioTab.Sex.AgainstThem>피해자</ModernBioTab.Sex.AgainstThem>
+  <ModernBioTab.Sex.VioUnknown>관련 상대는 알 수 없습니다.</ModernBioTab.Sex.VioUnknown>
+  <ModernBioTab.Sex.VioClean>이 폰에게 성폭력 피해나 가해 이력이 없습니다.</ModernBioTab.Sex.VioClean>
+  <ModernBioTab.Sex.NoActs>기록된 행위가 없습니다.</ModernBioTab.Sex.NoActs>
+  <ModernBioTab.Sex.More>외 {0}건</ModernBioTab.Sex.More>
+  <ModernBioTab.Sex.BFirst>첫 번째</ModernBioTab.Sex.BFirst>
+  <ModernBioTab.Sex.BBest>최고</ModernBioTab.Sex.BBest>
+  <ModernBioTab.Sex.BRecent>최근</ModernBioTab.Sex.BRecent>
+  <ModernBioTab.Sex.BKin>친척</ModernBioTab.Sex.BKin>
+  <ModernBioTab.Ev.SurvivedVs>{0}(와)과의 전투에서 살아남음</ModernBioTab.Ev.SurvivedVs>
+  <ModernBioTab.Ev.FoughtVs>{0}(와)과 전투를 벌임</ModernBioTab.Ev.FoughtVs>
+  <ModernBioTab.Board.LawfulGood>질서 선</ModernBioTab.Board.LawfulGood>
+  <ModernBioTab.Board.ChaoticEvil>혼돈 악</ModernBioTab.Board.ChaoticEvil>
+  <ModernBioTab.Board.Experience>경험치</ModernBioTab.Board.Experience>
+  <ModernBioTab.Board.Attributes>특성</ModernBioTab.Board.Attributes>
+  <ModernBioTab.Board.Str>힘</ModernBioTab.Board.Str>
+  <ModernBioTab.Board.Dex>민첩</ModernBioTab.Board.Dex>
+  <ModernBioTab.Board.Vit>활력</ModernBioTab.Board.Vit>
+  <ModernBioTab.Board.Int>지능</ModernBioTab.Board.Int>
+  <ModernBioTab.Board.Wis>지혜</ModernBioTab.Board.Wis>
+  <ModernBioTab.Board.Cha>매력</ModernBioTab.Board.Cha>
+  <ModernBioTab.Board.NoRecord>이 정착민의 기술 이력이 아직 기록되지 않았습니다.</ModernBioTab.Board.NoRecord>
+  <ModernBioTab.Board.RecordedSince>최근 {0} 동안의 기록입니다.</ModernBioTab.Board.RecordedSince>
+  <ModernBioTab.Board.NoMovement>기록을 시작한 이후 바뀐 기술이 없습니다.</ModernBioTab.Board.NoMovement>
+  <ModernBioTab.Board.LevelUp>{0} {1}에서 {2}(으)로</ModernBioTab.Board.LevelUp>
+  <ModernBioTab.Board.ThisQuadrum>이번 분기</ModernBioTab.Board.ThisQuadrum>
+  <ModernBioTab.Board.ThisYear>올해</ModernBioTab.Board.ThisYear>
+  <ModernBioTab.Board.Earlier>이전</ModernBioTab.Board.Earlier>
+  <ModernBioTab.Board.ShareOfWork>기록된 작업의 비중</ModernBioTab.Board.ShareOfWork>
+  <ModernBioTab.Board.Interests>관심사</ModernBioTab.Board.Interests>
+  <ModernBioTab.Board.NoneTier>없음</ModernBioTab.Board.NoneTier>
+  <ModernBioTab.Board.Karma>업보</ModernBioTab.Board.Karma>
+  <ModernBioTab.Board.NoDeeds>아직 기록된 행적이 없습니다.</ModernBioTab.Board.NoDeeds>
+  <ModernBioTab.Rail.Story>이야기</ModernBioTab.Rail.Story>
+  <ModernBioTab.Rail.NStages>{0}단계</ModernBioTab.Rail.NStages>
+  <ModernBioTab.Rail.Childhood>유년기</ModernBioTab.Rail.Childhood>
+  <ModernBioTab.Rail.Adulthood>성년기</ModernBioTab.Rail.Adulthood>
+  <ModernBioTab.Rail.NotYet>아직 이루어지지 않았습니다.</ModernBioTab.Rail.NotYet>
+  <ModernBioTab.Rail.JumpEra>연표에서 이 시점으로 이동</ModernBioTab.Rail.JumpEra>
+  <ModernBioTab.Rail.Standing>평판과 지위</ModernBioTab.Rail.Standing>
+  <ModernBioTab.Rail.Expertise>전문 분야</ModernBioTab.Rail.Expertise>
+  <ModernBioTab.Rail.NoExpertise>아직 전문 분야가 없습니다.</ModernBioTab.Rail.NoExpertise>
+  <ModernBioTab.Rail.ProficiencyTip>{1} 무기의 숙련도 {0}.</ModernBioTab.Rail.ProficiencyTip>
+  <ModernBioTab.Rail.ChooseExpertise>전문 분야 선택</ModernBioTab.Rail.ChooseExpertise>
+  <ModernBioTab.Rail.CloseChooser>닫기</ModernBioTab.Rail.CloseChooser>
+  <ModernBioTab.Rail.Pick>고르기</ModernBioTab.Rail.Pick>
+  <ModernBioTab.Rail.NoOffers>아직 이 기술에 적용할 수 있는 항목이 없습니다.</ModernBioTab.Rail.NoOffers>
+  <ModernBioTab.Rail.PicksLeft>총 {1}개 중 {0}개를 더 고를 수 있음</ModernBioTab.Rail.PicksLeft>
+  <ModernBioTab.Rail.PickTip>이 기술의 전문 분야를 선택할 수 있습니다. 클릭하여 교육 페이지에서 선택지를 확인하세요.</ModernBioTab.Rail.PickTip>
+  <ModernBioTab.Board.ExpertisePicks>선택할 전문 분야</ModernBioTab.Board.ExpertisePicks>
+  <ModernBioTab.Board.ExpertisePicksSub>전문화할 분야를 고르세요. 선택한 전문 분야는 이 페이지에서 사라지고 인물 기록의 해당 기술 아래에 표시됩니다.</ModernBioTab.Board.ExpertisePicksSub>
+  <ModernBioTab.Rail.ExpertiseTip>이 기술의 전문 분야를 표시합니다.</ModernBioTab.Rail.ExpertiseTip>
+  <ModernBioTab.Rail.Body>신체</ModernBioTab.Rail.Body>
+  <ModernBioTab.Rail.Edit>수정</ModernBioTab.Rail.Edit>
+  <ModernBioTab.Rail.Done>완료</ModernBioTab.Rail.Done>
+  <ModernBioTab.Rail.Hide>숨기기</ModernBioTab.Rail.Hide>
+  <ModernBioTab.Rail.Hidden>숨김</ModernBioTab.Rail.Hidden>
+  <ModernBioTab.Rail.EditTip>여기에 표시할 정보를 고릅니다. 표식을 눌러 켜거나 끕니다.</ModernBioTab.Rail.EditTip>
+  <ModernBioTab.Rail.HideTip>이 패널을 숨깁니다. 옆쪽 목록 맨 아래의 표식으로 다시 표시할 수 있습니다.</ModernBioTab.Rail.HideTip>
+  <ModernBioTab.Rail.ChipShow>이 정보를 표시합니다.</ModernBioTab.Rail.ChipShow>
+  <ModernBioTab.Rail.ChipHide>이 정보를 숨깁니다.</ModernBioTab.Rail.ChipHide>
+  <ModernBioTab.Board.Vanilla>기본 게임</ModernBioTab.Board.Vanilla>
+  <ModernBioTab.Rail.AllHidden>여기의 정보를 모두 숨겼습니다. 톱니바퀴 버튼으로 표시할 정보를 고릅니다.</ModernBioTab.Rail.AllHidden>
+  <ModernBioTab.Rail.HiddenMark>숨김</ModernBioTab.Rail.HiddenMark>
+  <ModernBioTab.Rail.MenuShow>{0} 표시</ModernBioTab.Rail.MenuShow>
+  <ModernBioTab.Rail.MenuHide>{0} 숨기기</ModernBioTab.Rail.MenuHide>
+  <ModernBioTab.Rail.ShowPanel>이 패널 표시</ModernBioTab.Rail.ShowPanel>
+  <ModernBioTab.Rail.HidePanel>이 패널 숨기기</ModernBioTab.Rail.HidePanel>
+  <ModernBioTab.Rail.Unknown>알 수 없음</ModernBioTab.Rail.Unknown>
+  <ModernBioTab.Rail.LivedNow>지금 겪고 있음</ModernBioTab.Rail.LivedNow>
+  <ModernBioTab.Board.Partners>상대</ModernBioTab.Board.Partners>
+  <ModernBioTab.Board.Total>합계</ModernBioTab.Board.Total>
+  <ModernBioTab.Board.First>처음</ModernBioTab.Board.First>
+  <ModernBioTab.Board.Preferred>선호</ModernBioTab.Board.Preferred>
+  <ModernBioTab.Board.NTimes>{0}회</ModernBioTab.Board.NTimes>
+  <ModernBioTab.Board.Satisfaction>만족도</ModernBioTab.Board.Satisfaction>
+  <ModernBioTab.Board.NoPartners>기록된 상대가 없습니다.</ModernBioTab.Board.NoPartners>
+  <ModernBioTab.Board.Isekai>이세계</ModernBioTab.Board.Isekai>
+  <ModernBioTab.Board.Education>교육</ModernBioTab.Board.Education>
+  <ModernBioTab.Board.WayfarersHint>인생의 각 시기와 현재 어디쯤에 있는지 봅니다.</ModernBioTab.Board.WayfarersHint>
+  <ModernBioTab.Board.WayfarersHere>지금의 위치입니다.</ModernBioTab.Board.WayfarersHere>
+  <ModernBioTab.Board.StillAhead>아직 오지 않음</ModernBioTab.Board.StillAhead>
+  <ModernBioTab.Board.Unrecorded>기록 없음</ModernBioTab.Board.Unrecorded>
+  <ModernBioTab.Board.ErrTip>오류가 발생해 이번 세션에서 이 연동을 껐습니다. 열어서 문제를 확인하세요.</ModernBioTab.Board.ErrTip>
+  <ModernBioTab.Board.FaultTitle>{0}(이)가 응답을 멈춤</ModernBioTab.Board.FaultTitle>
+  <ModernBioTab.Board.FaultBody>{0}(이)가 화면을 그리는 도중 오류를 냈습니다. 나머지 탭을 쓸 수 있도록 이번 세션에서 이 연동만 껐습니다. 이 폰의 다른 정보에는 영향이 없습니다.\n\n모드를 업데이트한 뒤 설정의 연동 항목에서 다시 켤 수 있습니다.</ModernBioTab.Board.FaultBody>
+  <ModernBioTab.Board.FaultReason>발생한 문제 · {0}</ModernBioTab.Board.FaultReason>
+  <ModernBioTab.Tl.AllSections>이 모드 구성에서 표시할 수 없는 부분을 포함한 모든 항목</ModernBioTab.Tl.AllSections>
+  <ModernBioTab.Tl.HideDossier>인물 기록 접기</ModernBioTab.Tl.HideDossier>
+  <ModernBioTab.Tl.ShowDossier>인물 기록 표시</ModernBioTab.Tl.ShowDossier>
+  <ModernBioTab.Tl.DossierHidden>현재 상태 정보 {0}개가 접혀 있습니다. 클릭하여 다시 표시합니다.</ModernBioTab.Tl.DossierHidden>
+  <ModernBioTab.Tl.HostTip>{0}(을)를 별도 창으로 엽니다. 시간순 이야기는 연표에서, 수치는 이 창에서 확인합니다.</ModernBioTab.Tl.HostTip>
+  <ModernBioTab.Tl.NoPsyche>이 폰의 심리 데이터가 없습니다.</ModernBioTab.Tl.NoPsyche>
+  <ModernBioTab.Tell.PsycheHigh>무엇보다 {0}에 이끌립니다.</ModernBioTab.Tell.PsycheHigh>
+  <ModernBioTab.Tell.PsycheLow>{0}의 성향이 거의 없습니다.</ModernBioTab.Tell.PsycheLow>
+  <ModernBioTab.Ev.FirstTime>첫 경험</ModernBioTab.Ev.FirstTime>
+  <ModernBioTab.Ev.FirstTimeWith>{0}(와)과의 첫 경험</ModernBioTab.Ev.FirstTimeWith>
+  <ModernBioTab.Ev.FirstTimeSub>어땠든 처음이었다는 사실은 남습니다.</ModernBioTab.Ev.FirstTimeSub>
+  <ModernBioTab.Tl.StandingSkills>평판과 기술</ModernBioTab.Tl.StandingSkills>
+  <ModernBioTab.Tl.Dossier>인물 기록</ModernBioTab.Tl.Dossier>
+  <ModernBioTab.Tl.Unwavering>확고한 충성심</ModernBioTab.Tl.Unwavering>
+  <ModernBioTab.Tl.NFavor>호의 {0}</ModernBioTab.Tl.NFavor>
+  <ModernBioTab.Tl.TitleTip>{0}(이)가 수여했습니다.</ModernBioTab.Tl.TitleTip>
+  <ModernBioTab.Tl.KinseyN>킨제이 {0}</ModernBioTab.Tl.KinseyN>
+  <ModernBioTab.Fact.Sexuality>성적 취향</ModernBioTab.Fact.Sexuality>
+  <ModernBioTab.Fact.TechLevel>기술 수준</ModernBioTab.Fact.TechLevel>
+  <ModernBioTab.Fact.Trauma>트라우마</ModernBioTab.Fact.Trauma>
+  <ModernBioTab.Fact.Integrity>정신적 온전함</ModernBioTab.Fact.Integrity>
+  <ModernBioTab.Tl.TraumaNone>없음</ModernBioTab.Tl.TraumaNone>
+  <ModernBioTab.Tl.TraumaMild>약한 영향</ModernBioTab.Tl.TraumaMild>
+  <ModernBioTab.Tl.TraumaModerate>보통</ModernBioTab.Tl.TraumaModerate>
+  <ModernBioTab.Tl.TraumaSevere>극심</ModernBioTab.Tl.TraumaSevere>
+  <ModernBioTab.Tl.IntegrityWhole>온전함</ModernBioTab.Tl.IntegrityWhole>
+  <ModernBioTab.Tl.IntegrityStrained>위태로움</ModernBioTab.Tl.IntegrityStrained>
+  <ModernBioTab.Tl.IntegrityBroken>무너짐</ModernBioTab.Tl.IntegrityBroken>
+  <ModernBioTab.Fact.Abilities>능력</ModernBioTab.Fact.Abilities>
+  <ModernBioTab.Tl.KinseyLo>이성애</ModernBioTab.Tl.KinseyLo>
+  <ModernBioTab.Tl.KinseyHi>동성애</ModernBioTab.Tl.KinseyHi>
+  <ModernBioTab.Tl.KinseyTip>킨제이 척도 {0}/6. 0은 완전한 이성애, 6은 완전한 동성애입니다. 가운데 밝게 표시한 범위는 양성애에 해당합니다.</ModernBioTab.Tl.KinseyTip>
+  <ModernBioTab.Tell.Age>{0}세입니다.</ModernBioTab.Tell.Age>
+  <ModernBioTab.Tell.AgeTenure>{0}세이며 정착지에서 {1}을 보냈습니다.</ModernBioTab.Tell.AgeTenure>
+  <ModernBioTab.Tell.Traits1>{0}. 겉으로도 드러납니다.</ModernBioTab.Tell.Traits1>
+  <ModernBioTab.Tell.Traits2>{0}(와)과 {1}의 면모를 모두 지녔습니다.</ModernBioTab.Tell.Traits2>
+  <ModernBioTab.Tell.Dead>이제 곁에 없습니다. 아래는 남겨진 기록입니다.</ModernBioTab.Tell.Dead>
+  <ModernBioTab.Tell.BadlyHurt>크게 다친 것이 겉으로도 드러납니다.</ModernBioTab.Tell.BadlyHurt>
+  <ModernBioTab.Tell.HealthyPlain>다친 곳 없이 멀쩡합니다.</ModernBioTab.Tell.HealthyPlain>
+  <ModernBioTab.Tell.HurtPlain>다친 곳이 있습니다.</ModernBioTab.Tell.HurtPlain>
+  <ModernBioTab.Tell.HealthyGood>건강하고 기분이 좋습니다.</ModernBioTab.Tell.HealthyGood>
+  <ModernBioTab.Tell.HealthySteady>건강하며 잘 지내고 있습니다.</ModernBioTab.Tell.HealthySteady>
+  <ModernBioTab.Tell.HealthyLow>다친 곳은 없지만 기분이 가라앉았습니다.</ModernBioTab.Tell.HealthyLow>
+  <ModernBioTab.Tell.HurtGood>다쳤지만 여전히 기분은 좋습니다.</ModernBioTab.Tell.HurtGood>
+  <ModernBioTab.Tell.HurtSteady>다쳤지만 그럭저럭 버텨 냅니다.</ModernBioTab.Tell.HurtSteady>
+  <ModernBioTab.Tell.HurtLow>부상으로 기분도 가라앉았습니다.</ModernBioTab.Tell.HurtLow>
+  <ModernBioTab.Tell.Food>{0}(이)가 있으면 식사를 가장 잘합니다.</ModernBioTab.Tell.Food>
+  <ModernBioTab.Tell.FoodNo>{0}에는 손대지 않습니다.</ModernBioTab.Tell.FoodNo>
+  <ModernBioTab.Tell.Colour>구할 수 있을 때마다 {0}(을)를 입습니다.</ModernBioTab.Tell.Colour>
+  <ModernBioTab.Tell.Weapon>손에 {0}(을)를 들었을 때 가장 즐거워합니다.</ModernBioTab.Tell.Weapon>
+  <ModernBioTab.Tell.WeaponMelee>될 수 있으면 가까이서 결판을 냅니다.</ModernBioTab.Tell.WeaponMelee>
+  <ModernBioTab.Tell.WeaponRanged>될 수 있으면 거리를 유지합니다.</ModernBioTab.Tell.WeaponRanged>
+  <ModernBioTab.Tell.Joy>{0}(으)로 마음을 풉니다.</ModernBioTab.Tell.Joy>
+  <ModernBioTab.Tell.Nature>바깥 공기를 좋아합니다.</ModernBioTab.Tell.Nature>
+  <ModernBioTab.Ev.TasteChanged>이곳으로 옮겨 와도 취향은 그대로입니다.</ModernBioTab.Ev.TasteChanged>
+  <ModernBioTab.Cfg.IconKey>옆쪽 목록에 아이콘 범례 표시</ModernBioTab.Cfg.IconKey>
+  <ModernBioTab.Menu.IconKey>옆쪽 목록의 아이콘 범례</ModernBioTab.Menu.IconKey>
+  <ModernBioTab.Tl.PinTip>현재 상태 정보를 제목 표시줄에 고정합니다. 고정한 정보는 현재 정보 모음에서 빠져 중복해서 표시되지 않습니다.</ModernBioTab.Tl.PinTip>
+  <ModernBioTab.Tl.ChipTip>클릭하여 이 정보를 현재 정보 모음으로 되돌립니다.</ModernBioTab.Tl.ChipTip>
+  <ModernBioTab.Tl.ReturnToNow>현재 정보로 되돌리기</ModernBioTab.Tl.ReturnToNow>
+  <ModernBioTab.Tl.NotInstalled>({0} 설치되지 않음)</ModernBioTab.Tl.NotInstalled>
+  <ModernBioTab.Tl.SwitchedOff>({0} 꺼짐)</ModernBioTab.Tl.SwitchedOff>
+  <ModernBioTab.Tl.Errored>({0} 오류 발생)</ModernBioTab.Tl.Errored>
+  <ModernBioTab.Tl.NoData>(기록 없음)</ModernBioTab.Tl.NoData>
+  <ModernBioTab.Tl.KnownAs>{0}(이)라는 이름으로 알려짐</ModernBioTab.Tl.KnownAs>
+  <ModernBioTab.Tl.Age>나이 {0}</ModernBioTab.Tl.Age>
+  <ModernBioTab.Tl.AgeGap>{0} ({1})</ModernBioTab.Tl.AgeGap>
+  <ModernBioTab.Fact.Traits>특성</ModernBioTab.Fact.Traits>
+  <ModernBioTab.Fact.Alignment>정렬</ModernBioTab.Fact.Alignment>
+  <ModernBioTab.Fact.Karma>업보</ModernBioTab.Fact.Karma>
+  <ModernBioTab.Fact.Title>작위</ModernBioTab.Fact.Title>
+  <ModernBioTab.Fact.Skills>기술</ModernBioTab.Fact.Skills>
+  <ModernBioTab.Fact.Bonds>유대</ModernBioTab.Fact.Bonds>
+  <ModernBioTab.Fact.Education>교육</ModernBioTab.Fact.Education>
+  <ModernBioTab.Fact.Familiarity>친숙도</ModernBioTab.Fact.Familiarity>
+  <ModernBioTab.Fact.Physique>체격</ModernBioTab.Fact.Physique>
+  <ModernBioTab.Fact.Orientation>성적 지향</ModernBioTab.Fact.Orientation>
+  <ModernBioTab.Fact.Isekai>수준</ModernBioTab.Fact.Isekai>
+  <ModernBioTab.Fact.Xenotype>인종형</ModernBioTab.Fact.Xenotype>
+  <ModernBioTab.Fact.LevelN>{0}등급</ModernBioTab.Fact.LevelN>
+  <ModernBioTab.Cfg.Title>인물 탭 설정</ModernBioTab.Cfg.Title>
+  <ModernBioTab.Cfg.Tab.Header>제목 표시줄</ModernBioTab.Cfg.Tab.Header>
+  <ModernBioTab.Cfg.Tab.Now>현재 정보</ModernBioTab.Cfg.Tab.Now>
+  <ModernBioTab.Cfg.Tab.Integrations>모드 연동</ModernBioTab.Cfg.Tab.Integrations>
+  <ModernBioTab.Cfg.Tab.View>보기</ModernBioTab.Cfg.Tab.View>
+  <ModernBioTab.Cfg.Immediate>변경 사항은 즉시 적용됩니다</ModernBioTab.Cfg.Immediate>
+  <ModernBioTab.Cfg.Status>연동 {0}개 사용 중, {1}개 미설치, {2}개 꺼짐, {3}개 오류 · 사건 {4}건, 예정 {5}건</ModernBioTab.Cfg.Status>
+  <ModernBioTab.Cfg.Slots>제목 표시줄 슬롯</ModernBioTab.Cfg.Slots>
+  <ModernBioTab.Cfg.SlotsHint>초상화, 이름, 부제와 별칭은 항상 표시됩니다</ModernBioTab.Cfg.SlotsHint>
+  <ModernBioTab.Cfg.PromoteNote>슬롯에 올린 정보는 현재 정보에서 빠져 중복 표시되지 않습니다. 슬롯을 비우면 다시 돌아갑니다. 사건은 항상 연표에 남습니다.</ModernBioTab.Cfg.PromoteNote>
+  <ModernBioTab.Cfg.Presets>제목 표시줄 사전 설정</ModernBioTab.Cfg.Presets>
+  <ModernBioTab.Cfg.PresetsHint>사전 설정은 슬롯 여섯 개를 한꺼번에 채웁니다. 표시할 정보가 없으면 해당 슬롯은 비어 있습니다.</ModernBioTab.Cfg.PresetsHint>
+  <ModernBioTab.Cfg.Preset.Story>이야기</ModernBioTab.Cfg.Preset.Story>
+  <ModernBioTab.Cfg.Preset.Origins>출신</ModernBioTab.Cfg.Preset.Origins>
+  <ModernBioTab.Cfg.Preset.Standing>평판과 지위</ModernBioTab.Cfg.Preset.Standing>
+  <ModernBioTab.Cfg.Preset.Empty>비우기</ModernBioTab.Cfg.Preset.Empty>
+  <ModernBioTab.Cfg.Standing>현재 상태 정보</ModernBioTab.Cfg.Standing>
+  <ModernBioTab.Cfg.StandingHint>현재 정보 {0}개, 제목 표시줄 {1}개, 사용 불가 {2}개</ModernBioTab.Cfg.StandingHint>
+  <ModernBioTab.Cfg.Promote>위에 고정하기</ModernBioTab.Cfg.Promote>
+  <ModernBioTab.Cfg.ReturnToNow>현재 정보로 되돌리기</ModernBioTab.Cfg.ReturnToNow>
+  <ModernBioTab.Cfg.InHeader>제목 표시줄에 표시</ModernBioTab.Cfg.InHeader>
+  <ModernBioTab.Cfg.InNow>옆쪽 목록에 표시</ModernBioTab.Cfg.InNow>
+  <ModernBioTab.Cfg.Hidden>끄기</ModernBioTab.Cfg.Hidden>
+  <ModernBioTab.Cfg.Pinned>고정됨</ModernBioTab.Cfg.Pinned>
+  <ModernBioTab.Cfg.Top>위쪽</ModernBioTab.Cfg.Top>
+  <ModernBioTab.Cfg.Off>끄기</ModernBioTab.Cfg.Off>
+  <ModernBioTab.Cfg.NotInstalled>설치되지 않음</ModernBioTab.Cfg.NotInstalled>
+  <ModernBioTab.Cfg.SwitchedOff>꺼짐</ModernBioTab.Cfg.SwitchedOff>
+  <ModernBioTab.Cfg.Errored>오류</ModernBioTab.Cfg.Errored>
+  <ModernBioTab.Cfg.Active>활성</ModernBioTab.Cfg.Active>
+  <ModernBioTab.Cfg.NoData>기록 없음</ModernBioTab.Cfg.NoData>
+  <ModernBioTab.Cfg.Cls.Content>만족</ModernBioTab.Cfg.Cls.Content>
+  <ModernBioTab.Cfg.Cls.Standing>평판과 지위</ModernBioTab.Cfg.Cls.Standing>
+  <ModernBioTab.Cfg.Cls.Writing>글</ModernBioTab.Cfg.Cls.Writing>
+  <ModernBioTab.Cfg.Cls.Behaviour>동작</ModernBioTab.Cfg.Cls.Behaviour>
+  <ModernBioTab.Cfg.ClsHint.Content>각 항목은 연표에 별도의 기록을 추가합니다</ModernBioTab.Cfg.ClsHint.Content>
+  <ModernBioTab.Cfg.ClsHint.Standing>각 항목은 폰을 설명하는 문구를 한 줄 추가합니다</ModernBioTab.Cfg.ClsHint.Standing>
+  <ModernBioTab.Cfg.ClsHint.Writing>각 항목은 읽을 글을 추가합니다</ModernBioTab.Cfg.ClsHint.Writing>
+  <ModernBioTab.Cfg.ClsHint.Behaviour>각 항목은 다른 기록이 표시되는 방식만 바꿉니다</ModernBioTab.Cfg.ClsHint.Behaviour>
+  <ModernBioTab.Cfg.Affects>{0}에 영향</ModernBioTab.Cfg.Affects>
+  <ModernBioTab.Cfg.OffNote>{0}(이)가 꺼져 있어 추가하는 정보가 표시되지 않습니다. 데이터는 그대로이며 다시 켜면 모두 복구됩니다.</ModernBioTab.Cfg.OffNote>
+  <ModernBioTab.Cfg.FaultNote>{0}에서 예외가 발생해 이번 세션에서 껐습니다. 게임을 다시 시작할 때까지 관련 기록을 숨깁니다.</ModernBioTab.Cfg.FaultNote>
+  <ModernBioTab.Cfg.Shape>연표 구성</ModernBioTab.Cfg.Shape>
+  <ModernBioTab.Cfg.ShapeHint>둘 다 같은 연표를 사용하며 한 번에 펼치는 범위가 다릅니다</ModernBioTab.Cfg.ShapeHint>
+  <ModernBioTab.Cfg.Chapters>장으로 나누기</ModernBioTab.Cfg.Chapters>
+  <ModernBioTab.Cfg.OneSpine>연표 한 줄</ModernBioTab.Cfg.OneSpine>
+  <ModernBioTab.Cfg.ChaptersNote>인생의 각 시기를 독립된 장으로 펼치거나 접습니다. 접어도 기록이 얼마나 있는지 표시합니다. 인생 이야기는 초기화되지 않고 계속 쌓이므로 기본 설정으로 사용합니다.</ModernBioTab.Cfg.ChaptersNote>
+  <ModernBioTab.Cfg.OneSpineNote>출생부터 현재까지 하나의 목록으로 이어지고 인생 단계는 구분선으로 나뉩니다. 위로 스크롤하면 지난 삶을 거슬러 올라갑니다. 살아온 기간이 짧은 폰에게 알맞습니다.</ModernBioTab.Cfg.OneSpineNote>
+  <ModernBioTab.Cfg.OpenChapters>현재 열린 장</ModernBioTab.Cfg.OpenChapters>
+  <ModernBioTab.Cfg.Portrait>초상화</ModernBioTab.Cfg.Portrait>
+  <ModernBioTab.Cfg.OtherViews>보기</ModernBioTab.Cfg.OtherViews>
+  <ModernBioTab.Cfg.OtherViewsHint>기존 열 보기와 개념 보기도 계속 사용할 수 있습니다</ModernBioTab.Cfg.OtherViewsHint>
+  <ModernBioTab.Cfg.View.Timeline>인생 연표</ModernBioTab.Cfg.View.Timeline>
+  <ModernBioTab.Cfg.View.Columns>열 보기</ModernBioTab.Cfg.View.Columns>
+  <ModernBioTab.Cfg.View.Concept>개념 페이지</ModernBioTab.Cfg.View.Concept>
+  <ModernBioTab.Cfg.Adds.Ebd>체격과 외적 인상</ModernBioTab.Cfg.Adds.Ebd>
+  <ModernBioTab.Cfg.Adds.Rjw>성적 지향과 성적 특성</ModernBioTab.Cfg.Adds.Rjw>
+  <ModernBioTab.Cfg.Adds.RimPsyche>성격, 관심사 및 킨제이 보고서</ModernBioTab.Cfg.Adds.RimPsyche>
+  <ModernBioTab.Cfg.Adds.Sexperience>평생의 상대와 만남</ModernBioTab.Cfg.Adds.Sexperience>
+  <ModernBioTab.Cfg.Adds.VAspirE>아직 오지 않은 일에 표시할 열망</ModernBioTab.Cfg.Adds.VAspirE>
+  <ModernBioTab.Cfg.Adds.ProgEdu>숙련도</ModernBioTab.Cfg.Adds.ProgEdu>
+  <ModernBioTab.Cfg.Adds.Comforts>개인 선호</ModernBioTab.Cfg.Adds.Comforts>
+  <ModernBioTab.Cfg.Adds.Trauma>트라우마와 배신 여부</ModernBioTab.Cfg.Adds.Trauma>
+  <ModernBioTab.Cfg.Adds.Isekai>레벨, 등급과 다음 레벨</ModernBioTab.Cfg.Adds.Isekai>
+  <ModernBioTab.Cfg.Adds.WorkHistory>살면서 시간을 들여 온 일</ModernBioTab.Cfg.Adds.WorkHistory>
+  <ModernBioTab.Cfg.Adds.SkillGraph>시간에 따른 기술 성장</ModernBioTab.Cfg.Adds.SkillGraph>
+  <ModernBioTab.Cfg.Adds.Chronicles>이야기의 흐름과 의식, 이야기에서 얻은 별칭</ModernBioTab.Cfg.Adds.Chronicles>
+  <ModernBioTab.Cfg.Adds.FacialAnim>초상화 표정</ModernBioTab.Cfg.Adds.FacialAnim>
+  <ModernBioTab.Cfg.Adds.RimEdu>교육 수준</ModernBioTab.Cfg.Adds.RimEdu>
+  <ModernBioTab.Cfg.Adds.ExpExpertise>무기 친숙도</ModernBioTab.Cfg.Adds.ExpExpertise>
+  <ModernBioTab.Cfg.Adds.Karma>업보 상태</ModernBioTab.Cfg.Adds.Karma>
+  <ModernBioTab.Cfg.Adds.Titular>정착지 작위</ModernBioTab.Cfg.Adds.Titular>
+  <ModernBioTab.Cfg.Adds.Vse>기술과 함께 표시하는 전문 분야</ModernBioTab.Cfg.Adds.Vse>
+  <ModernBioTab.Cfg.Adds.Diary>연표의 일기와 읽기 창</ModernBioTab.Cfg.Adds.Diary>
+  <ModernBioTab.Cfg.Adds.PawnBio>글로 쓴 전기</ModernBioTab.Cfg.Adds.PawnBio>
+  <ModernBioTab.Cfg.Adds.ChroniclesW>연대기 창</ModernBioTab.Cfg.Adds.ChroniclesW>
+  <ModernBioTab.Cfg.Adds.Wtm>모든 기록에 원본 모드 표시</ModernBioTab.Cfg.Adds.Wtm>
+  <ModernBioTab.Cfg.Adds.Wayfarers>시기별 인생 단계</ModernBioTab.Cfg.Adds.Wayfarers>
+  <ModernBioTab.Cfg.Adds.TraitIcons>특성과 성장 배경의 아이콘</ModernBioTab.Cfg.Adds.TraitIcons>
+  <ModernBioTab.Cfg.Adds.SyrTrait>특성별 가치</ModernBioTab.Cfg.Adds.SyrTrait>
+  <ModernBioTab.Cfg.Adds.EndlessGrow>기술 레벨 한도 상승</ModernBioTab.Cfg.Adds.EndlessGrow>
+  <ModernBioTab.Cfg.Adds.Bounded>정착지에서 아직 관찰하지 못한 정보를 숨김</ModernBioTab.Cfg.Adds.Bounded>
+  <ModernBioTab.Cfg.Adds.HiddenBio>정착민이 아닌 폰의 인생 이야기 숨김</ModernBioTab.Cfg.Adds.HiddenBio>
+  <ModernBioTab.Cfg.Aff.Wtm>모든 행</ModernBioTab.Cfg.Aff.Wtm>
+  <ModernBioTab.Cfg.Aff.Wayfarers>연표</ModernBioTab.Cfg.Aff.Wayfarers>
+  <ModernBioTab.Cfg.Aff.TraitIcons>연표와 현재 정보</ModernBioTab.Cfg.Aff.TraitIcons>
+  <ModernBioTab.Cfg.Aff.SyrTrait>현재</ModernBioTab.Cfg.Aff.SyrTrait>
+  <ModernBioTab.Cfg.Aff.EndlessGrow>현재</ModernBioTab.Cfg.Aff.EndlessGrow>
+  <ModernBioTab.Cfg.Aff.Bounded>연표와 현재 정보</ModernBioTab.Cfg.Aff.Bounded>
+  <ModernBioTab.Cfg.Aff.HiddenBio>보기 전체</ModernBioTab.Cfg.Aff.HiddenBio>
+  <ModernBioTab.Cfg.Warn.Bounded>이 모드는 정착지에서 관찰하지 못한 기술과 특성을 숨깁니다. 끄면 해당 정보가 공개되어 단순한 표시 설정보다 치트에 가깝습니다.</ModernBioTab.Cfg.Warn.Bounded>
+  <ModernBioTab.Cfg.Warn.HiddenBio>이 모드는 적과 낯선 사람의 인생 이야기를 숨깁니다. 끄면 해당 정보가 공개되어 단순한 표시 설정보다 치트에 가깝습니다.</ModernBioTab.Cfg.Warn.HiddenBio>
+  <ModernBioTab.Tl.NoStanding>이 폰에 관해 아직 기록된 것이 없음</ModernBioTab.Tl.NoStanding>
+  <ModernBioTab.Tl.NoStandingLong>이 폰의 현재 모습에 관해 기록된 내용이 없습니다.</ModernBioTab.Tl.NoStandingLong>
+  <ModernBioTab.Tl.OneEvent>사건 1건</ModernBioTab.Tl.OneEvent>
+  <ModernBioTab.Tl.ShowAllSkills>모든 기술 표시 (외 {0}개)</ModernBioTab.Tl.ShowAllSkills>
+  <ModernBioTab.Tl.ShowTopSkills>가장 뛰어난 기술만 표시</ModernBioTab.Tl.ShowTopSkills>
+  <ModernBioTab.Tl.HeightTip>키 {0}cm.</ModernBioTab.Tl.HeightTip>
+  <ModernBioTab.Tl.WeightTip>몸무게 {0}kg.</ModernBioTab.Tl.WeightTip>
+  <ModernBioTab.Fact.Age>나이</ModernBioTab.Fact.Age>
+  <ModernBioTab.Fact.Faction>세력</ModernBioTab.Fact.Faction>
+  <ModernBioTab.Fact.Ideoligion>사상</ModernBioTab.Fact.Ideoligion>
+  <ModernBioTab.Fact.Height>키</ModernBioTab.Fact.Height>
+  <ModernBioTab.Fact.Weight>몸무게</ModernBioTab.Fact.Weight>
+  <ModernBioTab.Fact.Build>체형</ModernBioTab.Fact.Build>
+  <ModernBioTab.Fact.Chronicle>연대기</ModernBioTab.Fact.Chronicle>
+  <ModernBioTab.Fact.Diary>일기</ModernBioTab.Fact.Diary>
+  <ModernBioTab.Fact.NEntries>작성한 글 {0}편</ModernBioTab.Fact.NEntries>
+  <ModernBioTab.Ev.BornOn>{0}에 태어났습니다.</ModernBioTab.Ev.BornOn>
+  <ModernBioTab.Ev.GrewUpAs>{0}(으)로 자라남</ModernBioTab.Ev.GrewUpAs>
+  <ModernBioTab.Ev.BecameA>{0}(이)가 됨</ModernBioTab.Ev.BecameA>
+  <ModernBioTab.Ev.BornInto>부모는 {1}</ModernBioTab.Ev.BornInto>
+  <ModernBioTab.Ev.BondBlood>이 폰의 {0}. 스스로 고른 인연은 아닙니다.</ModernBioTab.Ev.BondBlood>
+  <ModernBioTab.Ev.Bonded>{0}(와)과 가까워짐</ModernBioTab.Ev.Bonded>
+  <ModernBioTab.Ev.BondChosen>{0}. 스스로 선택한 인연입니다.</ModernBioTab.Ev.BondChosen>
+  <ModernBioTab.Ev.JoinedSub>들고 있던 것만 가지고 도착했습니다.</ModernBioTab.Ev.JoinedSub>
+  <ModernBioTab.Ev.JoinedPrisoner>원해서 온 것이 아닙니다.</ModernBioTab.Ev.JoinedPrisoner>
+  <ModernBioTab.Ev.JoinedSlave>사슬에 묶여 이곳에 끌려왔습니다.</ModernBioTab.Ev.JoinedSlave>
+  <ModernBioTab.Ev.Titled>{0} 작위를 얻음</ModernBioTab.Ev.Titled>
+  <ModernBioTab.Ev.TitledSub>소속 세력에게 인정받았습니다.</ModernBioTab.Ev.TitledSub>
+  <ModernBioTab.Ev.ArcActiveSub>아직 진행 중입니다.</ModernBioTab.Ev.ArcActiveSub>
+  <ModernBioTab.Ev.ArcsDoneSub>마무리된 삶의 이야기입니다.</ModernBioTab.Ev.ArcsDoneSub>
+  <ModernBioTab.Ev.RitualsSub>중요한 순간에 정착지와 함께했습니다.</ModernBioTab.Ev.RitualsSub>
+  <ModernBioTab.Ev.EpithetSub>본인이 없을 때 정착민들이 이 폰을 부르는 이름입니다.</ModernBioTab.Ev.EpithetSub>
+  <ModernBioTab.Cfg.Identity>인물 기본 정보</ModernBioTab.Cfg.Identity>
+  <ModernBioTab.Cfg.PhysBars>체격을 막대로 표시</ModernBioTab.Cfg.PhysBars>
+  <ModernBioTab.Cfg.PhysText>체격을 글자로 표시</ModernBioTab.Cfg.PhysText>
+  <ModernBioTab.Cfg.PhysNote>키와 몸무게는 측정값이라 막대로 표시합니다. 체형은 범주이므로 네 칸으로 표시합니다. 막대를 쓰면 연속된 측정값처럼 보이기 때문입니다.</ModernBioTab.Cfg.PhysNote>
+  <ModernBioTab.Fact.Presentation>외적 인상</ModernBioTab.Fact.Presentation>
+  <ModernBioTab.Tl.Masculine>남성적</ModernBioTab.Tl.Masculine>
+  <ModernBioTab.Tl.Feminine>여성적</ModernBioTab.Tl.Feminine>
+  <ModernBioTab.Tl.Androgynous>중성적</ModernBioTab.Tl.Androgynous>
+  <ModernBioTab.Tl.PresentationTip>다른 사람에게 이 폰이 어떻게 보이는지 {0}부터 {1}까지 표시합니다. 가운데 밝은 범위는 중성적 인상입니다.</ModernBioTab.Tl.PresentationTip>
+  <ModernBioTab.Tl.OpenTip>클릭하여 {0}(을)를 엽니다.</ModernBioTab.Tl.OpenTip>
+  <ModernBioTab.Menu.Configure>인물 탭 설정...</ModernBioTab.Menu.Configure>
+  <ModernBioTab.Menu.ViewInfo>상세 정보</ModernBioTab.Menu.ViewInfo>
+  <ModernBioTab.Menu.Banish>추방</ModernBioTab.Menu.Banish>
+  <ModernBioTab.Menu.BanishDowned>(쓰러져 있음)</ModernBioTab.Menu.BanishDowned>
+  <ModernBioTab.Menu.LayoutMenu>화면 구성과 숨긴 패널...</ModernBioTab.Menu.LayoutMenu>
+  <ModernBioTab.Menu.VanillaTab>기본 게임의 인물 탭으로 전환</ModernBioTab.Menu.VanillaTab>
+  <ModernBioTab.Menu.Close>이 탭 닫기</ModernBioTab.Menu.Close>
+  <ModernBioTab.Cfg.Units>단위</ModernBioTab.Cfg.Units>
+  <ModernBioTab.Cfg.UnitsFollow>Everybody's Different 설정 따르기</ModernBioTab.Cfg.UnitsFollow>
+  <ModernBioTab.Cfg.UnitsMetric>센티미터와 킬로그램</ModernBioTab.Cfg.UnitsMetric>
+  <ModernBioTab.Cfg.UnitsImperial>피트와 파운드</ModernBioTab.Cfg.UnitsImperial>
+  <ModernBioTab.Ev.Mastered>{0}(을)를 통달함</ModernBioTab.Ev.Mastered>
+  <ModernBioTab.Ev.MasteredSub>레벨 {0}. 정착지에서 이만큼 하는 사람이 거의 없습니다.</ModernBioTab.Ev.MasteredSub>
+  <ModernBioTab.Ev.Skilled>{0}에 능숙해짐</ModernBioTab.Ev.Skilled>
+  <ModernBioTab.Ev.SkilledSub>레벨 {0}. 사람들이 이름을 대며 찾을 정도로 능숙합니다.</ModernBioTab.Ev.SkilledSub>
+  <ModernBioTab.Ev.LearnedPsycast>{0} 초능력을 배움</ModernBioTab.Ev.LearnedPsycast>
+  <ModernBioTab.Ev.LearnedAbility>{0} 사용법을 배움</ModernBioTab.Ev.LearnedAbility>
+  <ModernBioTab.Ev.Expecting>아이를 가짐</ModernBioTab.Ev.Expecting>
+  <ModernBioTab.Ev.ExpectingSub>{0}% 진행되었습니다.</ModernBioTab.Ev.ExpectingSub>
+  <ModernBioTab.Ev.Birth>아이가 태어남</ModernBioTab.Ev.Birth>
+  <ModernBioTab.Ev.BirthIn>약 {0}일 남았습니다.</ModernBioTab.Ev.BirthIn>
+  <ModernBioTab.Ev.GaveBirth>출산</ModernBioTab.Ev.GaveBirth>
+  <ModernBioTab.Ev.GaveBirthSub>아직 회복 중입니다.</ModernBioTab.Ev.GaveBirthSub>
+  <ModernBioTab.Ev.Nursing>아이에게 젖을 먹임</ModernBioTab.Ev.Nursing>
+  <ModernBioTab.Ev.NursingSub>아직 스스로 먹을 수 없는 아이에게 먹이고 있습니다.</ModernBioTab.Ev.NursingSub>
+  <ModernBioTab.Ev.Kills>{0}(을)를 죽임</ModernBioTab.Ev.Kills>
+  <ModernBioTab.Ev.KillsSub>어떤 이유에서든 정착지에 기록으로 남았습니다.</ModernBioTab.Ev.KillsSub>
+  <ModernBioTab.Tl.MascShort>남성적</ModernBioTab.Tl.MascShort>
+  <ModernBioTab.Tl.FemShort>여성적</ModernBioTab.Tl.FemShort>
+  <ModernBioTab.Tl.NPassions>열정 {0}개</ModernBioTab.Tl.NPassions>
+  <ModernBioTab.Tl.NoSkills>기록된 기술이 없습니다.</ModernBioTab.Tl.NoSkills>
+  <ModernBioTab.Tl.Incapable>불가능</ModernBioTab.Tl.Incapable>
+  <ModernBioTab.Tl.PassionMinor>관심 있음</ModernBioTab.Tl.PassionMinor>
+  <ModernBioTab.Tl.PassionMajor>열정적</ModernBioTab.Tl.PassionMajor>
+  <ModernBioTab.Menu.StatRail>옆쪽 능력치 목록 표시</ModernBioTab.Menu.StatRail>
+  <ModernBioTab.Menu.ColumnsAll>열 보기 (모두 한꺼번에)</ModernBioTab.Menu.ColumnsAll>
+  <ModernBioTab.Menu.Lens>스크롤할 때 사건 확대</ModernBioTab.Menu.Lens>
+  <ModernBioTab.Fact.Race>종류</ModernBioTab.Fact.Race>
+  <ModernBioTab.Tl.PhysEffects>체격이 이 폰에게 주는 영향</ModernBioTab.Tl.PhysEffects>
+  <ModernBioTab.Tl.Then>당시</ModernBioTab.Tl.Then>
+  <ModernBioTab.Tl.NMoreStanding>설정에 외 {0}개</ModernBioTab.Tl.NMoreStanding>
+  <ModernBioTab.Tl.Coming>예정</ModernBioTab.Tl.Coming>
+  <ModernBioTab.Tl.NotYetLived>아직 겪지 않은 일</ModernBioTab.Tl.NotYetLived>
+  <ModernBioTab.Tl.OneMoment>사건 1건</ModernBioTab.Tl.OneMoment>
+  <ModernBioTab.Tl.NMoments>사건 {0}건</ModernBioTab.Tl.NMoments>
+  <ModernBioTab.Ev.AtAge>당시에는 {0}이었습니다.</ModernBioTab.Ev.AtAge>
+  <ModernBioTab.Ev.Survived>{0}에서 살아남음</ModernBioTab.Ev.Survived>
+  <ModernBioTab.Ev.FoughtIn>{0}에 참전함</ModernBioTab.Ev.FoughtIn>
+  <ModernBioTab.Ev.SurvivedSub>그 일이 벌어질 때 그곳에 있었습니다.</ModernBioTab.Ev.SurvivedSub>
+  <ModernBioTab.Tl.Future>미래</ModernBioTab.Tl.Future>
+  <ModernBioTab.Ev.Parted>{0}(와)과 결별함</ModernBioTab.Ev.Parted>
+  <ModernBioTab.Ev.BondEnded>{0}. 오래 이어지지는 않았습니다.</ModernBioTab.Ev.BondEnded>
+  <ModernBioTab.Cat.Love>사랑</ModernBioTab.Cat.Love>
+  <ModernBioTab.Cat.Family>가족</ModernBioTab.Cat.Family>
+  <ModernBioTab.Cat.Violence>폭력</ModernBioTab.Cat.Violence>
+  <ModernBioTab.Cat.Loss>상실</ModernBioTab.Cat.Loss>
+  <ModernBioTab.Cat.Craft>가공</ModernBioTab.Cat.Craft>
+  <ModernBioTab.Cat.Learning>학습</ModernBioTab.Cat.Learning>
+  <ModernBioTab.Cat.Faith>신앙</ModernBioTab.Cat.Faith>
+  <ModernBioTab.Cat.Journey>여정</ModernBioTab.Cat.Journey>
+  <ModernBioTab.Cat.Wonder>경이</ModernBioTab.Cat.Wonder>
+  <ModernBioTab.Cat.Vice>악행</ModernBioTab.Cat.Vice>
+  <ModernBioTab.Cfg.Cards>상세 카드</ModernBioTab.Cfg.Cards>
+  <ModernBioTab.Cfg.CardsHint>이 범주의 주요 사건을 선택하면 상세 카드가 열립니다</ModernBioTab.Cfg.CardsHint>
+  <ModernBioTab.Cfg.CardsNote>설정과 관계없이 작은 사건은 카드로 표시하지 않습니다. 아직 분류하지 않은 모드의 일화도 한 줄로만 표시합니다.</ModernBioTab.Cfg.CardsNote>
+  <ModernBioTab.Ev.Rescued>정착지에 구조됨</ModernBioTab.Ev.Rescued>
+  <ModernBioTab.Ev.RescuedSub>걸을 수 없을 때 누군가 이 폰을 업고 들어왔습니다.</ModernBioTab.Ev.RescuedSub>
+  <ModernBioTab.Ev.FellHere>이곳에서 쓰러진 적 있음</ModernBioTab.Ev.FellHere>
+  <ModernBioTab.Ev.FellHereSub>이곳에 속하기도 전에 이 지도에서 쓰러진 적이 있습니다.</ModernBioTab.Ev.FellHereSub>
+  <ModernBioTab.Ev.Visiting>정착지 방문 중</ModernBioTab.Ev.Visiting>
+  <ModernBioTab.Ev.VisitingSub>지금은 손님입니다.</ModernBioTab.Ev.VisitingSub>
+  <ModernBioTab.Ev.StayedOn>손님으로 왔다가 눌러앉음</ModernBioTab.Ev.StayedOn>
+  <ModernBioTab.Ev.StayedOnSub>누군가가 마음을 돌려 이 폰은 끝내 떠나지 않았습니다.</ModernBioTab.Ev.StayedOnSub>
+  <ModernBioTab.Ev.Friends>정착지에서 {0}(와)과 가까움</ModernBioTab.Ev.Friends>
+  <ModernBioTab.Ev.FriendsSub>이 폰이 실제로 잘 지내는 사람들입니다.</ModernBioTab.Ev.FriendsSub>
+  <ModernBioTab.Ev.Rivals>{0}(와)과 사이가 나쁨</ModernBioTab.Ev.Rivals>
+  <ModernBioTab.Ev.RivalsSub>어느 정착지에나 마찰은 있습니다.</ModernBioTab.Ev.RivalsSub>
+  <ModernBioTab.Cfg.Adds.Hospitality>손님, 구조된 사람과 정착한 사람</ModernBioTab.Cfg.Adds.Hospitality>
+  <ModernBioTab.Cfg.Adds.Vsie>실제 친구와 경쟁 상대 목록</ModernBioTab.Cfg.Adds.Vsie>
+  <ModernBioTab.Cfg.Adds.Grudges>원한을 품거나 원한을 갚은 일</ModernBioTab.Cfg.Adds.Grudges>
+  <ModernBioTab.Cfg.Adds.Reunion>돌아올 수 있는 옛 동료</ModernBioTab.Cfg.Adds.Reunion>
+  <ModernBioTab.Cfg.Adds.Romance>날짜가 있는 구애, 약혼과 기념일</ModernBioTab.Cfg.Adds.Romance>
 </LanguageData>

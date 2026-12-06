@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionButtonDef[defName='UIRethemedFactions_Hegemony_ManageAgreements']/disabledTip[text()='You cannot negotiate diplomatic agreements with your own faction.']</xpath>
+        <value>
+          <disabledTip>자신의 세력과는 외교 협정을 맺을 수 없습니다.</disabledTip>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionCardDef[defName='UIRethemedFactions_Hegemony']/rows/li[label='territory']/format[text()='{0} tiles']</xpath>
+        <value>
+          <format>{0}타일</format>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionCardDef[defName='UIRethemedFactions_Hegemony']/rows/li[label='at war']/format[text()='With you']</xpath>
+        <value>
+          <format>당신과</format>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionCardDef[defName='UIRethemedFactions_Hegemony']/strips/li[label='at war with']/factionTip[text()='{0} is at war with {1}.']</xpath>
+        <value>
+          <factionTip>{0}(은)는 {1}(와)과 전쟁 중입니다.</factionTip>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionCardDef[defName='UIRethemedFactions_VFEClassical_Senate']/rows/li[label='senate']/format[text()='United behind you']</xpath>
+        <value>
+          <format>모두 당신을 지지함</format>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Factions.FactionCardDef[defName='UIRethemedFactions_FactionTerritories']/rows/li[label='claimed tiles']/format[text()='{0} tiles']</xpath>
+        <value>
+          <format>{0}타일</format>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

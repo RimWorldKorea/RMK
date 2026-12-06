@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Tweaks Galore</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="TweaksGalore_RecipeDestroyAnything"]/label</xpath>
+          <value>
+            <label>모든 물건 파괴</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="TweaksGalore_RecipeDestroyAnything"]/description</xpath>
+          <value>
+            <description>무엇이든 기본 입자로 분해해 완전히 파괴합니다.\n\n정말로 어떤 물건이든 파괴할 수 있으니 주의하십시오.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="TweaksGalore_RecipeDestroyAnything"]/jobString</xpath>
+          <value>
+            <jobString>{0} 파괴 중.</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/StatDef[defName="TweaksGalore_StonecuttingSpeed"]/label</xpath>
+          <value>
+            <label>석재 가공 속도</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/StatDef[defName="TweaksGalore_StonecuttingSpeed"]/description</xpath>
+          <value>
+            <description>거친 돌을 잘라 석재 블록으로 만드는 속도입니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

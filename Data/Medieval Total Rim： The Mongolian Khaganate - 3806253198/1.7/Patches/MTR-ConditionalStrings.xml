@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Raiders_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='It was supposed to be a raid.\n\nRide fast. Strike hard. Take what you can. Be gone before the enemy can gather.\n\nBut the plan failed.\n\nThe riders became separated from the main force. The familiar trails disappeared, and days became weeks. There was no army to return to. No campfire waited in the distance.\n\nEventually, you stopped searching.\n\nThe horses are tired. The supplies are running low. The land around you is strange.\n\nYou did not come here to stay.\n\nBut now, you may have no choice.']</xpath>
+        <value>
+          <text>그저 습격 한 번이면 끝날 일이었습니다.\n\n빠르게 달리고, 거세게 치고, 챙길 수 있는 것을 챙긴 뒤 적이 모이기 전에 사라집니다.\n\n하지만 계획은 실패했습니다.\n\n기수들은 본대와 떨어졌습니다. 익숙한 길은 사라지고 며칠이 몇 주가 됐습니다. 돌아갈 곳에는 군대도, 멀리 모닥불을 피워 기다리는 이도 없었습니다.\n\n마침내 찾기를 그만뒀습니다.\n\n말들은 지쳤고 보급품은 바닥나고 있습니다. 사방이 낯선 땅입니다.\n\n여기에 머물려고 온 것은 아니었습니다.\n\n이제는 다른 길이 없을지도 모릅니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

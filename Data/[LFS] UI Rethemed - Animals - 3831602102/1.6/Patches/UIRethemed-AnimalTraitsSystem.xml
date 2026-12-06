@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Animal Traits System</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/PawnColumnDef[defName="AnimalTraits_SpareTraits"]/modExtensions/li[@Class="UIRethemed.Animals.ColumnHeadingExtension"]/title</xpath>
+          <value>
+            <title>도살 제외 또는 지정</title>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/PawnColumnDef[defName="AnimalTraits_SpareTraits"]/modExtensions/li[@Class="UIRethemed.Animals.ColumnHeadingExtension"]/tip</xpath>
+          <value>
+            <tip>특성에 따라 자동 도살에서 제외되는 동물은 초록색 방패, 도살 대상으로 지정되는 동물은 빨간색 표시가 붙습니다. 필터 아래의 도살 제외 특성과 도살 대상 특성에서 해당 특성을 선택하세요.</tip>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

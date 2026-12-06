@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_AshariIslam"]/memberName[normalize-space(.)="Ashari"]</xpath>
+        <value>
+          <memberName>아슈아리파 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_AshariIslam"]/memberNamePlural[normalize-space(.)="Asharis"]</xpath>
+        <value>
+          <memberNamePlural>아슈아리파 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_AshariIslam"]/leaderTitleMale[normalize-space(.)="sultan"]</xpath>
+        <value>
+          <leaderTitleMale>술탄</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_AshariIslam"]/leaderTitleFemale[normalize-space(.)="sultana"]</xpath>
+        <value>
+          <leaderTitleFemale>술타나</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Eastern_Orthodoxy"]/memberName[normalize-space(.)="Orthodox"]</xpath>
+        <value>
+          <memberName>정교회 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Eastern_Orthodoxy"]/memberNamePlural[normalize-space(.)="Orthodox"]</xpath>
+        <value>
+          <memberNamePlural>정교회 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Eastern_Orthodoxy"]/leaderTitleMale[normalize-space(.)="basileus"]</xpath>
+        <value>
+          <leaderTitleMale>바실레우스</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Eastern_Orthodoxy"]/leaderTitleFemale[normalize-space(.)="basilissa"]</xpath>
+        <value>
+          <leaderTitleFemale>바실리사</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_MaturidiIslam"]/memberName[normalize-space(.)="Maturidi"]</xpath>
+        <value>
+          <memberName>마투리디파 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_MaturidiIslam"]/memberNamePlural[normalize-space(.)="Maturidis"]</xpath>
+        <value>
+          <memberNamePlural>마투리디파 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_MaturidiIslam"]/leaderTitleMale[normalize-space(.)="sultan"]</xpath>
+        <value>
+          <leaderTitleMale>술탄</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_MaturidiIslam"]/leaderTitleFemale[normalize-space(.)="sultana"]</xpath>
+        <value>
+          <leaderTitleFemale>술타나</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Catholicism"]/memberName[normalize-space(.)="Roman Catholic"]</xpath>
+        <value>
+          <memberName>로마 가톨릭 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Catholicism"]/memberNamePlural[normalize-space(.)="Roman Catholics"]</xpath>
+        <value>
+          <memberNamePlural>로마 가톨릭 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Catholicism"]/leaderTitleMale[normalize-space(.)="king"]</xpath>
+        <value>
+          <leaderTitleMale>왕</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Catholicism"]/leaderTitleFemale[normalize-space(.)="queen"]</xpath>
+        <value>
+          <leaderTitleFemale>여왕</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Russian_Orthodoxy"]/memberName[normalize-space(.)="Orthodox"]</xpath>
+        <value>
+          <memberName>정교회 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Russian_Orthodoxy"]/memberNamePlural[normalize-space(.)="Orthodox"]</xpath>
+        <value>
+          <memberNamePlural>정교회 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Russian_Orthodoxy"]/leaderTitleMale[normalize-space(.)="knyaz"]</xpath>
+        <value>
+          <leaderTitleMale>크냐지</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Russian_Orthodoxy"]/leaderTitleFemale[normalize-space(.)="knyaginya"]</xpath>
+        <value>
+          <leaderTitleFemale>크냐기냐</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Tengrism"]/memberName[normalize-space(.)="Tengrist"]</xpath>
+        <value>
+          <memberName>텡그리 신자</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Tengrism"]/memberNamePlural[normalize-space(.)="Tengrists"]</xpath>
+        <value>
+          <memberNamePlural>텡그리 신자</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Tengrism"]/leaderTitleMale[normalize-space(.)="khan"]</xpath>
+        <value>
+          <leaderTitleMale>칸</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Tengrism"]/leaderTitleFemale[normalize-space(.)="khatun"]</xpath>
+        <value>
+          <leaderTitleFemale>카툰</leaderTitleFemale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Teutonic_Code"]/memberName[normalize-space(.)="Teutonic brother"]</xpath>
+        <value>
+          <memberName>튜턴 기사단원</memberName>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Teutonic_Code"]/memberNamePlural[normalize-space(.)="Teutuonic brothers"]</xpath>
+        <value>
+          <memberNamePlural>튜턴 기사단원</memberNamePlural>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Teutonic_Code"]/leaderTitleMale[normalize-space(.)="grand master"]</xpath>
+        <value>
+          <leaderTitleMale>기사단장</leaderTitleMale>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/MedievalTotalRim.StaticIdeologies.StaticIdeologyDef[defName="BA_StaticIdeology_Teutonic_Code"]/leaderTitleFemale[normalize-space(.)="grand mistress"]</xpath>
+        <value>
+          <leaderTitleFemale>기사단장</leaderTitleFemale>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

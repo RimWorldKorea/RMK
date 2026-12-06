@@ -1,0 +1,487 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>ReBuild: Doors and Corners</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_ClerestoryWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>유리창 벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_ReinforcedClerestoryWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화 유리창 벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_GlassWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>유리벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_ReinforcedGlassWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화 유리벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_OrnateWall_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 화려한 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_OrnateWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 화려한 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_OrnateWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>화려한 벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_RusticWall_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 소박한 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_RusticWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 소박한 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RB_RusticWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>소박한 벽 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rebuild: Embrasures</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Vin_Embrasure_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 총안구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Vin_Embrasure_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>총안구 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Reinforced Walls (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RWP_ReinforcedWall_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 강화벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RWP_ReinforcedWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 강화벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RWP_ReinforcedWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RWP_ReinforcedEmbrasure_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 강화 총안구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RWP_ReinforcedEmbrasure_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화 총안구 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DankPyon_TudorWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 튜더식 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DankPyon_TudorWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>튜더식 벽 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[WYD] Reinforced Walls Reworked</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_FortifiedWall_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 방벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_FortifiedWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 방벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_FortifiedWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>방벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_FortifiedEmbrasure_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 방벽 총안구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_FortifiedEmbrasure_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>방벽 총안구 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_ReinforcedWall_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 강화벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_ReinforcedWall_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 강화벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_ReinforcedWall_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_Embrasure_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 강화 총안구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="WYD_Embrasure_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>강화 총안구 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Architect</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>[HRK] Vanilla Expanded Extra Embrasures</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="HRK_ArmoredEmbrasure_Destr_Climbable"]/label</xpath>
+            <value>
+              <label>뚫린 장갑 총안구</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="HRK_ArmoredEmbrasure_Destr_Rubble"]/label</xpath>
+            <value>
+              <label>장갑 총안구 잔해</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Architect</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Royalty</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>[HRK] Vanilla Expanded Extra Embrasures</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="HRK_FineEmbrasure_Destr_Climbable"]/label</xpath>
+              <value>
+                <label>뚫린 고급 총안구</label>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName="HRK_FineEmbrasure_Destr_Rubble"]/label</xpath>
+              <value>
+                <label>고급 총안구 잔해</label>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>ReBuild: Doors and Corners</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>[HRK] Vanilla Expanded Extra Embrasures</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="HRK_RusticEmbrasure_Destr_Climbable"]/label</xpath>
+            <value>
+              <label>뚫린 소박한 총안구</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="HRK_RusticEmbrasure_Destr_Rubble"]/label</xpath>
+            <value>
+              <label>소박한 총안구 잔해</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[HRK] Vanilla Expanded Extra Embrasures</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Combat Extended</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="CE_Embrasure_Destr_Climbable"]/label</xpath>
+            <value>
+              <label>벽 - 뚫림</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="CE_Embrasure_Destr_Rubble"]/label</xpath>
+            <value>
+              <label>벽 - 잔해</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Glass+Lights</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Window_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>화려한 벽 잔해</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="GLWindowRimatomics_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>화려한 벽 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Seamless Embrasures</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="SeamlessEmbrasure_Letterbox_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 총안구 (가로 틈)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="SeamlessEmbrasure_Letterbox_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>총안구 잔해 (가로 틈)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="SeamlessEmbrasure_Hole_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 총안구 (구멍)</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="SeamlessEmbrasure_Hole_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>총안구 잔해 (구멍)</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Art</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VFE_Wallpaper_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>벽지 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Medical Module</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VFEM_Wall_Sterile_Destr_Shootable"]/label</xpath>
+          <value>
+            <label>사격 구멍이 난 항균 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VFEM_Wall_Sterile_Destr_Climbable"]/label</xpath>
+          <value>
+            <label>뚫린 항균 벽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VFEM_Wall_Sterile_Destr_Rubble"]/label</xpath>
+          <value>
+            <label>항균 벽 잔해</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

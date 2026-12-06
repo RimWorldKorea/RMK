@@ -18,7 +18,7 @@
           <success>Always</success>
           <xpath>/Defs/TerrainDef[defName="TMM_AA_SkySteelTile"]/description</xpath>
           <value>
-            <description>미래적이면서도 왕실풍의 분위기를 내고 싶다면 은빛 타일이 호화로운 방에 완벽하게 어울립니다. 청소가 빠르며 청결도 보너스를 받습니다.</description>
+            <description>미래지향적이면서 귀족다운 은제 바닥으로 사치스러운 방에도 잘 어울립니다. 청소하기 쉽고 청결도가 추가됩니다.</description>
           </value>
         </li>
       </operations>
@@ -258,42 +258,42 @@
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_JewishTileVacstone"]/label</xpath>
             <value>
-              <label>유대교식 진공석 타일</label>
+              <label>유대교식 진공암 타일</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_JewishFineTileVacstone"]/label</xpath>
             <value>
-              <label>유대교식 고급 진공석 타일</label>
+              <label>유대교식 고급 진공암 타일</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_KemeticTileVacstone"]/label</xpath>
             <value>
-              <label>케메트식 진공석 타일</label>
+              <label>케메트식 진공암 타일</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_KemeticFineTileVacstone"]/label</xpath>
             <value>
-              <label>케메트식 고급 진공석 타일</label>
+              <label>케메트식 고급 진공암 타일</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_SteampunkTileVacstone"]/label</xpath>
             <value>
-              <label>스팀펑크식 진공석 타일</label>
+              <label>스팀펑크식 진공암 타일</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_AM_Tile_OcularVacstone"]/label</xpath>
             <value>
-              <label>안구식 진공석 바닥</label>
+              <label>안구식 진공암 바닥</label>
             </value>
           </li>
         </operations>
@@ -336,7 +336,7 @@
     <match Class="PatchOperationFindMod">
       <mods>
         <li>Det's Xenotypes - Stoneborn</li>
-        <li>Big and Small - Races ))</li>
+        <li>Big and Small - Races</li>
       </mods>
       <match Class="PatchOperationSequence">
         <success>Always</success>
@@ -445,6 +445,132 @@
           <xpath>/Defs/PipeSystem.ProcessDef[defName="TMM_RG_DregCoffinMeat"]/labelOverride</xpath>
           <value>
             <labelOverride>고기 50개를 드레그 10개로 발효</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RG_DregCoffin"]/description</xpath>
+          <value>
+            <description>반쯤 땅에 묻힌 발효통입니다. 시체에서 나온 담즙을 증류해 드레그를 결정화할 때 씁니다. 통 안의 시체가 제대로 증류되려면 주변 온도가 높아야 합니다.\n\n보통 산업화 이전 세계의 그노블린이나 화학연료를 구할 수 없는 절박한 쉬버 중독자가 이 방식으로 쉬버 계열 약물을 얻습니다. 음산한 원료 탓에 이들은 약물에 필요한 시체를 구하려고 반려동물을 훔치거나 영안실을 털고, 심지어 살인도 저지릅니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RGWeapon_Toxpot"]/description</xpath>
+          <value>
+            <description>가루로 만든 쉬버와 작은 심지가 든 토기입니다. 심지에 불이 붙으면 약물이 기체로 퍼집니다. 토기가 깨지면 주변을 독소 가스 구름이 뒤덮습니다.\n\n독소 가스는 폐와 눈을 자극해 일시적으로 호흡을 어렵게 하고 시야를 흐리게 합니다. 계속 노출되면 독성이 축적되어 목숨을 잃을 수 있습니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ChemicalDef[defName="Shard"]/label</xpath>
+          <value>
+            <label>쉬버</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="ShardMethamphetamine"]/label</xpath>
+          <value>
+            <label>쉬버</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="ShardMethamphetamine"]/description</xpath>
+          <value>
+            <description>휘발성의 유독한 산업 화학물질을 끓여 유리처럼 단단한 판으로 만든 뒤 잘게 부순 혼합물입니다. 쉬버는 도시행성의 뒷골목, 변방행성의 약물 소굴, 대장간 행성의 시끄러운 지하에서 고통받는 이들의 정신을 무디게 합니다. 그래서 대개 불결함과 빈곤의 상징으로 여겨집니다.\n\n행성마다 제조법이 다릅니다. 대개 손에 넣을 수 있는 화학 부산물이면 무엇이든 원료로 씁니다.\n\n다른 약물과 함께 복용하면 약물 과다복용이 일어날 수 있습니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardHigh"]/label</xpath>
+          <value>
+            <label>쉬버에 취함</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardHigh"]/labelNoun</xpath>
+          <value>
+            <labelNoun>쉬버 취기</labelNoun>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/NeedDef[defName="Chemical_Shard"]/label</xpath>
+          <value>
+            <label>쉬버</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardTolerance"]/label</xpath>
+          <value>
+            <label>쉬버 내성</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardTolerance"]/description</xpath>
+          <value>
+            <description>쉬버에 내성이 생겼습니다. 내성이 심해질수록 정신을 무디게 하는 데 더 많은 쉬버가 필요합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardAddiction"]/label</xpath>
+          <value>
+            <label>쉬버 중독</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ShardAddiction"]/description</xpath>
+          <value>
+            <description>쉬버에 대한 화학적 중독입니다. 오랫동안 쉬버에 노출되어 신경계가 세포 수준에서 적응한 결과, 뇌는 약물 없이 제대로 기능하지 못합니다.\n\n쉬버를 정기적으로 복용하지 않으면 금단 증상이 시작됩니다. 그러나 오랫동안 끊으면 뇌가 정상 상태에 다시 적응해 중독이 해소됩니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThoughtDef[defName="ShardWithdrawal"]/stages/li[2]/label</xpath>
+          <value>
+            <label>쉬버 금단</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RG_DregCoffin"]/label</xpath>
+          <value>
+            <label>드레그 발효통</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="RG_DregCoffinCorpsesHumanlike"]/label</xpath>
+          <value>
+            <label>화학연료를 발효해 드레그 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="RG_DregCoffinCorpsesHumanlike"]/description</xpath>
+          <value>
+            <description>화학연료 50개를 발효해 드레그 25개를 만듭니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="RG_DregCoffinCorpsesHumanlike"]/labelOverride</xpath>
+          <value>
+            <labelOverride>화학연료 50개를 발효해 드레그 25개 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ScenarioDef[defName="LostGnoblins"]/description</xpath>
+          <value>
+            <description>불을 뿜는 피의 기계들이 집 안으로 길을 태우며 쳐들어왔습니다. 맞서 싸운 이들이 불에 타고, 깊은 곳으로 숨은 이들마저 열기에 스러졌습니다. 여러분은 밤을 틈타 달아났습니다. 겨우 여섯 명이 새 굴을 만들 최소한의 물자만 챙겨 도망쳤지만, 그것이라도 있는 편이 낫습니다.\n\n참고: 시작이 쉽지 않으며, 드레그를 계속 만들려면 화학연료를 꾸준히 확보해야 합니다.</description>
           </value>
         </li>
       </operations>
@@ -764,7 +890,7 @@
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_VFEC_MosaicsVacstone"]/label</xpath>
             <value>
-              <label>진공석 모자이크</label>
+              <label>진공암 모자이크</label>
             </value>
           </li>
         </operations>
@@ -922,14 +1048,14 @@
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_VFEArch_PolishedStoneFloorVacstone"]/label</xpath>
             <value>
-              <label>진공석 연마 석재 바닥</label>
+              <label>진공암 연마 석재 바닥</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <success>Always</success>
             <xpath>/Defs/TerrainDef[defName="TMM_VFEArch_CobblestoneFloorVacstone"]/label</xpath>
             <value>
-              <label>진공석 조약돌 바닥</label>
+              <label>진공암 조약돌 바닥</label>
             </value>
           </li>
         </operations>
@@ -972,7 +1098,7 @@
     <match Class="PatchOperationFindMod">
       <mods>
         <li>Optimization: Meats - C# Edition</li>
-        <li>Optimization: Leathers - C# Edition ))</li>
+        <li>Optimization: Leathers - C# Edition</li>
       </mods>
       <nomatch Class="PatchOperationSequence">
         <success>Always</success>
@@ -995,7 +1121,7 @@
             <success>Always</success>
             <xpath>/Defs/ThingDef[defName="TMM_RandomLightLeatherMeat"]/label</xpath>
             <value>
-              <label>무작위 고기 (가벼운 가죽)</label>
+              <label>무작위 고기 (얇은 가죽)</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -1023,7 +1149,7 @@
             <success>Always</success>
             <xpath>/Defs/ThingDef[defName="TMM_RandomPantheraMeat"]/label</xpath>
             <value>
-              <label>무작위 고기 (고양이과 모피)</label>
+              <label>무작위 고기 (표범 모피)</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -1049,6 +1175,1982 @@
           </li>
         </operations>
       </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Xenotype Pack - Askbarn</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName="Askbarn"]/label</xpath>
+          <value>
+            <label>아스크바른</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName="Uredd"]/label</xpath>
+          <value>
+            <label>우레드</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Xenotype Pack - Harana</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName="Harana"]/label</xpath>
+          <value>
+            <label>하라나</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Xenotype Pack - Harana</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Rimsenal: Murder diversified</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/AbilityDef[defName="ActiveCamoflage"]/label</xpath>
+            <value>
+              <label>위장</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal: Murder diversified</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Gravship Expanded - Chapter 1</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Apparel_DropsuitH"]/description</xpath>
+            <value>
+              <description>화려한 장치가 가득한 최첨단 투구입니다. 대부분은 행성 표면에서 쓸모없지만, 다행히 조준을 보조하는 유사 인공지능은 작동합니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Apparel_HazardCarapaceH"]/description</xpath>
+            <value>
+              <description>알렉토 방호 갑각 장비의 일부입니다. 이 투구는 극한의 열기와 추위, 진공, 방사선으로부터 착용자를 효과적으로 보호합니다.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal: Murder diversified</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_CloseCombatArmor"]/description</xpath>
+          <value>
+            <description>근접전을 위해 방어막을 내장한 강화갑옷입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="JI_Ormbane"]/label</xpath>
+          <value>
+            <label>돌격 망치</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="JI_Dunder"]/label</xpath>
+          <value>
+            <label>가방 폭약</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_ReflactorArmorH"]/label</xpath>
+          <value>
+            <label>굴절 방호 투구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_MedicArmor"]/label</xpath>
+          <value>
+            <label>모듈식 의무병 갑옷</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_MedicH"]/label</xpath>
+          <value>
+            <label>의무병 투구</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Faction Pack - Spacer</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Combat Extended</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Apparel_SmartVisor"]/description</xpath>
+            <value>
+              <description>착용자의 표적 획득을 보조하는 컴퓨터입니다. 표적을 분류하고 분석해 먼저 무력화할 대상을 알려 줍니다. 내장 조준 컴퓨터는 사격 제원을 망막에 투영합니다. 방호력은 낮습니다.</description>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Anomaly</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="WVC_Toughspike"]/description</xpath>
+            <value>
+              <description>이 유전자를 가진 사람은 가시가 달린 팔다리 두 개가 자랍니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="WVC_Toughspike"]/label</xpath>
+            <value>
+              <label>갑옷촉수</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>WVC - Xenotypes and Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="BS_VeryDelicate"]/label</xpath>
+            <value>
+              <label>극도로 연약함</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="BS_VeryDelicate"]/labelShortAdj</xpath>
+            <value>
+              <labelShortAdj>극도로 연약함</labelShortAdj>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Races Expanded - Archon</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Det's Xenotypes - Brawnum</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="DV_Melee_Slow"]/label</xpath>
+            <value>
+              <label>매우 느린 타격</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="WVC_BoneTailA"]/description</xpath>
+          <value>
+            <description>이 유전자를 가진 사람은 뼈로 된 꼬리가 자랍니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ScenarioDef[defName="WVC_XenotypesAndGenes_Meca"]/label</xpath>
+          <value>
+            <label>오래된 농담</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="WVC_Deathrest_FastRest"]/label</xpath>
+          <value>
+            <label>빠른 죽음안식</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Deserters</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_Hidden"]/specialEffects/*[.//*[contains(text(), 'Imperial_patrol_caravan_event_becomes_active')]]/label</xpath>
+          <value>
+            <label>제국 순찰 상단 사건이 발생하기 시작합니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_Whispers"]/specialEffects/*[.//*[contains(text(), 'Absolver_raid_can_now_occur')]]/label</xpath>
+          <value>
+            <label>사면 집행관의 습격이 발생할 수 있습니다.</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_Rumors"]/specialEffects/*[.//*[contains(text(), 'All_imperial_armies_on_all_quest_locations_where_Empire_would_spawn_are_20_bigger')]]/label</xpath>
+          <value>
+            <label>제국이 나타나는 모든 퀘스트 장소에서 제국군 규모가 20% 커집니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_Rumors"]/specialEffects/*[.//*[contains(text(), 'Imperial_propaganda_can_now_drop')]]/label</xpath>
+          <value>
+            <label>제국 선전물이 투하될 수 있습니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_News"]/specialEffects/*[.//*[contains(text(), 'Raids_from_the_Empire_faction_happen_2x_as_often')]]/label</xpath>
+          <value>
+            <label>제국 세력의 습격이 두 배 자주 발생합니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_News"]/specialEffects/*[.//*[contains(text(), 'All_imperial_armies_on_all_quest_locations_where_Empire_would_spawn_are_50_bigger')]]/label</xpath>
+          <value>
+            <label>제국이 나타나는 모든 퀘스트 장소에서 제국군 규모가 50% 커집니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_News"]/specialEffects/*[.//*[contains(text(), 'Chased_deserter_quest_no_longer_occurs')]]/label</xpath>
+          <value>
+            <label>쫓기는 탈영병 퀘스트가 더 이상 발생하지 않습니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_News"]/specialEffects/*[.//*[contains(text(), 'Aerodrone_bombardment_event_becomes_available')]]/label</xpath>
+          <value>
+            <label>공중 폭격 드론 사건이 발생할 수 있습니다.</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_PublicEnemy"]/specialEffects/*[.//*[contains(text(), 'Raids_from_the_Empire_faction_happen_3x_as_often')]]/label</xpath>
+          <value>
+            <label>제국 세력의 습격이 세 배 자주 발생합니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_PublicEnemy"]/specialEffects/*[.//*[contains(text(), 'All_imperial_armies_on_all_quest_locations_where_Empire_would_spawn_are_100_bigger')]]/label</xpath>
+          <value>
+            <label>제국이 나타나는 모든 퀘스트 장소에서 제국군 규모가 두 배가 됩니다</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/VFED.VisibilityLevelDef[defName="VFED_PublicEnemy"]/specialEffects/*[.//*[contains(text(), 'Relations_with_a_random_faction_drop_by_-10_once_a_day')]]/label</xpath>
+          <value>
+            <label>하루에 한 번 무작위 세력과의 관계가 10 감소합니다.</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Brewing Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VBE_WhiskeyMashToWhiskey"]/labelOverride</xpath>
+          <value>
+            <labelOverride>위스키 50개 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VBE_WhiskeyToDoubleWhiskey"]/labelOverride</xpath>
+          <value>
+            <labelOverride>이중 숙성 위스키 50개 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VBE_TequilaMustToTequila"]/labelOverride</xpath>
+          <value>
+            <labelOverride>테킬라 25개 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VBE_GinMushToGin"]/labelOverride</xpath>
+          <value>
+            <labelOverride>진 25개 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VBE_SyrupToSoda"]/labelOverride</xpath>
+          <value>
+            <labelOverride>탄산음료 25개 만들기</labelOverride>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded - Sushi</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_SoybeansToSauce"]/labelOverride</xpath>
+          <value>
+            <labelOverride>간장 15개 만들기</labelOverride>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_SimpleSoupRecipe"]/labelOverride</xpath>
+          <value>
+            <labelOverride>간단한 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_FineSoupRecipe"]/labelOverride</xpath>
+          <value>
+            <labelOverride>좋은 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_LavishSoupRecipe"]/labelOverride</xpath>
+          <value>
+            <labelOverride>호화로운 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_GourmetSoupRecipe"]/labelOverride</xpath>
+          <value>
+            <labelOverride>고급 수프 만들기</labelOverride>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>VCE - Carnivore/Vegetarian Meals Patch</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_FineSoupRecipe_Veg"]/labelOverride</xpath>
+          <value>
+            <labelOverride>좋은 채식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_FineSoupRecipe_Carn"]/labelOverride</xpath>
+          <value>
+            <labelOverride>좋은 육식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_LavishSoupRecipe_Veg"]/labelOverride</xpath>
+          <value>
+            <labelOverride>호화로운 채식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_LavishSoupRecipe_Carn"]/labelOverride</xpath>
+          <value>
+            <labelOverride>호화로운 육식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_GourmetSoupRecipe_Veg"]/labelOverride</xpath>
+          <value>
+            <labelOverride>고급 채식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_GourmetSoupRecipe_Carn"]/labelOverride</xpath>
+          <value>
+            <labelOverride>고급 육식 수프 만들기</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_FineSoupRecipe_Veg"]/label</xpath>
+          <value>
+            <label>좋은 채식 수프 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_FineSoupRecipe_Carn"]/label</xpath>
+          <value>
+            <label>좋은 육식 수프 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_LavishSoupRecipe_Veg"]/label</xpath>
+          <value>
+            <label>호화로운 채식 수프 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_LavishSoupRecipe_Carn"]/label</xpath>
+          <value>
+            <label>호화로운 육식 수프 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_GourmetSoupRecipe_Veg"]/label</xpath>
+          <value>
+            <label>고급 채식 수프 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PipeSystem.ProcessDef[defName="VCE_GourmetSoupRecipe_Carn"]/label</xpath>
+          <value>
+            <label>고급 육식 수프 만들기</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="WVC_MechSummon_UltraHeavy"]/label</xpath>
+            <value>
+              <label>초중량 메카노이드 소환</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+      <li>Nephilim Xenotype Reborn</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/TraitDef[defName="AG_Beauty"]/degreeDatas/angelic_beauty/label</xpath>
+            <value>
+              <label>섬뜩한 아름다움</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>WVC - Xenotypes and Genes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Simply Robots</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="BS_AndroidChargingStation"]/label</xpath>
+            <value>
+              <label>안드로이드 충전기</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Beliar Xenotype</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BX_Gorefeast"]/labelShortAdj</xpath>
+          <value>
+            <labelShortAdj>피와 살 포식</labelShortAdj>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Yokai</li>
+      <li>Big and Small - Vampires and the Undead</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName="VU_ReturnedSkeletal"]/label</xpath>
+          <value>
+            <label>해골 귀환자</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName="VU_Returned_Intact"]/label</xpath>
+          <value>
+            <label>귀환자</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Anomaly Portal</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/AbilityDef[defName="AP_TeleportSpike"]/label</xpath>
+          <value>
+            <label>순간이동 가시</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Faction Pack - Feral</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="FeralTable"]/label</xpath>
+          <value>
+            <label>고물 수집가 작업대</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="FeralShriker"]/label</xpath>
+          <value>
+            <label>슈라이커</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Faction Pack - Federation</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Turret_PB"]/label</xpath>
+          <value>
+            <label>연방 플라즈마 박격포</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_MarksmanGearH"]/label</xpath>
+          <value>
+            <label>명사수 투구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Apparel_UGCuirass"]/label</xpath>
+          <value>
+            <label>통합 경비대 흉갑</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Faction Pack - Spacer</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="Make_Omnifoam"]/label</xpath>
+          <value>
+            <label>옴니폼 만들기</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="Bombito"]/label</xpath>
+          <value>
+            <label>봄비토 배양</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Races</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionDef[defName="BS_Dvergr_Medieval_Union"]/label</xpath>
+          <value>
+            <label>드베르그 무역 연합</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BS_AutoPregnancyArchite"]/label</xpath>
+          <value>
+            <label>초월입자 임신</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BS_AutoPregnancy"]/label</xpath>
+          <value>
+            <label>자동 임신</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BS_Diet_Fuel"]/label</xpath>
+          <value>
+            <label>연료 식성</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BS_DessicatedBodyWithHair"]/label</xpath>
+          <value>
+            <label>머리카락이 남은 해골 몸</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="BS_DessicatedBodyWithGreyHair"]/label</xpath>
+          <value>
+            <label>잿빛 머리카락이 남은 해골 몸</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Races</li>
+        <li>Big and Small - More Xenotypes</li>
+        <li>Big and Small - Yokai</li>
+        <li>Big and Small - Slimes</li>
+        <li>Big and Small - Heaven and Hell</li>
+        <li>Big and Small - Vampires and the Undead</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="BS_GiantPrimitiveBow"]/label</xpath>
+            <value>
+              <label>거대 활</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="BS_CreateArchiteXenogerm_Endo"]/label</xpath>
+            <value>
+              <label>초월입자 생식계열 복제기</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="BS_CreateXenogerm_Endo"]/label</xpath>
+            <value>
+              <label>생식계열 복제기</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - More Xenotypes</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/XenotypeDef[defName="BS_HiveQueen"]/label</xpath>
+            <value>
+              <label>군락 여왕</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Genes &amp; More</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Anomaly</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/HediffDef[defName="BS_TrueForm_HemoDemonic"]/label</xpath>
+            <value>
+              <label>본모습 (악마)</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Backstories Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BackstoryDef[defName="VBE_AnomalousCreatureResearcher"]/baseDesc</xpath>
+          <value>
+            <baseDesc>[PAWN_nameDef](은)는 이상 현상을 포획하고 연구하는 비밀 조직에서 이상 생물의 포획과 연구를 전담했습니다. 격리 실패를 너무 많이 겪은 [PAWN_nameDef](은)는 트라우마에 시달리다 결국 조직을 떠났습니다.</baseDesc>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal - Augmented Vanilla Pack</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Weapons Expanded</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Gun_RSBattleRifle"]/label</xpath>
+            <value>
+              <label>중돌격소총</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Bullet_RSBattleRifle"]/label</xpath>
+            <value>
+              <label>중돌격소총 탄환</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Gun_RSCarbine"]/label</xpath>
+            <value>
+              <label>단총열 소총</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Bullet_RSCarbine"]/label</xpath>
+            <value>
+              <label>단총열 소총 탄환</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Gun_MarksmanRifle"]/label</xpath>
+            <value>
+              <label>정밀소총</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Gun_RSAMRifle"]/label</xpath>
+            <value>
+              <label>중저격소총</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Bullet_AMR"]/label</xpath>
+            <value>
+              <label>중저격소총 탄환</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal - Augmented Vanilla Pack</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Gun_ThumpercatCarbine"]/description</xpath>
+          <value>
+            <description>사거리는 짧지만 빠르고 정확한 카빈으로, 총열 아래에 충격포가 달려 있습니다. 재장전하기 전까지 충격포를 세 번 사용할 수 있습니다. 건물에 큰 구멍을 내고 그 안의 적들에게 작은 구멍을 잔뜩 내고 싶다면 제격입니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal - Security Pack</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Turret_SuvTurret"]/label</xpath>
+          <value>
+            <label>운동에너지 저격 포탑</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Det's Xenotypes - Buzzers</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Insector</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="DV_Antennae"]/label</xpath>
+            <value>
+              <label>버저 더듬이</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Det's Xenotypes - Buzzers</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="DV_Eyes_Compound"]/label</xpath>
+            <value>
+              <label>불룩한 눈</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="DV_Eyes_Compound"]/description</xpath>
+            <value>
+              <description>이 유전자를 가진 사람은 머리 둘레를 감싸는 불룩한 변이 눈을 갖습니다.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>HarbingerKin - Phytokin</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="myt_flesheater"]/label</xpath>
+          <value>
+            <label>살점 포식자</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="Myt_DreadLeather"]/label</xpath>
+          <value>
+            <label>두려움의 가죽</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/GeneDef[defName="Myt_DreadLeather"]/description</xpath>
+          <value>
+            <description>이 유전자를 가진 사람의 피부는 병들어 썩어 있습니다. 도축하면 인간 가죽 대신 두려움의 가죽을 얻습니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal - Security Pack</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Factions Expanded - Pirates</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Turret_RSCannon"]/label</xpath>
+            <value>
+              <label>곡사포</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Artillery_RSCannon"]/label</xpath>
+            <value>
+              <label>곡사포</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rustspark Crisis</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RP_RustsparkLurk"]/label</xpath>
+          <value>
+            <label>숨어 있는 러스트스파크</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="RP_RustsparkInfusion"]/label</xpath>
+          <value>
+            <label>러스트스파크 공생</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Simply Robots</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>WVC - Xenotypes and Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="WVC_WoundHealing_SelfRepair"]/label</xpath>
+            <value>
+              <label>나노기계 상처 회복</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Style Pack - Sophian</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Ideology Expanded - Sophian Style</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/StyleCategoryDef[defName="RSSophian"]/label</xpath>
+            <value>
+              <label>제국민</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Mythic Ages: Megafauna Bestiary</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="MA_Harpeagle"]/race/meatLabel</xpath>
+          <value>
+            <meatLabel>맹금 고기</meatLabel>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rim-Elves</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Weapons Expanded</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Bow_ElvenLong"]/label</xpath>
+            <value>
+              <label>복합궁</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Bow_ElvenLong"]/description</xpath>
+            <value>
+              <description>강력한 복합궁입니다. 무거운 화살을 먼 거리까지 쏩니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Arrow_Elvenlong"]/label</xpath>
+            <value>
+              <label>복합궁 화살</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Big and Small - Genes &amp; More</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="BS_HumanoidWithTail"]/label</xpath>
+            <value>
+              <label>복슬복슬한 꼬리</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Power</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Rimsenal Faction Pack - Spacer</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="PortableReactorSpacer"]/description</xpath>
+            <value>
+              <description>우라늄을 연료로 쓰는 비교적 안전한 휴대용 원자로입니다. 전력망과 떨어진 곳에 많은 전력을 장시간 공급합니다. 작동 중 계속 열을 내고 과열 시 노심이 녹을 수 있는 일반 원자로와 달리, 정상 작동 중에는 열을 내지 않고 온도 때문에 노심이 녹지도 않습니다. 다만 심하게 파손되면 대폭발이 일어날 수 있습니다.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[sbz] Neat Storage</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_Crate"]/description</xpath>
+          <value>
+            <description>가공하지 않은 자원을 최대 48종 보관할 수 있는 큰 상자입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_MidCrate"]/description</xpath>
+          <value>
+            <description>가공하지 않은 자원을 최대 24종 보관할 수 있는 상자입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_SmallCrate"]/description</xpath>
+          <value>
+            <description>가공하지 않은 자원을 최대 12종 보관할 수 있는 작은 상자입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_WideHangerShelf"]/description</xpath>
+          <value>
+            <description>의류를 최대 16벌 보관할 수 있는 옷걸이입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_HangerShelf"]/description</xpath>
+          <value>
+            <description>의류를 최대 8벌 보관할 수 있는 옷걸이입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_Pallet"]/description</xpath>
+          <value>
+            <description>식물 품목을 최대 48종 보관할 수 있는 큰 상자입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_MiniPallet"]/description</xpath>
+          <value>
+            <description>식물 품목을 최대 24종 보관할 수 있는 큰 상자입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_Safe"]/description</xpath>
+          <value>
+            <description>은을 최대 20더미 보관할 수 있는 금고입니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_Drum"]/description</xpath>
+          <value>
+            <description>폭발성 물품을 최대 20개 보관할 수 있는 드럼통입니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[sbz] Fridge</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_SingleChestFridge"]/label</xpath>
+          <value>
+            <label>소형 보냉 상자</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_SingleChestFridge"]/description</xpath>
+          <value>
+            <description>물품을 최대 10개 보관할 수 있는 작은 보냉 상자입니다. 내용물을 자체적으로 냉각하지 않습니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_DoubleChestFridge"]/label</xpath>
+          <value>
+            <label>보냉 상자</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="sbz_DoubleChestFridge"]/description</xpath>
+          <value>
+            <description>물품을 최대 20개 보관할 수 있는 보냉 상자입니다. 내용물을 자체적으로 냉각하지 않습니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'Nearsighted')]]/labelMechanoid</xpath>
+          <value>
+            <labelMechanoid>단초점 센서</labelMechanoid>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'FireWeakness')]]/labelMechanoid</xpath>
+          <value>
+            <labelMechanoid>불꽃에 민감한 외피</labelMechanoid>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'Inbred')]]/labelMechanoid</xpath>
+          <value>
+            <labelMechanoid>절전 나노기계</labelMechanoid>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'Robust')]]/labelMechanoid</xpath>
+          <value>
+            <labelMechanoid>충격 흡수</labelMechanoid>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_HardBones')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>완충 외피</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_FungalSkin')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>균류 외피</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_FrailSkin')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>연약한 외장</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_ArmourMajor')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>내장 장갑</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_ArmourMedium')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>보강 외장</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_LimbRegeneration')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>외장 자가 재구성</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AG_Digitigrade')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>생체모방 지행성 다리</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Biotech Expansion - Core</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'BTE_FeralMight')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>최적화된 맨손전투</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Det's Xenotypes - Keshig</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'DV_DodgeChance_High')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>정밀 조정 회피</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'DV_DodgeChance_Low')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>과적합 회피</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Det's Xenotypes - Brawnum</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'DV_Melee_Slow')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>고정된 전투 동작</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Det's Xenotypes - Venators</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'DV_Farsighted')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>장초점 센서</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Geist Xenotype</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'GS_Nimble')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>생체모방 회피</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Highborn Xenotype</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'HBX_Fencer')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>움직임 예측기</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Rimsenal Xenotype Pack - Askbarn</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'RSBornWarrior')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>사전 학습 회피</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'RSLightningReflexes')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>정밀 조정 조준</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Rimsenal Xenotype Pack - Harana</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'AgileStriker')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>사전 학습 조준</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Archon</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRE_FastMeleeHitter')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>정밀 조정 전투 동작</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRE_SlowMeleeHitter')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>과적합 전투 동작</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRE_FastShooter')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>정밀 조정 사격</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRE_SlowShooter')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>과적합 사격</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Hussar</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VREH_BulletproofSkin')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>방탄 외장</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VREH_Toughness')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>생체모방 충격 흡수</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Pigskin</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRE_OrganRegeneration')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>내부 자가 재구성</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Saurid</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'VRESaurids_ColdBlooded')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>온도에 민감한 핵</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>WVC - Xenotypes and Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_NoHealing')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>자가 수리 불가</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_ExtremeFast')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>초고속 자가 수리</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_Hemogen')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>흡혈성 자가 수리</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_Overrider')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>강제 재정의된 자가 수리</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_HemogenicMetabolism')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>흡혈성 최적화</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_PostShapeshift_Metabolism')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>변신 후 최적화</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_RandomMetabolism')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>불규칙한 최적화</labelMechanoid>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_UnClothedArmor')]]/labelMechanoid</xpath>
+            <value>
+              <labelMechanoid>민감한 피막</labelMechanoid>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Big and Small - Framework</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>WVC - Xenotypes and Genes</li>
+      </mods>
+      <match Class="PatchOperationFindMod">
+        <mods>
+          <li>Anomaly</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <success>Always</success>
+          <operations>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_SelfRepair')]]/labelMechanoid</xpath>
+              <value>
+                <labelMechanoid>나노기계 자가 수리</labelMechanoid>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_WoundHealing_Unnatural')]]/labelMechanoid</xpath>
+              <value>
+                <labelMechanoid>비정상 자가 수리</labelMechanoid>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <success>Always</success>
+              <xpath>/Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]/geneRenames/*[.//*[contains(text(), 'WVC_ResurgentCells_AnomalyStability')]]/labelMechanoid</xpath>
+              <value>
+                <labelMechanoid>구울 생체모방</labelMechanoid>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rim-Gnoblins</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Races Expanded - Pigskin</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="Age_RapidDevelopment"]/label</xpath>
+            <value>
+              <label>짧은 수명</label>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal Xenotype Pack - Harana</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Alpha Genes</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/GeneDef[defName="Gene_Hwing"]/customEffectDescriptions/li[1]</xpath>
+            <value>
+              <li>정착민은 지형에 따른 이동 비용을 무시합니다.</li>
+            </value>
+          </li>
+        </operations>
+      </match>
     </match>
   </Operation>
 </Patch>
