@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/PawnKindDef[defName='BA_French_Peasant_Playable'][not(label)]</xpath>
+        <value>
+          <label>농민</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/PawnKindDef[defName='BA_French_Knight_Playable'][not(label)]</xpath>
+        <value>
+          <label>기사도 기사</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/label[text()='Disinherited Knight']</xpath>
+        <value>
+          <label>상속권을 잃은 기사</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/description[text()='You were born a knight, but inheritance was never yours to claim. After a dispute within your family, your lands and position passed to another. With only a few loyal companions and whatever possessions could be carried away, you have left your old home behind to seek a new life on distant soil.\n\nYou have lost your inheritance, but not your sword.']</xpath>
+        <value>
+          <description>기사로 태어났지만 상속은 당신 몫이 아니었습니다. 가문 내 분쟁으로 땅과 지위는 다른 사람에게 넘어갔습니다. 충직한 동료 몇 명, 들고 떠날 수 있는 소지품만 가지고 머나먼 땅에서 새 삶을 찾으려 고향을 떠났습니다.\n\n상속권은 잃었어도 검은 여전히 손에 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/scenario/summary[text()='A disinherited knight seek a new beginning']</xpath>
+        <value>
+          <summary>상속권을 잃은 기사가 새 출발을 모색합니다.</summary>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/scenario[not(name)]</xpath>
+        <value>
+          <name>상속권을 잃은 기사</name>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/scenario[not(description)]</xpath>
+        <value>
+          <description>기사로 태어났지만 상속은 당신 몫이 아니었습니다. 가문 내 분쟁으로 땅과 지위는 다른 사람에게 넘어갔습니다. 충직한 동료 몇 명, 들고 떠날 수 있는 소지품만 가지고 머나먼 땅에서 새 삶을 찾으려 고향을 떠났습니다.\n\n상속권은 잃었어도 검은 여전히 손에 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Knight_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='You were born expecting to inherit a place in this world.\n\nA name. A house. A piece of land.\n\nBut inheritance has never been as simple as birthright. When the time came, another name was written where yours should have been.\n\nThe dispute cost you your estate, your standing, and almost your family.\n\nSo you left.\n\nA few loyal souls refused to abandon you, and together you traveled far from the halls that once knew your name.\n\nHere, no one knows who you were.\n\nPerhaps that is exactly what you need.\n\nYou have lost your inheritance. Now you must build one.']</xpath>
+        <value>
+          <text>태어날 때부터 이 세상에 물려받을 자리가 있으리라 믿었습니다.\n\n이름도, 가문도, 한 조각 땅도 물려받을 줄 알았습니다.\n\n하지만 출생만으로 상속이 정해지지는 않습니다. 그때가 오자 당신의 이름이 있어야 할 자리에 다른 이의 이름이 적혔습니다.\n\n분쟁 끝에 영지와 지위를 잃었고 가족마저 잃을 뻔했습니다.\n\n그래서 떠났습니다.\n\n당신을 버리지 않은 충직한 몇 사람을 데리고, 한때 당신의 이름을 알던 전당에서 멀리 떠났습니다.\n\n이곳에서는 아무도 당신이 누구였는지 모릅니다.\n\n어쩌면 바라던 것이 바로 그것인지도 모릅니다.\n\n물려받을 것은 잃었습니다. 이제 당신의 손으로 새로 세우세요.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

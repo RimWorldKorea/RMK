@@ -1,5 +1,28 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <Zoology_BabyFollowsArea>{0} 따라가기: {1}</Zoology_BabyFollowsArea>
+  <Zoology_UnrestrictedArea>무제한</Zoology_UnrestrictedArea>
+  <Zoology_BabyAreaTip>이 어린 동물은 성장하거나 어미와 떨어질 때까지 어미의 허가구역을 따릅니다.</Zoology_BabyAreaTip>
+  <Zoology_SlaughterLactatingWarning>{ANIMAL_labelShort}(은)는 수유 중입니다. 도살하면 젖을 먹어야 하는 새끼가 젖을 먹지 못할 수 있습니다.</Zoology_SlaughterLactatingWarning>
+  <Zoology_TreeOutOfMeleeReach>근접 공격 범위 밖: 나무 위로 피신함</Zoology_TreeOutOfMeleeReach>
+  <Zoology_BurrowCapacity>몸 크기: {0} / {1}</Zoology_BurrowCapacity>
+  <Zoology_ProvokedManhunter_Label>{0}의 복수</Zoology_ProvokedManhunter_Label>
+  <Zoology_ProvokedManhunter_Text>{0}(은)는 은신처에서 {1}에게 방해받아 사람을 공격하기 시작했습니다.</Zoology_ProvokedManhunter_Text>
+  <Zoology_AquaticOva>알무더기의 알: {0}</Zoology_AquaticOva>
+  <Zoology_AquaticViableOva>살아 있는 알: {0}</Zoology_AquaticViableOva>
+  <Zoology_AquaticIncubation>부화 진행도: {0}</Zoology_AquaticIncubation>
+  <Zoology_AquaticUnfertilized>미수정</Zoology_AquaticUnfertilized>
+  <Zoology_AquaticNymphDevelopment>약충 발달: {0}</Zoology_AquaticNymphDevelopment>
+  <Zoology_AquaticTadpoleDevelopment>올챙이 발달: {0}</Zoology_AquaticTadpoleDevelopment>
+  <Zoology_AquaticSourceOva>원래 알무더기의 알: {0}</Zoology_AquaticSourceOva>
+  <Zoology_AquaticLivingNymphs>살아 있는 약충: {0}</Zoology_AquaticLivingNymphs>
+  <Zoology_AquaticLivingTadpoles>살아 있는 올챙이: {0}</Zoology_AquaticLivingTadpoles>
+  <Zoology_AquaticEmerged>우화한 성체: {0}</Zoology_AquaticEmerged>
+  <Zoology_AquaticMetamorphosed>변태 완료: {0}</Zoology_AquaticMetamorphosed>
+  <Zoology_DevCompleteEmergence>개발자: 우화 완료</Zoology_DevCompleteEmergence>
+  <Zoology_StatAgeFactor>나이: ×{0}</Zoology_StatAgeFactor>
+  <Zoology_StatAgeAndSexFactor>나이와 성별: ×{0}</Zoology_StatAgeAndSexFactor>
+  <Zoology_HungerRateGrowthFactor>나이와 성별: ×{0}</Zoology_HungerRateGrowthFactor>
   <Zoology_AdjustedOtherFactors>생애 주기 계수</Zoology_AdjustedOtherFactors>
   <ZoologySlaughterDesignationAdded>{0}(을)를 도축 대상으로 지정했습니다. 공격적으로 반응할 수 있습니다!</ZoologySlaughterDesignationAdded>
   <ZoologySensesSlaughterIntent>{0}(은)는 살의를 감지하고 사납게 공격하기 시작했습니다!</ZoologySensesSlaughterIntent>
@@ -15,8 +38,8 @@
   <LetterMotherProtectingYoung>{PARENT}(은)는 새끼를 보호하며 {ATTACKER}(을)를 공격하고 있습니다.</LetterMotherProtectingYoung>
   <LetterLabelMotherProtectingYoungPack>{0}(은)는 새끼를 보호하고 있습니다</LetterLabelMotherProtectingYoungPack>
   <LetterMotherProtectingYoungPack>{0}(은)는 새끼를 보호하며 {1}(을)를 공격하고 있습니다.</LetterMotherProtectingYoungPack>
-  <ZoologyCannotDraftDuringRitual>의식 중에는 동물을 징집할 수 없습니다.</ZoologyCannotDraftDuringRitual>
-  <ZoologyCannotDraftDormant>휴면 상태의 동물은 징집할 수 없습니다.</ZoologyCannotDraftDormant>
+  <ZoologyCannotDraftDuringRitual>의식 중에는 동물을 소집할 수 없습니다.</ZoologyCannotDraftDuringRitual>
+  <ZoologyCannotDraftDormant>휴면 상태의 동물은 소집할 수 없습니다.</ZoologyCannotDraftDormant>
   <Zoology_SettingsWindowTitle>Zoology 설정</Zoology_SettingsWindowTitle>
   <Zoology_TabPredatorPrey>포식자 / 피식자</Zoology_TabPredatorPrey>
   <Zoology_TabPhysiology>생리</Zoology_TabPhysiology>
@@ -34,9 +57,9 @@
   <Zoology_NonHostilePredatorSearchRadius_Label>비적대적 포식자 검색 반경: {0} (최소 {1}, 최대 {2})</Zoology_NonHostilePredatorSearchRadius_Label>
   <Zoology_FleeDistancePredator_Label>포식자로부터의 도주 거리: {0} (최소 {1}, 최대 {2})</Zoology_FleeDistancePredator_Label>
   <Zoology_EnablePackHunt_Label>무리 사냥 활성화</Zoology_EnablePackHunt_Label>
-  <Zoology_EnablePackHunt_Desc>상황에 따라 포식자가 무리를 지어 사냥할 수 있습니다.</Zoology_EnablePackHunt_Desc>
-  <Zoology_EnableAdvancedPredation_Label>고급 포식 로직 활성화</Zoology_EnableAdvancedPredation_Label>
-  <Zoology_EnableAdvancedPredation_Desc>포식자 행동에 더 정교한 로직을 사용합니다.</Zoology_EnableAdvancedPredation_Desc>
+  <Zoology_EnablePackHunt_Desc>무리 사냥을 하는 포식자가 서로 협력해 먹잇감을 공격할 수 있습니다.</Zoology_EnablePackHunt_Desc>
+  <Zoology_EnableAdvancedPredation_Label>고급 사냥 행동</Zoology_EnableAdvancedPredation_Label>
+  <Zoology_EnableAdvancedPredation_Desc>포식자가 먹잇감의 뒤를 쫓고 취약성과 접근성을 고려해 사냥 대상을 고릅니다.</Zoology_EnableAdvancedPredation_Desc>
   <Zoology_EnableScavengering_Label>사체 섭식 활성화</Zoology_EnableScavengering_Label>
   <Zoology_EnableScavengering_Desc>사체 섭식 행동이 있는 동물은 시체를 먹을 수 있습니다.</Zoology_EnableScavengering_Desc>
   <Zoology_ConfigureScavenger_Button>사체 섭식 동물 종 설정</Zoology_ConfigureScavenger_Button>
@@ -48,13 +71,15 @@
   <Zoology_EnablePredatorDefendFromHumans_Desc>포식자는 먹잇감을 위협하는 인간이나 메카노이드를 공격할 수 있습니다.</Zoology_EnablePredatorDefendFromHumans_Desc>
   <Zoology_MinCombatPowerDefend_Label>먹잇감 방어에 필요한 최소 전투력: {0} (최소 {1}, 최대 {2})</Zoology_MinCombatPowerDefend_Label>
   <Zoology_EnableMammalLactation_Label>포유류 수유 활성화</Zoology_EnableMammalLactation_Label>
-  <Zoology_EnableMammalLactation_Desc>포유류에게 수유 관련 기능을 활성화합니다.</Zoology_EnableMammalLactation_Desc>
+  <Zoology_EnableMammalLactation_Desc>어미 포유류가 젖을 생산해 새끼에게 먹입니다.</Zoology_EnableMammalLactation_Desc>
+  <Zoology_EnableHandlerBabyFeeding_Label>조련사의 새끼 포유류 먹이 주기 허용</Zoology_EnableHandlerBabyFeeding_Label>
+  <Zoology_EnableHandlerBabyFeeding_Desc>조련사가 성체용 먹이를 아직 먹지 못하는 배고픈 포유류 새끼를 먹입니다. 포유류 수유 설정이 필요합니다.</Zoology_EnableHandlerBabyFeeding_Desc>
   <Zoology_LactationAutoSlaughter_Label>수유 중 자동 도축</Zoology_LactationAutoSlaughter_Label>
   <Zoology_AllowSlaughterLactating_Label>수유 중인 동물의 도축 허용</Zoology_AllowSlaughterLactating_Label>
   <Zoology_AllowSlaughterLactating_Desc>현재 수유 중인 동물을 도축 대상으로 지정할 수 있습니다.</Zoology_AllowSlaughterLactating_Desc>
   <Zoology_LactationDisabled_Note>수유 기능이 비활성화되어 이 옵션을 사용할 수 없습니다.</Zoology_LactationDisabled_Note>
   <Zoology_EnableAnimalChildcare_Label>동물 육아 활성화</Zoology_EnableAnimalChildcare_Label>
-  <Zoology_EnableAnimalChildcare_Desc>동물이 새끼를 보호하고 돌보도록 합니다.</Zoology_EnableAnimalChildcare_Desc>
+  <Zoology_EnableAnimalChildcare_Desc>해당 종의 성체가 새끼를 돌보고 보호합니다.</Zoology_EnableAnimalChildcare_Desc>
   <Zoology_ConfigureChildcare_Button>육아 동물 종 설정</Zoology_ConfigureChildcare_Button>
   <Zoology_ChildcareProtectionRange_Label>새끼/알무더기 보호 범위: {0} (최소 {1}, 최대 {2})</Zoology_ChildcareProtectionRange_Label>
   <Zoology_MinCombatPowerDefendYoung_Label>인간/메카노이드로부터 새끼와 알무더기를 방어하는 데 필요한 최소 전투력: {0} (최소 {1}, 최대 {2})</Zoology_MinCombatPowerDefendYoung_Label>
@@ -63,46 +88,51 @@
   <Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Label>알무더기 보호 중 인간에게서 도주하지 않음</Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Label>
   <Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Desc>인간과 메카노이드로부터 알무더기를 지킬 만큼 강한 동물은 보호할 알무더기가 있는 동안 도망치지 않습니다.</Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Desc>
   <Zoology_EnableAnimalEggProtection_Label>알 보호 활성화</Zoology_EnableAnimalEggProtection_Label>
-  <Zoology_EnableAnimalEggProtection_Desc>동물이 알과 알무더기를 방어하도록 합니다.</Zoology_EnableAnimalEggProtection_Desc>
+  <Zoology_EnableAnimalEggProtection_Desc>해당 종의 성체가 둥지와 알을 방어합니다.</Zoology_EnableAnimalEggProtection_Desc>
   <Zoology_AnimalCalmsDown_Message>{ANIMAL}(은)는 진정했습니다.</Zoology_AnimalCalmsDown_Message>
   <Zoology_DevHatchNow_Label>즉시 부화</Zoology_DevHatchNow_Label>
-  <Zoology_DevHatchNow_Desc>이 알의 부화 타이머를 즉시 완료합니다.</Zoology_DevHatchNow_Desc>
+  <Zoology_DevHatchNow_Desc>이 알을 즉시 부화시킵니다.</Zoology_DevHatchNow_Desc>
   <Zoology_EnableAnimalWoundLicking_Label>상처 핥기 활성화</Zoology_EnableAnimalWoundLicking_Label>
-  <Zoology_EnableAnimalWoundLicking_Desc>동물이 회복을 돕기 위해 상처를 핥도록 합니다.</Zoology_EnableAnimalWoundLicking_Desc>
-  <Zoology_EnableEctothermic_Label>변온성 패치 활성화</Zoology_EnableEctothermic_Label>
-  <Zoology_EnableEctothermic_Desc>변온성 동물에게 특수 행동 조정을 적용합니다.</Zoology_EnableEctothermic_Desc>
+  <Zoology_EnableAnimalWoundLicking_Desc>동물이 피가 나는 표면 상처를 핥아 회복을 돕습니다. 정착지 동물은 의료 설정이 '치료 안 함'일 때 이렇게 합니다.</Zoology_EnableAnimalWoundLicking_Desc>
+  <Zoology_EnableEctothermic_Label>변온 동물의 체온 조절</Zoology_EnableEctothermic_Label>
+  <Zoology_EnableEctothermic_Desc>변온 동물이 체온을 조절하기에 알맞은 장소를 찾습니다.</Zoology_EnableEctothermic_Desc>
   <Zoology_ConfigureEctothermic_Button>변온성 동물 종 설정</Zoology_ConfigureEctothermic_Button>
-  <Zoology_OverrideCEPenetration_Label>Combat Extended 관통력 재정의</Zoology_OverrideCEPenetration_Label>
-  <Zoology_OverrideCEPenetration_Desc>이 모드의 Combat Extended 관통력 설정을 재정의합니다.</Zoology_OverrideCEPenetration_Desc>
+  <Zoology_LinearMeatAmount_Label>몸 크기에 비례하는 고기 수확량</Zoology_LinearMeatAmount_Label>
+  <Zoology_LinearMeatAmount_Desc>고기 수확량이 몸 크기에 정비례합니다. Zoology는 이 방식을 기준으로 균형을 맞췄습니다. 끄면 작은 동물과 어린 새끼의 수확량이 상대적으로 많은 기존 방식으로 돌아갑니다.</Zoology_LinearMeatAmount_Desc>
+  <Zoology_DynamicAnimalGrowth_Label>동물의 점진적 성장</Zoology_DynamicAnimalGrowth_Label>
+  <Zoology_DynamicAnimalGrowth_Desc>어린 동물이 자라면서 몸 크기와 능력이 점차 달라집니다.</Zoology_DynamicAnimalGrowth_Desc>
   <Zoology_CENotDetected>Combat Extended가 감지되지 않았습니다.</Zoology_CENotDetected>
-  <Zoology_CENotAvailable>현재 구성에서는 Combat Extended 기능을 사용할 수 없습니다.</Zoology_CENotAvailable>
-  <Zoology_EnableAnimalDraftControl_Label>동물 징집 통제 활성화</Zoology_EnableAnimalDraftControl_Label>
-  <Zoology_EnableAnimalDraftControl_Desc>동물을 수동으로 징집할 수 있습니다.</Zoology_EnableAnimalDraftControl_Desc>
+  <Zoology_CENotAvailable>Combat Extended가 활성화되어 있는 동안에는 Zoology의 동물 피해 감소가 비활성화됩니다.</Zoology_CENotAvailable>
+  <Zoology_EnableAnimalDraftControl_Label>동물 소집 통제 활성화</Zoology_EnableAnimalDraftControl_Label>
+  <Zoology_EnableAnimalDraftControl_Desc>동물을 수동으로 소집할 수 있습니다.</Zoology_EnableAnimalDraftControl_Desc>
   <Zoology_EnableAnimalDamageReduction_Label>동물 피해 감소 활성화</Zoology_EnableAnimalDamageReduction_Label>
-  <Zoology_EnableAnimalDamageReduction_Desc>동물이 받는 피해를 줄입니다.</Zoology_EnableAnimalDamageReduction_Desc>
-  <Zoology_EnableCustomFleeDanger_Label>사용자 지정 도주 위험도 활성화</Zoology_EnableCustomFleeDanger_Label>
-  <Zoology_EnableCustomFleeDanger_Desc>도주 행동에 사용자 지정 기준값을 사용합니다.</Zoology_EnableCustomFleeDanger_Desc>
+  <Zoology_EnableAnimalDamageReduction_Desc>동물의 상대적 몸 크기에 따라 타고난 공격의 피해량을 조정합니다.</Zoology_EnableAnimalDamageReduction_Desc>
+  <Zoology_EnableCustomFleeDanger_Label>몸 크기에 따른 위협 판단</Zoology_EnableCustomFleeDanger_Label>
+  <Zoology_EnableCustomFleeDanger_Desc>동물이 도망칠지 결정할 때 몸 크기 기준을 고려합니다.</Zoology_EnableCustomFleeDanger_Desc>
   <Zoology_SafeBodySizeThresholds_Label>안전 체격 기준값</Zoology_SafeBodySizeThresholds_Label>
   <Zoology_SafePredatorBodySize_Label>안전한 포식자 체격 기준값: {0}</Zoology_SafePredatorBodySize_Label>
   <Zoology_SafeNonPredatorBodySize_Label>안전한 비포식자 체격 기준값: {0}</Zoology_SafeNonPredatorBodySize_Label>
   <Zoology_EnableIgnoreSmallPets_Label>습격자가 소형 반려동물을 무시</Zoology_EnableIgnoreSmallPets_Label>
-  <Zoology_EnableIgnoreSmallPets_Desc>습격자 AI가 매우 작은 동물을 무시할 수 있습니다.</Zoology_EnableIgnoreSmallPets_Desc>
+  <Zoology_EnableIgnoreSmallPets_Desc>습격자가 가장 작은 가축은 무시할 수 있습니다.</Zoology_EnableIgnoreSmallPets_Desc>
   <Zoology_SmallPetBodySize_Label>소형 반려동물 체격 기준값</Zoology_SmallPetBodySize_Label>
   <Zoology_SmallPetBodySize_Value>소형 반려동물 기준값: {0}</Zoology_SmallPetBodySize_Value>
   <Zoology_EnableSmallPetNoMelee_Label>소형 반려동물은 근접 반격하지 않음</Zoology_EnableSmallPetNoMelee_Label>
   <Zoology_EnableSmallPetNoMelee_Desc>매우 작은 반려동물은 근접 공격으로 반격하지 않습니다.</Zoology_EnableSmallPetNoMelee_Desc>
   <Zoology_AnimalsFreeFromHumans_Label>동물이 인간에게서 도주</Zoology_AnimalsFreeFromHumans_Label>
-  <Zoology_AnimalsFreeFromHumans_Desc>설정에 따라 동물이 인간에게서 도망칠 수 있습니다.</Zoology_AnimalsFreeFromHumans_Desc>
+  <Zoology_AnimalsFreeFromHumans_Desc>선택한 종의 동물이 가까운 인간에게서 도망칩니다.</Zoology_AnimalsFreeFromHumans_Desc>
   <Zoology_HumanSearchRadius_Label>인간 검색 반경: {0} (최소 {1}, 최대 {2})</Zoology_HumanSearchRadius_Label>
   <Zoology_FleeDistanceHuman_Label>인간으로부터의 도주 거리: {0} (최소 {1}, 최대 {2})</Zoology_FleeDistanceHuman_Label>
   <Zoology_ConfigureAnimalsFleeHumans_Button>인간에게서 도주하는 동물 설정</Zoology_ConfigureAnimalsFleeHumans_Button>
   <Zoology_EnableWildAnimalReproduction_Label>야생 동물 번식 활성화</Zoology_EnableWildAnimalReproduction_Label>
-  <Zoology_EnableWildAnimalReproduction_Desc>야생 동물이 이 모드의 규칙에 따라 번식할 수 있습니다.</Zoology_EnableWildAnimalReproduction_Desc>
+  <Zoology_EnableWildAnimalReproduction_Desc>야생 동물이 자연적으로 번식해 개체 수가 늘어납니다.</Zoology_EnableWildAnimalReproduction_Desc>
   <Zoology_LimitWildAnimalReproductionByEcosystem_Label>생태계 과부하 시 야생 동물끼리의 교미 중단</Zoology_LimitWildAnimalReproductionByEcosystem_Label>
-  <Zoology_LimitWildAnimalReproductionByEcosystem_Desc>맵의 현재 생태계 가중치가 설정된 생물군계 한도 비율에 도달하면 야생 동물은 다른 야생 동물과 교미하지 않습니다. 플레이어나 세력 소속 동물과의 교미는 차단하지 않습니다.</Zoology_LimitWildAnimalReproductionByEcosystem_Desc>
-  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>과부하된 생태계에서 무작위 야생 동물을 강제로 이탈시킴</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>
-  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>야생 동물 번식으로 맵의 생태계 가중치가 설정 한도를 초과하면, 때때로 무작위 야생 동물에게 맵을 떠나라는 명령을 내립니다. 육아 중인 가족은 함께 떠나며, 현재 알무더기를 지키는 산란 동물 어미는 제외됩니다.</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>
-  <Zoology_WildAnimalReproductionEcosystemLimit_Label>생태계 가중치 한도: 바닐라 한도의 {0:0.##}배 (범위 {1:0.#}-{2:0.#})</Zoology_WildAnimalReproductionEcosystemLimit_Label>
+  <Zoology_LimitWildAnimalReproductionByEcosystem_Desc>생물군계의 야생 동물 수용 한도에 도달하면 야생 동물끼리의 교미를 제한합니다. 세력 소속 동물과의 교미에는 영향을 주지 않습니다.</Zoology_LimitWildAnimalReproductionByEcosystem_Desc>
+  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>수용 한도를 넘으면 야생 동물 떠나보내기</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>
+  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>야생 동물 개체 수가 지역 한도를 넘으면 개체 수가 가장 많은 종의 동물부터 지도를 떠납니다.</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>
+  <Zoology_LimitWildAnimalsPerSpecies_Label>지도마다 같은 종의 야생 동물 수 제한</Zoology_LimitWildAnimalsPerSpecies_Label>
+  <Zoology_LimitWildAnimalsPerSpecies_Desc>지도에서 종별 야생 동물의 수를 제한합니다. 한도를 넘은 동물은 돌봐야 할 새끼와 함께 떠납니다.</Zoology_LimitWildAnimalsPerSpecies_Desc>
+  <Zoology_WildAnimalSpeciesLimit_Label>종별 야생 동물: {0}마리 (범위 {1}~{2})</Zoology_WildAnimalSpeciesLimit_Label>
+  <Zoology_WildAnimalReproductionEcosystemLimit_Label>생태계 수용 한도: 일반 생물군계 한도의 {0:0.##}배 (범위 {1:0.#}–{2:0.#})</Zoology_WildAnimalReproductionEcosystemLimit_Label>
   <Zoology_ConfigureAnimalRoamers_Button>배회 동물 설정</Zoology_ConfigureAnimalRoamers_Button>
   <Zoology_EnableHumanBionicOnAnimal_Label>동물에게 인간용 생체공학 장기 사용 활성화</Zoology_EnableHumanBionicOnAnimal_Label>
   <Zoology_EnableHumanBionicOnAnimal_Desc>지원되는 동물에게 인간용 생체공학 장기를 이식할 수 있습니다.</Zoology_EnableHumanBionicOnAnimal_Desc>
@@ -110,38 +140,38 @@
   <Zoology_EnableAgroAtSlaughter_Desc>동물은 도축 대상으로 지정될 때 공격적으로 변할 수 있습니다.</Zoology_EnableAgroAtSlaughter_Desc>
   <Zoology_ConfigureAgroAtSlaughter_Button>도축 공격성 동물 종 설정</Zoology_ConfigureAgroAtSlaughter_Button>
   <Zoology_ConfigureMammal_Button>포유류 종 설정</Zoology_ConfigureMammal_Button>
-  <Zoology_EnableCannotBeMutated_Label>돌연변이 방지 보호 활성화</Zoology_EnableCannotBeMutated_Label>
-  <Zoology_EnableCannotBeMutated_Desc>해당 동물을 돌연변이 효과로부터 보호합니다.</Zoology_EnableCannotBeMutated_Desc>
+  <Zoology_EnableCannotBeMutated_Label>생체 변이 방지</Zoology_EnableCannotBeMutated_Label>
+  <Zoology_EnableCannotBeMutated_Desc>선택한 동물 종을 생체 변이 효과로부터 보호합니다.</Zoology_EnableCannotBeMutated_Desc>
   <Zoology_ConfigureCannotBeMutated_Button>돌연변이 방지 동물 종 설정</Zoology_ConfigureCannotBeMutated_Button>
-  <Zoology_EnableCannotBeAugmented_Label>개조 방지 보호 활성화</Zoology_EnableCannotBeAugmented_Label>
-  <Zoology_EnableCannotBeAugmented_Desc>해당 동물을 개조 효과로부터 보호합니다.</Zoology_EnableCannotBeAugmented_Desc>
+  <Zoology_EnableCannotBeAugmented_Label>동물 개조 방지</Zoology_EnableCannotBeAugmented_Label>
+  <Zoology_EnableCannotBeAugmented_Desc>선택한 동물 종은 개조할 수 없습니다.</Zoology_EnableCannotBeAugmented_Desc>
   <Zoology_ConfigureCannotBeAugmented_Button>개조 방지 동물 종 설정</Zoology_ConfigureCannotBeAugmented_Button>
-  <Zoology_EnableNoFlee_Label>도주 금지 확장 활성화</Zoology_EnableNoFlee_Label>
-  <Zoology_EnableNoFlee_Desc>해당 동물에게 도주 금지 확장을 적용합니다.</Zoology_EnableNoFlee_Desc>
+  <Zoology_EnableNoFlee_Label>도망치지 않는 동물</Zoology_EnableNoFlee_Label>
+  <Zoology_EnableNoFlee_Desc>선택한 종은 위험에서 도망치거나 공황 상태에 빠지지 않습니다.</Zoology_EnableNoFlee_Desc>
   <Zoology_ConfigureNoFlee_Button>도주 금지 동물 종 설정</Zoology_ConfigureNoFlee_Button>
-  <Zoology_EnableFleeFromCarrier_Label>위협 운반자에게서 도주 활성화</Zoology_EnableFleeFromCarrier_Label>
-  <Zoology_EnableFleeFromCarrier_Desc>동물이 위협을 운반하는 대상에게서 도망칠 수 있습니다.</Zoology_EnableFleeFromCarrier_Desc>
+  <Zoology_EnableFleeFromCarrier_Label>위협 운반자 회피</Zoology_EnableFleeFromCarrier_Label>
+  <Zoology_EnableFleeFromCarrier_Desc>선택한 동물이 위협으로 표시된 운반자가 가까이 있으면 피합니다.</Zoology_EnableFleeFromCarrier_Desc>
   <Zoology_ConfigureFleeFromCarrier_Button>위협 운반자 회피 동물 종 설정</Zoology_ConfigureFleeFromCarrier_Button>
   <Zoology_EnableFlyingFleeStart_Label>비행 도주 시작 활성화</Zoology_EnableFlyingFleeStart_Label>
   <Zoology_EnableFlyingFleeStart_Desc>비행 동물은 더 일찍 도주를 시작할 수 있습니다.</Zoology_EnableFlyingFleeStart_Desc>
   <Zoology_EnableGenderRestrictedAttacks_Label>성별 제한 공격 활성화</Zoology_EnableGenderRestrictedAttacks_Label>
   <Zoology_EnableGenderRestrictedAttacks_Desc>일부 공격은 성별에 따라 제한될 수 있습니다.</Zoology_EnableGenderRestrictedAttacks_Desc>
-  <Zoology_EnableCannotChew_Label>씹기 불가 확장 활성화</Zoology_EnableCannotChew_Label>
-  <Zoology_EnableCannotChew_Desc>지원되는 대상에게 씹기 불가 확장을 적용합니다.</Zoology_EnableCannotChew_Desc>
+  <Zoology_EnableCannotChew_Label>먹잇감 삼키기 제한</Zoology_EnableCannotChew_Label>
+  <Zoology_EnableCannotChew_Desc>해당 동물이 삼킬 수 있는 크기를 넘는 사체나 먹잇감을 통째로 먹지 못하게 합니다.</Zoology_EnableCannotChew_Desc>
   <Zoology_ConfigureCannotChew_Button>씹기 불가 동물 종 설정</Zoology_ConfigureCannotChew_Button>
-  <Zoology_EnableAgeless_Label>불로 패치 활성화</Zoology_EnableAgeless_Label>
-  <Zoology_EnableAgeless_Desc>해당 동물에게 불로 구성요소를 적용합니다.</Zoology_EnableAgeless_Desc>
+  <Zoology_EnableAgeless_Label>질병과 노화 저항</Zoology_EnableAgeless_Label>
+  <Zoology_EnableAgeless_Desc>선택한 동물을 질병과 노화에 따른 질환에서 보호합니다.</Zoology_EnableAgeless_Desc>
   <Zoology_ConfigureAgeless_Button>불로 동물 종 설정</Zoology_ConfigureAgeless_Button>
-  <Zoology_EnableDrugsImmune_Label>약물 면역 패치 활성화</Zoology_EnableDrugsImmune_Label>
-  <Zoology_EnableDrugsImmune_Desc>해당 동물에게 약물 면역 구성요소를 적용합니다.</Zoology_EnableDrugsImmune_Desc>
+  <Zoology_EnableDrugsImmune_Label>약물 면역</Zoology_EnableDrugsImmune_Label>
+  <Zoology_EnableDrugsImmune_Desc>선택한 동물을 약물 효과와 중독으로부터 보호합니다.</Zoology_EnableDrugsImmune_Desc>
   <Zoology_ConfigureDrugsImmune_Button>약물 면역 동물 종 설정</Zoology_ConfigureDrugsImmune_Button>
-  <Zoology_EnableAnimalRegeneration_Label>동물 재생 활성화</Zoology_EnableAnimalRegeneration_Label>
-  <Zoology_EnableAnimalRegeneration_Desc>동물의 재생 행동을 활성화합니다.</Zoology_EnableAnimalRegeneration_Desc>
-  <Zoology_EnableAnimalClotting_Label>동물 혈액 응고 활성화</Zoology_EnableAnimalClotting_Label>
-  <Zoology_EnableAnimalClotting_Desc>동물의 혈액 응고 행동을 활성화합니다.</Zoology_EnableAnimalClotting_Desc>
+  <Zoology_EnableAnimalRegeneration_Label>조직 재생</Zoology_EnableAnimalRegeneration_Label>
+  <Zoology_EnableAnimalRegeneration_Desc>해당 동물이 손상된 조직을 재생합니다.</Zoology_EnableAnimalRegeneration_Desc>
+  <Zoology_EnableAnimalClotting_Label>자연 상처 치료</Zoology_EnableAnimalClotting_Label>
+  <Zoology_EnableAnimalClotting_Desc>해당 동물이 조련사의 도움 없이 상처의 출혈을 멈출 수 있습니다.</Zoology_EnableAnimalClotting_Desc>
   <Zoology_ConfigureAnimalClotting_Button>혈액 응고 동물 종 설정</Zoology_ConfigureAnimalClotting_Button>
-  <Zoology_EnableNoPorcupineQuill_Label>호저 가시 방지 패치 활성화</Zoology_EnableNoPorcupineQuill_Label>
-  <Zoology_EnableNoPorcupineQuill_Desc>지원되는 대상에게 호저 가시가 적용되지 않도록 합니다.</Zoology_EnableNoPorcupineQuill_Desc>
+  <Zoology_EnableNoPorcupineQuill_Label>호저 가시 방지</Zoology_EnableNoPorcupineQuill_Label>
+  <Zoology_EnableNoPorcupineQuill_Desc>선택한 동물이 호저 가시로 다치지 않게 합니다.</Zoology_EnableNoPorcupineQuill_Desc>
   <Zoology_ConfigureNoPorcupineQuill_Button>호저 가시 방지 동물 종 설정</Zoology_ConfigureNoPorcupineQuill_Button>
   <Zoology_DevWarning>개발자 옵션입니다. 주의해서 사용하십시오.</Zoology_DevWarning>
   <Zoology_MasterSwitchNote>이 스위치는 런타임 패치에 영향을 주며 다시 불러와야 적용될 수 있습니다.</Zoology_MasterSwitchNote>
@@ -150,74 +180,199 @@
   <Zoology_PatchesDisabled>패치가 비활성화되었습니다.</Zoology_PatchesDisabled>
   <Zoology_PatchesEnabled>패치가 활성화되었습니다.</Zoology_PatchesEnabled>
   <Zoology_ReloadWarning>일부 변경 사항은 게임을 다시 불러와야 적용될 수 있습니다.</Zoology_ReloadWarning>
+  <Zoology_EnableInsectCocoonSpawnFix_Label>곤충 고치 호환성</Zoology_EnableInsectCocoonSpawnFix_Label>
+  <Zoology_EnableInsectCocoonSpawnFix_Desc>다른 모드가 변경한 고치에서 곤충이 나오는 동작을 수정합니다.</Zoology_EnableInsectCocoonSpawnFix_Desc>
   <Zoology_Dialog_ResetDefaults>기본값 초기화</Zoology_Dialog_ResetDefaults>
   <Zoology_Dialog_MoveAnimalToOppositeList>동물을 클릭하면 반대쪽 목록으로 이동합니다.</Zoology_Dialog_MoveAnimalToOppositeList>
   <Zoology_Dialog_NoAnimalsMatchedSearch>검색 조건과 일치하는 동물이 없습니다.</Zoology_Dialog_NoAnimalsMatchedSearch>
   <Zoology_Dialog_Unknown>알 수 없음</Zoology_Dialog_Unknown>
   <Zoology_Dialog_ColumnWithCount>{0} ({1})</Zoology_Dialog_ColumnWithCount>
-  <Zoology_Dialog_RuntimeFeature_Title>{0} 종</Zoology_Dialog_RuntimeFeature_Title>
+  <Zoology_Dialog_RuntimeFeature_Title>종: {0}</Zoology_Dialog_RuntimeFeature_Title>
   <Zoology_Dialog_RuntimeFeature_Footer>동물: 활성화 {0}, 비활성화 {1}</Zoology_Dialog_RuntimeFeature_Footer>
-  <Zoology_Dialog_RuntimeFeature_Configure>{0} 종 설정</Zoology_Dialog_RuntimeFeature_Configure>
+  <Zoology_Dialog_RuntimeFeature_Configure>종 설정: {0}</Zoology_Dialog_RuntimeFeature_Configure>
   <Zoology_Dialog_FleeHumans_Title>인간에게서 도주하는 동물</Zoology_Dialog_FleeHumans_Title>
-  <Zoology_Dialog_FleeHumans_Instruction>동물을 클릭하면 반대쪽 목록으로 이동합니다. 기본적으로 곤충형, 포토노조아, 트럼보 계열, 도주 금지 및 위협 운반자 회피 동물은 오른쪽에 남습니다.</Zoology_Dialog_FleeHumans_Instruction>
+  <Zoology_Dialog_FleeHumans_Instruction>동물을 클릭해 인간을 보면 도망치는 종과 도망치지 않는 종 목록 사이에서 옮깁니다.</Zoology_Dialog_FleeHumans_Instruction>
   <Zoology_Dialog_FleeHumans_WillFlee>도주함</Zoology_Dialog_FleeHumans_WillFlee>
   <Zoology_Dialog_FleeHumans_WillNotFlee>도주하지 않음</Zoology_Dialog_FleeHumans_WillNotFlee>
   <Zoology_Dialog_FleeHumans_Footer>동물: 도주 {0}, 도주하지 않음 {1}</Zoology_Dialog_FleeHumans_Footer>
   <Zoology_Dialog_Roamers_Title>동물 배회와 훈련 가능성</Zoology_Dialog_Roamers_Title>
-  <Zoology_Dialog_Roamers_Instruction>동물을 클릭하면 반대쪽 목록으로 이동합니다. 배회 동물은 RoamMtbDays를 사용하며 Trainability=None이 강제로 적용됩니다.</Zoology_Dialog_Roamers_Instruction>
+  <Zoology_Dialog_Roamers_Instruction>동물을 클릭해 배회 여부를 바꿉니다. 배회하는 동물은 결국 지도를 떠나며 훈련할 수 없습니다.</Zoology_Dialog_Roamers_Instruction>
   <Zoology_Dialog_Roamers_NonRoamers>비배회 동물</Zoology_Dialog_Roamers_NonRoamers>
   <Zoology_Dialog_Roamers_Roamers>배회 동물</Zoology_Dialog_Roamers_Roamers>
   <Zoology_Dialog_Roamers_Footer>동물: 비배회 {0}, 배회 {1}</Zoology_Dialog_Roamers_Footer>
   <Zoology_Dialog_Roamers_Trainability>훈련 가능성: {0}</Zoology_Dialog_Roamers_Trainability>
-  <Zoology_Dialog_Roamers_RoamMtbDays>RoamMtbDays: {0}</Zoology_Dialog_Roamers_RoamMtbDays>
+  <Zoology_Dialog_Roamers_RoamMtbDays>떠나기까지 걸리는 평균 시간: {0}일</Zoology_Dialog_Roamers_RoamMtbDays>
   <Zoology_RuntimeFeature_AllowVeryRotten>심하게 부패한 것 허용</Zoology_RuntimeFeature_AllowVeryRotten>
   <Zoology_RuntimeFeature_Radius>반경</Zoology_RuntimeFeature_Radius>
   <Zoology_RuntimeFeature_BodySizeLimit>체격 한도</Zoology_RuntimeFeature_BodySizeLimit>
   <Zoology_RuntimeFeature_Distance>거리</Zoology_RuntimeFeature_Distance>
   <Zoology_RuntimeFeature_CleanupInterval>정리 간격</Zoology_RuntimeFeature_CleanupInterval>
   <Zoology_RuntimeFeature_CheckInterval>확인 간격</Zoology_RuntimeFeature_CheckInterval>
-  <Zoology_RuntimeFeature_TendMin>치료 최소값</Zoology_RuntimeFeature_TendMin>
-  <Zoology_RuntimeFeature_TendMax>치료 최대값</Zoology_RuntimeFeature_TendMax>
-  <Zoology_RuntimeFeature_Childcare_Label>육아 확장</Zoology_RuntimeFeature_Childcare_Label>
-  <Zoology_RuntimeFeature_Childcare_Enabled>육아 확장 적용</Zoology_RuntimeFeature_Childcare_Enabled>
-  <Zoology_RuntimeFeature_Childcare_Disabled>육아 확장 미적용</Zoology_RuntimeFeature_Childcare_Disabled>
-  <Zoology_RuntimeFeature_Ectothermic_Label>변온성 확장</Zoology_RuntimeFeature_Ectothermic_Label>
-  <Zoology_RuntimeFeature_Ectothermic_Enabled>변온성 확장 적용</Zoology_RuntimeFeature_Ectothermic_Enabled>
-  <Zoology_RuntimeFeature_Ectothermic_Disabled>변온성 확장 미적용</Zoology_RuntimeFeature_Ectothermic_Disabled>
-  <Zoology_RuntimeFeature_Mammal_Label>포유류 확장</Zoology_RuntimeFeature_Mammal_Label>
-  <Zoology_RuntimeFeature_Mammal_Enabled>포유류 확장 적용</Zoology_RuntimeFeature_Mammal_Enabled>
-  <Zoology_RuntimeFeature_Mammal_Disabled>포유류 확장 미적용</Zoology_RuntimeFeature_Mammal_Disabled>
-  <Zoology_RuntimeFeature_Scavenger_Label>사체 섭식 확장</Zoology_RuntimeFeature_Scavenger_Label>
-  <Zoology_RuntimeFeature_Scavenger_Enabled>사체 섭식 확장 적용</Zoology_RuntimeFeature_Scavenger_Enabled>
-  <Zoology_RuntimeFeature_Scavenger_Disabled>사체 섭식 확장 미적용</Zoology_RuntimeFeature_Scavenger_Disabled>
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Label>도축 시 공격성 확장</Zoology_RuntimeFeature_AgroAtSlaughter_Label>
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>도축 시 공격성 확장 적용</Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>도축 시 공격성 확장 미적용</Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>
-  <Zoology_RuntimeFeature_CannotBeMutated_Label>돌연변이 방지 확장</Zoology_RuntimeFeature_CannotBeMutated_Label>
-  <Zoology_RuntimeFeature_CannotBeMutated_Enabled>돌연변이 방지 확장 적용</Zoology_RuntimeFeature_CannotBeMutated_Enabled>
-  <Zoology_RuntimeFeature_CannotBeMutated_Disabled>돌연변이 방지 확장 미적용</Zoology_RuntimeFeature_CannotBeMutated_Disabled>
-  <Zoology_RuntimeFeature_CannotBeAugmented_Label>개조 방지 확장</Zoology_RuntimeFeature_CannotBeAugmented_Label>
-  <Zoology_RuntimeFeature_CannotBeAugmented_Enabled>개조 방지 확장 적용</Zoology_RuntimeFeature_CannotBeAugmented_Enabled>
-  <Zoology_RuntimeFeature_CannotBeAugmented_Disabled>개조 방지 확장 미적용</Zoology_RuntimeFeature_CannotBeAugmented_Disabled>
-  <Zoology_RuntimeFeature_NoFlee_Label>도주 금지 확장</Zoology_RuntimeFeature_NoFlee_Label>
-  <Zoology_RuntimeFeature_NoFlee_Enabled>도주 금지 확장 적용</Zoology_RuntimeFeature_NoFlee_Enabled>
-  <Zoology_RuntimeFeature_NoFlee_Disabled>도주 금지 확장 미적용</Zoology_RuntimeFeature_NoFlee_Disabled>
-  <Zoology_RuntimeFeature_FleeFromCarrier_Label>위협 운반자 회피 확장</Zoology_RuntimeFeature_FleeFromCarrier_Label>
-  <Zoology_RuntimeFeature_FleeFromCarrier_Enabled>위협 운반자 회피 확장 적용</Zoology_RuntimeFeature_FleeFromCarrier_Enabled>
-  <Zoology_RuntimeFeature_FleeFromCarrier_Disabled>위협 운반자 회피 확장 미적용</Zoology_RuntimeFeature_FleeFromCarrier_Disabled>
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Label>호저 가시 방지 확장</Zoology_RuntimeFeature_NoPorcupineQuill_Label>
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>호저 가시 방지 확장 적용</Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>호저 가시 방지 확장 미적용</Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>
-  <Zoology_RuntimeFeature_CannotChew_Label>씹기 불가 확장</Zoology_RuntimeFeature_CannotChew_Label>
-  <Zoology_RuntimeFeature_CannotChew_Enabled>씹기 불가 확장 적용</Zoology_RuntimeFeature_CannotChew_Enabled>
-  <Zoology_RuntimeFeature_CannotChew_Disabled>씹기 불가 확장 미적용</Zoology_RuntimeFeature_CannotChew_Disabled>
-  <Zoology_RuntimeFeature_Ageless_Label>불로 구성요소</Zoology_RuntimeFeature_Ageless_Label>
-  <Zoology_RuntimeFeature_Ageless_Enabled>불로 구성요소 적용</Zoology_RuntimeFeature_Ageless_Enabled>
-  <Zoology_RuntimeFeature_Ageless_Disabled>불로 구성요소 미적용</Zoology_RuntimeFeature_Ageless_Disabled>
-  <Zoology_RuntimeFeature_DrugsImmune_Label>약물 면역 구성요소</Zoology_RuntimeFeature_DrugsImmune_Label>
-  <Zoology_RuntimeFeature_DrugsImmune_Enabled>약물 면역 구성요소 적용</Zoology_RuntimeFeature_DrugsImmune_Enabled>
-  <Zoology_RuntimeFeature_DrugsImmune_Disabled>약물 면역 구성요소 미적용</Zoology_RuntimeFeature_DrugsImmune_Disabled>
-  <Zoology_RuntimeFeature_AnimalClotting_Label>동물 혈액 응고 구성요소</Zoology_RuntimeFeature_AnimalClotting_Label>
-  <Zoology_RuntimeFeature_AnimalClotting_Enabled>동물 혈액 응고 구성요소 적용</Zoology_RuntimeFeature_AnimalClotting_Enabled>
-  <Zoology_RuntimeFeature_AnimalClotting_Disabled>동물 혈액 응고 구성요소 미적용</Zoology_RuntimeFeature_AnimalClotting_Disabled>
+  <Zoology_RuntimeFeature_TendMin>최소 치료 품질</Zoology_RuntimeFeature_TendMin>
+  <Zoology_RuntimeFeature_TendMax>최대 치료 품질</Zoology_RuntimeFeature_TendMax>
+  <Zoology_RuntimeFeature_Childcare_Label>새끼 돌봄</Zoology_RuntimeFeature_Childcare_Label>
+  <Zoology_RuntimeFeature_Childcare_Enabled>새끼를 돌봄</Zoology_RuntimeFeature_Childcare_Enabled>
+  <Zoology_RuntimeFeature_Childcare_Disabled>새끼를 돌보지 않음</Zoology_RuntimeFeature_Childcare_Disabled>
+  <Zoology_RuntimeFeature_Ectothermic_Label>변온성</Zoology_RuntimeFeature_Ectothermic_Label>
+  <Zoology_RuntimeFeature_Ectothermic_Enabled>변온 동물</Zoology_RuntimeFeature_Ectothermic_Enabled>
+  <Zoology_RuntimeFeature_Ectothermic_Disabled>변온 동물 아님</Zoology_RuntimeFeature_Ectothermic_Disabled>
+  <Zoology_RuntimeFeature_Mammal_Label>포유류</Zoology_RuntimeFeature_Mammal_Label>
+  <Zoology_RuntimeFeature_Mammal_Enabled>포유류</Zoology_RuntimeFeature_Mammal_Enabled>
+  <Zoology_RuntimeFeature_Mammal_Disabled>기타 동물</Zoology_RuntimeFeature_Mammal_Disabled>
+  <Zoology_RuntimeFeature_Scavenger_Label>사체 섭식</Zoology_RuntimeFeature_Scavenger_Label>
+  <Zoology_RuntimeFeature_Scavenger_Enabled>사체를 먹음</Zoology_RuntimeFeature_Scavenger_Enabled>
+  <Zoology_RuntimeFeature_Scavenger_Disabled>사체를 먹지 않음</Zoology_RuntimeFeature_Scavenger_Disabled>
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Label>도살 시 공격성</Zoology_RuntimeFeature_AgroAtSlaughter_Label>
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>도살 시 공격함</Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>도살 시 공격하지 않음</Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>
+  <Zoology_RuntimeFeature_CannotBeMutated_Label>생체 변이 저항</Zoology_RuntimeFeature_CannotBeMutated_Label>
+  <Zoology_RuntimeFeature_CannotBeMutated_Enabled>생체 변이에 저항함</Zoology_RuntimeFeature_CannotBeMutated_Enabled>
+  <Zoology_RuntimeFeature_CannotBeMutated_Disabled>생체 변이에 저항하지 않음</Zoology_RuntimeFeature_CannotBeMutated_Disabled>
+  <Zoology_RuntimeFeature_CannotBeAugmented_Label>개조 저항</Zoology_RuntimeFeature_CannotBeAugmented_Label>
+  <Zoology_RuntimeFeature_CannotBeAugmented_Enabled>개조에 저항함</Zoology_RuntimeFeature_CannotBeAugmented_Enabled>
+  <Zoology_RuntimeFeature_CannotBeAugmented_Disabled>개조에 저항하지 않음</Zoology_RuntimeFeature_CannotBeAugmented_Disabled>
+  <Zoology_RuntimeFeature_NoFlee_Label>도주하지 않음</Zoology_RuntimeFeature_NoFlee_Label>
+  <Zoology_RuntimeFeature_NoFlee_Enabled>도주하지 않음</Zoology_RuntimeFeature_NoFlee_Enabled>
+  <Zoology_RuntimeFeature_NoFlee_Disabled>도주할 수 있음</Zoology_RuntimeFeature_NoFlee_Disabled>
+  <Zoology_RuntimeFeature_FleeFromCarrier_Label>위협 운반자 회피</Zoology_RuntimeFeature_FleeFromCarrier_Label>
+  <Zoology_RuntimeFeature_FleeFromCarrier_Enabled>위협 운반자를 피함</Zoology_RuntimeFeature_FleeFromCarrier_Enabled>
+  <Zoology_RuntimeFeature_FleeFromCarrier_Disabled>위협 운반자를 피하지 않음</Zoology_RuntimeFeature_FleeFromCarrier_Disabled>
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Label>호저 가시 방지</Zoology_RuntimeFeature_NoPorcupineQuill_Label>
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>호저 가시로 다치지 않음</Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>호저 가시로 다칠 수 있음</Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>
+  <Zoology_RuntimeFeature_CannotChew_Label>삼키기 제한</Zoology_RuntimeFeature_CannotChew_Label>
+  <Zoology_RuntimeFeature_CannotChew_Enabled>삼키기 제한 있음</Zoology_RuntimeFeature_CannotChew_Enabled>
+  <Zoology_RuntimeFeature_CannotChew_Disabled>삼키기 제한 없음</Zoology_RuntimeFeature_CannotChew_Disabled>
+  <Zoology_RuntimeFeature_Ageless_Label>질병과 노화 저항</Zoology_RuntimeFeature_Ageless_Label>
+  <Zoology_RuntimeFeature_Ageless_Enabled>질병과 노화에 저항함</Zoology_RuntimeFeature_Ageless_Enabled>
+  <Zoology_RuntimeFeature_Ageless_Disabled>질병과 노화에 저항하지 않음</Zoology_RuntimeFeature_Ageless_Disabled>
+  <Zoology_RuntimeFeature_DrugsImmune_Label>약물 면역</Zoology_RuntimeFeature_DrugsImmune_Label>
+  <Zoology_RuntimeFeature_DrugsImmune_Enabled>약물에 면역</Zoology_RuntimeFeature_DrugsImmune_Enabled>
+  <Zoology_RuntimeFeature_DrugsImmune_Disabled>약물에 면역 없음</Zoology_RuntimeFeature_DrugsImmune_Disabled>
+  <Zoology_RuntimeFeature_AnimalClotting_Label>자연 상처 치료</Zoology_RuntimeFeature_AnimalClotting_Label>
+  <Zoology_RuntimeFeature_AnimalClotting_Enabled>스스로 상처를 치료함</Zoology_RuntimeFeature_AnimalClotting_Enabled>
+  <Zoology_RuntimeFeature_AnimalClotting_Disabled>스스로 상처를 치료하지 않음</Zoology_RuntimeFeature_AnimalClotting_Disabled>
+  <Zoology_EnablePetPlay_Label>반려동물 오락</Zoology_EnablePetPlay_Label>
+  <Zoology_EnablePetPlay_Desc>정착민이 개를 산책시키고, 해당하는 반려동물에게 장난감을 던져 쫓아가게 하며 놉니다.</Zoology_EnablePetPlay_Desc>
+  <Zoology_ExpandedBondingNone_Label>기본 게임의 동물 유대</Zoology_ExpandedBondingNone_Label>
+  <Zoology_ExpandedBondingNone_Desc>기본 게임의 동물 유대 규칙을 유지합니다.</Zoology_ExpandedBondingNone_Desc>
+  <Zoology_EnablePetBonding_Label>반려동물 유대 확장</Zoology_EnablePetBonding_Label>
+  <Zoology_EnablePetBonding_Desc>반려동물은 훈련 가능 여부에 관계없이 놀이와 애교 등을 통해 정착민과 유대를 맺을 수 있습니다.</Zoology_EnablePetBonding_Desc>
+  <Zoology_EnableAnimalBonding_Label>동물 유대 확장</Zoology_EnableAnimalBonding_Label>
+  <Zoology_EnableAnimalBonding_Desc>동물은 훈련 가능 여부에 관계없이 놀이와 애교 등을 통해 정착민과 유대를 맺을 수 있습니다.</Zoology_EnableAnimalBonding_Desc>
+  <Zoology_PetPlayMaxWildness_Label>반려동물 최대 야성 {0}%</Zoology_PetPlayMaxWildness_Label>
+  <Zoology_EnableRaidAnimals_Label>NPC 집단에 동물 추가</Zoology_EnableRaidAnimals_Label>
+  <Zoology_EnableRaidAnimals_Desc>더 많은 동물 종이 다른 세력의 무리를 따라올 수 있습니다.</Zoology_EnableRaidAnimals_Desc>
+  <Zoology_OrphanedRaidAnimalsBecomeWild_Label>주인을 잃은 NPC 동물 야생화</Zoology_OrphanedRaidAnimalsBecomeWild_Label>
+  <Zoology_OrphanedRaidAnimalsBecomeWild_Desc>조련사를 잃고 재배정할 수 없는 동물은 지도를 떠나는 대신 야생으로 돌아갈 수 있습니다.</Zoology_OrphanedRaidAnimalsBecomeWild_Desc>
+  <Zoology_EnableAnimalBarn_Label>축사 활성화</Zoology_EnableAnimalBarn_Label>
+  <Zoology_EnableAnimalBarn_Desc>축사를 지어 가축을 수용하고 사료를 보관합니다. 축사를 비활성화하면 동물과 먹이를 밖으로 내보냅니다.</Zoology_EnableAnimalBarn_Desc>
+  <Zoology_AnimalBarnMaximumBodySize_Label>동물 몸 크기 합계 한도: {0} (10–100)</Zoology_AnimalBarnMaximumBodySize_Label>
+  <Zoology_BarnPopulation>동물: {0}마리</Zoology_BarnPopulation>
+  <Zoology_BarnBodySize>몸 크기 합계: {0} / {1}</Zoology_BarnBodySize>
+  <Zoology_BarnFoodStacks>먹이 더미: {0} / {1}</Zoology_BarnFoodStacks>
+  <Zoology_BarnNoEligible>이 지도에는 조건에 맞는 길들인 배회 동물이 없습니다.</Zoology_BarnNoEligible>
+  <Zoology_BarnAnimalTab>동물들</Zoology_BarnAnimalTab>
+  <Zoology_BarnYoungWithoutMilk>축사의 새끼에게 수유 필요</Zoology_BarnYoungWithoutMilk>
+  <Zoology_BarnYoungWithoutMilkDesc>다음 갓 태어난 포유류가 축사에서 젖을 먹여 줄 적합한 수유 암컷 없이 지내고 있습니다.\n\n{0}\n\n해당 축사에 적합한 수유 암컷을 넣거나 새끼를 다른 축사로 옮기세요. 젖이나 알맞은 먹이가 충분하지 않으면 굶을 수 있습니다.</Zoology_BarnYoungWithoutMilkDesc>
+  <Zoology_BarnManualLoad>동물을 축사에 넣기 지정</Zoology_BarnManualLoad>
+  <Zoology_BarnManualLoadDesc>조련사에게 동물을 이 축사로 데려오라고 지시합니다. 빈 공간이 필요하며, 축사의 동물 필터와 우리 선호 설정에 우선합니다.</Zoology_BarnManualLoadDesc>
+  <Zoology_BarnCancelManualLoad>동물을 축사에 넣기 취소</Zoology_BarnCancelManualLoad>
+  <Zoology_BarnCancelManualLoadDesc>동물을 이 축사에 데려오라는 대기 중인 지시를 취소합니다.</Zoology_BarnCancelManualLoadDesc>
+  <Zoology_HideBarnAnimalsFromAnimalTab_Label>동물 탭에서 축사 동물 숨기기</Zoology_HideBarnAnimalsFromAnimalTab_Label>
+  <Zoology_HideBarnAnimalsFromAnimalTab_Desc>동물 관리 탭에서 축사 안의 동물을 숨깁니다.</Zoology_HideBarnAnimalsFromAnimalTab_Desc>
+  <Zoology_AutomaticJuvenileSpriteScaling_Label>어린 동물 스프라이트 크기 자동 조정</Zoology_AutomaticJuvenileSpriteScaling_Label>
+  <Zoology_AutomaticJuvenileSpriteScaling_Desc>갓 태어난 동물과 어린 동물의 스프라이트 크기를 몸무게에 맞춥니다.</Zoology_AutomaticJuvenileSpriteScaling_Desc>
+  <Zoology_SexualDimorphism_Label>성적 이형</Zoology_SexualDimorphism_Label>
+  <Zoology_SexualDimorphism_Desc>일부 종의 수컷과 암컷은 몸 크기와 특성이 다릅니다.</Zoology_SexualDimorphism_Desc>
+  <Zoology_OpenBurrow_Label>열기</Zoology_OpenBurrow_Label>
+  <Zoology_OpenBurrow_Desc>정착민을 지정해 이 은신처를 엽니다. 동물이 새끼를 지킬 수 있습니다.</Zoology_OpenBurrow_Desc>
+  <Zoology_EnableAdvancedReproduction_Label>고급 번식 행동</Zoology_EnableAdvancedReproduction_Label>
+  <Zoology_EnableAdvancedReproduction_Desc>새가 둥지를 짓고, 유대류가 육아낭에 새끼를 넣어 다니며, 양서류가 알에서 올챙이를 거쳐 자랍니다.</Zoology_EnableAdvancedReproduction_Desc>
+  <Zoology_EnableAdvancedThreatAvoidance_Label>고급 위협 회피</Zoology_EnableAdvancedThreatAvoidance_Label>
+  <Zoology_EnableAdvancedThreatAvoidance_Desc>동물이 위험을 피하기 위해 상황에 따라 나무나 굴, 물로 피신합니다.</Zoology_EnableAdvancedThreatAvoidance_Desc>
+  <Zoology_EnableWaterHabitatBehavior_Label>수중 서식 행동</Zoology_EnableWaterHabitatBehavior_Label>
+  <Zoology_EnableWaterHabitatBehavior_Desc>물을 좋아하는 동물은 적합한 물을 찾고 육상 동물은 마른 땅으로 돌아갑니다.</Zoology_EnableWaterHabitatBehavior_Desc>
+  <Zoology_EnableWinterDormancy_Label>겨울잠</Zoology_EnableWinterDormancy_Label>
+  <Zoology_EnableWinterDormancy_Desc>해당 종의 야생 동물은 흔히 굴에 들어가 휴면 상태로 겨울을 납니다.</Zoology_EnableWinterDormancy_Desc>
+  <Zoology_TamedAnimalWinterDormancy_Label>길들인 동물의 겨울잠 허용</Zoology_TamedAnimalWinterDormancy_Label>
+  <Zoology_TamedAnimalWinterDormancy_Desc>정착지에 속한 해당 종의 동물이 겨울 은신처에서 계절에 따라 휴면할 수 있습니다.</Zoology_TamedAnimalWinterDormancy_Desc>
+  <Zoology_TamedAnimalNests_Label>길들인 동물의 둥지 짓기 허용</Zoology_TamedAnimalNests_Label>
+  <Zoology_TamedAnimalNests_Desc>정착지에 속한 둥지 짓는 새가 땅이나 나무에 자연 둥지를 지을 수 있습니다. 기존 둥지와 산란 상자는 계속 사용할 수 있습니다.</Zoology_TamedAnimalNests_Desc>
+  <Zoology_TamedAnimalBurrows_Label>길들인 동물의 굴 파기 허용</Zoology_TamedAnimalBurrows_Label>
+  <Zoology_TamedAnimalBurrows_Desc>정착지에 속한 굴 파는 동물이 일반 은신처를 팔 수 있습니다. 기존 은신처는 계속 사용할 수 있습니다.</Zoology_TamedAnimalBurrows_Desc>
+  <Zoology_TamedAnimalFamilyDens_Label>길들인 동물의 가족 굴 만들기 허용</Zoology_TamedAnimalFamilyDens_Label>
+  <Zoology_TamedAnimalFamilyDens_Desc>정착지에 속한 어미가 돌봐야 할 새끼를 위해 가족 굴을 팔 수 있습니다. 고급 번식과 위협 회피가 필요합니다.</Zoology_TamedAnimalFamilyDens_Desc>
+  <Zoology_EnableAnimalFoodChoice_Label>고급 동물 먹이 선택</Zoology_EnableAnimalFoodChoice_Label>
+  <Zoology_EnableAnimalFoodChoice_Desc>동물이 접근성과 영양가를 따져 사냥, 낚시, 식물 채집, 주변 먹이 중에서 선택합니다.</Zoology_EnableAnimalFoodChoice_Desc>
+  <Zoology_EnableWildAnimalForage_Label>야생 동물 먹이 채집 (오디세이)</Zoology_EnableWildAnimalForage_Label>
+  <Zoology_EnableWildAnimalForage_Desc>조건에 맞는 배고픈 야생 동물이 주변에서 먹이를 조금씩 모읍니다. 오디세이와 고급 먹이 선택이 필요합니다.</Zoology_EnableWildAnimalForage_Desc>
+  <Zoology_PouchTab>육아낭</Zoology_PouchTab>
+  <Zoology_PouchYoungCount>육아낭의 새끼: {0}마리</Zoology_PouchYoungCount>
+  <Zoology_NestYoungCount>새끼: {0}마리</Zoology_NestYoungCount>
+  <Zoology_RemoveAnimalImplant_Label>이식물 제거: {0}</Zoology_RemoveAnimalImplant_Label>
+  <Zoology_RemoveAnimalImplant_Desc>이식한 부위 {0}(을)를 제거합니다.</Zoology_RemoveAnimalImplant_Desc>
+  <Zoology_AnimalImplantRecipe_Label>{0} (동물)</Zoology_AnimalImplantRecipe_Label>
+  <Zoology_BarnNoEdibleItems>이 지도에는 적합한 먹이가 없습니다.</Zoology_BarnNoEdibleItems>
+  <Zoology_DevBarnIntake>개발자: 축사에 동물 추가</Zoology_DevBarnIntake>
+  <Zoology_DevBarnFood>개발자: 축사에 먹이 추가</Zoology_DevBarnFood>
+  <Zoology_RemoveAnimalImplant_Job>이식물 {0} 제거 중</Zoology_RemoveAnimalImplant_Job>
+  <Zoology_DevHatchRoe>개발자: 수생 알 부화</Zoology_DevHatchRoe>
+  <Zoology_DevCompleteMetamorphosis>개발자: 변태 완료</Zoology_DevCompleteMetamorphosis>
+  <Zoology_RealisticCaptiveGestation_Label>사육 동물의 현실적인 번식 기간</Zoology_RealisticCaptiveGestation_Label>
+  <Zoology_RealisticCaptiveGestation_Desc>달력에 맞춘 임신, 배아 휴면, 부화 기간과 사육 조류의 실제 일일 산란량을 적용합니다.</Zoology_RealisticCaptiveGestation_Desc>
+  <Zoology_RealisticOffspringCounts_Label>현실적인 새끼 수</Zoology_RealisticOffspringCounts_Label>
+  <Zoology_RealisticOffspringCounts_Desc>야생 및 사육 동물에 실제 생물학적 한배 새끼 수와 한배 알 수를 적용합니다. 새로 시작한 임신과 새 알무더기부터 적용됩니다.</Zoology_RealisticOffspringCounts_Desc>
+  <Zoology_NaturalAttack_head>머리</Zoology_NaturalAttack_head>
+  <Zoology_NaturalAttack_canines>송곳니</Zoology_NaturalAttack_canines>
+  <Zoology_NaturalAttack_left_claw>왼쪽 발톱</Zoology_NaturalAttack_left_claw>
+  <Zoology_NaturalAttack_right_claw>오른쪽 발톱</Zoology_NaturalAttack_right_claw>
+  <Zoology_NaturalAttack_teeth>이빨</Zoology_NaturalAttack_teeth>
+  <Zoology_NaturalAttack_beak>부리</Zoology_NaturalAttack_beak>
+  <Zoology_NaturalAttack_left_hoof>왼쪽 발굽</Zoology_NaturalAttack_left_hoof>
+  <Zoology_NaturalAttack_right_hoof>오른쪽 발굽</Zoology_NaturalAttack_right_hoof>
+  <Zoology_NaturalAttack_rear_left_claw>왼쪽 뒷발톱</Zoology_NaturalAttack_rear_left_claw>
+  <Zoology_NaturalAttack_rear_right_claw>오른쪽 뒷발톱</Zoology_NaturalAttack_rear_right_claw>
+  <Zoology_NaturalAttack_mandibles>큰턱</Zoology_NaturalAttack_mandibles>
+  <Zoology_NaturalAttack_horn>뿔</Zoology_NaturalAttack_horn>
+  <Zoology_NaturalAttack_incisors>앞니</Zoology_NaturalAttack_incisors>
+  <Zoology_NaturalAttack_chelicerae>협각</Zoology_NaturalAttack_chelicerae>
+  <Zoology_NaturalAttack_left_foot>왼발</Zoology_NaturalAttack_left_foot>
+  <Zoology_NaturalAttack_right_foot>오른발</Zoology_NaturalAttack_right_foot>
+  <Zoology_NaturalAttack_tusk>엄니</Zoology_NaturalAttack_tusk>
+  <Zoology_NaturalAttack_left_fist>왼쪽 주먹</Zoology_NaturalAttack_left_fist>
+  <Zoology_NaturalAttack_right_fist>오른쪽 주먹</Zoology_NaturalAttack_right_fist>
+  <Zoology_NaturalAttack_tentacles>촉수</Zoology_NaturalAttack_tentacles>
+  <Zoology_NaturalAttack_left_pincer>왼쪽 집게발</Zoology_NaturalAttack_left_pincer>
+  <Zoology_NaturalAttack_right_pincer>오른쪽 집게발</Zoology_NaturalAttack_right_pincer>
+  <Zoology_NaturalAttack_tail>꼬리</Zoology_NaturalAttack_tail>
+  <Zoology_NaturalAttack_stinger>독침</Zoology_NaturalAttack_stinger>
+  <Zoology_NaturalAttack_head_claw>머리뿔</Zoology_NaturalAttack_head_claw>
+  <Zoology_NaturalAttack_fangs>독니</Zoology_NaturalAttack_fangs>
+  <Zoology_NaturalAttack_antler>가지뿔</Zoology_NaturalAttack_antler>
+  <Zoology_NaturalAttack_arms>팔</Zoology_NaturalAttack_arms>
+  <Zoology_NaturalAttack_left_leg>왼 다리</Zoology_NaturalAttack_left_leg>
+  <Zoology_NaturalAttack_right_leg>오른 다리</Zoology_NaturalAttack_right_leg>
+  <Zoology_NaturalAttack_radula>치설</Zoology_NaturalAttack_radula>
+  <Zoology_NaturalAttack_head_razor_barbs>머리의 면도날 가시</Zoology_NaturalAttack_head_razor_barbs>
+  <Zoology_NaturalAttack_mouth>입</Zoology_NaturalAttack_mouth>
+  <Zoology_NaturalAttack_left_dragonclaw>왼쪽 용발톱</Zoology_NaturalAttack_left_dragonclaw>
+  <Zoology_NaturalAttack_right_dragonclaw>오른쪽 용발톱</Zoology_NaturalAttack_right_dragonclaw>
+  <Zoology_NaturalAttack_left_blade>왼쪽 칼날</Zoology_NaturalAttack_left_blade>
+  <Zoology_NaturalAttack_right_blade>오른쪽 칼날</Zoology_NaturalAttack_right_blade>
+  <Zoology_NaturalAttack_eye>눈</Zoology_NaturalAttack_eye>
+  <Zoology_NaturalAttack_tusks>어금니</Zoology_NaturalAttack_tusks>
+  <Zoology_NaturalAttack_tail_club>꼬리 곤봉</Zoology_NaturalAttack_tail_club>
+  <Zoology_NaturalAttack_horns>뿔</Zoology_NaturalAttack_horns>
+  <Zoology_NaturalAttack_ninetails>아홉 꼬리</Zoology_NaturalAttack_ninetails>
+  <Zoology_NaturalAttack_shoulder_claw>어깨 발톱</Zoology_NaturalAttack_shoulder_claw>
+  <Zoology_NaturalAttack_left_spur>왼쪽 발톱 돌기</Zoology_NaturalAttack_left_spur>
+  <Zoology_NaturalAttack_right_spur>오른쪽 발톱 돌기</Zoology_NaturalAttack_right_spur>
+  <Zoology_NaturalAttack_left_thumb_spike>왼쪽 엄지 가시</Zoology_NaturalAttack_left_thumb_spike>
+  <Zoology_NaturalAttack_right_thumb_spike>오른쪽 엄지 가시</Zoology_NaturalAttack_right_thumb_spike>
+  <Zoology_NaturalAttack_tongue>혀</Zoology_NaturalAttack_tongue>
+  <Zoology_NaturalAttack_thagomizer>꼬리 가시</Zoology_NaturalAttack_thagomizer>
+  <Zoology_ReproductionExtraNutrition>추가 먹이 요구량: +{0}% (하루 영양 +{1})</Zoology_ReproductionExtraNutrition>
+  <Zoology_EmbryonicDiapause>배아 휴면: {0}일 남음. 추가 먹이 요구량: +0%.</Zoology_EmbryonicDiapause>
+  <Zoology_EggSeasonPaused>중단됨: 번식기 아님</Zoology_EggSeasonPaused>
 </LanguageData>

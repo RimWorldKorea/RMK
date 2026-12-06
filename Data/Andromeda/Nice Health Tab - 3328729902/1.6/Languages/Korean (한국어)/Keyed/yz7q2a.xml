@@ -1,12 +1,113 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <NiceHealthTabSettingsCategory>- Nice Health Tab -</NiceHealthTabSettingsCategory>
+  <NHT_AllowFood>식량 허용</NHT_AllowFood>
+  <NHT_NoAffectingEffects>{0}에 영향을 주는 효과가 없습니다.</NHT_NoAffectingEffects>
+  <NHT_HitChanceDamage>신체 부위별 피해 확률 ({0})</NHT_HitChanceDamage>
+  <NHT_HitChanceGroupHead>머리</NHT_HitChanceGroupHead>
+  <NHT_HitChanceGroupTorso>몸통</NHT_HitChanceGroupTorso>
+  <NHT_HitChanceGroupArms>팔</NHT_HitChanceGroupArms>
+  <NHT_HitChanceGroupLegs>다리</NHT_HitChanceGroupLegs>
+  <NHT_HitChanceCatHead>머리</NHT_HitChanceCatHead>
+  <NHT_HitChanceCatTorso>몸통</NHT_HitChanceCatTorso>
+  <NHT_HitChanceCatArms>팔</NHT_HitChanceCatArms>
+  <NHT_HitChanceCatLegs>다리</NHT_HitChanceCatLegs>
+  <NHT_HitChanceCatOther>기타</NHT_HitChanceCatOther>
+  <NHT_HitChanceKindSharp>날카로움</NHT_HitChanceKindSharp>
+  <NHT_HitChanceKindBlunt>둔탁함</NHT_HitChanceKindBlunt>
+  <NHT_HitChanceBluntRange>피해 {0}~{1}</NHT_HitChanceBluntRange>
+  <NHT_HitChanceBluntRangeTip>둔탁한 피해가 40% 확률로 안쪽에 전달됩니다.\n2차 피해는 받은 피해의 {0}입니다.</NHT_HitChanceBluntRangeTip>
+  <NHT_HitChanceSharpChainTip>이 신체 부위는 해당 피해를 반드시 받습니다.</NHT_HitChanceSharpChainTip>
+  <NHT_HitChanceBluntFinalTip>최종 피해 확률 {0}</NHT_HitChanceBluntFinalTip>
+  <NHT_DiseaseChanceGroupAge>나이 관련 질병</NHT_DiseaseChanceGroupAge>
+  <NHT_DiseaseChanceGroupComp>합병증</NHT_DiseaseChanceGroupComp>
+  <NHT_DiseaseChanceGroupEpidemic>전염병</NHT_DiseaseChanceGroupEpidemic>
+  <NHT_DiseaseChanceNextYear>1년 이내 발병 확률 {0}</NHT_DiseaseChanceNextYear>
+  <NHT_DiseaseChanceNextBirthday>다음 생일에 발병할 확률 {0}</NHT_DiseaseChanceNextBirthday>
+  <NHT_DiseaseChanceSource>'{0}'의 합병증</NHT_DiseaseChanceSource>
+  <NHT_DiseaseChanceZero>기타</NHT_DiseaseChanceZero>
+  <NHT_DiseaseChanceGeneImmune>항체 형성</NHT_DiseaseChanceGeneImmune>
+  <NHT_DiseaseChanceGeneImmuneTip>{0} 유전자 때문에 이 질병에 걸리지 않습니다.</NHT_DiseaseChanceGeneImmuneTip>
+  <NHT_DiseaseChanceEpidemicBiome>생물군계 {0} · {1}</NHT_DiseaseChanceEpidemicBiome>
+  <NHT_DiseaseChanceDifficulty>난이도 {0}</NHT_DiseaseChanceDifficulty>
+  <NHT_ArmorNoCover>착용 중인 방어구가 이 부위를 덮지 않습니다.</NHT_ArmorNoCover>
+  <NHT_TimeNever>발생하지 않음</NHT_TimeNever>
+  <NHT_TimeDays>일</NHT_TimeDays>
+  <NHT_TimingSummary>완전히 회복되기까지 남은 시간</NHT_TimingSummary>
+  <NHT_TimingSummaryTip>폰의 모든 상처가 아물기까지의 예상 시간입니다. 회복이 일어날 때마다 무작위 상처 하나가 낫기 때문에 실제 시간은 다를 수 있습니다.</NHT_TimingSummaryTip>
+  <NHT_TimingPartWhole>완전 회복까지 {0}</NHT_TimingPartWhole>
+  <NHT_TimingInjuryLine>{0} · {1}</NHT_TimingInjuryLine>
+  <NHT_TimingBleedTip>{0} 후에 출혈이 저절로 멎고 {1} 후에 상처가 아뭅니다.</NHT_TimingBleedTip>
+  <NHT_TimingRecoveryTitle>완전 회복 {0}</NHT_TimingRecoveryTitle>
+  <NHT_TimingRecoveryNone>완전 회복 필요 없음</NHT_TimingRecoveryNone>
+  <NHT_TimingRecoveryRegen>회복 속도 {0}</NHT_TimingRecoveryRegen>
+  <NHT_TimingRecoveryTip>폰이 완전히 회복하기까지 남은 시간과 상처가 낫는 속도입니다.</NHT_TimingRecoveryTip>
+  <NHT_TimingRecoveryRateBad>나쁨</NHT_TimingRecoveryRateBad>
+  <NHT_TimingRecoveryRateNormal>보통</NHT_TimingRecoveryRateNormal>
+  <NHT_TimingRecoveryRateGood>좋음</NHT_TimingRecoveryRateGood>
+  <NHT_TimingRecoveryRateFast>빠름</NHT_TimingRecoveryRateFast>
+  <NHT_TimingRecoveryRateTotal>회복 속도 하루 {0}</NHT_TimingRecoveryRateTotal>
+  <NHT_TimingRecoveryRateLabel>회복 속도</NHT_TimingRecoveryRateLabel>
+  <NHT_TimingRecoveryRateRegen>재생 하루 {0}</NHT_TimingRecoveryRateRegen>
+  <NHT_TimingRecoveryRateLying>누워 있기 하루 {0}</NHT_TimingRecoveryRateLying>
+  <NHT_TimingRecoveryRateBed>침대 하루 {0}</NHT_TimingRecoveryRateBed>
+  <NHT_TimingRecoveryRateTend>치료 하루 {0}</NHT_TimingRecoveryRateTend>
+  <NHT_TimingRecoveryRateGenes>유전자 하루 {0}</NHT_TimingRecoveryRateGenes>
+  <NHT_DiseasePrognosis>예상 결과</NHT_DiseasePrognosis>
+  <NHT_DiseasePrognosisImmuneWins>면역 확보</NHT_DiseasePrognosisImmuneWins>
+  <NHT_DiseasePrognosisDiseaseWins>질병이 앞섬</NHT_DiseasePrognosisDiseaseWins>
+  <NHT_DiseasePrognosisDepends>치료에 따라 달라짐</NHT_DiseasePrognosisDepends>
+  <NHT_DiseasePrognosisHasChances>회복 가능성 있음</NHT_DiseasePrognosisHasChances>
+  <NHT_DiseasePrognosisMinQuality>치료 품질 {0}% 이상 필요</NHT_DiseasePrognosisMinQuality>
+  <NHT_DiseasePrognosisImmunityGain>면역 획득 속도 {0}</NHT_DiseasePrognosisImmunityGain>
+  <NHT_AssignOperation>지정</NHT_AssignOperation>
+  <NHT_CancelOperation>취소</NHT_CancelOperation>
+  <NHT_SurgerySuccessChance>성공 확률</NHT_SurgerySuccessChance>
+  <NHT_SurgeryDeathOnFailChance>실패 시 사망 확률</NHT_SurgeryDeathOnFailChance>
+  <NHT_SurgeryFinalChanceTitle>수술 성공 확률 </NHT_SurgeryFinalChanceTitle>
+  <NHT_SurgeryChanceBase>기본 확률</NHT_SurgeryChanceBase>
+  <NHT_SurgeryChanceSurgeon>가장 숙련된 집도의</NHT_SurgeryChanceSurgeon>
+  <NHT_SurgeryChanceBed>의료용 침대</NHT_SurgeryChanceBed>
+  <NHT_SurgeryChanceBedQuality>침대 품질</NHT_SurgeryChanceBedQuality>
+  <NHT_SurgeryChanceBedCleanliness>청결</NHT_SurgeryChanceBedCleanliness>
+  <NHT_SurgeryChanceBedLight>밝기</NHT_SurgeryChanceBedLight>
+  <NHT_SurgeryChanceBedIndoors>실내</NHT_SurgeryChanceBedIndoors>
+  <NHT_SurgeryChanceBedOutdoors>실외</NHT_SurgeryChanceBedOutdoors>
+  <NHT_SurgeryChanceBedBonus>보너스</NHT_SurgeryChanceBedBonus>
+  <NHT_SurgeryChanceInspiration>영감 ({0})</NHT_SurgeryChanceInspiration>
+  <NHT_SurgeryChanceLimit>성공 확률 상한 {0}</NHT_SurgeryChanceLimit>
+  <NHT_SurgeryChanceOtherSurgeons>다른 집도의</NHT_SurgeryChanceOtherSurgeons>
+  <NHT_SurgeryChanceNoSurgeon>이 수술을 집도할 수 있는 의사가 없습니다.</NHT_SurgeryChanceNoSurgeon>
+  <NHT_PawnPriceChange>정착민 가치</NHT_PawnPriceChange>
+  <NHT_DeathRow>사망</NHT_DeathRow>
+  <NHT_DeathRowTip>이 수술 후 정착민이 사망합니다.\n나머지 작업은 진행되지 않습니다.</NHT_DeathRowTip>
+  <NHT_IncompatibleGroup>호환되지 않음</NHT_IncompatibleGroup>
+  <NHT_IncompatibleWarning>예약한 작업 또는 설치된 보철물과 충돌</NHT_IncompatibleWarning>
+  <NHT_IncompatibleGroupTip>이 수술들은 이미 예약한 작업이나 설치된 의체와 충돌합니다. 해당 부위에 이미 의체가 있거나 앞선 수술이 부위를 차지할 예정입니다. 충돌하는 작업 또는 기존 의체를 제거하면 수술할 수 있습니다.</NHT_IncompatibleGroupTip>
+  <NHT_TaskIncompatibleTip>이 수술은 앞선 수술 {0}(와)과 충돌합니다. 이 작업을 끌어서 충돌하는 수술 위로 옮기세요.</NHT_TaskIncompatibleTip>
+  <NHT_OptionIncompatibleTip>이 수술은 이미 예약한 작업이나 설치된 의체와 충돌합니다. 해당 부위에 이미 의체가 있거나 앞선 수술이 부위를 차지할 예정입니다. 충돌하는 작업 또는 기존 의체를 제거하면 수술할 수 있습니다.</NHT_OptionIncompatibleTip>
+  <NHT_TaskAddedIncompatible>'{0}' 수술이 예약된 작업과 충돌합니다. 작업 목록에서 위로 끌어 올리세요.</NHT_TaskAddedIncompatible>
+  <NHT_BodyPartFilterTip>{0}(으)로 특정 신체 부위를 기준으로 필터링합니다.</NHT_BodyPartFilterTip>
+  <NHT_ModFilterTip>{0}(으)로 모드나 DLC를 기준으로 필터링합니다.</NHT_ModFilterTip>
+  <NHT_DevInstall>임플란트 설치</NHT_DevInstall>
+  <NHT_DevRemove>부위 제거</NHT_DevRemove>
+  <NHT_DevAddHediff>건강 상태 추가</NHT_DevAddHediff>
+  <NHT_DollIndexWarningTitle>호환되지 않는 신체 감지</NHT_DollIndexWarningTitle>
+  <NHT_DollIndexWarningTip>'{0}' 신체와 인체 모형이 일치하지 않습니다. 부위 번호가 밀리거나 뒤섞여 인체 모형에 잘못된 부위가 표시됩니다. 자동 수정은 부위 이름을 기준으로 다시 연결합니다. 문제가 계속되면 모드 설정의 '신체 부위' 탭에서 직접 설정하세요.</NHT_DollIndexWarningTip>
+  <NHT_DollFixIgnore>무시</NHT_DollFixIgnore>
+  <NHT_DollFixAuto>자동 수정</NHT_DollFixAuto>
+  <NHT_MedicineLabel>의약품</NHT_MedicineLabel>
+  <NHT_SettingsCategory>- Nice Health Tab -</NHT_SettingsCategory>
+  <UseLegacyTab>이전 버전 건강 탭 인터페이스 사용</UseLegacyTab>
   <ExtraOverlayEnabled>추가 레이어 활성화 (뼈와 장기가 시각적으로 겹칠 수 있음)</ExtraOverlayEnabled>
   <AlwaysVanillaEyes>바닐라 눈</AlwaysVanillaEyes>
+  <NHT_ShowEyes>인체 모형에 폰의 눈 표시</NHT_ShowEyes>
   <AllowKidDollVariant>아동 인형 변형 허용</AllowKidDollVariant>
   <UsingVanillaListRowColors>목록에서 바닐라 신체 부위 색상 사용</UsingVanillaListRowColors>
-  <NHTCommonTab>일반</NHTCommonTab>
-  <NHTBodyPartsTab>신체 부위</NHTBodyPartsTab>
+  <NHT_PawnBloodColors>폰과 유전자에 맞는 혈액 색상 사용</NHT_PawnBloodColors>
+  <MedicineRowIcons>대체 의약품 선택 줄</MedicineRowIcons>
+  <MedicineRowIconsDesc>켜면 치료 안 함, 자연 치료, 생약 치료, 통상 치료, 모든 수단을 선택하는 아이콘 다섯 개와 기본값 설정 버튼을 표시합니다. 끄면 예전 방식의 글자 버튼과 펼침 목록을 표시합니다.</MedicineRowIconsDesc>
+  <NHT_CommonTab>일반</NHT_CommonTab>
+  <NHT_BodyPartsTab>신체 부위</NHT_BodyPartsTab>
   <AssignDefaultBodyParts>다른 체형에 적절한 부위 할당</AssignDefaultBodyParts>
   <DefaultBodyParts>기본 신체 부위:</DefaultBodyParts>
   <BodyPartsSuff>신체 부위:</BodyPartsSuff>
@@ -17,4 +118,6 @@
   <ShowImplantedOrgans>이식된 장기 표시</ShowImplantedOrgans>
   <KidAgeRange>아동 연령 범위 ({0} - {1})</KidAgeRange>
   <ShowAllMissingParts>결손된 모든 신체 부위 항상 표시</ShowAllMissingParts>
+  <ShowUnavailableOperations>할 수 없는 수술 표시</ShowUnavailableOperations>
+  <NHT_UseOperationsDropdown>펼침 목록으로 수술 추가</NHT_UseOperationsDropdown>
 </LanguageData>

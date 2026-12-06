@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Pilgrimage_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='You left the world behind.\n\nThe crowded roads, the markets, the quarrels of nobles, and the endless troubles of the settled lands grew distant with every mile you traveled north.\n\nYou followed the old roads as far as they went. Then you followed the rivers. At last, even those paths disappeared beneath the trees.\n\nHere, there are no cities. No bells. No walls. No one to tell you how to live.\n\nOnly the forest surrounds you.\n\nYou have come here seeking peace, but peace will not be given freely. You will need to build a shelter, grow your food, and make a place where your faith can endure.\n\nYour journey is over.\n\nYour new life begins here.']</xpath>
+        <value>
+          <text>당신은 세상을 등졌습니다.\n\n북쪽으로 갈수록 붐비는 길과 시장, 귀족들의 다툼과 사람들이 모여 사는 땅의 끝없는 근심이 멀어졌습니다.\n\n옛길이 끝나는 곳까지 걷고 나서는 강을 따라갔습니다. 마침내 그 길마저 숲속에서 사라졌습니다.\n\n이곳에는 도시도, 종소리도, 성벽도 없습니다. 어떻게 살라고 이르는 사람도 없습니다.\n\n당신을 둘러싼 것은 숲뿐입니다.\n\n평화를 찾아 이곳에 왔지만 평화는 거저 주어지지 않습니다. 거처를 짓고 먹을 것을 기르며 신앙을 이어 갈 터전을 만들어야 합니다.\n\n여정은 끝났습니다.\n\n이곳에서 새 삶이 시작됩니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

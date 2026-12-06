@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/HediffDef[defName="GU_Mount_Hediff_Safe" and hediffClass="GiddyUp.Hediff_Mount"]/label[normalize-space(.)="mounted (safe)"]</xpath>
+        <value>
+          <label>탑승 중 (안전)</label>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/HediffDef[defName="GU_Mount_Hediff_Safe" and hediffClass="GiddyUp.Hediff_Mount"]/description[normalize-space(.)="This pawn is mounted on an animal."]</xpath>
+        <value>
+          <description>이 폰은 동물에 탑승해 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

@@ -1,0 +1,806 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Crossbow']/label[text()='crossbow']</xpath>
+        <value>
+          <label>쇠뇌</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Crossbow']/description[text()='Craft a mechanically compact bow. Requires less skill to wield, but is long to reload.']</xpath>
+        <value>
+          <description>작고 기계식으로 작동하는 활을 제작합니다. 다루는 데 필요한 숙련도가 낮지만 장전에 오래 걸립니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Crossbow']/generalRules/rulesStrings/li[text()='subject-&gt;crossbow crafting']</xpath>
+        <value>
+          <li>subject-&gt;쇠뇌 제작</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_HeavyCrossbow']/label[text()='arbalest']</xpath>
+        <value>
+          <label>아바레스트</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_HeavyCrossbow']/description[text()='Craft a heavier version of the crossbow to decimate your enemies.']</xpath>
+        <value>
+          <description>적을 강하게 타격할 수 있는 더 무거운 쇠뇌를 제작합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_HeavyCrossbow']/generalRules/rulesStrings/li[text()='subject-&gt;arbalest crafting']</xpath>
+        <value>
+          <li>subject-&gt;아바레스트 제작</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Gunpowder']/label[text()='gunpowder']</xpath>
+        <value>
+          <label>화약</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Gunpowder']/description[text()='Discover the secrets of gunpowder. Allows the crafting of primitive firearms, ammunition and explosive weapons.']</xpath>
+        <value>
+          <description>화약을 연구하여 초기 화기, 탄약과 폭발성 무기를 제작할 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_Gunpowder']/generalRules/rulesStrings/li[text()='subject-&gt;early firearm crafting']</xpath>
+        <value>
+          <li>subject-&gt;초기 화기 제작</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_ChainArmor']/label[text()='chain armor']</xpath>
+        <value>
+          <label>사슬 갑옷</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_ChainArmor']/description[text()='Learn the techniques of linking chains to smith formidable chainmail armors.']</xpath>
+        <value>
+          <description>고리를 엮어 방호력이 뛰어난 사슬 갑옷을 만드는 기술을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_ChainArmor']/generalRules/rulesStrings/li[text()='subject-&gt;chain armor']</xpath>
+        <value>
+          <li>subject-&gt;사슬 갑옷</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicPolearms']/label[text()='basic polearms']</xpath>
+        <value>
+          <label>기초 폴암</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicPolearms']/description[text()='Learn how to craft basic polearms.']</xpath>
+        <value>
+          <description>기초적인 폴암 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicPolearms']/generalRules/rulesStrings/li[text()='subject-&gt;basic polearms']</xpath>
+        <value>
+          <li>subject-&gt;기초 폴암</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryPolearms']/label[text()='military polearms']</xpath>
+        <value>
+          <label>군용 폴암</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryPolearms']/description[text()='Learn how to craft military polearms.']</xpath>
+        <value>
+          <description>군용 폴암 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryPolearms']/generalRules/rulesStrings/li[text()='subject-&gt;military polearms']</xpath>
+        <value>
+          <li>subject-&gt;군용 폴암</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NoblePolearms']/label[text()='noble polearms']</xpath>
+        <value>
+          <label>귀족 폴암</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NoblePolearms']/description[text()='Learn how to craft noble polearms.']</xpath>
+        <value>
+          <description>귀족 폴암 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NoblePolearms']/generalRules/rulesStrings/li[text()='subject-&gt;noble polearms']</xpath>
+        <value>
+          <li>subject-&gt;귀족 폴암</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicMaces']/label[text()='basic maces']</xpath>
+        <value>
+          <label>기초 철퇴</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicMaces']/description[text()='Learn how to craft basic maces.']</xpath>
+        <value>
+          <description>기초적인 철퇴 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicMaces']/generalRules/rulesStrings/li[text()='subject-&gt;basic maces']</xpath>
+        <value>
+          <li>subject-&gt;기초 철퇴</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryMaces']/label[text()='military maces']</xpath>
+        <value>
+          <label>군용 철퇴</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryMaces']/description[text()='Learn how to craft maces designed for combat.']</xpath>
+        <value>
+          <description>전투용 철퇴 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryMaces']/generalRules/rulesStrings/li[text()='subject-&gt;military maces']</xpath>
+        <value>
+          <li>subject-&gt;군용 철퇴</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NobleMaces']/label[text()='noble maces']</xpath>
+        <value>
+          <label>귀족 철퇴</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NobleMaces']/description[text()='Learn how to craft stronger and better maces, fit for a noble.']</xpath>
+        <value>
+          <description>귀족에게 어울리는 더욱 견고하고 우수한 철퇴 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_NobleMaces']/generalRules/rulesStrings/li[text()='subject-&gt;noble maces']</xpath>
+        <value>
+          <li>subject-&gt;귀족 철퇴</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicBlades']/label[text()='basic blades']</xpath>
+        <value>
+          <label>기초 검</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicBlades']/description[text()='Learn how to craft basic swords.']</xpath>
+        <value>
+          <description>기초적인 검 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_BasicBlades']/generalRules/rulesStrings/li[text()='subject-&gt;basic blades']</xpath>
+        <value>
+          <li>subject-&gt;기초 검</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryBlades']/label[text()='military blades']</xpath>
+        <value>
+          <label>군용 검</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryBlades']/description[text()='Learn how to craft swords designed for combat.']</xpath>
+        <value>
+          <description>전투용 검 제작법을 배웁니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_MilitaryBlades']/generalRules/rulesStrings/li[text()='subject-&gt;military blades']</xpath>
+        <value>
+          <li>subject-&gt;군용 검</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_AdornedArmor']/label[text()='Adorned armor']</xpath>
+        <value>
+          <label>장식된 방어구</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_AdornedArmor']/description[text()='Craft ornate suits of armor decorated with precious metals and fine craftsmanship. These prestigious armors offer excellent protection while displaying wealth and status.']</xpath>
+        <value>
+          <description>귀금속과 정교한 세공으로 꾸민 화려한 갑옷을 제작합니다. 착용자를 잘 보호하며 재산과 지위를 드러냅니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName='BA_AdornedArmor']/generalRules/rulesStrings/li[text()='subject-&gt;adorned armor']</xpath>
+        <value>
+          <li>subject-&gt;장식 갑옷</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_Hunting_Spear']/label[text()='hunting spear']</xpath>
+        <value>
+          <label>사냥용 창</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_Hunting_Spear']/description[text()='A sturdy spear designed for bringing down large game. Its long reach and sharp point make it equally dependable against animals and human opponents.']</xpath>
+        <value>
+          <description>큰 사냥감을 쓰러뜨리기 위해 만든 튼튼한 창입니다. 자루가 길고 끝이 날카로워 동물뿐 아니라 사람을 상대할 때도 쓸 만합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_Hunting_Spear']/tools/li[label='shaft']/label[text()='shaft']</xpath>
+        <value>
+          <label>자루</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='BA_Hunting_Spear']/tools/li[label='point']/label[text()='point']</xpath>
+        <value>
+          <label>끝</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_OpenSallet']/label[text()='open sallet']</xpath>
+        <value>
+          <label>개방형 살렛</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_OpenSallet']/description[text()='Simple steel helmet with a wide brim, protects face from overhead blows while leaving good visibility.']</xpath>
+        <value>
+          <description>넓은 챙이 달린 단순한 강철 투구입니다. 시야를 넓게 확보하면서 위에서 들어오는 공격으로부터 얼굴을 보호합니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Longsword']/label[text()='longsword']</xpath>
+        <value>
+          <label>장검</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Longsword']/description[text()='The ancient weapon of kings, the longsword can be used for slashing or stabbing. Its long, well-balanced blade makes it effective in a wide variety of situations.']</xpath>
+        <value>
+          <description>옛 왕들이 썼다는 장검입니다. 길고 균형 잡힌 날 덕분에 베기와 찌르기에 두루 쓸 수 있으며 다양한 상황에서 효과적입니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Longsword']/tools/li[label='handle']/label[text()='handle']</xpath>
+        <value>
+          <label>손잡이</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Longsword']/tools/li[label='edge']/label[text()='edge']</xpath>
+        <value>
+          <label>칼날</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_FlangedMace']/label[text()='flanged mace']</xpath>
+        <value>
+          <label>날개 철퇴</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_FlangedMace']/description[text()='A mace fitted with flanged striking surfaces that concentrate the force of each blow. It excels at crushing armor without sacrificing the reliability of a simple club.']</xpath>
+        <value>
+          <description>타격 부위에 날개 형태의 돌기를 단 철퇴입니다. 힘을 한곳에 집중해 갑옷을 잘 부술 수 있으며 단순한 둔기처럼 안정적으로 다룰 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_FlangedMace']/tools/li[label='handle']/label[text()='handle']</xpath>
+        <value>
+          <label>손잡이</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_FlangedMace']/tools/li[label='head']/label[text()='head']</xpath>
+        <value>
+          <label>머리</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Glaive']/label[text()='glaive']</xpath>
+        <value>
+          <label>글레이브</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Glaive']/description[text()='A polearm fitted with a long, single-edged blade. Its sweeping cuts combine the reach of a spear with the cutting power of a sword.']</xpath>
+        <value>
+          <description>긴 외날을 단 폴암입니다. 창의 사거리와 검의 베는 힘을 갖췄습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Glaive']/tools/li[label='shaft']/label[text()='shaft']</xpath>
+        <value>
+          <label>자루</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Glaive']/tools/li[label='edge']/label[text()='edge']</xpath>
+        <value>
+          <label>칼날</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_KnightLance']/label[text()='knight lance']</xpath>
+        <value>
+          <label>기사용 기병창</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_KnightLance']/description[text()='A heavy lance built for mounted combat. Its reinforced point delivers devastating thrusts capable of punching through even thick armor.']</xpath>
+        <value>
+          <description>기병전을 위해 만든 무거운 창입니다. 끝을 보강해 강하게 찌르면 두꺼운 갑옷도 뚫을 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_KnightLance']/tools/li[label='shaft']/label[text()='shaft']</xpath>
+        <value>
+          <label>자루</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_KnightLance']/tools/li[label='Point']/label[text()='Point']</xpath>
+        <value>
+          <label>끝</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Morningstar']/label[text()='morningstar']</xpath>
+        <value>
+          <label>모닝 스타</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Morningstar']/description[text()='A spiked mace combining crushing force with piercing points. Its heavy head delivers devastating blows while the spikes help tear through armor.']</xpath>
+        <value>
+          <description>가시가 달린 철퇴입니다. 무거운 머리로 충격을 주며 가시로 갑옷을 찢을 수 있습니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Morningstar']/tools/li[label='handle']/label[text()='handle']</xpath>
+        <value>
+          <label>손잡이</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Morningstar']/tools/li[label='head']/label[text()='head']</xpath>
+        <value>
+          <label>머리</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Pollhammer']/label[text()='pollhammer']</xpath>
+        <value>
+          <label>폴해머</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Pollhammer']/description[text()='A polearm combining a heavy hammer head with a reinforced thrusting spike. It delivers crushing blows capable of battering through armor while retaining an effective thrusting attack.']</xpath>
+        <value>
+          <description>무거운 망치 머리에 보강한 찌르기용 가시를 결합한 폴암입니다. 충격으로 갑옷을 부술 수 있으며 찌르기에도 효과적입니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Pollhammer']/tools/li[label='shaft']/label[text()='shaft']</xpath>
+        <value>
+          <label>자루</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Pollhammer']/tools/li[label='head']/label[text()='head']</xpath>
+        <value>
+          <label>둔기</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Voulge']/label[text()='voulge']</xpath>
+        <value>
+          <label>불주</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Voulge']/description[text()='A polearm with a broad cleaver-like blade mounted on a long shaft. Its heavy chopping blows are especially effective against armored opponents.']</xpath>
+        <value>
+          <description>넓적한 칼날을 긴 자루에 붙인 폴암입니다. 묵직한 날로 내리쳐 갑옷을 입은 상대에게 큰 효과를 냅니다.</description>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Voulge']/tools/li[label='shaft']/label[text()='shaft']</xpath>
+        <value>
+          <label>자루</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName='TA_Voulge']/tools/li[label='blade']/label[text()='blade']</xpath>
+        <value>
+          <label>칼날</label>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

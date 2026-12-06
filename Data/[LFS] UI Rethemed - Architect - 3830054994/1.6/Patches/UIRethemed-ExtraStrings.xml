@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/UIRethemed.Core.ModThemeDef[defName='UIRethemedArchitect_Theme']/colors/li[key='prototype']/group[text()='Marks']</xpath>
+        <value>
+          <group>표시</group>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

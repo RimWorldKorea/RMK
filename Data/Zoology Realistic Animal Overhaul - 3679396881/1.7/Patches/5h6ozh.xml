@@ -1,0 +1,486 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Vanilla Animals Expanded — Waste Animals</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="ToxicMeat"]/label</xpath>
+            <value>
+              <label>독성 고기</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="ToxicMeat"]/description</xpath>
+            <value>
+              <description>독성 동물에게서 얻은 생고기입니다.\n\n질기고 젤라틴 같으며 역겹습니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThoughtDef[defName="AteToxicMeatDirect"]/stages/li[1]/label</xpath>
+            <value>
+              <label>독성 고기를 먹음</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThoughtDef[defName="AteToxicMeatDirect"]/stages/li[1]/description</xpath>
+            <value>
+              <description>독성 고기를 먹었다. 아마 내가 지금껏 맛본 것 중 가장 역겨운 음식이었을 것이다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThoughtDef[defName="AteToxicMeatAsIngredient"]/stages/li[1]/label</xpath>
+            <value>
+              <label>조리된 독성 고기를 먹음</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThoughtDef[defName="AteToxicMeatAsIngredient"]/stages/li[1]/description</xpath>
+            <value>
+              <description>독성 고기로 만든 음식을 먹었다. 양념이 맛을 어느 정도 가려 주었지만, 여전히 독이 든 듯한 맛이 났다.</description>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_VerySmall"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_Small"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_Medium"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_Large"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_VeryLarge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicArm_Animal_Huge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_VerySmall"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_Small"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_Medium"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_Large"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_VeryLarge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicLeg_Animal_Huge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_VerySmall"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_Small"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_Medium"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_Large"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_VeryLarge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="BionicJaw_Animal_Huge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>이빨</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_VerySmall"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_Small"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_Medium"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_Large"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_VeryLarge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechArm_Animal_Huge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_VerySmall"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_Small"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_Medium"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_Large"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_VeryLarge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/HediffDef[defName="ArchotechLeg_Animal_Huge"]/comps/li[1]/tools/li[1]/label</xpath>
+          <value>
+            <label>발톱</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="AnimalShell"]/label</xpath>
+          <value>
+            <label>껍질</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="EyeStalk"]/label</xpath>
+          <value>
+            <label>눈대</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="Gills"]/label</xpath>
+          <value>
+            <label>아가미</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/BodyPartDef[defName="SnailFoot"]/label</xpath>
+          <value>
+            <label>발</label>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Animals</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Crab"]/label</xpath>
+            <value>
+              <label>게</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Larva"]/label</xpath>
+            <value>
+              <label>라바</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Snail"]/label</xpath>
+            <value>
+              <label>달팽이</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+      <li>Vanilla Animals Expanded — Endangered</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Armadillo"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 아르마딜로 가죽입니다. 튼튼하지만 자연 요소로부터는 거의 보호하지 못합니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Armadillo"]/label</xpath>
+            <value>
+              <label>아르마딜로 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Sealskin"]/description</xpath>
+            <value>
+              <description>물개, 바다사자, 바다코끼리 등 다양한 기각류를 무두질한 가죽입니다. 아주 튼튼하지는 않지만 단열성이 뛰어납니다. 물개 가죽은 촉감이 매우 부드러워 값이 높게 매겨집니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Sealskin"]/label</xpath>
+            <value>
+              <label>물개 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="Pinniped"]/label</xpath>
+            <value>
+              <label>기각류</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/BodyDef[defName="PinnipedWithTusks"]/label</xpath>
+            <value>
+              <label>기각류</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Hippo"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 하마 가죽입니다. 매우 내구성이 뛰어나지만 극한의 날씨로부터는 거의 보호하지 못합니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Hippo"]/label</xpath>
+            <value>
+              <label>하마 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Megafauna</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Mastodon"]/description</xpath>
+            <value>
+              <description>무두질되고 건조된 마스토돈 가죽입니다. 매우 튼튼하며 추위에 탁월한 단열성을 지닙니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Leather_Mastodon"]/label</xpath>
+            <value>
+              <label>마스토돈 가죽</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

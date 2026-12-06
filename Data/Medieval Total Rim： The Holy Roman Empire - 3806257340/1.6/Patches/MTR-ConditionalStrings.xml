@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ScenarioDef[defName='BA_Guild_Scenario']/scenario/parts/li[def='GameStartDialog']/text[text()='For generations, your people lived behind city walls.\n\nThe bell marked the hours. The market filled the streets. Every craft had its guild, every trade its rules, and every building its place.\n\nBut the city had grown crowded, and opportunities had grown scarce.\n\nSo the guild made a decision.\n\nYou would leave.\n\nA handful of craftsmen, merchants, and their families have packed what they could carry and set out for a distant land. There are no walls here. No market. No workshop.\n\nOnly empty ground.\n\nIt will take years to build another city.\n\nFor now, you must build the first house.']</xpath>
+        <value>
+          <text>당신의 사람들은 여러 세대에 걸쳐 성벽 안에서 살아왔습니다.\n\n종소리가 시간을 알렸고 시장의 인파가 거리를 가득 메웠습니다. 직종마다 길드가 있었고, 거래마다 규칙이 있었으며, 모든 건물에는 제자리가 있었습니다.\n\n하지만 도시는 붐볐고 기회는 줄어들었습니다.\n\n그래서 길드는 결단을 내렸습니다.\n\n도시를 떠나기로 했습니다.\n\n몇몇 장인과 상인, 그리고 그 가족은 들고 갈 수 있는 짐을 꾸려 먼 땅으로 향했습니다. 여기에는 성벽도 시장도 작업장도 없습니다.\n\n아무것도 없는 땅만 남아 있습니다.\n\n또 하나의 도시를 세우는 데는 여러 해가 걸릴 겁니다.\n\n지금은 첫 번째 집부터 지어야 합니다.</text>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
