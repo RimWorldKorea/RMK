@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ModTitle>- Smooth Terrain -</ST_ModTitle>
+  <ST_EnableAutoSmoothing>새 지도 경계 자동 다듬기</ST_EnableAutoSmoothing>
+  <ST_EnableAutoSmoothing_Desc>새로 생성된 지도의 지형 모서리를 자동으로 다듬습니다.</ST_EnableAutoSmoothing_Desc>
+  <ST_KeepSmooth>지형 변경 시 경계 다시 다듬기</ST_KeepSmooth>
+  <ST_KeepSmooth_Desc>플레이 중 지형이 바뀌면 해당 구역이 안정된 뒤 모서리를 다시 다듬습니다.</ST_KeepSmooth_Desc>
+  <ST_HardEdges>자연 지형 경계를 선명하게 표시</ST_HardEdges>
+  <ST_HardEdges_Desc>자연 지형 사이의 경계를 선명하게 표시해 대각선 바닥과의 표시 충돌을 줄입니다.</ST_HardEdges_Desc>
+  <ST_EdgeStylesUpdated>지형 경계 표시 방식을 갱신했습니다.</ST_EdgeStylesUpdated>
+  <ST_NoMap_Tip>지도를 불러와야 합니다.</ST_NoMap_Tip>
+  <ST_SmoothMap>현재 지도 경계 다듬기</ST_SmoothMap>
+  <ST_SmoothMap_Done>현재 지도의 지형 경계를 다듬었습니다.</ST_SmoothMap_Done>
+  <ST_UnsmoothMap>현재 지도 경계 다듬기 해제</ST_UnsmoothMap>
+  <ST_UnsmoothMap_Done>현재 지도의 지형 경계 다듬기를 해제했습니다.</ST_UnsmoothMap_Done>
+  <ST_BlendStyle>경계 혼합 방식</ST_BlendStyle>
+  <ST_BlendStyle_Recommended>{0} (권장)</ST_BlendStyle_Recommended>
+  <ST_PairMode>경계 혼합 대상</ST_PairMode>
+  <ST_PairMode_Auto>모든 자연 지형</ST_PairMode_Auto>
+  <ST_PairMode_Manual>선택한 조합만</ST_PairMode_Manual>
+  <ST_FilterDropdowns>자연 지형과 물 지형만 표시</ST_FilterDropdowns>
+  <ST_FilterDropdowns_Desc>아래 지형 선택 목록에 자연 지형과 물 지형만 표시합니다.</ST_FilterDropdowns_Desc>
+  <ST_BlendingPairs>혼합할 지형 조합</ST_BlendingPairs>
+  <ST_BlendingPairs_Tip>목록에 있는 지형 조합에만 경계 혼합을 적용합니다.</ST_BlendingPairs_Tip>
+  <ST_AddPairsFromMap>현재 지도에서 추가</ST_AddPairsFromMap>
+  <ST_AddPairsFromMap_Added>현재 지도에서 혼합할 지형 조합을 {0}개 추가했습니다. 이 지도에 적용하려면 "현재 지도 경계 다듬기"를 누르세요.</ST_AddPairsFromMap_Added>
+  <ST_AddPairsFromMap_None>이 지도의 모든 지형 조합이 이미 목록에 있습니다.</ST_AddPairsFromMap_None>
+  <ST_ResetPairs>기본값으로 재설정</ST_ResetPairs>
+  <ST_Exclusions>혼합 제외 지형</ST_Exclusions>
+  <ST_Exclusions_Tip>이 목록에 있는 지형은 경계 혼합에서 항상 제외됩니다.</ST_Exclusions_Tip>
+  <ST_AddExclusion>지형 추가...</ST_AddExclusion>
+  <ST_ResetExclusions>기본값으로 재설정</ST_ResetExclusions>
+  <ST_SelectTerrain>지형 선택...</ST_SelectTerrain>
+  <ST_Add>추가</ST_Add>
+  <ST_Remove>제거</ST_Remove>
+  <ST_Mode>경계 다듬기 방식</ST_Mode>
+  <ST_Mode_Shader>메시</ST_Mode_Shader>
+  <ST_Mode_Shader_Recommended>메시(권장)</ST_Mode_Shader_Recommended>
+  <ST_Mode_Diagonals>대각선(구버전, NANAME Floors 필요)</ST_Mode_Diagonals>
+  <ST_Mode_Diagonals_Selected>대각선(구버전)</ST_Mode_Diagonals_Selected>
+  <ST_Mode_Off>끄기</ST_Mode_Off>
+  <ST_ShaderRoundness>둥글기: {0}%</ST_ShaderRoundness>
+  <ST_ShaderRoundness_Desc>지형 경계의 모양을 조정합니다.</ST_ShaderRoundness_Desc>
+  <ST_ShaderBlur>경계 흐림: {0}배</ST_ShaderBlur>
+  <ST_ShaderBlur_Desc>기본 게임의 부드러운 경계를 기준으로 지형이 서로 섞여 보이는 범위를 조정합니다.</ST_ShaderBlur_Desc>
+  <ST_PairMode_Tip>모든 지형은 자연 지형 필터와 제외 목록을 적용합니다. 선택한 조합은 목록에 넣은 지형 조합의 경계만 다듬습니다.</ST_PairMode_Tip>
+  <ST_LegacySmoothingRemoved>자연 지형만</ST_LegacySmoothingRemoved>
+  <ST_OnlyNatural>자연 지면과 물에만 적용합니다. 끄면 바닥과 인공 지형도 포함합니다.</ST_OnlyNatural>
+  <ST_OnlyNatural_Tip>조합을 고를 때 자연 지면과 물만 표시합니다.</ST_OnlyNatural_Tip>
+  <ST_OnlyNatural_PairsTip>현재 지도에서 구버전 방식의 경계 다듬기를 제거했습니다.</ST_OnlyNatural_PairsTip>
+  <ST_ResetShaderMode>메시 방식 초기화</ST_ResetShaderMode>
+  <ST_ResetShaderMode_Confirm>목록을 포함한 모든 메시 방식 설정을 기본값으로 되돌릴까요?</ST_ResetShaderMode_Confirm>
+  <ST_ResetDiagonalsMode>대각선 방식 초기화</ST_ResetDiagonalsMode>
+  <ST_ResetDiagonalsMode_Confirm>목록을 포함한 모든 대각선 방식 설정을 기본값으로 되돌릴까요?</ST_ResetDiagonalsMode_Confirm>
+</LanguageData>
