@@ -1,0 +1,615 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsVacstone'][not(description)]</xpath>
+          <value>
+            <description>석재 판석으로 만든 단순한 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsObsidian'][not(description)]</xpath>
+          <value>
+            <description>석재 판석으로 만든 단순한 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>거칠게 다듬은 석재 판석입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>거칠게 다듬은 석재 판석입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsTexVacstone'][not(description)]</xpath>
+          <value>
+            <description>질감이 있는 석재 판석으로 만든 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSlabsTexObsidian'][not(description)]</xpath>
+          <value>
+            <description>질감이 있는 석재 판석으로 만든 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomVacstone'][not(description)]</xpath>
+          <value>
+            <description>무작위 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomObsidian'][not(description)]</xpath>
+          <value>
+            <description>무작위 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>무작위 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>무작위 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>무작위 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>무작위 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomRoughMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>무작위 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomRoughMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>무작위 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsVacstone'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsObsidian'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsRoughMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRandomLengthsRoughMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>길이가 제각각인 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHerringboneVacstone'][not(description)]</xpath>
+          <value>
+            <description>헤링본 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHerringboneObsidian'][not(description)]</xpath>
+          <value>
+            <description>헤링본 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StonePinwheelVacstone'][not(description)]</xpath>
+          <value>
+            <description>바람개비 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StonePinwheelObsidian'][not(description)]</xpath>
+          <value>
+            <description>바람개비 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonVacstone'][not(description)]</xpath>
+          <value>
+            <description>육각형 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonObsidian'][not(description)]</xpath>
+          <value>
+            <description>육각형 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>육각형 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>육각형 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>육각 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>육각 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonRoughMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>육각 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneHexagonRoughMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>육각 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneBraidedOctagonVacstone'][not(description)]</xpath>
+          <value>
+            <description>마름모꼴 판석을 사이에 넣어 정교하게 엮은 팔각형 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneBraidedOctagonObsidian'][not(description)]</xpath>
+          <value>
+            <description>마름모꼴 판석을 사이에 넣어 정교하게 엮은 팔각형 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_CStoneBraidedVacstone'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_IStoneBraidedVacstone'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_HStoneBraidedVacstone'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_VStoneBraidedVacstone'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_CStoneBraidedObsidian'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_IStoneBraidedObsidian'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_HStoneBraidedObsidian'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_VStoneBraidedObsidian'][not(description)]</xpath>
+          <value>
+            <description>가로나 세로로 시공할 수 있는 정교한 직조 석재 바닥입니다. 고급 바닥으로 취급되며 강조용 바닥재로 가장 잘 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneBasketWeaveVacstone'][not(description)]</xpath>
+          <value>
+            <description>바스켓 위브 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneBasketWeaveObsidian'][not(description)]</xpath>
+          <value>
+            <description>바스켓 위브 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRibbonVacstone'][not(description)]</xpath>
+          <value>
+            <description>리본 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneRibbonObsidian'][not(description)]</xpath>
+          <value>
+            <description>리본 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneOctasquareVacstone'][not(description)]</xpath>
+          <value>
+            <description>팔각 사각 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneOctasquareObsidian'][not(description)]</xpath>
+          <value>
+            <description>팔각 사각 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneWindowpaneVacstone'][not(description)]</xpath>
+          <value>
+            <description>창살 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneWindowpaneObsidian'][not(description)]</xpath>
+          <value>
+            <description>창살 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGridSimpleVacstone'][not(description)]</xpath>
+          <value>
+            <description>단순 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGridSimpleObsidian'][not(description)]</xpath>
+          <value>
+            <description>단순 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSimpleMosaicVacstone'][not(description)]</xpath>
+          <value>
+            <description>단순 혼합 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneSimpleMosaicObsidian'][not(description)]</xpath>
+          <value>
+            <description>단순 혼합 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneTinySimpleMosaicVacstone'][not(description)]</xpath>
+          <value>
+            <description>작고 단순한 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneTinySimpleMosaicObsidian'][not(description)]</xpath>
+          <value>
+            <description>작고 단순한 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGridRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>거칠게 다듬은 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGridRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>거칠게 다듬은 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchVacstone'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchObsidian'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchRoughMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCrosshatchRoughMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>교차 격자 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredVacstone'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredObsidian'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 혼합 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredRoughMixedVacstone'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneStaggeredRoughMixedObsidian'][not(description)]</xpath>
+          <value>
+            <description>엇갈린 혼합 무늬로 배치한 거친 석재 타일입니다. 아름답지는 않지만 도로, 야외 통로, 지하 감옥 바닥으로 적합합니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneDoubleDiamondVacstone'][not(description)]</xpath>
+          <value>
+            <description>이중 마름모 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneDoubleDiamondObsidian'][not(description)]</xpath>
+          <value>
+            <description>이중 마름모 무늬로 시공한 석재 바닥입니다. 보기 좋지만 시공에 훨씬 오래 걸립니다. 왕족에게 어울립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneFishScaleVacstone'][not(description)]</xpath>
+          <value>
+            <description>물고기 비늘 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneFishScaleObsidian'][not(description)]</xpath>
+          <value>
+            <description>물고기 비늘 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCircularRoughVacstone'][not(description)]</xpath>
+          <value>
+            <description>거친 원형 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneCircularRoughObsidian'][not(description)]</xpath>
+          <value>
+            <description>거친 원형 무늬로 시공한 석재 포장입니다. 보기 좋지만 시공에 시간이 조금 걸립니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGravelVacstone'][not(description)]</xpath>
+          <value>
+            <description>자갈로 만든 석재 포장입니다. 외관은 평범하지만 시공이 쉽습니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneGravelObsidian'][not(description)]</xpath>
+          <value>
+            <description>자갈로 만든 석재 포장입니다. 외관은 평범하지만 시공이 쉽습니다. 해체해도 자원을 돌려받지 못합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneChequeredVacstone'][not(description)]</xpath>
+          <value>
+            <description>두 종류의 매끈한 석재를 조합한 체크무늬 타일입니다. 보기 좋지만 시공에 시간이 조금 걸립니다. 귀족들이 좋아합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_StoneChequeredObsidian'][not(description)]</xpath>
+          <value>
+            <description>두 종류의 매끈한 석재를 조합한 체크무늬 타일입니다. 보기 좋지만 시공에 시간이 조금 걸립니다. 귀족들이 좋아합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <success>Always</success>
+          <xpath>/Defs/TerrainDef[defName='KS_PreciousAkriObsidian'][not(description)]</xpath>
+          <value>
+            <description>최고급 귀중 재료로 만든 호화로운 바닥입니다. 깨끗하고 아름답지만 시공이 매우 느리고 비용이 많이 듭니다.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
