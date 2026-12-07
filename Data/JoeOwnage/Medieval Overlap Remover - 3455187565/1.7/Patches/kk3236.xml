@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overlap Remover</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Medieval Overhaul : Hornetkeeping</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Joe_HornetNest"]/label</xpath>
+            <value>
+              <label>인공 말벌집</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Joe_HornetNest"]/description</xpath>
+            <value>
+              <description>나무와 점토, 철, 엮은 짚으로 만든 특수한 인공 말벌집입니다. 집 안에서는 개량한 말벌 무리가 끈적한 말벌꿀을 만듭니다. 말벌꿀은 일반 꿀과 달리 영양분이 풍부해 먹으면 기운이 솟고 몸에 활력이 돕니다. 전투를 앞둔 기사나 혹독한 겨울을 견디는 농민에게 귀중한 자원입니다. 말벌꿀을 얻으려면 오랜 시간이 걸립니다.</description>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Joe_HornetNest"]/comps/li[2]/fuelGizmoLabel</xpath>
+            <value>
+              <fuelGizmoLabel>고기</fuelGizmoLabel>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Joe_HornetQueen"]/label</xpath>
+            <value>
+              <label>여왕말벌</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="Joe_HornetQueen"]/description</xpath>
+            <value>
+              <description>말벌 무리의 여왕입니다. 꿀벌과 달리 사체를 먹고 효능이 강한 말벌꿀을 만듭니다.</description>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>
