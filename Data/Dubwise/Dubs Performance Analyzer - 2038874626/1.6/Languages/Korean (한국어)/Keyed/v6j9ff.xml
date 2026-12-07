@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <tab.settings>설정</tab.settings>
   <tab.tick>Tick</tab.tick>
@@ -15,7 +15,6 @@
   <settings.Optimizations>최적화</settings.Optimizations>
   <settings.performance>성능 항목</settings.performance>
   <settings.developer>개발자 항목</settings.developer>
-  <settings.debuglog>디버그 모드 없이 기록 활성화</settings.debuglog>
   <settings.wiki>분석 위키</settings.wiki>
   <settings.discord>Dubs 디스코드</settings.discord>
   <settings.dnspy>Dnspy 경로 (Exe 포함)</settings.dnspy>
@@ -24,6 +23,10 @@
   <settings.disable.tps.counter>FPS 및 TPS 측정 비활성화</settings.disable.tps.counter>
   <settings.disable.cleanup>자동 정리 비활성화</settings.disable.cleanup>
   <settings.disable.cleanup.desc>당신이 무엇을 하고 있는지 정확히 모른다면 이것을 설정하지 마세요.\n설정하면 분석기가 자동으로 정리하는 것을 방지할 수 있습니다. \n분석기 메뉴 탭 버튼을 마우스 우클릭 후 '정리'를 선택하여 즉시 수동으로 정리할 수 있습니다.</settings.disable.cleanup.desc>
+  <settings.enable.debug.log>디버그 모드 없이 로그 활성화</settings.enable.debug.log>
+  <settings.show.icon>하단 표시줄에 메인 탭 아이콘 표시</settings.show.icon>
+  <settings.long.form.names>분석기에서 메서드의 전체 이름 표시(매개변수 포함)</settings.long.form.names>
+  <settings.disable.threading>멀티스레드 패치를 끕니다. 어셈블리 패치 문제를 예방할 수 있습니다.</settings.disable.threading>
   <devoptions.heading>프로필</devoptions.heading>
   <devoptions.input.method>Method</devoptions.input.method>
   <devoptions.input.methodinternal>Method Internals</devoptions.input.methodinternal>
@@ -42,16 +45,27 @@
   <top.tps.tip>이것은 당신의 1초당 틱을 보여줄 것입니다. 틱은 게임이 시간을 측정하기 위해 사용하는 미터법입니다.\n초당 여러 개의 틱이 발생할 수 있습니다. 이 게임은 1배속에서 60 tps에 도달하는 것을 목표로 합니다.</top.tps.tip>
   <logs.max>최대</logs.max>
   <logs.av>평균</logs.av>
+  <logs.avpu>평균</logs.avpu>
   <logs.percent>퍼센트</logs.percent>
-  <logs.total>합계</logs.total>
+  <logs.avpc>호출당</logs.avpc>
   <logs.calls>호출</logs.calls>
   <logs.name>이름</logs.name>
+  <logs.total>합계</logs.total>
+  <logs.callspu>호출 수</logs.callspu>
+  <logs.maxpu>최대</logs.maxpu>
+  <dpa.frame>프레임</dpa.frame>
   <logs.max.desc>해당 방식이 도달한 최대(MS) 피크를 기준으로 행을 정렬합니다.</logs.max.desc>
   <logs.av.desc>해당 방식의 도달하는 평균(MS)별로 행을 정렬합니다.</logs.av.desc>
   <logs.percent.desc>항목에서 상대적인 백분율로 행을 정렬합니다.</logs.percent.desc>
-  <logs.total.desc>전체(MS) 영향별로 행을 정렬합니다.</logs.total.desc>
+  <logs.avpc.desc>한 번 호출하는 데 걸린 평균 시간입니다. 단위는 마이크로초(µs)입니다.</logs.avpc.desc>
   <logs.calls.desc>총 호출량에 따라 행을 정렬합니다.</logs.calls.desc>
   <logs.name.desc>행을 알파벳 순서로 정렬합니다.</logs.name.desc>
+  <logs.total.desc>전체(MS) 영향별로 행을 정렬합니다.</logs.total.desc>
+  <logs.callspu.desc>{0}당 평균 호출 수입니다.</logs.callspu.desc>
+  <panel.mod.name>모드 이름</panel.mod.name>
+  <panel.patch.type>패치 유형</panel.patch.type>
+  <panel.opengithub>GitHub에서 열기</panel.opengithub>
+  <panel.opendnspy>dnSpy에서 열기(로컬 경로 설정 필요)</panel.opendnspy>
   <entry.gui.colonistbar>Colonist Bar OnGUI</entry.gui.colonistbar>
   <entry.gui.colonistbar.tooltip>화면 상단의 정착민 상태 표시창입니다.</entry.gui.colonistbar.tooltip>
   <entry.gui.dotabs>Do Tabs</entry.gui.dotabs>
@@ -66,10 +80,12 @@
   <entry.gui.windowstack.tooltip>창 스택에 대한 OnGUI 방식은 모든 활성화된 창에 대한 프로파일링을 표시합니다.</entry.gui.windowstack.tooltip>
   <entry.gui.thingoverlay.ongui>ThingOverlayONGUI</entry.gui.thingoverlay.ongui>
   <entry.gui.thingoverlay.ongui.tooltip>항목 표시창을 위한 ONGUI 입니다.</entry.gui.thingoverlay.ongui.tooltip>
-  <entry.tick.jobdrivertick>Job driver tick</entry.tick.jobdrivertick>
-  <entry.tick.jobdrivertick.tooltip>개별 드라이버 틱 비용을 포함하여 전체 작업 드라이버 틱에 대한 우회 프로파일러입니다.</entry.tick.jobdrivertick.tooltip>
+  <entry.tick.jobdriver>작업 드라이버</entry.tick.jobdriver>
+  <entry.tick.jobdriver.tooltip>폰이 작업을 수행하는 동안 각 작업에서 일어나는 일을 세부적으로 보여 줍니다.</entry.tick.jobdriver.tooltip>
   <entry.tick.single>Single Tick</entry.tick.single>
   <entry.tick.single.tooltip>다음을 포함한 다양한 틱 유형 : 세계, 역사 기록, 오물 측정, 이야기꾼</entry.tick.single.tooltip>
+  <entry.tick.thingcomp>사물 컴포넌트</entry.tick.thingcomp>
+  <entry.tick.thingcomp.tooltip>ThingWithComps에 붙일 수 있는 모든 사물 컴포넌트를 한 분류에 모아 표시합니다.</entry.tick.thingcomp.tooltip>
   <entry.tick.pathfinder>길 찾기</entry.tick.pathfinder>
   <entry.tick.pathfinder.tooltip>경로 찾기에 사용되는 다양한 방식을 표시합니다.</entry.tick.pathfinder.tooltip>
   <entry.tick.gamecomponent>Game Component Tick</entry.tick.gamecomponent>
@@ -88,14 +104,16 @@
   <entry.tick.pawn.tooltip>림을 호출하는 다양한 방식: Tick과 다양한 유형의 추적기를 포함</entry.tick.pawn.tooltip>
   <entry.tick.room>Rooms</entry.tick.room>
   <entry.tick.room.tooltip>방 통계를 갱신하는 관련 작업입니다.</entry.tick.room.tooltip>
+  <entry.tick.storyteller>이야기꾼과 사건</entry.tick.storyteller>
+  <entry.tick.storyteller.tooltip>사건과 임무 생성에 관련된 여러 메서드를 측정합니다.</entry.tick.storyteller.tooltip>
   <entry.tick.thinknodes>ThinkNodes</entry.tick.thinknodes>
   <entry.tick.thinknodes.tooltip>ThinkNode는 림이 무엇을하는지 결정하는 방법과 관련이 있습니다.</entry.tick.thinknodes.tooltip>
   <entry.tick.things>Tick Things</entry.tick.things>
   <entry.tick.things.tooltip>지도에서 다양한 사물의 틱 방법을 프로파일링합니다.</entry.tick.things.tooltip>
   <entry.tick.jobgiver>Job Giver</entry.tick.jobgiver>
   <entry.tick.jobgiver.tooltip>Job Giver는 해야 할 일을 적극적으로 찾는 방식을 표시합니다.\n예를 들면 재료가 필요한 발효통, 자원을 요구하는 제작 등입니다.</entry.tick.jobgiver.tooltip>
-  <entry.tick.jobgiverd>Job Giver (Detoured)</entry.tick.jobgiverd>
-  <entry.tick.jobgiverd.tooltip>Job Giver는 해야 할 일을 적극적으로 찾는 방식을 표시합니다.\n예를 들면 재료가 필요한 발효통, 자원을 요구하는 제작 등입니다.</entry.tick.jobgiverd.tooltip>
+  <entry.tick.workgiver>작업 부여자</entry.tick.workgiver>
+  <entry.tick.workgiver.tooltip>작업 탭에 나오는 업무만 측정합니다. 욕구 해소나 의류 교체처럼 AI가 결정하는 일은 ThinkNodes 프로파일 탭에서 확인할 수 있습니다.</entry.tick.workgiver.tooltip>
   <entry.tick.world>World Tick</entry.tick.world>
   <entry.tick.world.tooltip>다음과 같은 다양한 세계 항목에 대한 틱 방식: WorldPawns, Factions, Caravans</entry.tick.world.tooltip>
   <entry.update.alert>경고</entry.update.alert>
@@ -112,6 +130,8 @@
   <entry.update.infocard.tooltip>통계 및 gui 방식 등을 포함한 정보 창과 관련된, 다양한 작업 방식입니다.</entry.update.infocard.tooltip>
   <entry.update.mapcomponent>Map Component Update</entry.update.mapcomponent>
   <entry.update.mapcomponent.tooltip>지도 구성 요소의 갱신 방식입니다.</entry.update.mapcomponent.tooltip>
+  <entry.update.transpilermethods>Harmony 트랜스파일러가 패치한 메서드</entry.update.transpilermethods>
+  <entry.update.transpilermethods.tooltip>트랜스파일러 패치가 적용된 메서드 전체를 측정합니다. 트랜스파일러는 추가 메서드를 호출하는 것 외에도 메서드 일부의 실행 빈도를 바꿀 수 있습니다. 이 항목에서 패치한 모드를 추가하기 전후의 메서드 실행을 비교하세요.</entry.update.transpilermethods.tooltip>
   <entry.update.sectionlayer.thingsdrawlayer>Draw Printed Things</entry.update.sectionlayer.thingsdrawlayer>
   <entry.update.sectionlayer.thingsdrawlayer.tooltip>각 항목이 출력되는데 걸리는 시간을 프로파일링합니다.</entry.update.sectionlayer.thingsdrawlayer.tooltip>
   <entry.update.sections>Sections</entry.update.sections>
@@ -128,6 +148,8 @@
   <entry.update.shooting.tooltip>포탑, 발사체 등 전투 및 사격과 관련된 다양한 방식을 표시합니다.</entry.update.shooting.tooltip>
   <entry.update.uiroot>UI Root Update</entry.update.uiroot>
   <entry.update.uiroot.tooltip>다음과 같은 GUI 관련 기능에 대한 갱신 방법: 경고, 메시지, 튜토리얼</entry.update.uiroot.tooltip>
+  <entry.update.thoughtworker>생각 처리기</entry.update.thoughtworker>
+  <entry.update.thoughtworker.tooltip>폰의 생각 상태를 갱신하는 생각 처리기를 측정합니다.</entry.update.thoughtworker.tooltip>
   <entry.update.frametimes>Frame times</entry.update.frametimes>
   <entry.update.frametimes.tooltip>게임의 프레임 시간과 관계가 있는 항목을 표시합니다.\n(각 프레임을 완료하는 데 걸리는 시간)</entry.update.frametimes.tooltip>
   <entry.update.custom>사용자정의 업데이트</entry.update.custom>
@@ -165,4 +187,94 @@
   <fix.fixmodremoval.tooltip>활성화하면 누락된 모드에서 null 영역 클래스를 반복하려고 하는 영역 관리자가 수정됩니다.</fix.fixmodremoval.tooltip>
   <fix.faction>누락된 모드 세력 수정</fix.faction>
   <fix.faction.tooltip>제거된 세력에 대한 모든 참조를 세계지도에서 제거합니다.\n활성화하면 세력을 제거하고 중간 저장했을 때의 문제가 해결됩니다.</fix.faction.tooltip>
+  <frameprofiler.button>프레임 프로파일러</frameprofiler.button>
+  <frameprofiler.open>프레임 프로파일러 열기</frameprofiler.open>
+  <frameprofiler.button.tip>게임 내장 프레임 프로파일러를 엽니다. 설정에서 ‘기본 프레임 프로파일러에 측정 시간 표시’를 켜면 분석기의 측정 시간도 그곳에서 볼 수 있습니다.</frameprofiler.button.tip>
+  <tab.patches>패치</tab.patches>
+  <tab.patches.desc>모든 모드의 Harmony 패치입니다. 각 행에 실행 위치가 틱, 프레임 갱신, 인터페이스 중 어디인지 표시하며, 백분율은 프레임 전체 대비 비율입니다.</tab.patches.desc>
+  <logs.spikes>급증</logs.spikes>
+  <logs.spikes.desc>상단의 표본 중 처리 시간이 1 ms를 넘고 해당 메서드의 평소 시간보다 5배 넘게 걸린 실행 횟수입니다. 횟수에 마우스를 올리면 일정 간격으로 실행되는 메서드를 비롯한 세부 정보를 볼 수 있습니다.</logs.spikes.desc>
+  <logs.header.percenttotal>표시된 행은 각 행의 자체 실행 시간을 한 번씩 세어 최상위 항목의 {0}(을)를 차지합니다.</logs.header.percenttotal>
+  <logs.header.mstotal>표시된 행의 총합은 {0} ms입니다.</logs.header.mstotal>
+  <logs.header.maxtotal>표시된 행의 최대값 합계는 {0} ms입니다.</logs.header.maxtotal>
+  <logs.header.sorted>이 열을 기준으로 정렬합니다. 다시 클릭하면 기본 순서로 돌아갑니다.</logs.header.sorted>
+  <logs.header.clicktosort>정렬하려면 클릭하세요.</logs.header.clicktosort>
+  <logs.rowbar.tip>진한 부분: 자체 실행 {0} ms(최상위 항목의 {1}). 연한 부분: 이 메서드가 호출해 측정된 다른 메서드를 포함해 {2} ms({3}). 표본 {4}개의 평균이며 상단 막대와 같은 척도입니다.</logs.rowbar.tip>
+  <phase.tick>틱</phase.tick>
+  <phase.update>갱신</phase.update>
+  <phase.interface>인터페이스</phase.interface>
+  <phase.threads>다른 스레드</phase.threads>
+  <phase.none>게임 루프 밖</phase.none>
+  <unit.tick>틱</unit.tick>
+  <unit.ticks>틱</unit.ticks>
+  <unit.frame>프레임</unit.frame>
+  <unit.frames>프레임</unit.frames>
+  <root.frame.title>프레임 전체</root.frame.title>
+  <root.frame.noun>프레임</root.frame.noun>
+  <root.tick.title>게임 틱(TickManager.DoSingleTick)</root.tick.title>
+  <root.tick.noun>게임 틱</root.tick.noun>
+  <root.update.title>프레임 갱신(Root_Play.Update)</root.update.title>
+  <root.update.noun>프레임 갱신</root.update.noun>
+  <root.heading>{0}: 최근 {3} {4}의 {2}당 평균 {1} ms. 표시된 행은 {5} ms({6}).</root.heading>
+  <root.heading.tip>이 탭의 모든 수치는 최근 {0} {1}(최대 2,000)의 평균이며 {2} 내부에서만 측정합니다. 외부에서 호출된 것은 집계에서 빠집니다.\n\n아래 행들은 각 행의 자체 시간을 한 번씩 집계해 그중 {3} ms를 차지합니다.</root.heading.tip>
+  <root.segment.tip>{0}\n자체 실행 시간은 {2}당 {1} ms, {4}의 {3}</root.segment.tip>
+  <root.otherrows>기타 {0}행</root.otherrows>
+  <root.rest.tip>막대 전체는 {0}입니다. 색칠된 부분 하나는 각 행 자체에 든 시간입니다. 내부에 포함된 다른 행의 시간은 빼므로 중첩된 행을 한 번씩만 셉니다. 각 행 아래의 막대도 같은 색과 척도를 씁니다. 어두운 부분은 이 목록 밖에서 쓴 시간입니다.</root.rest.tip>
+  <frame.tip.poll>PollEvents: 엔진이 창, 마우스, 키보드 이벤트를 읽는 단계입니다.</frame.tip.poll>
+  <frame.tip.update>GameUpdate: 게임 갱신입니다. Root_Play.Update와 모든 게임 틱이 이 안에서 실행됩니다.</frame.tip.update>
+  <frame.tip.capture>CaptureFrame: 지도, 세계, 인터페이스(OnGUI)를 포함해 그릴 프레임을 만듭니다.</frame.tip.capture>
+  <frame.tip.other>기타 엔진 작업: GPU 메모리나 렌더링 대기열 처리처럼 엔진이 프레임마다 수행하는 나머지 작업입니다.</frame.tip.other>
+  <frame.tip.waiting>다음 프레임 대기: 수직 동기화나 프레임 제한 때문에 메인 스레드가 기다리는 시간입니다. 이 여유 시간이 소진되면 게임 프레임률이 목표보다 낮아집니다.</frame.tip.waiting>
+  <frame.waiting>다음 프레임 대기</frame.waiting>
+  <frame.segment.tip>{0}\n프레임당 {1} ms, 프레임 전체의 {2}</frame.segment.tip>
+  <frame.ticksperframe>프레임당 틱 × {0}</frame.ticksperframe>
+  <frame.heading>프레임 구성: 최근 {2}프레임의 평균 {0} ms({1} fps) 중 이 탭의 작업이 실행되는 위치</frame.heading>
+  <frame.heading.tip>평균 프레임 하나를 같은 척도로 표시한 플레임 그래프입니다. 맨 위 막대는 엔진 자체의 구분인 PollEvents, GameUpdate, CaptureFrame, 기타 엔진 작업, 다음 프레임 대기를 보여 줍니다. 이 탭의 최상위 항목이 실행되는 부분 아래에는 최상위 항목 자체, 그 아래에는 목록의 각 행을 자체 시간 기준으로 표시합니다. 막대의 폭으로 각 작업이 전체 프레임에서 차지하는 시간을 알 수 있습니다.</frame.heading.tip>
+  <frame.label.whole>프레임 전체</frame.label.whole>
+  <frame.label.ticks>게임 틱</frame.label.ticks>
+  <frame.label.update>프레임 갱신</frame.label.update>
+  <frame.label.tab>이 탭</frame.label.tab>
+  <frame.root.tip>{0}: {2}당 {1} ms{3} = 프레임당 {4} ms, 전체 프레임의 {5}. GameUpdate 내부에서 실행됩니다.</frame.root.tip>
+  <frame.row.tip>{0}\n자체 실행 시간은 {2}당 {1} ms{3} = 프레임당 {4} ms.\n{6}의 {5}, 전체 프레임의 {7}.</frame.row.tip>
+  <frame.tab.heading>이 탭: {0}, 최근 {3} {4}의 {2}당 평균 {1} ms. 표시된 행은 {5} ms({6}).</frame.tab.heading>
+  <frame.tab.heading.tip>이 탭의 수치는 최근 {0} {1}(최대 2,000)의 평균이며 {2} 안에서만 측정합니다. 외부에서 호출된 것은 집계에서 빠집니다.\n\n아래 행은 각 행의 자체 시간을 한 번씩 집계해 그중 {3} ms를 차지합니다. 각 행 아래의 막대는 위 플레임 그래프에서 해당 부분과 같은 색과 척도를 사용합니다.</frame.tab.heading.tip>
+  <spike.every>{0} {1}마다 실행됩니다.</spike.every>
+  <spike.one>최근 {0} {1} 동안 급증 1회. 최대 {2} ms, 평소 {3} ms.</spike.one>
+  <spike.many>최근 {1} {2} 동안 급증 {0}회. 최대 {3} ms, 평소 {4} ms.</spike.many>
+  <spike.notinterval>평소보다 훨씬 오래 걸려 실행 간격만으로는 설명할 수 없습니다.</spike.notinterval>
+  <spike.heavy>한 번 실행할 때 약 {0} ms가 걸립니다. 이 메서드의 정상적인 처리 시간이지만 주기적으로 끊김이 생깁니다.</spike.heavy>
+  <spike.light>한 번 실행할 때 약 {0} ms가 걸려 처리 시간이 몰려 나타납니다. 정상 동작입니다.</spike.light>
+  <stack.trace>호출자 추적</stack.trace>
+  <stack.trace.tip>어떤 코드 경로에서 이 메서드를 호출하는지 표본마다 기록합니다. 아래의 지점을 클릭하면 해당 호출자를 볼 수 있습니다. 다시 켜면 새로 기록합니다.</stack.trace.tip>
+  <stack.status.tracing>{0} 추적 중: 스택 {1}개, 서로 다른 경로 {2}개를 기록했습니다. 표본을 고정하려면 분석기를 일시정지하세요.</stack.status.tracing>
+  <stack.status.stopped>중지됨: 스택 {0}개, 서로 다른 경로 {1}개를 기록했습니다.</stack.status.stopped>
+  <stack.status.idle>기록을 시작하려면 ‘호출자 추적’을 켜세요.</stack.status.idle>
+  <stack.splitter.tip>끌어서 표본 영역과 아래 스택 영역의 크기를 조절합니다.</stack.splitter.tip>
+  <stack.samples.hint>표본을 클릭해 스택을 보고, 마우스 휠로 포인터 위치를 확대하거나 끌어서 이동합니다.</stack.samples.hint>
+  <stack.samples.selected>선택한 표본: {0} 전(다시 클릭하면 모두 표시)</stack.samples.selected>
+  <stack.sample.tip>{0} {1} 전: {2} ms, 호출 {3}회</stack.sample.tip>
+  <stack.sample.none>이 표본에 기록된 스택이 없습니다.</stack.sample.none>
+  <stack.sample.click>클릭하면 이 호출을 수행한 메서드를 볼 수 있습니다.</stack.sample.click>
+  <stack.title.sample>{0} {1} 전 표본: 호출 {2}회</stack.title.sample>
+  <stack.title.ontype>{0}에서</stack.title.ontype>
+  <stack.title.sampled>표본 스택을 호출자별로 나눠 표시</stack.title.sampled>
+  <stack.title.all>기록된 모든 표본</stack.title.all>
+  <stack.title.alltype>기록된 모든 표본, {0}에서의 호출</stack.title.alltype>
+  <stack.title.none>선택한 표본에 기록된 스택이 없습니다.</stack.title.none>
+  <stack.col.calls>호출 수</stack.col.calls>
+  <stack.col.patches>패치</stack.col.patches>
+  <stack.col.calledfrom>호출 위치</stack.col.calledfrom>
+  <stack.col.method>메서드</stack.col.method>
+  <stack.col.mod>모드</stack.col.mod>
+  <stack.table.tip>각 행은 이 메서드에 이르는 서로 다른 호출 경로입니다. 모든 호출을 집계합니다. 호출이 많은 표본에서는 처음 128회와 이후 2번째, 4번째, 8번째 호출마다 스택을 기록합니다. 각 스택은 자신이 대표하는 호출 횟수만큼 집계하므로 호출자별 횟수는 추정치이며 합계는 실제 전체 횟수와 같습니다. 선택한 행이 공유 메서드의 특정 유형(예: Tick Things의 Pawn)이면 해당 유형에서 한 호출만 기록합니다. ‘호출 위치’는 호출한 메서드입니다. ‘패치’는 해당 경로의 모든 메서드에 적용된 Harmony 패치 수입니다. 행을 클릭하면 전체 호출 스택을 봅니다.</stack.table.tip>
+  <stack.select>행을 선택하면 전체 호출 스택이 표시됩니다.</stack.select>
+  <stack.full>전체 호출 스택을 가장 가까운 호출자부터 표시합니다. 메서드를 클릭하면 분석합니다.</stack.full>
+  <stack.menu.profile>{0} 분석(사용자 지정 {1})</stack.menu.profile>
+  <stack.menu.internal>{0}(이)가 호출하는 메서드 분석(사용자 지정 {1})</stack.menu.internal>
+  <stack.menu.patches>{0}에 적용된 Harmony 패치 분석(사용자 지정 {1})</stack.menu.patches>
+  <stack.menu.copy>복사</stack.menu.copy>
+  <stack.menu.dnspy>dnSpy에서 열기</stack.menu.dnspy>
+  <group.unknown>알 수 없는 모드</group.unknown>
+  <group.heading>{0}  ({1})</group.heading>
+  <group.tip>이 모드에 속한 모든 행입니다. 수치는 각 행의 합계이며, 그룹은 선택한 정렬 열을 기준으로 정렬합니다. 클릭하면 접거나 펼칩니다.</group.tip>
 </LanguageData>
