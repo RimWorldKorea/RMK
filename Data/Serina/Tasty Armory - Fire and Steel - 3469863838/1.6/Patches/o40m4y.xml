@@ -31,4 +31,26 @@
       </operations>
     </match>
   </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Tasty Armory - Fire and Steel</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Combat Extended</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="TA_BannerSpear"]/tools/li[1]/label</xpath>
+            <value>
+              <label>자루</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
 </Patch>
