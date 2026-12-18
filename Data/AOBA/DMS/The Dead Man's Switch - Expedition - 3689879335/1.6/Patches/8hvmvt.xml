@@ -28,6 +28,13 @@
             <label>총구</label>
           </value>
         </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_Gun_LaserDesignator"]/tools/li[1]/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
       </operations>
     </match>
   </Operation>
@@ -50,6 +57,20 @@
           <xpath>/Defs/ThingDef[defName="DMSE_FuelTankSmall"]/label</xpath>
           <value>
             <label>소형 아스트로연료 사일로</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_ChemicalTransferEngine"]/description</xpath>
+          <value>
+            <description>전이 비행용 화학연료 로켓 엔진입니다. 출발과 도착 시에만 점화합니다. 노즐 뒤쪽은 비워 두세요.\n\n중력부양선 추진기로도 쓸 수 있습니다. 중력구동기에 연결하면 중력부양선의 항속거리가 늘어납니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_NuclearThruster"]/description</xpath>
+          <value>
+            <description>핵융합으로 액체 수소를 가열해 추력을 발생시키는 대형 핵열로켓 추진기입니다. 비추력은 기존 화학 로켓의 두 배를 넘으며, 이러한 고추력 엔진은 대형 플랫폼의 주요 궤도 변경을 수행하는 성간 예인선에 흔히 사용됩니다. 발사 운용 시 상당한 방사성 오염을 유발하므로, 대기권 밖에서만 사용하도록 설계되었습니다.\n\n다나카–존슨 드라이브가 도입되기 전, 인류는 이 계열의 추진기를 사용해 최초의 알파 센타우리계행 아광속 우주선을 광속의 20%까지 가속했습니다. 그리고 10년 후, 태양계 바깥에서 촬영된 최초의 셀카를 수신했습니다.\n\n전이 엔진으로 사용할 때는 추력이 매우 높고 연료 소모가 적지만, 같은 함선에 있는 작동 중인 핵융합로의 지원이 필요합니다(핵융합로 하나당 추진기 2기 지원).\n\n중력부양선 추진기로도 쓸 수 있습니다. 중력구동기에 연결하면 중력부양선의 항속거리가 크게 늘지만 연료 소모가 50% 증가합니다. 중력부양선에서는 핵융합로가 필요하지 않습니다.</description>
           </value>
         </li>
       </operations>
