@@ -1,24 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DMST_ConstructNeedsCost>구조체를 조립하려면 {0}를 대상으로 지정해야합니다.</DMST_ConstructNeedsCost>
-  <DMST_CamouflageNeedsApparel>{0}(을)를 장비해야합니다.</DMST_CamouflageNeedsApparel>
-  <DMST_ConstructNoCapacity>신경열 한계치가 모자랍니다: 구조체가 {0} 차지하고 있습니다.</DMST_ConstructNoCapacity>
+  <DMST_ConstructNeedsCost>구조체를 조립하려면 {0}(을)를 대상으로 지정해야 합니다.</DMST_ConstructNeedsCost>
+  <DMST_CamouflageNeedsApparel>{0}(을)를 착용해야 합니다.</DMST_CamouflageNeedsApparel>
+  <DMST_ConstructNoCapacity>신경열 여유가 부족합니다. 이 구조체는 신경열 한계에서 {0}만큼을 차지합니다.</DMST_ConstructNoCapacity>
   <DMST_BreakLink>연결 해제</DMST_BreakLink>
-  <DMST_BreakLinkDesc>구조체의 연결을 해제합니다. {CASTER_labelShort}(은)는 신경열 한계치를 되돌려받습니다.</DMST_BreakLinkDesc>
-  <DMST_SustainedConstructsStat>유지되는 구조체</DMST_SustainedConstructsStat>
-  <DMST_PsychicLiftStat>초정신 부양</DMST_PsychicLiftStat>
-  <DMST_PsychicLiftCannotEquip>초능력자만이 장비할 수 있습니다.</DMST_PsychicLiftCannotEquip>
-  <DMST_TargetPsychicallyDeaf>{PAWN_labelShort}(은)는 정신적으로 무감각합니다.</DMST_TargetPsychicallyDeaf>
-  <DMST_NothingToRepair>고칠것이 없습니다.</DMST_NothingToRepair>
-  <DMST_ManualLearned>{PAWN_labelShort}(은)는 야전 교본으로 {SPELL} 마법을 배웠습니다.</DMST_ManualLearned>
-  <DMST_ManualTeaches>{SPELL}(을)를 습득합니다. (초정신 증폭 {LEVEL}단계 필요). {HOURS}시간의 독서가 필요합니다.</DMST_ManualTeaches>
-  <DMST_SigilRecalled>{PAWN_labelShort}의 마기어 문양이 공간을 접어, 주인을 정착지로 돌려보냈습니다.</DMST_SigilRecalled>
-  <DMST_SigilEscaped>{PAWN_labelShort} 사라짐: 마기어 문양이 주변 공간을 접고 사라집니다.</DMST_SigilEscaped>
-  <DMST_SigilCorpseRecalled>{PAWN_labelShort}의 마기어 문양이 주인의 시체를 정착지로 돌려보냈습니다.</DMST_SigilCorpseRecalled>
-  <DMST_MagierRevealedLabel>마기어 발각됨</DMST_MagierRevealedLabel>
-  <DMST_MagierRevealedDesc>위장한 적 마기어,{PAWN_labelShort}(이)가 허공에서 나타났습니다!</DMST_MagierRevealedDesc>
-  <DMST_MagierRevealedMessage>위장한 마기어가 등장했습니다: {PAWN_labelShort}.</DMST_MagierRevealedMessage>
-  <DMST_CamouflageOverheated>{PAWN_labelShort}의 신경열이 너무 높아 위장을 유지할 수 없습니다. {1} 이하가 될 때까지 위장이 작동하지 않습니다.</DMST_CamouflageOverheated>
-  <DMST_CamouflageOverheatedDesc>과부화: {0} 이하가 될 때까지 위장이 작동하지 않습니다.</DMST_CamouflageOverheatedDesc>
-  <DMST_CamouflageHeatDesc>몸통을 가리는 의상은 매초 {0}의 신경열을 쌓이게 만듭니다. 신경열이 {1} 까지 쌓이면 위장이 작동하지 않습니다.</DMST_CamouflageHeatDesc>
+  <DMST_BreakLinkDesc>구조체와 연결을 끊습니다. {CASTER_labelShort}의 신경열 한계가 구조체에 쓰이던 만큼 회복됩니다.</DMST_BreakLinkDesc>
+  <DMST_SustainedConstructsStat>유지 중인 구조체</DMST_SustainedConstructsStat>
+  <DMST_PsychicLiftStat>초능력 부유</DMST_PsychicLiftStat>
+  <DMST_PsychicLiftCannotEquip>정신력 증폭과 정신 감응력을 갖춘 초능력자만 사용할 수 있습니다.</DMST_PsychicLiftCannotEquip>
+  <DMST_TargetPsychicallyDeaf>{PAWN_labelShort}(은)는 정신 감응력이 없습니다.</DMST_TargetPsychicallyDeaf>
+  <DMST_NothingToRepair>수리할 것이 없습니다.</DMST_NothingToRepair>
+  <DMST_ManualLearned>{PAWN_labelShort}(은)는 야전 교범을 읽고 {SPELL}(을)를 배웠습니다.</DMST_ManualLearned>
+  <DMST_ManualTeaches>{SPELL}(을)를 배울 수 있습니다. 정신력 증폭 {LEVEL}단계가 필요하며, 읽는 데 약 {HOURS}시간이 걸립니다.</DMST_ManualTeaches>
+  <DMST_SigilRecalled>마기어 문양이 공간을 접어 {PAWN_labelShort}(을)를 정착지로 돌려보냈습니다.</DMST_SigilRecalled>
+  <DMST_SigilEscaped>마기어 문양이 주변 공간을 접자 {PAWN_labelShort}(이)가 사라졌습니다.</DMST_SigilEscaped>
+  <DMST_SigilCorpseRecalled>마기어 문양이 {PAWN_labelShort}의 시신을 정착지로 돌려보냈습니다.</DMST_SigilCorpseRecalled>
+  <DMST_MagierRevealedLabel>마기어 위장 발각</DMST_MagierRevealedLabel>
+  <DMST_MagierRevealedDesc>위장으로 모습을 감추고 있던 적 마기어 {PAWN_labelShort}(이)가 허공에서 나타났습니다!</DMST_MagierRevealedDesc>
+  <DMST_MagierRevealedMessage>위장하고 있던 마기어 {PAWN_labelShort}(이)가 나타났습니다.</DMST_MagierRevealedMessage>
+  <DMST_CamouflageOverheated>{PAWN_labelShort}의 신경열이 너무 높아 초능력 위장을 유지할 수 없습니다. 신경열이 {1} 미만으로 내려갈 때까지 위장이 작동하지 않습니다.</DMST_CamouflageOverheated>
+  <DMST_CamouflageOverheatedDesc>과열: 신경열이 한계의 {0} 미만으로 내려갈 때까지 위장이 작동하지 않습니다.</DMST_CamouflageOverheatedDesc>
+  <DMST_CamouflageHeatDesc>망토 외에 몸통을 덮는 옷을 입으면 위장 중 신경열이 초당 {0}씩 쌓입니다. 신경열이 한계의 {1}에 도달하면 위장이 풀립니다.</DMST_CamouflageHeatDesc>
+  <DMST_ManualProgress>{PAWN_labelShort}의 읽기 진행도 {PERCENT}</DMST_ManualProgress>
+  <DMST_ManualPsylinkTooLow>{PAWN_labelShort}(은)는 이 교범으로 {SPELL}(을)를 배울 수 없습니다. 정신력 증폭 {LEVEL}단계가 필요합니다. 현재 단계는 {CURRENT}입니다.</DMST_ManualPsylinkTooLow>
+  <DMST_ManualAlreadyKnown>{PAWN_labelShort}(은)는 이미 {SPELL}(을)를 알고 있어 이 교범에서 더 배울 내용이 없습니다.</DMST_ManualAlreadyKnown>
+  <DMST_FleetMissionsSummary>함대와 적대 관계가 아니고 앞서 받은 임무가 남아 있지 않으면, {FLEET}에서 {MIN}~{MAX}일마다 임무를 부여합니다. 임무를 거절하면 함대와의 우호도가 {DECLINED}만큼 떨어집니다. 수락한 임무에 실패하면 {FAILED}만큼 떨어집니다.</DMST_FleetMissionsSummary>
+  <DMST_FleetMissionTerms>이 임무를 거절하면 {FLEET_name}(와)과의 우호도가 {DECLINED}만큼 떨어집니다. 수락한 뒤 실패하면 {FAILED}만큼 떨어집니다. 임무 제안 알림을 지우거나 응답 기한을 넘겨도 거절로 처리됩니다.</DMST_FleetMissionTerms>
+  <DMST_FleetMissionLetterLabel>함대 명령 ({QUEST})</DMST_FleetMissionLetterLabel>
+  <DMST_FleetMissionLetterText>{FLEET_name}에서 {QUEST}(이)라는 새 명령을 내렸습니다.</DMST_FleetMissionLetterText>
 </LanguageData>

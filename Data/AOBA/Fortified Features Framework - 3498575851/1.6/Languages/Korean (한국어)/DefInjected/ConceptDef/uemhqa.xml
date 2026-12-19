@@ -1,7 +1,23 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <FFF_EnvironmentalBill.label>환경 조건이 있는 제작법</FFF_EnvironmentalBill.label>
-  <FFF_EnvironmentalBill.helpText>일부 제작법은 생산 건물이 진공, 청결 또는 미세 중력 환경에 있어야 사용할 수 있습니다. 즉, 해당 제작법을 사용하려면 생산 건물이 특정 환경 조건을 충족해야 합니다.\n\n제작법의 정보 창에서 필요한 특수 환경 조건을 확인할 수 있습니다.</FFF_EnvironmentalBill.helpText>
+  <FFF_EnvironmentalBill.helpText>일부 제작법을 사용하려면 생산 건물이 진공, 청결 또는 미세 중력 등 지정된 환경 조건을 충족해야 합니다.\n\n이러한 제작법을 선택하면 안내가 표시됩니다. 제작법의 정보 창에서 필요한 환경 조건을 미리 확인할 수도 있습니다.</FFF_EnvironmentalBill.helpText>
   <FFF_MechTrade.label>오토마트로이드 거래</FFF_MechTrade.label>
-  <FFF_MechTrade.helpText>궤도 상인에게서 구매한 오토마트로이드는 거래 단말기로 투하됩니다. 활성화하려면 충분한 대역폭을 가진 메카나이터가 상호작용해야 합니다. 일부 기종은 언제든 보관을 위해 비활성화할 수 있지만, 봉인 과정에서 원격 해킹에 의한 재기동을 막기 위해 내부 에너지를 모두 방출합니다.</FFF_MechTrade.helpText>
+  <FFF_MechTrade.helpText>궤도 상인에게서 구매한 오토마트로이드는 비활성 상태로 거래 단말기에 투하됩니다. 활성화하려면 여유 대역폭이 충분한 메카나이터가 직접 조작해야 합니다. 일부 기종은 활성화한 뒤에도 언제든 비활성화해 보관할 수 있습니다. 봉인 과정에서는 원격 해킹에 의한 재기동을 막기 위해 내부 에너지를 모두 방출합니다.</FFF_MechTrade.helpText>
+  <FFF_NPCAirDefenseCircles.label>레이더 탐지 및 방공 반경</FFF_NPCAirDefenseCircles.label>
+  <FFF_NPCAirDefenseCircles.helpText>레이더 탐지망을 완성하면 적대 세력이 장거리 타격을 탐지하고 경계 수준을 높일 수 있습니다. 방공 시설이 있는 거점에서는 미사일을 요격할 수 있습니다. 세계 지도에 탐지, 요격, 경계 및 봉쇄 범위가 표시됩니다. 이 연구는 개별 지도에서의 방공 동작에 영향을 주지 않습니다.</FFF_NPCAirDefenseCircles.helpText>
+  <FFF_BVRChain.label>방공 체계</FFF_BVRChain.label>
+  <FFF_BVRChain.helpText>탐색 레이더는 접근하는 미사일을 탐지하며 경보가 얼마나 일찍 울리는지 결정합니다. 사격 통제 레이더는 표적 하나를 포착할 때마다 채널 하나를 사용하고, 지대공 발사대는 요격 미사일을 발사합니다. 근접 방어 무기 체계가 최후 방어선입니다. 포병도 사격 통제 채널을 사용합니다. 방공 체계에서 어느 한 단계라도 빠지면 적 미사일이 표적에 떨어집니다.</FFF_BVRChain.helpText>
+  <FFF_SeekerTargeting.label>탐색기 표적 선택</FFF_SeekerTargeting.label>
+  <FFF_SeekerTargeting.helpText>타격 미사일은 목표 지점에 도착한 뒤 표적을 고릅니다. 관성 유도는 적대 건물 하나를 무작위로 공격합니다. 열 추적은 가장 뜨거운 방이나 신체 크기가 가장 큰 대상을 찾고, 대방사 유도는 작동 중인 레이더를 노립니다. TV 유도는 플레이어가 표적을 직접 고릅니다. 표적을 찾지 못하면 관성 유도로 전환합니다. 탐색기끼리 표적을 조율하지 않으므로 두 발이 같은 표적에 명중할 수 있습니다.</FFF_SeekerTargeting.helpText>
+  <FFF_ElectronicWarfare.label>전자전</FFF_ElectronicWarfare.label>
+  <FFF_ElectronicWarfare.helpText>대방사 미사일은 작동 중인 레이더를 추적합니다. 레이더를 끄거나 대방사 미사일에 탐지되지 않는 수동 음향 레이더를 사용하십시오. 채프는 사격 통제 레이더의 추적을 끊거나 요격 명중률을 낮추는 소모품입니다. 비행 중에는 보충되지 않습니다. 스텔스는 적의 탐색 거리를 줄이고 요격 명중률을 낮춥니다.</FFF_ElectronicWarfare.helpText>
+  <FFF_MissileAssembly.label>미사일 조립</FFF_MissileAssembly.label>
+  <FFF_MissileAssembly.helpText>미사일은 본체와 부품으로 구성됩니다. 본체는 크기 등급, 발사 방식, 연료와 슬롯을, 부품은 사거리, 피해량, 정확도와 대응 수단을 결정합니다. 아이템 형태의 미사일 제작 비용에는 기본 부품이 포함됩니다. 사일로와 거치대는 비어 있는 상태에서 조립을 시작하므로 모든 부품에 비용이 듭니다.</FFF_MissileAssembly.helpText>
+  <FFF_StrikePlanning.label>타격 계획</FFF_StrikePlanning.label>
+  <FFF_StrikePlanning.helpText>타격 미사일은 여러 발을 한 차례에 묶어 발사합니다. 한 차례에 발사할 수 있는 수량은 여유 사격 통제 채널에 따라 달라집니다. 무선 지령 유도, 반능동 사격 통제 유도 및 TV 유도에는 채널이 하나씩 필요합니다. 탄도 미사일에는 채널 두 개가 필요하고, TV 유도에는 하나가 더 필요합니다. 자동 배정 시 저렴한 미사일을 먼저 보내 요격탄을 소모시킵니다.</FFF_StrikePlanning.helpText>
+  <FFF_BallisticPlatforms.label>탄도 미사일 발사 시설</FFF_BallisticPlatforms.label>
+  <FFF_BallisticPlatforms.helpText>탄도 미사일은 발사 시설에서 조립하며 아이템 형태로 꺼낼 수 없습니다. 밀폐형 사일로에서는 안전하게 발사할 수 있습니다. 개방형 발사탑은 주변 3.5칸 이내에 있는 인원에게 화상을 입히고 가연물에 불을 붙입니다. 건물은 피해를 받지 않습니다. 두 시설 모두 규격이 맞는 탄도 미사일 본체를 수용하며, 본체를 바꾸면 새 조립 비용이 듭니다.</FFF_BallisticPlatforms.helpText>
+  <FFF_EnemyMissileBases.label>적 미사일 기지</FFF_EnemyMissileBases.label>
+  <FFF_EnemyMissileBases.helpText>일부 적대 거점은 이동식 미사일 기지입니다. 정착지에 미사일을 발사하고 수송 포드로 보급을 받으며 위치를 옮깁니다. 거점을 제거하려면 발사대와 레이더를 파괴해야 합니다. 운용 인원을 처치하는 것만으로는 충분하지 않습니다.</FFF_EnemyMissileBases.helpText>
 </LanguageData>
