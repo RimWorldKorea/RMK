@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WG_GetIn>탑승</WG_GetIn>
+  <WG_WeaponDropped>{0}(이)가 프레임에서 내린 뒤 무기를 장비할 수 없어 떨어뜨렸습니다.</WG_WeaponDropped>
+  <WG_TooBigForPilot>{0}(은)는 체격이 너무 커서 이 엑소슈트를 조종할 수 없습니다.</WG_TooBigForPilot>
+  <WG_TooYoungToPilot>{0}(은)는 너무 어려서 이 엑소슈트를 조종할 수 없습니다.</WG_TooYoungToPilot>
+  <WG_RequirePilotSuit>{0}(은)는 이 엑소슈트에 필요한 파일럿 슈트를 입고 있지 않습니다.</WG_RequirePilotSuit>
+  <WG_RequireBionic>{0}에게는 이 엑소슈트를 조종하는 데 필요한 이식물이 없습니다.</WG_RequireBionic>
+  <WG_ApparelLayerTaken>{0}(은)는 엑소슈트에 맞지 않는 장비를 벗는 것을 거부했습니다.</WG_ApparelLayerTaken>
+  <WG_Disabled_AlreadyHasCoreFrame>{0}(은)는 이미 엑소슈트를 조종 중입니다.</WG_Disabled_AlreadyHasCoreFrame>
+  <WG_Disabled_NoCoreFrame>이 갠트리에 프레임 없음</WG_Disabled_NoCoreFrame>
+  <WG_NoModuleForSlot>사용 가능한 모듈 없음</WG_NoModuleForSlot>
+  <WG_Job_TakeToMaintenanceBay>갠트리로 운반</WG_Job_TakeToMaintenanceBay>
+  <WG_Job_DisassembleFrame>쓰러진 엑소슈트 분해</WG_Job_DisassembleFrame>
+  <WG_Disabled_NoMaintenanceBay>운반 불가: 사용 가능한 갠트리 없음</WG_Disabled_NoMaintenanceBay>
+  <WG_Disabled_NeedControlledAndDrafted>사용 불가: 소집 필요</WG_Disabled_NeedControlledAndDrafted>
+  <WG_SafetyLock>안전장치</WG_SafetyLock>
+  <WG_SafetyLock_Desc>잘못된 사용을 막는 안전장치입니다.</WG_SafetyLock_Desc>
+  <WG_EmergencyEject>비상 탈출</WG_EmergencyEject>
+  <WG_EmergencyEject_Desc>비상 탈출을 실행하면 고체 추진제 로켓이 파일럿을 사거리 안의 지정한 위치로 사출합니다. 프레임은 파괴됩니다.</WG_EmergencyEject_Desc>
+  <WG_EjectToTile>장거리 공중 발사</WG_EjectToTile>
+  <WG_PilotInBuilding>파일럿:</WG_PilotInBuilding>
+  <WG_Occupied>사용 중</WG_Occupied>
+  <WG_RequireMechsuit>엑소슈트 필요</WG_RequireMechsuit>
+  <WG_PilotingFrame>엑소슈트 조종 중</WG_PilotingFrame>
+  <WG_Finalized>확정</WG_Finalized>
+  <WG_Stats_TakingSlotsOf>차지하는 모듈 슬롯:</WG_Stats_TakingSlotsOf>
+  <WG_Stats_DisableSlotsOf>비활성화된 모듈 슬롯:</WG_Stats_DisableSlotsOf>
+  <WG_StructurePoint>내구도</WG_StructurePoint>
+  <WG_StructurePoint.Tooltip>엑소슈트의 전체 내구도입니다. 공격을 받으면 엑소슈트가 피해를 막아 파일럿을 보호합니다. 내구도가 25% 미만이면 공격이 25% 확률로 외부 장갑을 관통해 파일럿에게 피해를 줍니다. 내구도가 0이 되면 엑소슈트가 작동을 멈추고 파일럿은 잔해에 갇힙니다.\n\n내구도를 회복하려면 엑소슈트를 정비 갠트리에 도킹해야 합니다. 제작이 가능한 정착민이 손상된 코어 프레임과 보조 모듈을 수리할 수 있습니다.</WG_StructurePoint.Tooltip>
+  <WG_TabMechGear>엑소슈트</WG_TabMechGear>
+  <WG_BayTip>연결된 선반의 모듈을 보려면 코어 슬롯을 클릭하세요.</WG_BayTip>
+  <WG_MechSolution>모듈 구성</WG_MechSolution>
+  <WG_Overload>[과적]</WG_Overload>
+  <WG_Performance>적재 한도:</WG_Performance>
+  <WG_OverallArmor>내구도</WG_OverallArmor>
+  <WG_ArmorSpeed>엑소슈트 이동 속도:</WG_ArmorSpeed>
+  <WG_PilotExosuitMoveSpeed>파일럿 탑승 시 이동 속도:</WG_PilotExosuitMoveSpeed>
+  <WG_ArmorDeadWeight>자체 중량:</WG_ArmorDeadWeight>
+  <WG_ArmorCapacity>적재 한도:</WG_ArmorCapacity>
+  <WG_HasMechWeapon>무장 모듈</WG_HasMechWeapon>
+  <WG_Disabled_VictimInWalkerCore>구조 불가: 엑소슈트 착용 중 부상.</WG_Disabled_VictimInWalkerCore>
+  <WG_AutoRepair>자동 수리</WG_AutoRepair>
+  <WG_AutoRepair_Desc>정착민이 이 갠트리에서 손상된 모듈을 자동으로 수리할지 정합니다.</WG_AutoRepair_Desc>
+  <WG_PreferModuleWeapon_Idle_Pilot>기본: 파일럿 무기</WG_PreferModuleWeapon_Idle_Pilot>
+  <WG_PreferModuleWeapon_Idle_Module>기본: 모듈 무기</WG_PreferModuleWeapon_Idle_Module>
+  <WG_PreferModuleWeapon_Hover_ToModule>모듈 무기로 전환</WG_PreferModuleWeapon_Hover_ToModule>
+  <WG_PreferModuleWeapon_Hover_ToPilot>파일럿 무기로 전환</WG_PreferModuleWeapon_Hover_ToPilot>
+  <WG_PreferModuleWeapon_Desc>파일럿이 엑소슈트에 탑승할 때 기본으로 장비할 무기를 선택합니다.</WG_PreferModuleWeapon_Desc>
+  <WG_PreferMeleeModuleWeapon_Idle_Melee>기본: 근접 모듈</WG_PreferMeleeModuleWeapon_Idle_Melee>
+  <WG_PreferMeleeModuleWeapon_Idle_Ranged>기본: 원거리 모듈</WG_PreferMeleeModuleWeapon_Idle_Ranged>
+  <WG_PreferMeleeModuleWeapon_Hover_ToMelee>근접 모듈로 전환</WG_PreferMeleeModuleWeapon_Hover_ToMelee>
+  <WG_PreferMeleeModuleWeapon_Hover_ToRanged>원거리 모듈로 전환</WG_PreferMeleeModuleWeapon_Hover_ToRanged>
+  <WG_PreferMeleeModuleWeapon_Desc>근접 무기 모듈과 원거리 무기 모듈을 모두 장착한 경우 탑승할 때 어느 무기를 사용할지 선택합니다.</WG_PreferMeleeModuleWeapon_Desc>
+  <WG_AvailableModuleForThisSlot>이 슬롯에 사용 가능한 모듈</WG_AvailableModuleForThisSlot>
+  <WG_ChangeModuleColor>모듈 색상 변경</WG_ChangeModuleColor>
+  <WG_NoAvailablePilot>탑승 가능한 파일럿 없음</WG_NoAvailablePilot>
+  <WG_GetInAssigned>갠트리에서 탑승</WG_GetInAssigned>
+  <WG_BayOccupied>갠트리 사용 중</WG_BayOccupied>
+  <WG_BayHasNoCore>코어 프레임 없음</WG_BayHasNoCore>
+  <WG_ToggleModuleWeapon>모듈 무기 전환</WG_ToggleModuleWeapon>
+  <WG_BareHands>없음</WG_BareHands>
+  <WG_TakeOutModuleWeapon>{0}</WG_TakeOutModuleWeapon>
+  <WG_AssignPilot>파일럿 지정</WG_AssignPilot>
+  <WG_CommandToggleTurret>포탑 켜기/끄기</WG_CommandToggleTurret>
+  <WG_CommandToggleTurretDesc>포탑을 켜거나 끕니다.</WG_CommandToggleTurretDesc>
+  <WG_SubTurret>보조 포탑</WG_SubTurret>
+  <WG_SubTurretDesc>이 프레임에 부착된 보조 포탑입니다.</WG_SubTurretDesc>
+  <WG_RequestInstall>설치 요청: {0}</WG_RequestInstall>
+  <WG_RequestReplace>교체 요청: {0}</WG_RequestReplace>
+  <WG_RequestReplaceCoreRemoveAll>코어 교체(모든 모듈 제거): {0}</WG_RequestReplaceCoreRemoveAll>
+  <WG_RequestReplaceCoreKeepModules>코어 교체(모듈 유지): {0}</WG_RequestReplaceCoreKeepModules>
+  <WG_RequestRemove>제거 요청: {0}</WG_RequestRemove>
+  <WG_CancelInstall>설치 취소: {0}</WG_CancelInstall>
+  <WG_CancelRemove>제거 취소: {0}</WG_CancelRemove>
+  <WG_CancelReplace>교체 취소: {0}</WG_CancelReplace>
+  <WG_Pending>대기 중</WG_Pending>
+  <WG_PendingRemove>제거 중</WG_PendingRemove>
+  <WG_PendingReplace>교체 중</WG_PendingReplace>
+  <WG_CoreWorkInProgress>코어 작업이 진행 중이어서 조작할 수 없습니다.</WG_CoreWorkInProgress>
+  <WG_CancelCoreWork>코어 작업 취소</WG_CancelCoreWork>
+  <WG_WeaponModule>무기</WG_WeaponModule>
+  <WG_WeaponModule_Desc>이 모듈이 제공하는 무기입니다. 엑소슈트를 운용하는 동안 다른 무기로 전환할 수 있습니다.</WG_WeaponModule_Desc>
+  <WG_FuelCell_Fuel>연료</WG_FuelCell_Fuel>
+  <WG_FuelCell_Tip>연료전지는 엑소슈트에 추가 전력을 공급하며, 조종 중에 연료를 소모합니다.\n정착민이 자동으로 화학연료를 운반해 보충합니다.</WG_FuelCell_Tip>
+  <WG_FuelCell_FuelPercent>남은 연료</WG_FuelCell_FuelPercent>
+  <WG_FuelCell_FuelPercent_Desc>모듈에 남은 연료의 비율입니다.</WG_FuelCell_FuelPercent_Desc>
+  <WG_FuelCell_FuelCapacity>연료 용량</WG_FuelCell_FuelCapacity>
+  <WG_FuelCell_FuelCapacity_Desc>모듈에 저장할 수 있는 최대 연료량입니다.</WG_FuelCell_FuelCapacity_Desc>
+  <WG_FuelCell_FuelPerUnit>단위당 보충량</WG_FuelCell_FuelPerUnit>
+  <WG_FuelCell_FuelPerUnit_Desc>연료 한 단위로 보충할 수 있는 양입니다.</WG_FuelCell_FuelPerUnit_Desc>
+  <WG_FuelCell_FuelConsumptionPerDay>일일 연료 소모량</WG_FuelCell_FuelConsumptionPerDay>
+  <WG_FuelCell_FuelConsumptionPerDay_Desc>작동 중 하루에 소모되는 연료량입니다.</WG_FuelCell_FuelConsumptionPerDay_Desc>
+  <WG_FuelCell_MoveSpeedOffset_Desc>연료가 충분할 때 이 엑소슈트 모듈이 제공하는 이동 속도 보너스입니다.</WG_FuelCell_MoveSpeedOffset_Desc>
+  <WG_FuelCell_Hediff>상태 효과</WG_FuelCell_Hediff>
+  <WG_FuelCell_Hediff_Desc>이 모듈을 활성화하면 적용되는 건강 상태입니다.</WG_FuelCell_Hediff_Desc>
+  <WG_ModuleInfo_Load>적재량: {0}</WG_ModuleInfo_Load>
+  <WG_ModuleInfo_Slots>교체 대상: {0}</WG_ModuleInfo_Slots>
+  <WG_ModuleInfo_LoadTip>모듈 중량: {0}kg\n장착 후 적재량: {1} / {2}</WG_ModuleInfo_LoadTip>
+  <WG_ModuleInfo_OverloadWarning>경고: 적재 한도를 초과합니다!</WG_ModuleInfo_OverloadWarning>
+  <WG_AutoRepair_NoTarget>정비 갠트리를 찾을 수 없습니다.</WG_AutoRepair_NoTarget>
+  <WG_AutoRepair_NoCore>대상 갠트리에 엑소슈트가 없습니다.</WG_AutoRepair_NoCore>
+  <WG_AutoRepair_NoDamage>엑소슈트가 완전히 수리되었습니다.</WG_AutoRepair_NoDamage>
+  <WG_AutoRepair_Working>수리 중...</WG_AutoRepair_Working>
+  <WG_AutoRepair_SideOccupied>이쪽에는 이미 수리 로봇팔이 설치되어 있습니다.</WG_AutoRepair_SideOccupied>
+  <WG_CommandStopAttack>공격 중지</WG_CommandStopAttack>
+  <WG_CommandStopAttackDesc>현재 강제 공격을 중지하고 자동 사격 모드로 복귀합니다.</WG_CommandStopAttackDesc>
+  <WG_CommandManualAttack>수동 공격 ({0})</WG_CommandManualAttack>
+  <WG_CommandManualAttackDesc>이 포탑에 특정 대상을 공격하도록 명령합니다.</WG_CommandManualAttackDesc>
+  <WG_GetInDesc>지정된 파일럿에게 담당 정비 갠트리로 이동하도록 명령합니다. 도착하면 자동으로 엑소슈트에 탑승합니다.</WG_GetInDesc>
+  <WG_GetOff>갠트리로 복귀</WG_GetOff>
+  <WG_GetOffDesc>파일럿에게 지정된 정비 갠트리로 돌아가도록 명령합니다. 도착하면 자동으로 엑소슈트에서 내립니다.</WG_GetOffDesc>
+  <MF_ModuleEjected>{0}(이)가 소진되어 {1}의 엑소슈트에서 사출되었습니다.</MF_ModuleEjected>
+  <WG_AmmoBackpack_Title>탄약 배낭</WG_AmmoBackpack_Title>
+  <WG_AmmoBackpack_EditorTitle>탄약 보관 설정</WG_AmmoBackpack_EditorTitle>
+  <WG_AmmoBackpack_NoWeapon>호환되는 무기 없음</WG_AmmoBackpack_NoWeapon>
+  <WG_AmmoBackpack_WeaponModule>무기 모듈: {0}</WG_AmmoBackpack_WeaponModule>
+  <WG_AmmoBackpack_NoWeaponModule>무기 모듈 없음</WG_AmmoBackpack_NoWeaponModule>
+  <WG_AmmoBackpack_SelectAmmo>탄약 종류 선택</WG_AmmoBackpack_SelectAmmo>
+  <WG_AmmoBackpack_WeaponAmmo>무기 탄약</WG_AmmoBackpack_WeaponAmmo>
+  <WG_AmmoBackpack_OtherAmmo>기타 탄약</WG_AmmoBackpack_OtherAmmo>
+  <WG_AmmoBackpack_NoAmmoSelected>선택한 탄약 없음</WG_AmmoBackpack_NoAmmoSelected>
+  <WG_AmmoBackpack_AmmoStatus>{0}: {1} / {2}</WG_AmmoBackpack_AmmoStatus>
+  <WG_AmmoBackpack_MixStatus>혼합: {0} / {1}</WG_AmmoBackpack_MixStatus>
+  <WG_AmmoBackpack_AvailableAmmo>사용 가능한 탄약</WG_AmmoBackpack_AvailableAmmo>
+  <WG_AmmoBackpack_NoAmmoAvailable>사용 가능한 탄약 없음</WG_AmmoBackpack_NoAmmoAvailable>
+  <WG_AmmoBackpack_Load>장전</WG_AmmoBackpack_Load>
+  <WG_AmmoBackpack_NoSearchResult>일치하는 결과 없음</WG_AmmoBackpack_NoSearchResult>
+  <WG_AmmoBackpack_AmmoTip>{0}\n중량: {1}kg\n최대 용량: {2}</WG_AmmoBackpack_AmmoTip>
+  <WG_AmmoBackpack_PendingSwitch>대기 중: {0} (기존 탄약 배출 필요)</WG_AmmoBackpack_PendingSwitch>
+  <WG_AmmoBackpack_NormalMode>일반</WG_AmmoBackpack_NormalMode>
+  <WG_AmmoBackpack_MixModeBtn>혼합</WG_AmmoBackpack_MixModeBtn>
+  <WG_AmmoBackpack_MixMode>혼합 탄띠</WG_AmmoBackpack_MixMode>
+  <WG_AmmoBackpack_MixRatio>비율: {0}</WG_AmmoBackpack_MixRatio>
+  <WG_AmmoBackpack_CurrentRatio>현재 비율: {0}</WG_AmmoBackpack_CurrentRatio>
+  <WG_AmmoBackpack_AddMixAmmo>+ 탄약 종류 추가</WG_AmmoBackpack_AddMixAmmo>
+  <WG_AmmoBackpack_AddSlot>+ 슬롯 추가</WG_AmmoBackpack_AddSlot>
+  <WG_AmmoBackpack_NoMoreAmmo>더 이상 사용할 수 있는 탄약 없음</WG_AmmoBackpack_NoMoreAmmo>
+  <WG_AmmoBackpack_NoMixConfig>설정된 혼합 비율 없음</WG_AmmoBackpack_NoMixConfig>
+  <WG_AmmoBackpack_SelectType>선택...</WG_AmmoBackpack_SelectType>
+  <WG_AmmoBackpack_AlreadyUsed>(사용 중)</WG_AmmoBackpack_AlreadyUsed>
+  <WG_AmmoBackpack_Eject>탄약 배출</WG_AmmoBackpack_Eject>
+  <WG_AmmoBackpack_ClearType>탄약 종류 선택 해제</WG_AmmoBackpack_ClearType>
+  <WG_AmmoBackpack_SelectAmmoSet>탄약 세트 선택</WG_AmmoBackpack_SelectAmmoSet>
+  <WG_AmmoBackpack_WeaponAmmoSet>무기 탄약 세트</WG_AmmoBackpack_WeaponAmmoSet>
+  <WG_AmmoBackpack_OtherAmmoSet>기타 탄약 세트</WG_AmmoBackpack_OtherAmmoSet>
+  <WG_AmmoBackpack_SelectAmmoSetFirst>먼저 탄약 세트를 선택해야 합니다.</WG_AmmoBackpack_SelectAmmoSetFirst>
+  <WG_AmmoBackpack_NoCompatibleAmmoSet>호환되는 탄약 세트 없음</WG_AmmoBackpack_NoCompatibleAmmoSet>
+  <WG_AmmoBackpack_WildcardMode>무작위 장전 모드\n선택한 탄약 세트에서 무작위로 탄약을 장전합니다.\n장전된 탄약 중 발사할 종류도 무작위로 정합니다.</WG_AmmoBackpack_WildcardMode>
+  <WG_AmmoBackpack_WildcardTypes>{0}종</WG_AmmoBackpack_WildcardTypes>
+  <WG_AmmoBackpack_WildcardEmpty>무작위 장전</WG_AmmoBackpack_WildcardEmpty>
+  <WG_AmmoBackpack_SavePreset>저장</WG_AmmoBackpack_SavePreset>
+  <WG_AmmoBackpack_LoadPreset>불러오기</WG_AmmoBackpack_LoadPreset>
+  <WG_AmmoBackpack_SavePresetTitle>혼합 프리셋 저장</WG_AmmoBackpack_SavePresetTitle>
+  <WG_AmmoBackpack_PresetName>이름:</WG_AmmoBackpack_PresetName>
+  <WG_AmmoBackpack_PresetDefault>프리셋</WG_AmmoBackpack_PresetDefault>
+  <WG_AmmoBackpack_Cancel>취소</WG_AmmoBackpack_Cancel>
+  <WG_AmmoBackpack_Save>저장</WG_AmmoBackpack_Save>
+  <WG_AmmoBackpack_PresetSaved>프리셋 "{0}" 저장 완료</WG_AmmoBackpack_PresetSaved>
+  <WG_AmmoBackpack_PresetSaveFailed>프리셋 저장 실패</WG_AmmoBackpack_PresetSaveFailed>
+  <WG_AmmoBackpack_PresetOverwrite>같은 이름의 프리셋 "{0}"(이)가 이미 있습니다. 덮어쓰시겠습니까?</WG_AmmoBackpack_PresetOverwrite>
+  <WG_AmmoBackpack_NoPresets>저장된 프리셋 없음</WG_AmmoBackpack_NoPresets>
+  <WG_AmmoBackpack_PresetNeedEmpty>(비어 있어야 함)</WG_AmmoBackpack_PresetNeedEmpty>
+  <WG_AmmoBackpack_PresetApplied>프리셋 "{0}" 적용 완료</WG_AmmoBackpack_PresetApplied>
+  <WG_AmmoBackpack_PresetApplyFailed>프리셋 적용 실패</WG_AmmoBackpack_PresetApplyFailed>
+  <WG_AmmoBackpack_PresetEmpty>빈 프리셋</WG_AmmoBackpack_PresetEmpty>
+  <WG_AmmoBackpack_ManagePresets>프리셋 관리...</WG_AmmoBackpack_ManagePresets>
+  <WG_AmmoBackpack_ManagePresetsTitle>혼합 프리셋 관리</WG_AmmoBackpack_ManagePresetsTitle>
+  <WG_AmmoBackpack_Rename>이름 변경</WG_AmmoBackpack_Rename>
+  <WG_AmmoBackpack_Delete>삭제</WG_AmmoBackpack_Delete>
+  <WG_AmmoBackpack_DeletePresetConfirm>프리셋 "{0}"(을)를 삭제하시겠습니까?</WG_AmmoBackpack_DeletePresetConfirm>
+  <WG_AmmoBackpack_RenameExists>이미 사용 중인 이름입니다.</WG_AmmoBackpack_RenameExists>
+  <WG_AmmoBackpack_NoPresetManager>프리셋 관리자를 사용할 수 없습니다.</WG_AmmoBackpack_NoPresetManager>
+  <WG_AmmoBackpack_Global>전역</WG_AmmoBackpack_Global>
+  <WG_AmmoBackpack_MainPack>배낭</WG_AmmoBackpack_MainPack>
+  <WG_AmmoBackpack_HeavyPack>대형 배낭</WG_AmmoBackpack_HeavyPack>
+  <WG_AmmoBackpack_LightBox>탄약함</WG_AmmoBackpack_LightBox>
+  <WG_AmmoBackpack_Activated>{0} 활성화됨</WG_AmmoBackpack_Activated>
+  <WG_AmmoBackpack_ColorLegend>탄약 색상 범례:</WG_AmmoBackpack_ColorLegend>
+  <WG_AmmoBackpack_ColorYellow>노랑</WG_AmmoBackpack_ColorYellow>
+  <WG_AmmoBackpack_ColorBlue>파랑</WG_AmmoBackpack_ColorBlue>
+  <WG_AmmoBackpack_ColorGreen>초록</WG_AmmoBackpack_ColorGreen>
+  <WG_AmmoBackpack_ColorOrange>주황</WG_AmmoBackpack_ColorOrange>
+  <WG_AmmoBackpack_ColorRed>빨강</WG_AmmoBackpack_ColorRed>
+  <WG_AmmoBackpack_ColorGray>회색</WG_AmmoBackpack_ColorGray>
+  <WG_Sharp_CE>mm RHA</WG_Sharp_CE>
+  <WG_Blunt_CE>MPa</WG_Blunt_CE>
+  <WG_TurretAmmo_Label>포탑 탄약</WG_TurretAmmo_Label>
+  <WG_TurretAmmo_Selected>탄약:</WG_TurretAmmo_Selected>
+  <WG_TurretAmmo_None>없음</WG_TurretAmmo_None>
+  <WG_TurretAmmo_AllowBackpack>배낭 급탄 허용</WG_TurretAmmo_AllowBackpack>
+  <WG_TurretAmmo_NoAmmoSet>설정된 탄약 세트 없음</WG_TurretAmmo_NoAmmoSet>
+  <WG_TurretAmmo_NoCompatible>호환되는 탄약 종류 없음</WG_TurretAmmo_NoCompatible>
+  <WG_TurretAmmo_NoAmmo>장전된 탄약 없음</WG_TurretAmmo_NoAmmo>
+  <WG_TurretAmmo_Status>{0}: {1}/{2}</WG_TurretAmmo_Status>
+  <WG_TurretAmmo_BackpackEnabled>배낭 급탄: 활성화됨</WG_TurretAmmo_BackpackEnabled>
+  <WG_CannotWearModule>{0}(은)는 체형이나 종족이 맞지 않아 {1}(을)를 착용할 수 없습니다.</WG_CannotWearModule>
+  <WG_ModuleDroppedFromGantry>{0}(을)를 갠트리에 보관할 수 없어 근처에 내려놓았습니다.</WG_ModuleDroppedFromGantry>
+  <MF_Capabilities>프레임 기능</MF_Capabilities>
+  <MF_Capabilities_Desc>이 프레임의 모듈이 제공하는 특수 기능입니다. 대부분 코어 프레임에서 제공하므로 코어를 교체하면 사용할 수 있는 기능도 바뀝니다.</MF_Capabilities_Desc>
+  <MF_Cap_PermanentLink_CannotGearOff>{0}(은)는 프레임에 영구히 연결되어 하차할 수 없습니다.</MF_Cap_PermanentLink_CannotGearOff>
+  <MF_Cap_PermanentLink_Confirm>이 프레임은 파일럿과 영구히 연결됩니다. {0}(이)가 한 번 탑승하면 다시는 내릴 수 없습니다. 이후 {0}(은)는 정비나 치료, 수술을 위해 갠트리에 도킹하는 것만 가능합니다.
+
+정말 {0}(을)를 탑승시키겠습니까?</MF_Cap_PermanentLink_Confirm>
+  <MF_BayFeatures>지원 기능: {0}</MF_BayFeatures>
+  <MF_BayFeature_Repair>수리</MF_BayFeature_Repair>
+  <MF_BayFeature_Load>재장전</MF_BayFeature_Load>
+  <MF_BayFeature_Dock>도킹</MF_BayFeature_Dock>
+  <MF_BayFeature_Treat>치료</MF_BayFeature_Treat>
+  <MF_DockedPilot>도킹 중: {0}</MF_DockedPilot>
+  <MF_DockAtGantry>탑승한 채 정비 도킹</MF_DockAtGantry>
+  <MF_DockedReport>{0}에 도킹 중</MF_DockedReport>
+  <MF_Dock_NotSupported>이 갠트리는 도킹을 지원하지 않습니다</MF_Dock_NotSupported>
+  <MF_Dock_NotPiloting>프레임을 착용한 파일럿만 도킹할 수 있습니다</MF_Dock_NotPiloting>
+  <MF_Undock>도킹 해제</MF_Undock>
+  <MF_Undock_Desc>{0}(이)가 갠트리에서 나오도록 합니다. 도킹 중에는 파일럿이 내리지 않아도 프레임을 수리하거나 탄약을 재장전할 수 있으며, 파일럿은 치료나 수술을 받을 수 있습니다.</MF_Undock_Desc>
+  <MF_Settings_Category>엑소슈트 프레임워크</MF_Settings_Category>
+  <MF_Settings_Tab_Docking>주차 및 승하차</MF_Settings_Tab_Docking>
+  <MF_Settings_AutoUndock>정비가 끝나면 자동으로 도킹 해제</MF_Settings_AutoUndock>
+  <MF_Settings_AutoUndock_Desc>켜면 수리, 재장전, 치료, 수술이 모두 끝났을 때 파일럿이 갠트리에서 나옵니다. 끄면 소집하거나 다른 명령을 내릴 때까지 도킹을 유지합니다.</MF_Settings_AutoUndock_Desc>
+  <MF_Settings_AutoDockTreatment>부상 시 치료를 위해 자동 도킹</MF_Settings_AutoDockTreatment>
+  <MF_Settings_AutoDockTreatment_Desc>켜면 엑소슈트를 입은 정착민이 치료나 수술이 필요할 때 치료 가능한 가장 가까운 갠트리로 걸어가 하차하지 않고 도킹합니다. 이미 치료를 받아 휴식만 필요한 부상은 제외됩니다. 끄면 직접 도킹을 명령해야 합니다.</MF_Settings_AutoDockTreatment_Desc>
+  <MF_Settings_MultiplayerNote>멀티플레이에서는 모든 플레이어가 같은 설정을 사용해야 합니다.</MF_Settings_MultiplayerNote>
+  <MF_Settings_Tab_Combat>전투 밸런스</MF_Settings_Tab_Combat>
+  <MF_Settings_Tab_Damage>잔해 및 노획</MF_Settings_Tab_Damage>
+  <MF_Settings_Combat_Intro>엑소슈트가 피해를 흡수할 때 내구도가 얼마나 줄어들지 정합니다. 기본값인 균형 모드에서는 전투 중 내구도가 줄고 파일럿도 공격에 맞을 수 있습니다. 이전 버전의 저장 파일을 불러오면 엑소슈트가 눈에 띄게 약해졌다고 느낄 수 있습니다. 기존 방식을 유지하려면 ‘프레임워크 기존 방식으로 되돌리기’를 누르세요.</MF_Settings_Combat_Intro>
+  <MF_Settings_Combat_CEActive>Combat Extended 감지됨. CE가 방어력 판정을 처리하므로 이 페이지의 방어력 설정은 적용되지 않습니다.</MF_Settings_Combat_CEActive>
+  <MF_ArmorMode_Balanced>균형 모드 (기본값)</MF_ArmorMode_Balanced>
+  <MF_ArmorMode_Balanced_Desc>방어 판정 전에 방어력을 낮추고 완전 방어 확률에 상한을 둡니다. 공격에 맞을 때마다 내구도가 조금씩 줄어듭니다. 내구도가 낮을수록 파일럿이 직접 공격에 맞을 확률이 높아집니다. 타격 및 폭발 피해는 일부가 파일럿에게 전달됩니다.</MF_ArmorMode_Balanced_Desc>
+  <MF_ArmorMode_Original>프레임워크 기존 방식</MF_ArmorMode_Original>
+  <MF_ArmorMode_Original_Desc>바닐라 방어력 공식을 그대로 적용하므로 방어력이 높은 엑소슈트는 내구도가 거의 줄지 않습니다. 내구도가 기체별 기준 미만으로 떨어져야 파일럿이 피해를 받으며, 이때 확률은 공격마다 25%입니다.</MF_ArmorMode_Original_Desc>
+  <MF_Settings_ArmorEffectiveness>방어력 배율: {0}</MF_Settings_ArmorEffectiveness>
+  <MF_Settings_ArmorEffectiveness_Desc>판정 전에 엑소슈트의 방어력에 곱하는 값입니다. 값이 낮을수록 엑소슈트가 피해를 입기 쉽습니다.</MF_Settings_ArmorEffectiveness_Desc>
+  <MF_Settings_MaxDeflect>완전 방어 확률 상한: {0}</MF_Settings_MaxDeflect>
+  <MF_Settings_MaxDeflect_Desc>피해를 전혀 받지 않을 확률의 상한입니다. 방어력이 아무리 높아도 모든 공격을 막을 수는 없습니다.</MF_Settings_MaxDeflect_Desc>
+  <MF_Settings_MinWear>최소 내구도 손실률: {0}</MF_Settings_MinWear>
+  <MF_Settings_MinWear_Desc>공격을 완전히 막아도 원래 피해량에서 이 비율에 해당하는 만큼은 내구도가 줄어듭니다.</MF_Settings_MinWear_Desc>
+  <MF_Settings_PilotPenetration>파일럿 피격 확률 상한: {0}</MF_Settings_PilotPenetration>
+  <MF_Settings_PilotPenetration_Desc>내구도가 줄어들수록 파일럿이 직접 공격에 맞을 확률이 일정한 비율로 증가합니다. 내구도가 최대일 때는 0%이고, 내구도가 0일 때는 설정값과 같습니다. 개방형 프레임은 기존과 같이 내구도가 기준 미만이면 피격 확률이 최소 25%입니다.</MF_Settings_PilotPenetration_Desc>
+  <MF_Settings_ImpactTransfer>충격 전달률: {0}</MF_Settings_ImpactTransfer>
+  <MF_Settings_ImpactTransfer_Desc>엑소슈트가 흡수한 타격 또는 폭발 피해 중 이 비율만큼이 파일럿에게 타격 피해로 전달됩니다.</MF_Settings_ImpactTransfer_Desc>
+  <MF_Settings_StructureMultiplier>내구도 배율: {0}</MF_Settings_StructureMultiplier>
+  <MF_Settings_StructureMultiplier_Desc>두 방어력 모드에서 모든 모듈의 최대 내구도에 곱하는 값입니다. 기존 엑소슈트는 남은 내구도의 비율이 유지되므로 이 값을 바꿔도 손상되거나 수리되지 않습니다.</MF_Settings_StructureMultiplier_Desc>
+  <MF_Settings_ResetOriginal>프레임워크 기존 방식으로 되돌리기</MF_Settings_ResetOriginal>
+  <MF_Settings_ResetBalanced>균형 모드 기본값으로 초기화</MF_Settings_ResetBalanced>
+  <MF_Settings_PreviewTitle>미리보기: 피격 시 피해 확률(없음 / 절반 / 전부)과 예상 내구도 손실</MF_Settings_PreviewTitle>
+  <MF_Preview_Armor>방어력</MF_Preview_Armor>
+  <MF_Preview_AP>방어 관통력</MF_Preview_AP>
+  <MF_Preview_Original>기존 방식</MF_Preview_Original>
+  <MF_Preview_Balanced>균형 모드</MF_Preview_Balanced>
+  <MF_Preview_Odds>확률</MF_Preview_Odds>
+  <MF_Preview_Expected>예상 손실</MF_Preview_Expected>
+  <MF_Preview_Legend>예상 내구도 손실은 들어오는 피해량에 대한 백분율입니다. 균형 모드에서는 최소 내구도 손실도 반영됩니다. 개발자 모드의 ‘Simulate armor model’ 명령으로 게임에서 이 수치를 확인할 수 있습니다.</MF_Preview_Legend>
+  <MF_Settings_EnableWreck>모듈 파손</MF_Settings_EnableWreck>
+  <MF_Settings_EnableWreck_Desc>켜면 내구도가 0까지 떨어진 모듈이 파손됩니다. 파손된 모듈은 모든 기능을 잃고 수리할 수 없습니다. 제거하면 자재 일부만 회수할 수 있습니다. 끄면 기존 규칙에 따라 모든 모듈의 내구도가 최소 1로 유지됩니다.</MF_Settings_EnableWreck_Desc>
+  <MF_Settings_CoreZero>코어 내구도가 0이 될 때:</MF_Settings_CoreZero>
+  <MF_CoreZero_Disable>작동 불능 (기본값)</MF_CoreZero_Disable>
+  <MF_CoreZero_Disable_Desc>파일럿이 사출되고 엑소슈트는 작동 불능 상태가 됩니다. 갠트리로 운반할 수 있으며, 초과 피해가 기준에 도달했을 때만 즉시 파괴됩니다.</MF_CoreZero_Disable_Desc>
+  <MF_CoreZero_Destroy>파괴</MF_CoreZero_Destroy>
+  <MF_CoreZero_Destroy_Desc>기존 방식입니다. 엑소슈트가 폭발하고 잔해가 남습니다.</MF_CoreZero_Destroy_Desc>
+  <MF_Settings_Overkill>파괴에 필요한 초과 피해 비율: {0}</MF_Settings_Overkill>
+  <MF_Settings_Overkill_Desc>코어 내구도를 0으로 만든 공격의 초과 피해량이 코어 최대 내구도에 이 비율을 곱한 값 이상이면 엑소슈트가 파괴됩니다. 그보다 작으면 작동 불능 상태가 됩니다.</MF_Settings_Overkill_Desc>
+  <MF_Settings_EnemyCapture>작동 불능 상태의 적 프레임:</MF_Settings_EnemyCapture>
+  <MF_EnemyCapture_Forbidden>운반 불가</MF_EnemyCapture_Forbidden>
+  <MF_EnemyCapture_Forbidden_Desc>작동 불능 상태의 적 프레임은 현장에서만 분해할 수 있습니다.</MF_EnemyCapture_Forbidden_Desc>
+  <MF_EnemyCapture_HackRequired>해킹 필요 (기본값)</MF_EnemyCapture_HackRequired>
+  <MF_EnemyCapture_HackRequired_Desc>갠트리로 운반할 수 있지만, 모듈을 사용하거나 분리하려면 먼저 해킹해야 합니다. 해킹이 끝나면 파손되지 않은 모듈이 각각 일정 확률로 자폭합니다.</MF_EnemyCapture_HackRequired_Desc>
+  <MF_EnemyCapture_Free>제한 없이 사용</MF_EnemyCapture_Free>
+  <MF_EnemyCapture_Free_Desc>아군의 작동 불능 프레임과 같은 규칙을 적용합니다.</MF_EnemyCapture_Free_Desc>
+  <MF_Settings_SelfDestruct>해킹 시 자폭 확률: {0}</MF_Settings_SelfDestruct>
+  <MF_Settings_SelfDestruct_Desc>해킹이 끝나면 온전한 모듈마다 자폭 여부를 한 번씩 판정합니다. 자폭한 모듈은 파손됩니다.</MF_Settings_SelfDestruct_Desc>
+  <MF_ModuleWreckedMessage>{0}의 {1}(이)가 파손되었습니다.</MF_ModuleWreckedMessage>
+  <MF_FrameDisabledMessage>{0}의 엑소슈트 코어가 파손되었습니다. 작동 불능 프레임을 갠트리로 운반할 수 있습니다.</MF_FrameDisabledMessage>
+  <MF_FrameDisabledLockedMessage>{0}의 엑소슈트 코어가 파손되어 파일럿이 작동 불능 프레임 안에 갇혔습니다.</MF_FrameDisabledLockedMessage>
+  <MF_ModuleWrecked_Inspect>파손되어 작동하지 않으며 수리할 수 없습니다. 제거하면 자재를 회수할 수 있습니다.</MF_ModuleWrecked_Inspect>
+  <MF_WreckedLabel>{0} (파손)</MF_WreckedLabel>
+  <MF_ModuleWreckedStatus>파손</MF_ModuleWreckedStatus>
+  <MF_PendingSalvage>자재 회수 대기 중</MF_PendingSalvage>
+  <MF_RequestSalvage>회수 자재: {0} (약 {1})</MF_RequestSalvage>
+  <MF_Salvage_Nothing>없음</MF_Salvage_Nothing>
+  <MF_DisabledFrame_Label>작동 불능 상태의 {0}</MF_DisabledFrame_Label>
+  <MF_DisabledFrame_Modules>모듈: {0}개 ({1}개 파손)</MF_DisabledFrame_Modules>
+  <MF_DisabledFrame_Mass>총 중량: {0}</MF_DisabledFrame_Mass>
+  <MF_DisabledFrame_Origin>원래 소유자: {0}</MF_DisabledFrame_Origin>
+  <MF_DisabledFrame_NoFaction>없음</MF_DisabledFrame_NoFaction>
+  <MF_HaulFrameToGantry>갠트리로 운반</MF_HaulFrameToGantry>
+  <MF_NoGantryForFrame>작동 불능 프레임을 받을 수 있는 빈 갠트리가 없습니다</MF_NoGantryForFrame>
+  <MF_SalvageFrameInPlace>현장에서 분해</MF_SalvageFrameInPlace>
+  <MF_Frame_CaptureForbidden>모드 설정에서 적 프레임 운반을 금지했습니다</MF_Frame_CaptureForbidden>
+  <MF_FrameDelivered>작동 불능 프레임을 {0}에 옮겼습니다.</MF_FrameDelivered>
+  <MF_FrameDelivered_Locked>적 프레임을 {0}에 옮겼습니다. 모듈을 사용하거나 분리하려면 먼저 해킹해야 합니다.</MF_FrameDelivered_Locked>
+  <MF_HackComplete>{0}에 있는 적 프레임을 해킹했습니다. 모듈 {1}개가 자폭했습니다.</MF_HackComplete>
+  <MF_Bay_HackLocked>적군 잠금: 해킹 필요</MF_Bay_HackLocked>
+  <MF_Bay_HackLocked_Inspect>적군 잠금 ({0}), 해킹 {1}</MF_Bay_HackLocked_Inspect>
+  <MF_Bay_CoreWrecked>코어가 파손되었습니다. 코어를 교체하거나 전부 분해하세요</MF_Bay_CoreWrecked>
+  <MF_AbandonCapture>노획 포기</MF_AbandonCapture>
+  <MF_AbandonCapture_Desc>적 프레임을 통째로 바닥에 내려놓습니다. 이후에는 현장에서만 분해할 수 있습니다.</MF_AbandonCapture_Desc>
+  <MF_AbandonCapture_Confirm>해킹을 중단하고 프레임을 바닥에 내려놓겠습니까? 이후에는 현장에서만 분해할 수 있습니다.</MF_AbandonCapture_Confirm>
+  <MF_DismantleAll>모두 분해</MF_DismantleAll>
+  <MF_DismantleAll_Desc>갠트리에서 모듈을 모두 제거합니다. 온전한 모듈은 아이템으로 돌아오며, 파손된 모듈에서는 자재를 회수합니다.</MF_DismantleAll_Desc>
+  <MF_DismantleAll_Pending>이미 대기 중인 모듈 작업이 있습니다</MF_DismantleAll_Pending>
+  <MF_FieldDismount>여기서 하차</MF_FieldDismount>
+  <MF_FieldDismount_Desc>지금 하차하고 프레임을 이곳에 세워 둡니다. 주변 몇 칸 이내에 장애물이 없는 3x3 공간이 필요합니다. 마우스를 올리면 프레임을 세울 위치가 표시됩니다.\n\n세워 둔 프레임은 엄폐물로 쓸 수 있지만 공격받을 수 있으며, 지키는 사람이 없으면 습격자가 탈취할 수 있습니다. 갠트리에서와 같은 방법으로 다시 탑승할 수 있습니다.</MF_FieldDismount_Desc>
+  <MF_FieldDismount_NotSupported>이 프레임은 갠트리에서만 하차할 수 있습니다</MF_FieldDismount_NotSupported>
+  <MF_FieldDismount_NoSpace>근처에 장애물이 없는 3x3 공간이 없습니다</MF_FieldDismount_NoSpace>
+  <MF_FieldDock_Lock>잠그기</MF_FieldDock_Lock>
+  <MF_FieldDock_Lock_Desc>세워 둔 프레임을 잠급니다. 적이 탑승하려면 잠금장치를 부숴야 하며, 이 작업에는 정상 탑승 시간의 {0}배가 걸립니다. 아군은 언제든 탑승할 수 있습니다.</MF_FieldDock_Lock_Desc>
+  <MF_FieldDock_Locked_Inspect>잠김</MF_FieldDock_Locked_Inspect>
+  <MF_FieldDock_LockBroken>{0}의 잠금장치가 부서졌습니다.</MF_FieldDock_LockBroken>
+  <MF_FieldDock_BeingHacked>{0}(이)가 {1}의 잠금장치를 부수고 있습니다!</MF_FieldDock_BeingHacked>
+  <MF_FieldDock_BeingSeized>{0}(이)가 {1}에 탑승하고 있습니다!</MF_FieldDock_BeingSeized>
+  <MF_FieldDock_Seized_Label>엑소슈트 탈취당함</MF_FieldDock_Seized_Label>
+  <MF_FieldDock_Seized_Text>{2} 소속 {0}(이)가 현장에 세워 둔 {1}에 탑승해 제어권을 빼앗았습니다.\n\n파일럿을 쓰러뜨리면 프레임을 되찾을 수 있습니다.</MF_FieldDock_Seized_Text>
+  <MF_ParkedFrameDisabledMessage>주차된 {0}의 코어가 파손되었습니다.</MF_ParkedFrameDisabledMessage>
+  <MF_ParkedFrameDestroyedMessage>주차된 {0}(이)가 파괴되었습니다.</MF_ParkedFrameDestroyedMessage>
+  <MF_Cap_PermanentLink_ConfirmForever>이 프레임은 파일럿과 영구히 연결되며 강제로 분리할 방법도 없습니다. {0}(이)가 한 번 탑승하면 사망하거나 프레임이 파괴되어야만 {0}(을)를 꺼낼 수 있습니다.\n\n정말 {0}(을)를 탑승시키겠습니까?</MF_Cap_PermanentLink_ConfirmForever>
+  <MF_ForcedSeparation>강제 분리</MF_ForcedSeparation>
+  <MF_ForcedSeparation_StatDesc>프레임이 갠트리에 도킹해 있을 때 의사가 프레임을 절개해 파일럿을 꺼낼 수 있는지 나타냅니다.</MF_ForcedSeparation_StatDesc>
+  <MF_ForcedSeparation_Desc>의사에게 프레임을 절개해 {0}(을)를 꺼내도록 지시합니다. 모듈은 갠트리에 남습니다. {0}에게 강제 분리 후유증이 생기며, 작업에 실패하면 부상을 입을 수 있습니다.</MF_ForcedSeparation_Desc>
+  <MF_ForcedSeparation_Confirm>의사가 프레임을 절개해 {0}(을)를 꺼냅니다. {0}(은)는 며칠 동안 강제 분리 후유증을 앓고 기분이 나빠집니다. 작업에 실패하면 {0}(이)가 부상을 입으며, 분리를 다시 지시해야 합니다.</MF_ForcedSeparation_Confirm>
+  <MF_ForcedSeparation_Chance>가장 숙련된 의사인 {0}(이)가 이 갠트리에서 작업할 경우 실패 확률은 {1}입니다.</MF_ForcedSeparation_Chance>
+  <MF_ForcedSeparation_NoDoctor>현재 이 작업을 할 수 있는 다른 정착민이 없습니다.</MF_ForcedSeparation_NoDoctor>
+  <MF_Separation_NotDocked>파일럿이 도킹한 상태여야 합니다</MF_Separation_NotDocked>
+  <MF_Separation_NotSupported>이 갠트리에서는 강제 분리를 할 수 없습니다</MF_Separation_NotSupported>
+  <MF_Separation_Forbidden>이 프레임에서 파일럿을 분리할 수 없습니다</MF_Separation_Forbidden>
+  <MF_Separation_Pending>강제 분리: {0}</MF_Separation_Pending>
+  <MF_Separation_Cancel>분리 취소</MF_Separation_Cancel>
+  <MF_Separation_Cancel_Desc>강제 분리를 취소합니다. 지금까지 진행한 {0}의 분리 작업은 모두 무효가 됩니다.</MF_Separation_Cancel_Desc>
+  <MF_Separation_Failed>{0}(이)가 프레임에서 {1}(을)를 분리하는 데 실패했고, 그 과정에서 파일럿이 부상을 입었습니다.</MF_Separation_Failed>
+  <MF_Separation_Done>{0}(이)가 프레임에서 {1}(을)를 분리했습니다.</MF_Separation_Done>
+  <MF_Dock_PendingWork>이 갠트리에서 프레임을 조립하고 있습니다</MF_Dock_PendingWork>
+  <MF_DockedSwap_NotSupported>이 갠트리에서는 파일럿이 도킹한 상태로 모듈을 교체할 수 없습니다</MF_DockedSwap_NotSupported>
+  <MF_DockedSwap_CoreLocked>파일럿이 도킹한 상태에서는 코어를 교체할 수 없습니다</MF_DockedSwap_CoreLocked>
+  <MF_DockedSwap_Cancelled>{0}(이)가 {1}에서 나와 대기 중이던 모듈 작업이 취소되었습니다.</MF_DockedSwap_Cancelled>
+  <MF_Settings_FieldDock_Title>현장에 주차된 엑소슈트</MF_Settings_FieldDock_Title>
+  <MF_Settings_FieldSeizeChance>습격자의 탈취 시도 확률: {0}</MF_Settings_FieldSeizeChance>
+  <MF_Settings_FieldSeizeChance_Desc>습격자마다 주차된 프레임 한 대당 한 번씩, 지키는 사람이 없을 때 탈취를 시도할지 결정합니다. 0%로 설정하면 습격자는 주차된 프레임을 탈취하지 않습니다.</MF_Settings_FieldSeizeChance_Desc>
+  <MF_Settings_FieldSeizeDistance>주차된 프레임 감지 거리: {0}칸</MF_Settings_FieldSeizeDistance>
+  <MF_Settings_FieldSeizeDistance_Desc>습격자가 주차된 프레임을 알아차릴 수 있는 최대 거리입니다.</MF_Settings_FieldSeizeDistance_Desc>
+  <MF_Settings_LockHackMultiplier>잠금장치 파괴 시간: x{0}</MF_Settings_LockHackMultiplier>
+  <MF_Settings_LockHackMultiplier_Desc>적이 잠긴 프레임의 잠금장치를 부수는 데 걸리는 시간을 정상 탑승 시간의 배수로 정합니다.</MF_Settings_LockHackMultiplier_Desc>
+  <MF_BayFeature_Assist>탑승 지원</MF_BayFeature_Assist>
+  <MF_AssistBoarding>탑승 지원</MF_AssistBoarding>
+  <MF_AssistBoarding_Desc>지정된 파일럿이 혼자 움직일 수 없으면 운반 담당자나 의사가 이곳까지 옮겨 프레임에 태웁니다. 부상이나 질병이 있거나 수술이 예정되어 있으면 치료와 수술이 끝날 때까지 기다립니다.\n\n이 파일럿에게 하차를 명령하면 탑승 지원이 자동으로 꺼집니다.</MF_AssistBoarding_Desc>
+  <MF_AssistBoardingNow>즉시 탑승시키기</MF_AssistBoardingNow>
+  <MF_AssistBoardingNow_Desc>작업 가능한 정착민 중 가장 가까운 사람에게 {0}(을)를 이곳으로 데려와 즉시 프레임에 태우도록 지시합니다. {0}(이)가 회복 중이어도 탑승시킵니다.</MF_AssistBoardingNow_Desc>
+  <MF_CarryToGantry>{0}(을)를 갠트리로 옮겨 탑승시키기</MF_CarryToGantry>
+  <MF_Assist_BayNotSupported>이 갠트리에서는 움직일 수 없는 파일럿을 탑승시킬 수 없습니다</MF_Assist_BayNotSupported>
+  <MF_Assist_FrameNotSupported>이 프레임은 움직일 수 없는 파일럿을 태울 수 없습니다</MF_Assist_FrameNotSupported>
+  <MF_Assist_NotNeeded>{0}(은)는 도움 없이 탑승할 수 있습니다</MF_Assist_NotNeeded>
+  <MF_Assist_MentalState>{0}(은)는 정신이상 상태입니다</MF_Assist_MentalState>
+  <MF_Assist_Unconscious>{0}(은)는 의식이 없습니다</MF_Assist_Unconscious>
+  <MF_Assist_InPain>{0}(은)는 통증이 너무 심해 조종할 수 없습니다</MF_Assist_InPain>
+  <MF_Assist_NoCarrier>{0}(을)를 갠트리로 옮길 수 있는 사람이 없습니다.</MF_Assist_NoCarrier>
+  <MF_Assist_NoPilot>지정된 파일럿 없음</MF_Assist_NoPilot>
+  <MF_Assist_Recovering>{0}의 회복을 기다리는 중</MF_Assist_Recovering>
+  <MF_Assist_Waiting>{0}(을)를 데려올 사람을 기다리는 중</MF_Assist_Waiting>
+  <MF_Cap_MobilityAssist_GearOffWarning>{0}(은)는 이 프레임에 의지해 움직이므로 하차하면 쓰러집니다. 다른 사람이 {0}(을)를 침대로 옮겨야 합니다.\n\n이 갠트리의 탑승 지원이 꺼집니다.\n\n{0}(을)를 하차시키겠습니까?</MF_Cap_MobilityAssist_GearOffWarning>
+  <MF_CapacityFloors>신체 능력 보조</MF_CapacityFloors>
+  <MF_CapacityFloors_Desc>조종 중에는 파일럿이 아무리 심하게 다쳐도 각 신체 능력이 표시된 수준 이상으로 유지됩니다. 의식을 잃은 파일럿에게는 보조 효과가 적용되지 않습니다.</MF_CapacityFloors_Desc>
+  <MF_WeaponRack_Draw>{0} 사용</MF_WeaponRack_Draw>
+  <MF_WeaponRack_Draw_Desc>거치대에서 무기를 꺼내 듭니다. 이미 들고 있는 무기가 있으면 그 무기를 거치대에 올려놓습니다.</MF_WeaponRack_Draw_Desc>
+  <MF_WeaponRack_Stow>거치대에 보관</MF_WeaponRack_Stow>
+  <MF_WeaponRack_Stow_Desc>{0}(을)를 무기 거치대에 올려놓고 이 무기 전용으로 지정합니다. 파일럿이 하차하면 무기는 거치대에 남고, 다시 탑승하면 자동으로 손에 듭니다.</MF_WeaponRack_Stow_Desc>
+  <MF_WeaponRack_Unload>{0} 꺼내기</MF_WeaponRack_Unload>
+  <MF_WeaponRack_Unload_Desc>이 거치대에서 보관 중인 무기를 꺼내 바닥에 놓습니다.</MF_WeaponRack_Unload_Desc>
+  <MF_WeaponRack_Contains>보관 중: {0}</MF_WeaponRack_Contains>
+  <MF_WeaponRack_Label>{0} ({1})</MF_WeaponRack_Label>
+  <MF_BayFeature_Unmanned>무인 출동</MF_BayFeature_Unmanned>
+  <MF_Unmanned_Deploy>무인 출동시키기</MF_Unmanned_Deploy>
+  <MF_Unmanned_Deploy_Desc>파일럿 없이 프레임을 출동시킵니다. 다른 임무를 지정할 때까지 이 갠트리 주변을 경계하다가 수리나 급유, 탄약 보충이 필요하면 이곳으로 복귀합니다.\n\n출동 중에도 이 갠트리는 해당 프레임 전용으로 유지됩니다.</MF_Unmanned_Deploy_Desc>
+  <MF_Unmanned_NotSupported>이 프레임은 파일럿 없이 운용할 수 없습니다</MF_Unmanned_NotSupported>
+  <MF_Unmanned_BayNotSupported>이곳에서는 프레임을 무인으로 출동시킬 수 없습니다</MF_Unmanned_BayNotSupported>
+  <MF_Unmanned_NeedsFuelCell>연료전지 필요</MF_Unmanned_NeedsFuelCell>
+  <MF_Unmanned_HomeMapOnly>아군 정착지에서만 프레임 제어권을 AI에 넘길 수 있습니다</MF_Unmanned_HomeMapOnly>
+  <MF_Unmanned_Away>임무 중인 {0} 전용</MF_Unmanned_Away>
+  <MF_Unmanned_RedeployPending>정비를 마치면 다시 출동</MF_Unmanned_RedeployPending>
+  <MF_Unmanned_AlertDeploy>위협 감지 시 출동</MF_Unmanned_AlertDeploy>
+  <MF_Unmanned_AlertDeploy_Desc>이 지도에 적의 위협이 생기면 프레임이 무인으로 출동해 이 갠트리를 지킵니다. 내구도, 연료, 탄약이 충분해야 출동하며, 위협이 사라지고 일정 시간이 지나면 복귀합니다.</MF_Unmanned_AlertDeploy_Desc>
+  <MF_Unmanned_AutoRedeploy>정비 후 재출동</MF_Unmanned_AutoRedeploy>
+  <MF_Unmanned_AutoRedeploy_Desc>수리, 급유, 탄약 보충을 위해 복귀한 프레임은 정비가 끝나면 같은 임무로 다시 출동합니다. 직접 복귀시킨 프레임은 갠트리에 남습니다.</MF_Unmanned_AutoRedeploy_Desc>
+  <MF_Unmanned_Stat_Fuel>무인 운용: 연료전지 필요</MF_Unmanned_Stat_Fuel>
+  <MF_Unmanned_Stat_Fuel_Desc>이 프레임을 무인으로 출동시키려면 연료전지 모듈이 장착되어 있어야 합니다.</MF_Unmanned_Stat_Fuel_Desc>
+  <MF_Unmanned_Stat_Offset>무인 운용: {0}</MF_Unmanned_Stat_Offset>
+  <MF_Unmanned_Stat_PilotedOffset>AI 보조: {0}</MF_Unmanned_Stat_PilotedOffset>
+  <MF_Drone_SetTask>임무 지정</MF_Drone_SetTask>
+  <MF_Drone_SetTask_Desc>소집되지 않은 동안 프레임이 자율적으로 수행할 임무를 정합니다.</MF_Drone_SetTask_Desc>
+  <MF_DroneTask_GuardHere>이 위치 경계</MF_DroneTask_GuardHere>
+  <MF_DroneTask_GuardHome>복귀 갠트리 경계</MF_DroneTask_GuardHome>
+  <MF_DroneTask_Escort>호위할 정착민 선택...</MF_DroneTask_Escort>
+  <MF_DroneTask_Standby>이 위치에서 대기</MF_DroneTask_Standby>
+  <MF_Drone_Task>임무: {0}</MF_Drone_Task>
+  <MF_Drone_Home>복귀 갠트리: {0}</MF_Drone_Home>
+  <MF_DroneMode_Guard>경계 중</MF_DroneMode_Guard>
+  <MF_DroneMode_Escort_Of>{0} 호위 중</MF_DroneMode_Escort_Of>
+  <MF_DroneMode_Standby>대기 중</MF_DroneMode_Standby>
+  <MF_DroneMode_Return>복귀 중</MF_DroneMode_Return>
+  <MF_DroneReason_Recalled>복귀 명령</MF_DroneReason_Recalled>
+  <MF_DroneReason_Structure>프레임 손상</MF_DroneReason_Structure>
+  <MF_DroneReason_Fuel>연료 부족</MF_DroneReason_Fuel>
+  <MF_DroneReason_Ammo>탄약 소진</MF_DroneReason_Ammo>
+  <MF_DroneReason_ThreatOver>위협 해소</MF_DroneReason_ThreatOver>
+  <MF_Drone_Recall>복귀 명령</MF_Drone_Recall>
+  <MF_Drone_Recall_Desc>지정된 갠트리로 복귀하라고 명령합니다. 소집 중인 프레임은 소집이 해제되면 출발합니다.</MF_Drone_Recall_Desc>
+  <MF_Drone_ChangeHome>복귀 갠트리 변경</MF_Drone_ChangeHome>
+  <MF_Drone_ChangeHome_Desc>이 프레임이 복귀할 다른 빈 갠트리를 선택합니다.</MF_Drone_ChangeHome_Desc>
+  <MF_Drone_ForgetHome>복귀 갠트리 지정 해제</MF_Drone_ForgetHome>
+  <MF_Drone_ForgetHome_Desc>이 갠트리를 {0} 전용으로 지정한 것을 해제합니다. 이후 {0}(은)는 복귀할 때 가장 가까운 빈 갠트리를 찾습니다.</MF_Drone_ForgetHome_Desc>
+  <MF_Drone_Config>복귀 조건</MF_Drone_Config>
+  <MF_Drone_Config_Desc>프레임이 스스로 복귀할 조건과 경계 범위를 설정합니다.</MF_Drone_Config_Desc>
+  <MF_Drone_Config_Reset>모드 설정 사용</MF_Drone_Config_Reset>
+  <MF_Drone_ReturnWarning>{0}(은)는 갠트리로 복귀해야 합니다. ({1})</MF_Drone_ReturnWarning>
+  <MF_Drone_Returning>{0}(이)가 갠트리로 복귀 중입니다. ({1})</MF_Drone_Returning>
+  <MF_Drone_NoHome>{0}(은)는 복귀할 갠트리가 없어 제자리에서 대기 중입니다.</MF_Drone_NoHome>
+  <MF_Drone_AlertDeployed>{0}(이)가 위협에 대응하기 위해 자율 출동했습니다.</MF_Drone_AlertDeployed>
+  <MF_DroneDisabledMessage>{0}(이)가 작동 불능 상태가 되었습니다. 프레임을 갠트리로 운반할 수 있습니다.</MF_DroneDisabledMessage>
+  <MF_BoardDrone>{0}에 탑승</MF_BoardDrone>
+  <MF_HandOverToAI>AI에 제어권 넘기기</MF_HandOverToAI>
+  <MF_HandOverToAI_Desc>이 자리에서 하차하고 AI에 주변 경계를 맡깁니다.</MF_HandOverToAI_Desc>
+  <MF_Settings_Tab_Unmanned>무인 프레임</MF_Settings_Tab_Unmanned>
+  <MF_Settings_Drone_Intro>무인 프레임의 기본 설정입니다. 각 프레임의 명령 버튼으로 개별 설정을 바꿀 수 있습니다. 소집 중인 프레임은 자동 복귀 조건을 충족해도 경고만 표시합니다.</MF_Settings_Drone_Intro>
+  <MF_Settings_DroneReturnStructure>내구도가 {0} 미만이면 복귀</MF_Settings_DroneReturnStructure>
+  <MF_Settings_DroneReturnStructure_Desc>0%로 설정하면 프레임이 손상되어도 그 이유만으로는 복귀하지 않습니다.</MF_Settings_DroneReturnStructure_Desc>
+  <MF_Settings_DroneReturnFuel>연료가 {0} 미만이면 복귀</MF_Settings_DroneReturnFuel>
+  <MF_Settings_DroneReturnFuel_Desc>연료전지 모듈이 장착된 프레임에만 적용됩니다.</MF_Settings_DroneReturnFuel_Desc>
+  <MF_Settings_DroneReturnAmmo>탄약이 떨어지면 복귀</MF_Settings_DroneReturnAmmo>
+  <MF_Settings_DroneReturnAmmo_Desc>탄약을 사용하는 모든 무기 모듈의 탄약이 떨어지면 복귀합니다. 탄약이 필요 없는 원거리 무기가 있는 프레임에는 이 조건이 적용되지 않습니다.</MF_Settings_DroneReturnAmmo_Desc>
+  <MF_Settings_DroneGuardRadius>경계 반경: {0}칸</MF_Settings_DroneGuardRadius>
+  <MF_Settings_DroneGuardRadius_Desc>경계 임무 중인 프레임이 전투를 위해 지정 위치에서 벗어날 수 있는 최대 거리입니다.</MF_Settings_DroneGuardRadius_Desc>
+  <MF_Settings_DroneStandDown>위협이 끝나고 {0}시간 뒤 복귀</MF_Settings_DroneStandDown>
+  <MF_Settings_DroneStandDown_Desc>위협에 대응해 출동한 프레임이 마지막 위협이 사라진 뒤에도 현장에 머무는 시간입니다.</MF_Settings_DroneStandDown_Desc>
+</LanguageData>
