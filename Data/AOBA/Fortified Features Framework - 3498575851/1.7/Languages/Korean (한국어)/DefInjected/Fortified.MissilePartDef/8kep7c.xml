@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Original=image&#45;recognition seeker-->
+  <FFF_LightLoiter_Guidance_Imaging.label>영상 인식 탐색기</FFF_LightLoiter_Guidance_Imaging.label>
+  <!--Original=A compact camera seeker with onboard target recognition. It picks the most dangerous enemy creature in the open, then the largest, and ignores anyone under a roof. Once locked, it follows the target as it moves. If it finds no target it reports none, leaving a loiter flight control to hold and keep looking.-->
+  <FFF_LightLoiter_Guidance_Imaging.description>자체 표적 인식 기능을 갖춘 소형 카메라 탐색기입니다. 야외에 있는 적 생명체 중 가장 위험한 대상을 우선 포착하고, 그다음으로 신체 크기가 큰 대상을 고르며 지붕 아래에 있는 대상은 무시합니다. 표적을 포착하면 움직임을 따라 추적합니다. 표적을 찾지 못하면 미탐지로 보고하여, 선회 비행 제어 장치가 상공에 머물며 계속 탐색하도록 합니다.</FFF_LightLoiter_Guidance_Imaging.description>
+  <!--Original=loiter flight control-->
+  <FFF_Payload_Loiter.label>선회 비행 제어 장치</FFF_Payload_Loiter.label>
+  <!--Original=Flight&#45;control software and an extra fuel reserve for loitering munitions. If the seeker finds nothing on arrival, the drone loiters over the target for a while before falling back to inertial guidance, re&#45;running its seeker every few seconds. Only when the loiter time runs out does it dive on an inertial impact point.\n\nA loitering drone stays in the interception wave: terminal defenses can shoot it down the whole time it waits.-->
+  <FFF_Payload_Loiter.description>배회 탄약용 비행 제어 소프트웨어와 예비 연료입니다. 도착 시 탐색기가 표적을 찾지 못하면 관성 유도로 전환하기 전에 잠시 목표 상공을 선회 대기하며 수 초마다 탐색기를 다시 가동합니다. 선회 대기 시간이 모두 끝나야 관성 유도 탄착점으로 강하합니다.\n\n선회 대기 중인 드론은 요격 대상에 계속 남아 있으므로 대기하는 동안 종말 방어 체계에 격추될 수 있습니다.</FFF_Payload_Loiter.description>
+  <!--Original=light HE warhead-->
+  <FFF_Light_Warhead_HE.label>경량 고폭 탄두</FFF_Light_Warhead_HE.label>
+  <!--Original=A compact high&#45;explosive warhead sized for light missiles.-->
+  <FFF_Light_Warhead_HE.description>경량 미사일 규격에 맞춘 소형 고폭 탄두입니다.</FFF_Light_Warhead_HE.description>
+  <!--Original=heat&#45;signature seeker-->
+  <FFF_Light_Guidance_IR.label>열 신호 탐색기</FFF_Light_Guidance_IR.label>
+  <!--Original=A passive infrared seeker that homes on heat. It targets the hottest indoor room if it is at least 15°C warmer than outside, and falls on inertial guidance if there is no valid target.-->
+  <FFF_Light_Guidance_IR.description>열을 추적하는 수동 적외선 탐색기입니다. 실외보다 15°C 이상 따뜻한 방 가운데 온도가 가장 높은 곳을 표적으로 삼으며, 유효한 표적이 없으면 관성 유도로 전환합니다.</FFF_Light_Guidance_IR.description>
+</LanguageData>
