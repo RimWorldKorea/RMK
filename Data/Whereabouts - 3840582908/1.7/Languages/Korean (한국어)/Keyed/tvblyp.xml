@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Whereabouts_GizmoLabel>행방 추적</Whereabouts_GizmoLabel>
+  <Whereabouts_GizmoDesc>특정 인물의 위치를 파악합니다. 다른 세력에 문의하거나, 첩보 위성을 사용하거나, 위성으로 대상을 감시하게 할 수 있습니다.</Whereabouts_GizmoDesc>
+  <Whereabouts_NoPower>통신기에 전력이 공급되지 않았습니다.</Whereabouts_NoPower>
+  <Whereabouts_DialogTitle>행방 추적</Whereabouts_DialogTitle>
+  <Whereabouts_Search>검색:</Whereabouts_Search>
+  <Whereabouts_OnlyRelated>정착민과 혈연 관계인 인물만 표시</Whereabouts_OnlyRelated>
+  <Whereabouts_NoneFound>일치하는 인물이 없습니다.</Whereabouts_NoneFound>
+  <Whereabouts_SelectSomeone>왼쪽 목록에서 인물을 선택하세요.</Whereabouts_SelectSomeone>
+  <Whereabouts_RelationOf>{1}의 {0}</Whereabouts_RelationOf>
+  <Whereabouts_NoFaction>무소속</Whereabouts_NoFaction>
+  <Whereabouts_Leader>지도자</Whereabouts_Leader>
+  <Whereabouts_KidnappedBy>{0}에게 납치됨</Whereabouts_KidnappedBy>
+  <Whereabouts_TagSearching>수색 중</Whereabouts_TagSearching>
+  <Whereabouts_TagWatched>위성 감시 중</Whereabouts_TagWatched>
+  <Whereabouts_OwnerFaction>소속: {0} ({1})</Whereabouts_OwnerFaction>
+  <Whereabouts_OwnerHeld>{0}에게 잡혀 있음 ({1})</Whereabouts_OwnerHeld>
+  <Whereabouts_OwnerNone>무소속 - 아무도 이 인물의 행방을 모를 수도 있습니다.</Whereabouts_OwnerNone>
+  <Whereabouts_HowToFind>대상을 어떻게 찾으시겠습니까?</Whereabouts_HowToFind>
+  <Whereabouts_MethodAllies>동맹에 문의 (무료)</Whereabouts_MethodAllies>
+  <Whereabouts_MethodNeutrals>동맹, 중립 세력 순으로 문의 (중립 세력이 행방을 알 시 {0} 은)</Whereabouts_MethodNeutrals>
+  <Whereabouts_MethodSatellite>동맹, 중립 세력 순으로 문의 후 첩보 위성 사용 (위성 사용료 {0} 은)</Whereabouts_MethodSatellite>
+  <Whereabouts_MethodWatch>위성 감시: 대상이 구조를 필요로 하게 되면 알림 ({0} 은)</Whereabouts_MethodWatch>
+  <Whereabouts_MethodAlliesTip>동맹 세력에 무료로 행방을 물어봅니다. 아무도 모른다면 동맹들이 계속 주시하다가 목격하는 즉시 알려줍니다.</Whereabouts_MethodAlliesTip>
+  <Whereabouts_MethodNeutralsTip>동맹 세력에 먼저 무료로 물어봅니다. 동맹도 모른다면 중립 세력에도 수소문합니다. 물어보는 것은 무료이며, 중립 세력이 실제로 위치를 알고 있을 때만 비용을 냅니다. 찾으려는 인물이 중립 세력 소속이라면 그 세력은 무조건 위치를 알고 있습니다.\n\n그래도 단서가 없으면, 물어봤던 모든 세력이 계속 행방을 주시합니다. 나중에 중립 세력이 목격 정보를 알려줄 때도 똑같은 비용이 들며, 보고를 받을 때 지불합니다.\n\n중립 세력이 위치를 아는데 당장 낼 은이 부족하다면, 돈을 마련할 때까지 기다려 줍니다.</Whereabouts_MethodNeutralsTip>
+  <Whereabouts_MethodSatelliteTip>위와 마찬가지로 동맹과 중립 세력에 먼저 수소문합니다. 아무도 모를 경우 첩보 위성 배열을 가동해 찾아냅니다.\n\n해당 인물이 지금 어디 있는지 100% 확실하게 찾아낼 수 있습니다. 비용은 정보를 준 곳 몫으로 한 번만 냅니다. 동맹이 알았으면 무료, 중립 세력이 알았으면 중립 비용, 위성을 썼으면 위성 비용만 내면 되며 중복으로 내지 않습니다.\n\n단, 탐색을 시작하려면 가장 비싼 경우를 감당할 만큼의 은을 미리 가지고 있어야 합니다.</Whereabouts_MethodSatelliteTip>
+  <Whereabouts_MethodWatchTip>당장 어디 있는지는 알려주지 않습니다. 대신 위성이 대상을 무기한 감시하면서, 주기적으로 해당 인물을 구출할 수 있는 임무를 보내옵니다. 구출에 성공하면 우리 정착지에 합류합니다.</Whereabouts_MethodWatchTip>
+  <Whereabouts_ConfirmAllies>동맹에 문의</Whereabouts_ConfirmAllies>
+  <Whereabouts_ConfirmNeutrals>동맹과 중립 세력에 문의</Whereabouts_ConfirmNeutrals>
+  <Whereabouts_ConfirmSatellite>즉시 행방 파악</Whereabouts_ConfirmSatellite>
+  <Whereabouts_ConfirmWatch>위성 감시 시작 ({0} 은)</Whereabouts_ConfirmWatch>
+  <Whereabouts_UpTo>(최대 {0} 은)</Whereabouts_UpTo>
+  <Whereabouts_AlreadySearching>이미 이 인물의 행방을 추적 중입니다. 진행 중인 수색을 먼저 중단하세요.</Whereabouts_AlreadySearching>
+  <Whereabouts_AlreadyWatched>이미 위성으로 감시 중입니다.</Whereabouts_AlreadyWatched>
+  <Whereabouts_NoAllies>문의 가능한 동맹이 없습니다.</Whereabouts_NoAllies>
+  <Whereabouts_NoContacts>문의 가능한 동맹 또는 중립 세력이 없습니다.</Whereabouts_NoContacts>
+  <Whereabouts_WatchHumanlikeOnly>인간 외 대상은 감시할 수 없습니다.</Whereabouts_WatchHumanlikeOnly>
+  <Whereabouts_NotEnoughSilver>무역 송신기 근처에 {0} 은이 있어야 합니다.</Whereabouts_NotEnoughSilver>
+  <Whereabouts_BD_OwnerHostile>{0}(은)는 이 인물의 위치를 알고 있지만, 적대 관계이기에 알려주지 않을 것입니다.</Whereabouts_BD_OwnerHostile>
+  <Whereabouts_BD_OwnerUnreachable>{0}(은)는 이 인물의 위치를 알고 있지만, 현재 연락이 닿지 않습니다.</Whereabouts_BD_OwnerUnreachable>
+  <Whereabouts_BD_OwnerNeutralSkipped>{0}(은)는 이 인물의 위치를 알고 있지만 중립 관계입니다. 중립 세력에 문의하는 것을 선택하면 {1} 은을 받고 알려줄 것입니다.</Whereabouts_BD_OwnerNeutralSkipped>
+  <Whereabouts_BD_PerFactionWorld>이외 세력의 경우 문의하는 곳마다 각각 {0}의 확률로 위치를 알고 있습니다. (전체 확률 {1}를 동맹 및 중립 세력 {2}곳에 균등 배분)</Whereabouts_BD_PerFactionWorld>
+  <Whereabouts_BD_Header>판정 순서 (가장 먼저 위치를 아는 세력이 나오면 중단):</Whereabouts_BD_Header>
+  <Whereabouts_BD_Step>{0}. {1}: {2}</Whereabouts_BD_Step>
+  <Whereabouts_BD_TierFree>동맹 (무료):</Whereabouts_BD_TierFree>
+  <Whereabouts_BD_TierNeutral>중립 세력 (이 중 하나가 행방을 알 시 {0} 은):</Whereabouts_BD_TierNeutral>
+  <Whereabouts_BD_TierSatellite>감시 위성 배열 ({0} 은):</Whereabouts_BD_TierSatellite>
+  <Whereabouts_BD_IfStillUnknown>그럼에도 행방을 찾지 못했을 경우 ({0} 확률):</Whereabouts_BD_IfStillUnknown>
+  <Whereabouts_BD_NoRolls>문의 가능한 세력 중 현재 대상의 행방을 확실하게 알고 있는 세력이 없습니다.</Whereabouts_BD_NoRolls>
+  <Whereabouts_BD_LocatedNow>즉시 행방을 찾을 확률: {0}</Whereabouts_BD_LocatedNow>
+  <Whereabouts_BD_Sightings>찾지 못할 경우, {0}개 세력이 계속 행방을 주시합니다. 세력당 {1}/일 확률로 목격 정보를 제보합니다. (총합 {2}/일, 평균 약 {3}일 소요) 이 요청은 언제든 비용 없이 철회할 수 있습니다.</Whereabouts_BD_Sightings>
+  <Whereabouts_BD_SightingFee>중립 세력이 목격 정보를 제보할 때는 {0} 은의 비용이 들며, 보고를 받는 시점에 지불합니다.</Whereabouts_BD_SightingFee>
+  <Whereabouts_BD_NoSightings>찾지 못할 경우, 행방을 주시해 줄 세력이 아무도 남지 않게 됩니다.</Whereabouts_BD_NoSightings>
+  <Whereabouts_BD_OutcomeHeader>현재 가능한 결과:</Whereabouts_BD_OutcomeHeader>
+  <Whereabouts_BD_OutcomeLine>{0}: {1}</Whereabouts_BD_OutcomeLine>
+  <Whereabouts_BD_FoundFree>대상 발견 (무료)</Whereabouts_BD_FoundFree>
+  <Whereabouts_BD_FoundFee>대상 발견 (은 {0})</Whereabouts_BD_FoundFee>
+  <Whereabouts_BD_NotFound>발견하지 못함 (비용 없음)</Whereabouts_BD_NotFound>
+  <Whereabouts_BD_PayLater>중립 세력이 위치를 아는데 당장 낼 은이 부족하다면, 무역 송신기 근처에 은을 마련할 때까지 기다려 줄 것입니다.</Whereabouts_BD_PayLater>
+  <Whereabouts_BD_Watch>첩보 위성이 {0}의 행방을 무기한으로 감시합니다. 평균적으로 {1}일마다 한 번, {0}에게 위험이 닥칠 때 구출 임무가 발생합니다. 이 경우 대상은 세계 지도의 특정 장소에 고립되어 부상을 입은 상태로 발견되며, 구출해 주면 정착지에 합류합니다.</Whereabouts_BD_Watch>
+  <Whereabouts_BD_WatchEnds>구출 기회를 놓치거나 대상을 두고 떠나더라도 감시는 계속되며, 나중에 새로운 기회가 다시 찾아옵니다. 감시는 {0}(이)가 합류하거나 사망할 때까지 이어지며, 이 창에서 언제든 중단할 수 있습니다.</Whereabouts_BD_WatchEnds>
+  <Whereabouts_BD_WatchNotLocate>인물이 지금 당장 어디 있는지는 알려주지 않습니다. 현재 위치를 찾으려면 다른 선택지를 이용하세요.</Whereabouts_BD_WatchNotLocate>
+  <Whereabouts_BD_WatchCost>비용: 은 {0} (1회 지불, 취소 시 환불 불가)</Whereabouts_BD_WatchCost>
+  <Whereabouts_BD_Placement>발견할 경우 {0}의 상태: {1}.</Whereabouts_BD_Placement>
+  <Whereabouts_BD_OddsBase>{0} {1} 정착지에 있음</Whereabouts_BD_OddsBase>
+  <Whereabouts_BD_OddsOutpost>{0} {1} 전초기지에 있음</Whereabouts_BD_OddsOutpost>
+  <Whereabouts_BD_OddsAlone>{0} 새로운 지역에 홀로 있음</Whereabouts_BD_OddsAlone>
+  <Whereabouts_BD_OddsStranded>{0} 고립되어 쓰러져 있음</Whereabouts_BD_OddsStranded>
+  <Whereabouts_BD_LeaderInBase>{0}(은)는 {1}의 지도자로서 해당 세력의 정착지 중 하나에 있을 것입니다.</Whereabouts_BD_LeaderInBase>
+  <Whereabouts_BD_StrandedExtras>고립되어 있을 경우: {0} 확률로 같은 세력의 구성원들과 함께 있음, {1} 확률로 대상을 다치게 한 원흉이 근처에 있음.</Whereabouts_BD_StrandedExtras>
+  <Whereabouts_BD_BaseHostile>이 세력의 정착지는 적대적입니다. 그곳에 가 이 인물을 만나려면 공격을 감행해야 합니다.</Whereabouts_BD_BaseHostile>
+  <Whereabouts_BD_BaseVisit>이 세력의 정착지는 적대적이지 않습니다. 상단을 보내 평화적으로 진입할 수 있습니다.</Whereabouts_BD_BaseVisit>
+  <Whereabouts_BD_BaseNoVisit>이 세력의 정착지는 적대적이지 않으나, 평화적 방문이 비활성화되어 있습니다. 이 인물을 만나려면 공격을 감행해야 합니다.</Whereabouts_BD_BaseNoVisit>
+  <Whereabouts_SrcOwnAlly>{0} (해당 인물의 소속, 동맹)</Whereabouts_SrcOwnAlly>
+  <Whereabouts_SrcOwnNeutral>{0} (해당 인물의 소속, 중립)</Whereabouts_SrcOwnNeutral>
+  <Whereabouts_SrcAlly>{0} (동맹)</Whereabouts_SrcAlly>
+  <Whereabouts_SrcNeutral>{0} (중립)</Whereabouts_SrcNeutral>
+  <Whereabouts_SrcSatellite>감시 위성 배열</Whereabouts_SrcSatellite>
+  <Whereabouts_SrcSighting>{0}의 목격 제보</Whereabouts_SrcSighting>
+  <Whereabouts_SrcWatch>위성 감시</Whereabouts_SrcWatch>
+  <Whereabouts_ResultFound>{1}(이)가 {0}의 위치를 파악했습니다. 세계 지도에 위치가 표시되었습니다.</Whereabouts_ResultFound>
+  <Whereabouts_ResultPending>{1}(은)는 {0}의 위치를 알고 있습니다. 무역 송신기 근처에 {2} 은을 준비하면 정보를 알려줄 것입니다.</Whereabouts_ResultPending>
+  <Whereabouts_ResultSightings>{0}의 위치를 아는 세력이 없습니다. {1}개 세력이 목격 정보를 제보해 줄 것입니다. (총합 {2}/일)</Whereabouts_ResultSightings>
+  <Whereabouts_ResultWatch>이제 위성이 {0}의 행방을 감시합니다. 약 {1}일마다 한 번씩 구출 기회가 찾아올 것입니다.</Whereabouts_ResultWatch>
+  <Whereabouts_ResultPaid>{0} 은을 지불했습니다.</Whereabouts_ResultPaid>
+  <Whereabouts_PaidTo>정보 제공의 대가로 {0} 은을 {1}에 지불했습니다.</Whereabouts_PaidTo>
+  <Whereabouts_StatusSearching>{0}개의 세력으로부터 목격 제보 받는 중 ({1}/일)</Whereabouts_StatusSearching>
+  <Whereabouts_StatusPending>{0}(이)가 행방을 알고 있음: {1} 은을 준비할 때까지 기다려 주는 중</Whereabouts_StatusPending>
+  <Whereabouts_StatusLocated>{0}에 의해 발견: 세계 지도에 위치 표시됨</Whereabouts_StatusLocated>
+  <Whereabouts_StatusAtBase>{0}에 의해 발견: {1}에 있음</Whereabouts_StatusAtBase>
+  <Whereabouts_StatusWatching>위성 감시 중</Whereabouts_StatusWatching>
+  <Whereabouts_StatusWatchRescue>위성 감시: 세계 지도에 구출 장소 있음</Whereabouts_StatusWatchRescue>
+  <Whereabouts_Retract>요청 철회</Whereabouts_Retract>
+  <Whereabouts_AbandonLead>수색 포기</Whereabouts_AbandonLead>
+  <Whereabouts_CancelWatch>감시 중단</Whereabouts_CancelWatch>
+  <Whereabouts_CantCancelVisited>이미 그곳에 와 있습니다.</Whereabouts_CantCancelVisited>
+  <Whereabouts_Retracted>{0}의 행방에 대한 제보 요청을 철회했습니다.</Whereabouts_Retracted>
+  <Whereabouts_Abandoned>{0}의 행방 추적을 중단했습니다.</Whereabouts_Abandoned>
+  <Whereabouts_WatchCancelled>{0}(을)를 위성으로 감시하는 것을 중단했습니다.</Whereabouts_WatchCancelled>
+  <Whereabouts_QuestName>행방 추적: {0}</Whereabouts_QuestName>
+  <Whereabouts_QuestDesc>현재 {0}의 행방을 추적 중입니다.</Whereabouts_QuestDesc>
+  <Whereabouts_QuestLocated>{0}에 의해 발견되었습니다.</Whereabouts_QuestLocated>
+  <Whereabouts_WatchQuestName>위성 감시: {0}</Whereabouts_WatchQuestName>
+  <Whereabouts_WatchQuestDesc>첩보 위성들이 {0}(을)를 감시 중입니다. 약 {1}일마다 해당 인물을 구출할 수 있는 기회가 주어집니다. 감시는 대상이 합류하거나 사망할 때까지 계속됩니다.</Whereabouts_WatchQuestDesc>
+  <Whereabouts_SiteLabel>{0}의 행방</Whereabouts_SiteLabel>
+  <Whereabouts_RescueSiteLabel>{0} 구출</Whereabouts_RescueSiteLabel>
+  <Whereabouts_LetterLabel>발견: {0}</Whereabouts_LetterLabel>
+  <Whereabouts_LetterText>{0}의 위치를 파악했습니다.\n\n정보 제공: {1}</Whereabouts_LetterText>
+  <Whereabouts_LetterGuarded>\n\n현재 {0} 세력의 전초기지에 있으며, 해당 세력이 기지를 방어하고 있습니다.</Whereabouts_LetterGuarded>
+  <Whereabouts_LetterOutpostFriendly>\n\n현재 {0}의 전초기지에 있습니다. 싸우지 않고 걸어 들어갈 수 있지만, 기지나 인원에게 피해를 주면 즉시 적대 관계로 돌아섭니다. 물건을 훔쳐도 마찬가지입니다. 단, 동맹 세력(손님에게 너그러움 설정을 켰을 경우 중립 세력도 포함)은 적대화되지 않고 우호도만 떨어집니다.</Whereabouts_LetterOutpostFriendly>
+  <Whereabouts_LetterStranded>\n\n현재 고립된 채 심하게 다친 상태입니다. 구출해 주면 정착지에 합류합니다.</Whereabouts_LetterStranded>
+  <Whereabouts_LetterStrandedHostile>\n\n고립된 채 심하게 다쳤지만, 그래도 적대 관계인 인물입니다. 구출해도 합류하지 않지만 포로로 수감할 수는 있습니다.</Whereabouts_LetterStrandedHostile>
+  <Whereabouts_LetterCompanions>\n\n일행 {0}명도 그곳에 함께 있습니다.</Whereabouts_LetterCompanions>
+  <Whereabouts_LetterThreat>\n\n그를 다치게 만든 원흉이 아직 근처에 있을 수도 있습니다.</Whereabouts_LetterThreat>
+  <Whereabouts_LetterHeld>\n\n현재 붙잡혀 있는 상태입니다.</Whereabouts_LetterHeld>
+  <Whereabouts_LetterBase>\n\n현재 {1}의 정착지인 {0}에 머물고 있습니다.</Whereabouts_LetterBase>
+  <Whereabouts_LetterBaseHostile>\n\n적대 세력의 정착지입니다. 만나려면 정착지를 공격해야 합니다.</Whereabouts_LetterBaseHostile>
+  <Whereabouts_LetterBaseVisit>\n\n적대적이지 않은 세력의 정착지입니다. 상단을 보내 '평화적 진입'을 선택하면 싸우지 않고 안에서 대상을 만날 수 있습니다.</Whereabouts_LetterBaseVisit>
+  <Whereabouts_LetterBaseNoVisit>\n\n적대 세력의 정착지는 아니지만, 평화적 진입이 비활성화되어 있습니다. 정착지를 공격하는 방법 외에는 만날 수 없습니다.</Whereabouts_LetterBaseNoVisit>
+  <Whereabouts_LetterExpires>\n\n이 장소는 {0}일 뒤에 사라집니다.</Whereabouts_LetterExpires>
+  <Whereabouts_LetterBaseExpires>\n\n대상은 약 {0}일 뒤에 다른 곳으로 이동할 예정입니다.</Whereabouts_LetterBaseExpires>
+  <Whereabouts_RescueLetterLabel>구출: {0}</Whereabouts_RescueLetterLabel>
+  <Whereabouts_RescueLetterText>첩보 위성이 위험에 처한 {0}(을)를 포착했습니다. 현재 고립된 채 심하게 다친 상태입니다. 구출해 주면 정착지에 합류합니다.\n\n이번 기회를 놓치더라도 위성 감시는 계속됩니다.</Whereabouts_RescueLetterText>
+  <Whereabouts_PendingLetterLabel>정보 입수 가능: {0}</Whereabouts_PendingLetterLabel>
+  <Whereabouts_PendingLetterText>{0} 세력이 {1}의 위치를 알고 있으며, {2} 은을 지불하면 알려주겠다고 합니다.\n\n지금은 무역 송신기 근처에 그만큼의 은이 없습니다. 상대는 은이 마련될 때까지 기다려 주며, 정보는 은이 준비되는 즉시 자동으로 구매됩니다.\n\n더 이상 이 정보를 원하지 않는다면 통신기에서 요청을 철회하세요.</Whereabouts_PendingLetterText>
+  <Whereabouts_ApproachVisit>{0} 방문</Whereabouts_ApproachVisit>
+  <Whereabouts_ApproachingVisit>{0} 방문 중</Whereabouts_ApproachingVisit>
+  <Whereabouts_VisitSettlement>{0} 평화적 진입</Whereabouts_VisitSettlement>
+  <Whereabouts_VisitingSettlement>{0} 진입 중</Whereabouts_VisitingSettlement>
+  <Whereabouts_PeacefulLabel>평화적 방문</Whereabouts_PeacefulLabel>
+  <Whereabouts_PeacefulText>이곳에서 정착민들은 {0}의 손님 대우를 받습니다.\n\n건물이나 인원에게 피해를 주지 않고 물건을 훔치지만 않으면, 상대와 포탑 모두 공격하지 않습니다. 이 규칙 중 하나라도 어기면 즉시 적대 관계로 돌아섭니다.</Whereabouts_PeacefulText>
+  <Whereabouts_PeacefulTextTolerant>이곳에서 정착민들은 {0}의 손님 대우를 받습니다.\n\n건물이나 인원에게 피해를 주지 않는 한, 상대와 포탑 모두 공격하지 않습니다. 공격하면 즉시 적대 관계로 돌아섭니다.\n\n물건을 챙기는 것까지는 눈감아 주지만, 은 {1} 가치만큼 집어 갈 때마다 우호도가 1씩 떨어집니다.</Whereabouts_PeacefulTextTolerant>
+  <Whereabouts_ProvokedAttack>{0}의 거점에서 이들을 공격해 적대 관계가 되었습니다.</Whereabouts_ProvokedAttack>
+  <Whereabouts_ProvokedTheft>{0}의 물건을 가져간 것이 발각되어 적대 관계가 되었습니다.</Whereabouts_ProvokedTheft>
+  <Whereabouts_TrailCold>{0}의 흔적이 끊겼습니다.</Whereabouts_TrailCold>
+  <Whereabouts_SiteExpired>{0}에 대한 목격 정보가 오래되어 쓸모없어졌습니다.</Whereabouts_SiteExpired>
+  <Whereabouts_LeadExpired>{0}(이)가 목격되었던 정착지를 떠났습니다.</Whereabouts_LeadExpired>
+  <Whereabouts_BaseGone>{0}(이)가 머물던 정착지가 사라졌습니다. 단서가 끊겼습니다.</Whereabouts_BaseGone>
+  <Whereabouts_RescueMissed>{0}(을)를 구출할 기회가 지나갔습니다. 위성 감시는 계속됩니다.</Whereabouts_RescueMissed>
+  <Whereabouts_NoTile>{0}(이)가 머물 만한 적절한 위치를 찾지 못했습니다.</Whereabouts_NoTile>
+  <Whereabouts_NotHere>{0}(은)는 더 이상 이곳에 없습니다.</Whereabouts_NotHere>
+  <Whereabouts_WatchJoined>{0}(이)가 정착지에 합류했습니다. 위성 감시가 종료됩니다.</Whereabouts_WatchJoined>
+  <Whereabouts_WatchLost>{0}(이)가 세상을 떠났습니다. 위성 감시가 종료됩니다.</Whereabouts_WatchLost>
+  <Whereabouts_PendingWithdrawn>{0}(이)가 더 이상 {1}의 위치를 알려주려 하지 않습니다. 수색은 계속됩니다.</Whereabouts_PendingWithdrawn>
+  <Whereabouts_S_HeaderCosts>비용 (문의가 아니라 정보 제공 시 지출)</Whereabouts_S_HeaderCosts>
+  <Whereabouts_S_NeutralFee>중립 세력의 정보: {0} 은</Whereabouts_S_NeutralFee>
+  <Whereabouts_S_SatelliteFee>첩보 위성 배열: {0} 은</Whereabouts_S_SatelliteFee>
+  <Whereabouts_S_WatchFee>위성 감시: {0} 은</Whereabouts_S_WatchFee>
+  <Whereabouts_S_HeaderRolls>확률</Whereabouts_S_HeaderRolls>
+  <Whereabouts_S_KnowPoolWorld>위치를 아는 세력이 있을 확률: {0} (모든 동맹 및 중립 세력에 균등 배분)</Whereabouts_S_KnowPoolWorld>
+  <Whereabouts_S_DailyFraction>일일 목격 제보 확률: 각 세력이 위치를 알 확률의 {0}</Whereabouts_S_DailyFraction>
+  <Whereabouts_S_WatchMtb>위성 감시: 약 {0}일마다 구출 기회 발생</Whereabouts_S_WatchMtb>
+  <Whereabouts_S_HeaderPlacement>위치 배치</Whereabouts_S_HeaderPlacement>
+  <Whereabouts_S_BaseChance>소속 세력의 정착지에 있을 확률: {0}</Whereabouts_S_BaseChance>
+  <Whereabouts_S_Leaders>세력 지도자는 항상 정착지에 머무름</Whereabouts_S_Leaders>
+  <Whereabouts_S_LeadersTip>지도자의 소속 세력에 정착지가 하나라도 남아 있다면, 위치가 파악된 지도자는 항상 그 중 한 곳에 머무르며 고립되거나 전초기지에 있지 않습니다.</Whereabouts_S_LeadersTip>
+  <Whereabouts_S_StrandedRest>정착지에 없을 경우 고립 상태일 확률: {0}</Whereabouts_S_StrandedRest>
+  <Whereabouts_S_OddsPreview>최종: 정착지 {0}, 전초기지 {1}, 고립 상태 {2}</Whereabouts_S_OddsPreview>
+  <Whereabouts_S_Outposts>고립되지 않은 인물은 소속 세력의 전초기지에 위치</Whereabouts_S_Outposts>
+  <Whereabouts_S_OutpostsTip>고립 상태가 아니면서 정착지에도 없는 인물은 소속 세력(또는 포로로 잡힌 경우 납치 세력)의 전초기지에 머무릅니다. 적대적인 전초기지는 전투로 뚫어야 하지만, 우호적인 전초기지는 걸어 들어갈 수 있습니다. 기지는 건물이나 인원에게 피해를 주거나 물건을 가져가지 않는 한 적대하지 않습니다. (동맹 세력과 손님에게 너그러움 설정을 켰을 경우의 중립 세력은 물건을 챙겨도 우호도만 떨어집니다.) 이 옵션을 끄면 해당 인물은 혼자 있게 됩니다.</Whereabouts_S_OutpostsTip>
+  <Whereabouts_S_Threat>전초기지 및 위협 규모: 기본값의 {0}</Whereabouts_S_Threat>
+  <Whereabouts_S_HeaderStranded>고립된 인물</Whereabouts_S_HeaderStranded>
+  <Whereabouts_S_Companions>같은 세력 일행이 함께 있을 확률: {0}</Whereabouts_S_Companions>
+  <Whereabouts_S_MaxCompanions>최대 추가 인원: {0}명</Whereabouts_S_MaxCompanions>
+  <Whereabouts_S_StrandedThreat>공격했던 원흉이 근처에 남아 있을 확률: {0}</Whereabouts_S_StrandedThreat>
+  <Whereabouts_S_HeaderSites>세계 지도 장소</Whereabouts_S_HeaderSites>
+  <Whereabouts_S_Expiry>장소 유지 기간: {0}일 (0 = 무기한)</Whereabouts_S_Expiry>
+  <Whereabouts_S_MinDist>최소 거리: {0} 타일</Whereabouts_S_MinDist>
+  <Whereabouts_S_MaxDist>최대 거리: {0} 타일</Whereabouts_S_MaxDist>
+  <Whereabouts_S_PeacefulVisits>상단이 우호적 정착지 평화적으로 진입 가능</Whereabouts_S_PeacefulVisits>
+  <Whereabouts_S_PeacefulVisitsTip>적대적이지 않은 정착지의 상단 메뉴에 평화적 진입 선택지를 추가합니다. 기지는 공격할 때와 동일하게 생성되지만, 건물이나 인원에게 피해를 주거나 물건을 가져가지 않는 한 주민과 포탑이 우호적으로 대합니다. (동맹 세력과 손님에게 너그러움 설정을 켰을 경우의 중립 세력은 물건을 챙겨도 우호도만 떨어집니다.) 찾으려는 인물이 그곳에 머물고 있다면 내부에서 만날 수 있습니다.</Whereabouts_S_PeacefulVisitsTip>
+  <Whereabouts_S_GraciousHosts>손님에게 너그러움</Whereabouts_S_GraciousHosts>
+  <Whereabouts_S_GraciousHostsTip>정착지나 전초기지를 방문했을 때, 물건을 가져가더라도 동맹 세력은 적대화되지 않고 은 {0} 가치당 우호도가 1씩 떨어집니다. 이 옵션을 켜면 중립 세력도 똑같이 반응하며, 끄면 물건에 손을 대는 즉시 적대 관계로 돌아섭니다.\n\n건물이나 인원에게 피해를 주면 어떤 세력이든 즉시 적대화됩니다. 또한 우호도가 일정 수준 이하로 떨어지면 기존 규칙대로 적대 관계가 됩니다.</Whereabouts_S_GraciousHostsTip>
+  <Whereabouts_S_Animals>동물 및 기타 비인간 존재 선택 가능</Whereabouts_S_Animals>
+  <Whereabouts_BD_PerFaction>이외 세력의 경우 문의하는 곳마다 각각 {0}의 확률로 위치를 알고 있습니다. (전체 확률 {1}를 동맹 및 중립 세력 {2}곳에 균등 배분)</Whereabouts_BD_PerFaction>
+  <Whereabouts_S_KnowPool>위치를 아는 세력이 있을 확률: {0} (모든 동맹 및 중립 세력에 균등 배분)</Whereabouts_S_KnowPool>
+  <Whereabouts_S_SilverPerGoodwill>손님에게 너그러울 경우 은 {0}당 우호도 1 감소</Whereabouts_S_SilverPerGoodwill>
+</LanguageData>
