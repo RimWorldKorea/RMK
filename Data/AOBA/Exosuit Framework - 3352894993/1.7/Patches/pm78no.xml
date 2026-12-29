@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left fist-->
+          <xpath>/Defs/ThingDef[defName="MF_ExosuitDrone"]/tools/left_fist/label</xpath>
+          <value>
+            <label>왼쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=fist-->
+          <xpath>/Defs/ThingDef[defName="MF_ExosuitDrone"]/tools/left_fist/labelNoLocation</xpath>
+          <value>
+            <labelNoLocation>주먹</labelNoLocation>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="MF_ExosuitDrone"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=fist-->
+          <xpath>/Defs/ThingDef[defName="MF_ExosuitDrone"]/tools/right_fist/labelNoLocation</xpath>
+          <value>
+            <labelNoLocation>주먹</labelNoLocation>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

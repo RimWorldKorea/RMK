@@ -1,27 +1,97 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <FFF_RepairSelf.reportString>TargetA 수리 중</FFF_RepairSelf.reportString>
-  <FFF_MechLeave.reportString>떠나는 중</FFF_MechLeave.reportString>
-  <FFF_EnterBunkerFacility.reportString>시설 진입 중</FFF_EnterBunkerFacility.reportString>
-  <FFF_Modification.reportString>TargetA 개조 중</FFF_Modification.reportString>
-  <FFF_ModificationRemove.reportString>TargetA 개조 제거 중</FFF_ModificationRemove.reportString>
-  <FFF_EjectDeactivatedMech.reportString>메카노이드 비활성화 중</FFF_EjectDeactivatedMech.reportString>
-  <FFF_HackDeactivatedMech.reportString>메카노이드 해킹 중</FFF_HackDeactivatedMech.reportString>
-  <FFF_ResurrectMech.reportString>TargetA 재부팅 중</FFF_ResurrectMech.reportString>
-  <FFF_DoAutonomousBill.reportString>작업 중</FFF_DoAutonomousBill.reportString>
-  <FFF_FinishAutonomousBill.reportString>작업 중</FFF_FinishAutonomousBill.reportString>
-  <FFF_ReturnToDronePlatform.reportString>플랫폼으로 복귀 중</FFF_ReturnToDronePlatform.reportString>
+  <!--Original=controlling mech-->
   <FFF_HackMechCapsule.reportString>메카노이드 통제 중</FFF_HackMechCapsule.reportString>
+  <!--Original=disabling mech-->
   <FFF_EjectMechCapsule.reportString>메카노이드 비활성화 중</FFF_EjectMechCapsule.reportString>
-  <FFF_Replenish.reportString>보급 중</FFF_Replenish.reportString>
-  <FFF_PaintMech.reportString>메카노이드 도색 중</FFF_PaintMech.reportString>
-  <FFF_WaitForPainting.reportString>도색 대기 중</FFF_WaitForPainting.reportString>
-  <FFF_SwitchAmmo.reportString>탄약 전환 중</FFF_SwitchAmmo.reportString>
+  <!--Original=working.-->
+  <FFF_DoAutonomousBill.reportString>작업 중</FFF_DoAutonomousBill.reportString>
+  <!--Original=finishing production.-->
+  <FFF_FinishAutonomousBill.reportString>생산 마무리 중.</FFF_FinishAutonomousBill.reportString>
+  <!--Original=equipping TargetA.-->
   <FFF_EquipDeployable.reportString>TargetA 장비 중</FFF_EquipDeployable.reportString>
+  <!--Original=repairing TargetA.-->
+  <FFF_RepairSelf.reportString>TargetA 수리 중</FFF_RepairSelf.reportString>
+  <!--Original=leaving.-->
+  <FFF_MechLeave.reportString>떠나는 중</FFF_MechLeave.reportString>
+  <!--Original=entering facility-->
+  <FFF_EnterBunkerFacility.reportString>시설 진입 중</FFF_EnterBunkerFacility.reportString>
+  <!--Original=returning to platform-->
+  <FFF_ReturnToDronePlatform.reportString>플랫폼으로 복귀 중</FFF_ReturnToDronePlatform.reportString>
+  <!--Original=modifying TargetA.-->
+  <FFF_Modification.reportString>TargetA 개조 중</FFF_Modification.reportString>
+  <!--Original=removing modification from TargetA.-->
+  <FFF_ModificationRemove.reportString>TargetA 개조 제거 중</FFF_ModificationRemove.reportString>
+  <!--Original=disabling mech-->
+  <FFF_EjectDeactivatedMech.reportString>메카노이드 비활성화 중</FFF_EjectDeactivatedMech.reportString>
+  <!--Original=hacking mech-->
+  <FFF_HackDeactivatedMech.reportString>메카노이드 해킹 중</FFF_HackDeactivatedMech.reportString>
+  <!--Original=rebooting TargetA.-->
+  <FFF_ResurrectMech.reportString>TargetA 재부팅 중</FFF_ResurrectMech.reportString>
+  <!--Original=replenishing-->
+  <FFF_Replenish.reportString>보급 중</FFF_Replenish.reportString>
+  <!--Original=switching ammo.-->
+  <FFF_SwitchAmmo.reportString>탄약 전환 중</FFF_SwitchAmmo.reportString>
+  <!--Original=equipping turret-->
   <FFF_EquipTurret.reportString>포탑 장비 중</FFF_EquipTurret.reportString>
+  <!--Original=activating TargetA.-->
   <FFF_UseAccessKey.reportString>TargetA 활성화 중</FFF_UseAccessKey.reportString>
+  <!--Original=taking control of TargetA.-->
   <FFF_ControlMech_Overseer.reportString>TargetA 통제권 확보 중</FFF_ControlMech_Overseer.reportString>
+  <!--Original=repairing TargetA.-->
   <FFF_RepairMech_Overseer.reportString>TargetA 수리 중</FFF_RepairMech_Overseer.reportString>
-  <FFF_Recycle.reportString>TargetA 재활용 중</FFF_Recycle.reportString>
+  <!--Original=overriding the lockdown on TargetA.-->
   <FFF_LockdownOverride.reportString>TargetA의 봉쇄를 강제로 해제하는 중</FFF_LockdownOverride.reportString>
+  <!--Original=using TargetA.-->
+  <FFF_Use_AMO.reportString>TargetA 사용 중.</FFF_Use_AMO.reportString>
+  <!--Original=consuming TargetA.-->
+  <FFF_Ingest_AMO.reportString>TargetA 섭취 중.</FFF_Ingest_AMO.reportString>
+  <!--Original=hunting TargetA.-->
+  <FFF_PredatorHunt_AMO.reportString>TargetA 사냥 중.</FFF_PredatorHunt_AMO.reportString>
+  <!--Original=recycling TargetA.-->
+  <FFF_Recycle.reportString>TargetA 재활용 중</FFF_Recycle.reportString>
+  <!--Original=painting for mech.-->
+  <FFF_PaintMech.reportString>메카노이드 도색 중</FFF_PaintMech.reportString>
+  <!--Original=waiting for paint-->
+  <FFF_WaitForPainting.reportString>도색 대기 중</FFF_WaitForPainting.reportString>
+  <!--Original=painting TargetA.-->
+  <FFF_PaintItem.reportString>TargetA 도색 중.</FFF_PaintItem.reportString>
+  <!--Original=moving TargetA.-->
+  <FFF_RelocateBuilding.reportString>TargetA 이동 중.</FFF_RelocateBuilding.reportString>
+  <!--Original=putting TargetA away.-->
+  <FFF_ReturnTowCart.reportString>TargetA 정리 중.</FFF_ReturnTowCart.reportString>
+  <!--Original=arming TargetA.-->
+  <FFF_ArmAerocraft.reportString>TargetA에 무장 장착 중.</FFF_ArmAerocraft.reportString>
+  <!--Original=unloading TargetA.-->
+  <FFF_UnarmAerocraft.reportString>TargetA의 무장 탈착 중.</FFF_UnarmAerocraft.reportString>
+  <!--Original=repairing TargetA.-->
+  <FFF_RepairAerocraft.reportString>TargetA 수리 중</FFF_RepairAerocraft.reportString>
+  <!--Original=overhauling TargetA.-->
+  <FFF_OverhaulAerocraft.reportString>TargetA 정비 중.</FFF_OverhaulAerocraft.reportString>
+  <!--Original=assembling ballistic missile in TargetA.-->
+  <FFF_AssembleBallisticSilo.reportString>TargetA에서 탄도 미사일 조립 중.</FFF_AssembleBallisticSilo.reportString>
+  <!--Original=operating war room console.-->
+  <FFF_OperateWarRoom.reportString>작전실 콘솔 조작 중.</FFF_OperateWarRoom.reportString>
+  <!--Original=aiming a surface&#45;to&#45;air missile.-->
+  <FFF_FireManPortableSAM.reportString>지대공 미사일 조준 중.</FFF_FireManPortableSAM.reportString>
+  <!--Original=delivering parts to TargetA.-->
+  <FFF_DeliverMissileResource.reportString>TargetA에 부품 운반 중.</FFF_DeliverMissileResource.reportString>
+  <!--Original=assembling TargetA.-->
+  <FFF_AssembleMissile.reportString>TargetA 조립 중.</FFF_AssembleMissile.reportString>
+  <!--Original=loading missile into TargetA.-->
+  <FFF_LoadMissileLauncher.reportString>TargetA에 미사일 장전 중.</FFF_LoadMissileLauncher.reportString>
+  <!--Original=hauling a missile to TargetA.-->
+  <FFF_HaulMissileToRack.reportString>TargetA에 미사일 운반 중.</FFF_HaulMissileToRack.reportString>
+  <!--Original=unloading missile from TargetA.-->
+  <FFF_UnloadMissileRack.reportString>TargetA에서 미사일 꺼내는 중.</FFF_UnloadMissileRack.reportString>
+  <!--Original=operating missile launcher.-->
+  <FFF_ManMissileLauncher.reportString>미사일 발사대 조작 중.</FFF_ManMissileLauncher.reportString>
+  <!--Original=computing firing solutions at TargetA.-->
+  <FFF_ComputeFiringSolution.reportString>TargetA에서 사격 제원 계산 중.</FFF_ComputeFiringSolution.reportString>
+  <!--Original=removing platform.-->
+  <FFF_RemovePlatformJob.reportString>플랫폼 제거 중.</FFF_RemovePlatformJob.reportString>
+  <!--Original=building steel beam at TargetA.-->
+  <FFF_BuildPileBeam.reportString>TargetA에 강철 보 설치 중.</FFF_BuildPileBeam.reportString>
+  <!--Original=running the transfer launch procedure at TargetA.-->
+  <FFF_InitiateTransfer.reportString>TargetA에서 이송선 발진 절차 진행 중.</FFF_InitiateTransfer.reportString>
 </LanguageData>

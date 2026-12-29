@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Original=questDescription(retry==False)&#45;&gt;Our researchers have read the full set of occultech glyphs. The reading collapsed their quantum states and the glyphs are spent, but the cipher they held has resolved: a stele lies buried in a sealed vault at the marked location, still guarded by Legacy remnants.\n\n[vaultInstructions]-->
+  <!--Original=questDescription(retry==True)&#45;&gt;The resolved glyph cipher still holds. With the last stele lost, it points to the next one: another sealed vault under Legacy guard, at the marked location.\n\n[vaultInstructions]-->
+  <!--Original=vaultInstructions&#45;&gt;Clear the vault, claim the stele, uninstall it and bring it home. It weighs [steleMass] kg, so plan the transport. If we leave it behind, it will be lost with the site.-->
+  <DMS_SteleVault.questDescriptionRules.rulesStrings>
+    <li>questDescription(retry==False)-&gt;연구진이 봉인 기술 문양 한 세트를 모두 읽었습니다. 판독으로 양자 상태가 붕괴되어 문양은 소모되었지만, 담겨 있던 암호는 풀렸습니다. 표시된 위치의 봉인 보관고에 비석이 매장되어 있으며, 식민지의 잔재 세력이 아직도 지키고 있습니다.\n\n[vaultInstructions]</li>
+    <li>questDescription(retry==True)-&gt;해독한 문양 암호는 아직 유효합니다. 이전 비석을 잃은 뒤, 암호가 다음 비석을 가리킵니다. 표시된 위치의 또 다른 봉인 보관고에 있으며 식민지의 잔재 세력이 지키고 있습니다.\n\n[vaultInstructions]</li>
+    <li>vaultInstructions-&gt;보관고를 확보하고 비석의 소유권을 주장한 뒤 제거하여 정착지로 가져오십시오. 무게가 [steleMass] kg이므로 운송 계획을 세워야 합니다. 두고 떠나면 장소가 사라질 때 함께 잃게 됩니다.</li>
+  </DMS_SteleVault.questDescriptionRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--Original=arrivedLetterLabel&#45;&gt;Tribunal transport arrived-->
+  <!--Original=arrivedLetterLabel&#45;&gt;Orbital transport landed-->
+  <!--Original=arrivedLetterText&#45;&gt;The orbital transport requisitioned by [askerName] has landed. [defendantName] must board it to attend the [issuerFactionName] military tribunal. Hostilities are suspended while the proceedings hold.-->
+  <!--Original=acquitLetterLabel&#45;&gt;Acquitted: [defendantName]-->
+  <!--Original=acquitLetterLabel&#45;&gt;Verdict: not guilty-->
+  <!--Original=acquitLetterText&#45;&gt;Against expectations, [defendantName] mounted a compelling defense before the tribunal. The Navigation Hall of [issuerFactionName] has ruled the charges unfounded and ordered an immediate release, rank and record intact.\n\nThe officer corps was visibly impressed. [issuerFactionName] has extended formal recognition to us; our standing is now that of an ally. [defendantName] is being returned by drop pod.-->
+  <!--Original=acquitNoAllyLetterText&#45;&gt;Against expectations, [defendantName] mounted a compelling defense before the tribunal. The Navigation Hall of [issuerFactionName] has ruled the charges unfounded and ordered an immediate release, rank and record intact.\n\nThe incident is closed, but the sealed technology still in our hands keeps [issuerFactionName] at arm&apos;s length: relations return to neutral, and no further. [defendantName] is being returned by drop pod.-->
+  <!--Original=acquitDeviantLetterText&#45;&gt;Against expectations, [defendantName] mounted a compelling defense before the tribunal. The Navigation Hall of [issuerFactionName] has accepted the reasons behind the desertion and dismissed the charges, and the order to hunt [defendantName] down is withdrawn.\n\nThe fleet will go no further than that: relations return to neutral. [defendantName] is being returned by drop pod.-->
+  <!--Original=verdictLetterLabel&#45;&gt;Verdict: [defendantName]-->
+  <!--Original=verdictLetterLabel&#45;&gt;Sentence pronounced-->
+  <!--Original=verdictLetterText&#45;&gt;The Navigation Hall of [issuerFactionName] has pronounced sentence. In consideration of [defendantName]&apos;s cooperation, the punishment is set at the minimum: demotion from [oldTitle] to [newTitle], and [detentionDays] days of detention, effective immediately.\n\nThe fleet will cover room, board and medical care for the duration.-->
+  <!--Original=verdictLetterNoDemotionText&#45;&gt;The Navigation Hall of [issuerFactionName] has pronounced sentence. [defendantName] holds no rank on the fleet&apos;s rolls, so there is nothing to strip: the punishment is [detentionDays] days of detention, effective immediately.
+
+The fleet will cover room, board and medical care for the duration.-->
+  <!--Original=verdictLetterDeviantText&#45;&gt;The Navigation Hall of [issuerFactionName] has pronounced sentence. [defendantName] once stood on the fleet&apos;s rolls and walked away from them; there is no rank left to strip, only the desertion and the leak to answer for: [detentionDays] days of detention, effective immediately.\n\nThe fleet will cover room, board and medical care for the duration. When the sentence is served, the hunt for [defendantName] ends.-->
+  <!--Original=returnAllyLetterLabel&#45;&gt;[defendantName] returned: fleet&apos;s respect earned-->
+  <!--Original=returnAllyLetterText&#45;&gt;[defendantName] has served the sentence and been returned by drop pod.\n\nThroughout detention, [defendantName]&apos;s bearing and testimony left a strong impression on the [issuerFactionName] officer corps. The fleet has extended formal recognition to us: our standing with [issuerFactionName] is now that of an ally.-->
+  <!--Original=returnNeutralLetterLabel&#45;&gt;[defendantName] returned-->
+  <!--Original=returnNeutralLetterText&#45;&gt;[defendantName] has served the sentence and been returned by drop pod.\n\n[issuerFactionName] considers the incident formally closed. Relations remain neutral: the ceasefire holds, but no warmth came of it.-->
+  <!--Original=betrayLetterLabel&#45;&gt;Tribunal terms violated-->
+  <!--Original=betrayLetterText&#45;&gt;The court&#45;martial arrangement with [issuerFactionName] has collapsed. The military police command has declared the proceedings void, and [issuerFactionName] has resumed hostilities against us.-->
+  <!--Original=betrayHeldLetterText&#45;&gt;The court&#45;martial arrangement with [issuerFactionName] has collapsed. The military police command has declared the proceedings void, and [issuerFactionName] has resumed hostilities against us.\n\n[defendantName] was still in the fleet&apos;s hands when the truce broke. [issuerFactionName] will not be sending [defendantName] back.-->
+  <!--Original=betrayHeldHuntEndedLetterText&#45;&gt;The court&#45;martial arrangement with [issuerFactionName] has collapsed. The military police command has declared the proceedings void, and [issuerFactionName] has resumed hostilities against us.\n\n[defendantName] was still in the fleet&apos;s hands when the truce broke. [issuerFactionName] will not be sending [defendantName] back, and with [defendantName] in custody the fleet has called off the hunt. The hostility remains.-->
+  <!--Original=acquitDeviantKillOrderLetterText&#45;&gt;Against expectations, [defendantName] mounted a compelling defense before the tribunal. The Navigation Hall of [issuerFactionName] has accepted the reasons behind the desertion and dismissed the charges, and the order to hunt [defendantName] down is withdrawn.\n\nThe kill order over the occulted technology still stands, however. The truce ended with the case, and [issuerFactionName] is hostile to us again. [defendantName] is being returned by drop pod.-->
+  <!--Original=returnDeviantKillOrderLetterLabel&#45;&gt;[defendantName] returned: kill order stands-->
+  <!--Original=returnDeviantKillOrderLetterText&#45;&gt;[defendantName] has served the sentence and been returned by drop pod, and [issuerFactionName] has called off the hunt for [defendantName].\n\nThe kill order over the occulted technology still stands. The truce ended with the case, and [issuerFactionName] is hostile to us again. Lifting the kill order will take a separate court&#45;martial.-->
+  <DMS_CourtMartialLetters.rulePack.rulesStrings>
+    <li>arrivedLetterLabel-&gt;군사재판 수송선 도착</li>
+    <li>arrivedLetterLabel-&gt;궤도 수송선 착륙</li>
+    <li>arrivedLetterText-&gt;[askerName](이)가 요청한 궤도 수송선이 착륙했습니다. [defendantName](은)는 [issuerFactionName]의 군사재판에 출석하기 위해 수송선에 탑승해야 합니다. 재판이 진행되는 동안 적대 행위는 중단됩니다.</li>
+    <li>acquitLetterLabel-&gt;무죄 선고: [defendantName]</li>
+    <li>acquitLetterLabel-&gt;판결: 무죄</li>
+    <li>acquitLetterText-&gt;예상과 달리 [defendantName](이)가 법정에서 설득력 있게 변론했습니다. [issuerFactionName] 항법청은 혐의에 근거가 없다고 판결하고 계급과 복무 기록을 그대로 유지한 채 즉시 석방하라고 명령했습니다.\n\n장교단은 눈에 띄게 깊은 인상을 받았습니다. [issuerFactionName](은)는 우리를 공식적으로 인정했으며, 이제 우리와 동맹 관계입니다. [defendantName](은)는 낙하 포드로 귀환하고 있습니다.</li>
+    <li>acquitNoAllyLetterText-&gt;예상과 달리 [defendantName](이)가 법정에서 설득력 있게 변론했습니다. [issuerFactionName] 항법청은 혐의에 근거가 없다고 판결하고 계급과 복무 기록을 그대로 유지한 채 즉시 석방하라고 명령했습니다.\n\n사건은 종결되었지만, 우리가 여전히 봉인 기술을 보유하고 있어 [issuerFactionName](은)는 거리를 두고 있습니다. 관계는 중립으로 돌아가며, 그 이상은 개선되지 않습니다. [defendantName](은)는 낙하 포드로 귀환하고 있습니다.</li>
+    <li>acquitDeviantLetterText-&gt;예상과 달리 [defendantName](은)는 법정에서 설득력 있게 변론했습니다. [issuerFactionName] 항법청은 탈영한 사유를 인정하고 혐의를 기각했으며, [defendantName]에 대한 추적 명령을 철회했습니다.\n\n다만 함대는 그 이상의 호의를 베풀지 않으며, 관계는 중립으로 돌아갑니다. [defendantName](은)는 낙하 포드로 귀환 중입니다.</li>
+    <li>verdictLetterLabel-&gt;판결: [defendantName]</li>
+    <li>verdictLetterLabel-&gt;형 선고</li>
+    <li>verdictLetterText-&gt;[issuerFactionName] 항법청이 형을 선고했습니다. [defendantName]의 협조를 고려해 처벌은 최저 수준인 [oldTitle]에서 [newTitle](으)로의 강등과 [detentionDays]일 구금으로 정해졌으며, 즉시 집행됩니다.\n\n구금 기간 동안 숙식과 의료 비용은 함대가 부담합니다.</li>
+    <li>verdictLetterNoDemotionText-&gt;[issuerFactionName] 항법청이 형을 선고했습니다. [defendantName](은)는 함대 명부에 등록된 계급이 없으므로 박탈할 계급도 없습니다. 처벌은 [detentionDays]일 구금이며, 즉시 집행됩니다.
+
+구금 기간 동안 숙식과 의료 비용은 함대가 부담합니다.</li>
+    <li>verdictLetterDeviantText-&gt;[issuerFactionName] 항법청이 형을 선고했습니다. [defendantName](은)는 한때 함대 명부에 이름을 올렸으나 스스로 함대를 떠났습니다. 이제 박탈할 계급은 없으며, 탈영과 기밀 유출에 대한 책임만 남았습니다. 처벌은 [detentionDays]일 구금이며, 즉시 집행됩니다.\n\n구금 기간 동안 숙식과 의료 비용은 함대가 부담합니다. 형기를 마치면 [defendantName]에 대한 추적이 종료됩니다.</li>
+    <li>returnAllyLetterLabel-&gt;[defendantName] 귀환: 함대의 인정을 받음</li>
+    <li>returnAllyLetterText-&gt;[defendantName](이)가 형기를 마치고 낙하 포드로 귀환했습니다.\n\n구금 기간 내내 [defendantName]의 태도와 증언은 [issuerFactionName] 장교단에 깊은 인상을 남겼습니다. 함대는 우리를 공식적으로 인정했으며, 이제 [issuerFactionName](와)과 동맹 관계입니다.</li>
+    <li>returnNeutralLetterLabel-&gt;[defendantName] 귀환</li>
+    <li>returnNeutralLetterText-&gt;[defendantName](이)가 형기를 마치고 낙하 포드로 귀환했습니다.\n\n[issuerFactionName](은)는 사건이 공식적으로 종결된 것으로 간주합니다. 관계는 중립으로 유지됩니다. 휴전은 이어지지만 우호 관계로 발전하지는 못했습니다.</li>
+    <li>betrayLetterLabel-&gt;군법회의 합의 위반</li>
+    <li>betrayLetterText-&gt;[issuerFactionName](와)과의 군법회의 합의가 파기되었습니다. 헌병 사령부는 재판 절차를 무효로 선언했으며, [issuerFactionName](은)는 우리에 대한 적대 행위를 재개했습니다.</li>
+    <li>betrayHeldLetterText-&gt;[issuerFactionName](와)과의 군법회의 합의가 파기되었습니다. 헌병 사령부는 재판 절차를 무효로 선언했으며, [issuerFactionName](은)는 우리에 대한 적대 행위를 재개했습니다.\n\n휴전이 끝났을 때 [defendantName](은)는 여전히 함대에 억류되어 있었습니다. [issuerFactionName](은)는 [defendantName](을)를 돌려보내지 않을 것입니다.</li>
+    <li>betrayHeldHuntEndedLetterText-&gt;[issuerFactionName](와)과의 군법회의 합의가 파기되었습니다. 헌병 사령부는 재판 절차를 무효로 선언했으며, [issuerFactionName](은)는 우리에 대한 적대 행위를 재개했습니다.\n\n휴전이 끝났을 때 [defendantName](은)는 여전히 함대에 억류되어 있었습니다. [issuerFactionName](은)는 [defendantName](을)를 돌려보내지 않을 것이며, [defendantName]의 신병을 확보했으므로 추적을 중단했습니다. 적대 관계는 계속됩니다.</li>
+    <li>acquitDeviantKillOrderLetterText-&gt;예상과 달리 [defendantName](은)는 법정에서 설득력 있게 변론했습니다. [issuerFactionName] 항법청은 탈영한 사유를 인정하고 혐의를 기각했으며, [defendantName]에 대한 추적 명령을 철회했습니다.\n\n하지만 극비 기술로 인한 말살 명령은 여전히 유효합니다. 사건이 종결되면서 휴전도 끝났고, [issuerFactionName](은)는 다시 우리와 적대하게 되었습니다. [defendantName](은)는 낙하 포드로 귀환 중입니다.</li>
+    <li>returnDeviantKillOrderLetterLabel-&gt;[defendantName] 귀환: 말살 명령 유효</li>
+    <li>returnDeviantKillOrderLetterText-&gt;[defendantName](이)가 형기를 마치고 낙하 포드로 귀환했으며, [issuerFactionName](은)는 [defendantName]에 대한 추적을 중단했습니다.\n\n극비 기술로 인한 말살 명령은 여전히 유효합니다. 사건이 종결되면서 휴전도 끝났고, [issuerFactionName](은)는 다시 우리와 적대하게 되었습니다. 말살 명령을 해제하려면 별도의 군법회의가 필요합니다.</li>
+  </DMS_CourtMartialLetters.rulePack.rulesStrings>
+</LanguageData>

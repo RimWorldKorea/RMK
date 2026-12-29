@@ -1,158 +1,72 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <FFF.AccessKeyDoor.Locked>출입 잠김</FFF.AccessKeyDoor.Locked>
+  <FFF.AccessKeyDoor.LockedKeysRemaining>출입 잠김: 출입 키를 {0}회 더 사용해야 합니다</FFF.AccessKeyDoor.LockedKeysRemaining>
+  <FFF.AccessKeyDoor.Unlocked>{0}(이)가 출입 키를 인식해 출입 잠금을 해제합니다.</FFF.AccessKeyDoor.Unlocked>
+  <FFF_Alert_AlertLevel_Label>경보 단계 {0}</FFF_Alert_AlertLevel_Label>
+  <FFF_Alert_AlertLevel_Label_Triggered>경보 발동!</FFF_Alert_AlertLevel_Label_Triggered>
+  <FFF_Alert_AlertLevel_Desc>이 지도의 경보 감지 건물들이 보안 경보 단계를 {0}(으)로 높였습니다.\n\n최고 단계에 도달하면 자동 대응 조치가 발동합니다. 스캐너를 무력화하면 경보 단계가 낮아집니다.\n\n감시 대상 건물: {1}</FFF_Alert_AlertLevel_Desc>
+  <FFF_Alert_AlertLevel_Desc_Triggered>보안 경보 단계가 최고치에 도달하여 자동 대응 조치가 작동 중입니다.\n\n감시 대상 건물: {0}</FFF_Alert_AlertLevel_Desc_Triggered>
+  <FFF_AlertScanner_Offline>스캐너 오프라인</FFF_AlertScanner_Offline>
+  <FFF_AlertScanner_Rearming>스캐너 재가동 중: {0}</FFF_AlertScanner_Rearming>
+  <FFF_AlertScanner_Detecting>침입자 감지!</FFF_AlertScanner_Detecting>
+  <FFF_AlertScanner_Watching>침입자 스캔 중</FFF_AlertScanner_Watching>
+  <FFF_Lockdown_InspectIdle>대기 중</FFF_Lockdown_InspectIdle>
+  <FFF_Lockdown_InspectCountdown>{0} 후 봉쇄</FFF_Lockdown_InspectCountdown>
+  <FFF_Lockdown_InspectLocked>시설 봉쇄됨</FFF_Lockdown_InspectLocked>
+  <FFF_Lockdown_InspectDisarmed>작동 해제됨</FFF_Lockdown_InspectDisarmed>
+  <FFF_Lockdown_StartedLabel>시설 봉쇄</FFF_Lockdown_StartedLabel>
+  <FFF_Lockdown_StartedText>시설의 보안 경보 단계가 최고치에 도달하여 봉쇄 제어기가 작동했습니다. {0} 후 방폭문이 닫히고 승강기가 작동을 멈춥니다.\n\n즉시 탈출하거나 봉쇄 제어기를 해킹해 작동을 중지하십시오. 제어기를 파괴하지 마십시오. 제어기가 파괴되면 시설을 완전히 봉쇄하도록 설계되어 있습니다.</FFF_Lockdown_StartedText>
+  <FFF_Lockdown_Countdown>{0} 후 시설이 봉쇄됩니다.</FFF_Lockdown_Countdown>
+  <FFF_Lockdown_LockedLabel>시설 봉쇄됨</FFF_Lockdown_LockedLabel>
+  <FFF_Lockdown_LockedText>방폭문이 닫히고 입구의 해킹 내역이 초기화되었습니다. 봉쇄 제어기를 해킹하거나 지상에서 입구를 다시 해킹해 열기 전까지는 아무도 드나들 수 없습니다.</FFF_Lockdown_LockedText>
+  <FFF_Lockdown_SealedLabel>시설 완전 봉쇄</FFF_Lockdown_SealedLabel>
+  <FFF_Lockdown_SealedText>봉쇄 제어기가 파괴되어 시설이 완전히 봉쇄되었습니다. 더 이상 내부에서 열 수 없습니다.\n\n문을 열려면 지상에 있는 누군가가 입구의 비상 해제 장치를 조작하거나 입구를 다시 해킹해야 합니다.</FFF_Lockdown_SealedText>
+  <FFF_Lockdown_Disarmed>{HACKER_nameDef}(이)가 봉쇄 제어기의 작동을 해제했습니다. 이 제어기는 더 이상 시설을 봉쇄하지 않습니다.</FFF_Lockdown_Disarmed>
+  <FFF_Lockdown_Lifted>{HACKER_nameDef}(이)가 봉쇄 제어기를 해킹했습니다. 방폭문이 열리고 있습니다.</FFF_Lockdown_Lifted>
+  <FFF_Lockdown_Disarmed_NoHacker>봉쇄 제어기의 작동이 해제되었습니다. 이 제어기는 더 이상 시설을 봉쇄하지 않습니다.</FFF_Lockdown_Disarmed_NoHacker>
+  <FFF_Lockdown_Lifted_NoHacker>봉쇄 제어기가 해킹되었습니다. 방폭문이 열리고 있습니다.</FFF_Lockdown_Lifted_NoHacker>
+  <FFF_Lockdown_Overridden>{PAWN_nameDef}(이)가 지상에서 입구를 강제로 열었습니다. 시설에 다시 출입할 수 있습니다.</FFF_Lockdown_Overridden>
+  <FFF_Lockdown_GateLocked>봉쇄됨</FFF_Lockdown_GateLocked>
+  <FFF_Lockdown_GateSealed>완전 봉쇄됨: 지상에서 비상 해제 필요</FFF_Lockdown_GateSealed>
+  <FFF_Lockdown_GateLost>영구 봉쇄됨</FFF_Lockdown_GateLost>
+  <FFF_Lockdown_Override>{0} 비상 해제</FFF_Lockdown_Override>
+  <FFF_Lockdown_CannotOverride>강제 해제 불가</FFF_Lockdown_CannotOverride>
+  <FFF_Lockdown_OverrideProgress>강제 해제 진행도: {0}</FFF_Lockdown_OverrideProgress>
+  <FFF_Lockdown_GraceLeft>{0} 후 지하에 갇힌 사람들은 모두 실종 처리됩니다</FFF_Lockdown_GraceLeft>
+  <FFF_Lockdown_TrappedLabel>지하에 갇힘</FFF_Lockdown_TrappedLabel>
+  <FFF_Lockdown_TrappedText>우리 일행이 봉쇄된 시설 안에 갇혔지만, 아무도 구출할 수 없습니다. 지하에는 봉쇄 제어기를 해킹할 사람이 없고, 지상에도 입구를 강제로 해제하거나 다시 해킹할 사람이 없습니다.\n\n{0} 안에 상황이 바뀌지 않으면 이들의 구조를 포기하고 실종 처리합니다.</FFF_Lockdown_TrappedText>
+  <FFF_Lockdown_GraceCancelled>다시 봉쇄를 해제할 수 있는 사람이 생겼습니다.</FFF_Lockdown_GraceCancelled>
+  <FFF_Lockdown_LostLabel>시설 내 실종</FFF_Lockdown_LostLabel>
+  <FFF_Lockdown_LostText>시설은 계속 봉쇄된 상태이며, 내부에 갇힌 사람들은 모두 실종 처리되었습니다:\n\n{0}</FFF_Lockdown_LostText>
+  <FFF_Alert_AirspaceBlockade_Start>공역 봉쇄가 시행 중입니다. 이 맵에서는 셔틀과 수송 포드가 이륙할 수 없습니다.</FFF_Alert_AirspaceBlockade_Start>
+  <FFF_Alert_AirspaceBlockade_End>공역 봉쇄가 해제되었습니다.</FFF_Alert_AirspaceBlockade_End>
+  <FFF_Alert_PrecisionBombardment_Start>정밀 폭격이 다가오고 있습니다. 대응 조치가 끝날 때까지 이 지도에 계속 폭격이 가해집니다.</FFF_Alert_PrecisionBombardment_Start>
+  <FFF_Alert_PrecisionBombardment_End>정밀 폭격이 종료되었습니다.</FFF_Alert_PrecisionBombardment_End>
+  <FFF_Alert_ReleaseEntity_Triggered>보안 대응: {0} {1} 전개!</FFF_Alert_ReleaseEntity_Triggered>
+  <FFF_Alert_AirSupport_Triggered>{0}: 포격 지원 요청 완료!</FFF_Alert_AirSupport_Triggered>
+  <FFF_Alert_RaidWave_Triggered>{0}: 지원군 요청 완료!</FFF_Alert_RaidWave_Triggered>
+  <FFF.AmmoSwitch.Label>{0}</FFF.AmmoSwitch.Label>
+  <FFF.AmmoSwitch.Desc>클릭하여 탄약 종류 전환</FFF.AmmoSwitch.Desc>
+  <FFF.AmmoSwitch.AmmoTooltip>{0} - {1}</FFF.AmmoSwitch.AmmoTooltip>
+  <FFF.AmmoSwitch.DefaultAmmo>기본 탄약</FFF.AmmoSwitch.DefaultAmmo>
+  <FFF.AmmoSwitch.DefaultProjectile>기본 투사체</FFF.AmmoSwitch.DefaultProjectile>
+  <FFF.AmmoSwitch.StatFactor>정확도 계수</FFF.AmmoSwitch.StatFactor>
+  <FFF.AmmoSwitch.UsingDefault>기본값 사용</FFF.AmmoSwitch.UsingDefault>
+  <FFF.AmmoSwitch.NotPlayerControlled>플레이어가 조종하는 유닛만 탄약을 교체할 수 있습니다.</FFF.AmmoSwitch.NotPlayerControlled>
+  <FFF.AmmoSwitch.CannotSwitch>{0}의 탄약을 바꿀 수 없습니다</FFF.AmmoSwitch.CannotSwitch>
+  <FFF.CancelActiveBill>작업 취소</FFF.CancelActiveBill>
+  <FFF.CancelActiveBillDesc>현재 작업을 취소합니다. 재료가 반환되며 전력 소비도 중단됩니다.</FFF.CancelActiveBillDesc>
+  <FFF.Autofacturer.WorkerCanceled>현재 작업 지시는 취소했지만 진행 중인 공정은 따로 멈춰야 합니다.</FFF.Autofacturer.WorkerCanceled>
+  <FFF.Autofacturer.CurrentRecipe>현재 작업: {0}</FFF.Autofacturer.CurrentRecipe>
+  <FFF.Autofacturer.WorkerFinished>모든 공정이 끝났습니다. 정착민이 여기서 작업해야 합니다</FFF.Autofacturer.WorkerFinished>
+  <FFF.Autofacturer.Information>남은 작업량: {0}\n남은 단계: {1}</FFF.Autofacturer.Information>
+  <FFF.Autofacturer.Prepared>완료되었습니다. 정착민이 여기서 작업해야 합니다.</FFF.Autofacturer.Prepared>
   <FFF.StopWarmup>방송 중지</FFF.StopWarmup>
   <FFF.StartWarmup>방송 시작</FFF.StartWarmup>
   <FFF.NotCooldown>시작 불가: 재사용 대기 중</FFF.NotCooldown>
   <FFF.WillReadyAt>방송 완료 시간:</FFF.WillReadyAt>
   <FFF.WillCooldownAt>재사용 대기 종료 시간:</FFF.WillCooldownAt>
-  <FFF.CurrentOperator>작업자:</FFF.CurrentOperator>
-  <FFF.BunkerFacility_EnterText>진지 진입</FFF.BunkerFacility_EnterText>
-  <FFF.BunkerFacility_ExitText>진지 이탈</FFF.BunkerFacility_ExitText>
-  <FFF.DisabledUndrafted>소집되지 않음</FFF.DisabledUndrafted>
-  <FFF.MinifiedDeployable.SelectedAreaBlocked>전개 공간 없음</FFF.MinifiedDeployable.SelectedAreaBlocked>
-  <FFF.MountedWeapon>장착된 무기</FFF.MountedWeapon>
-  <FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>이 무기는 나열된 오토마트로이드 또는 메카프레임에만 장착할 수 있습니다.</FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>
-  <FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>이 무기는 나열된 특정 의류나 생체공학 신체 부위를 갖춰야 장비할 수 있습니다.</FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>
-  <FFF.Req_TechLevel>다음 기술 수준에 해당해야 함:</FFF.Req_TechLevel>
-  <FFF.Req_BodySize>요구 신체 크기가 {0} 미만인 중화기를 장비할 수 있음</FFF.Req_BodySize>
-  <FFF.Req_WeaponFilter>아래에 명시된 무기만 사용 가능</FFF.Req_WeaponFilter>
-  <FFF.Req_NoWeaponFilter>그 외 무기에는 제한 없음</FFF.Req_NoWeaponFilter>
-  <FFF.WillTerminateTheBetrayedUnit>DMS: 안전장치 작동됨</FFF.WillTerminateTheBetrayedUnit>
-  <FFF.Reason.NoMechanitorInMap>지도에 메카나이터 필요</FFF.Reason.NoMechanitorInMap>
-  <FFF.Reason.NotMechanitor>메카나이터 필요</FFF.Reason.NotMechanitor>
-  <FFF.Message.BandwidthSupported>궤도 하향 통신이 메카나이터와 연결되었습니다</FFF.Message.BandwidthSupported>
-  <FFF.Reason.NoPayloadCapacity>소지품 가득 참</FFF.Reason.NoPayloadCapacity>
-  <FFF.TakeToInventory>{0} 줍기</FFF.TakeToInventory>
-  <FFF.DropGears>소지품 내려놓기</FFF.DropGears>
-  <FFF.Reason.WorkTypeDisabled>연구 작업 불가</FFF.Reason.WorkTypeDisabled>
-  <FFF.Reason.NeedBandwidth>대역폭 {0} 필요</FFF.Reason.NeedBandwidth>
-  <FFF.Reason.AltitudeLayerOccupied>해당 높이에 다른 물체 있음</FFF.Reason.AltitudeLayerOccupied>
-  <FFF.Reason.NoEnoughFuel>연료 부족</FFF.Reason.NoEnoughFuel>
-  <FFF.Reason.NotFueled>연료 없음</FFF.Reason.NotFueled>
-  <FFF.DeactivatedMech_Disable>메카노이드 비활성화</FFF.DeactivatedMech_Disable>
-  <FFF.DeactivatedMech_TryHack>{0} 해킹 시도</FFF.DeactivatedMech_TryHack>
-  <FFF.DeactivatedMech_CannotHack>해킹 불가</FFF.DeactivatedMech_CannotHack>
-  <FFF.BillRequires.Mass>총중량이 {0}(을)를 초과해야 합니다</FFF.BillRequires.Mass>
-  <FFF.BillRequires.MarketValue>총가격이 {0}(을)를 초과해야 합니다</FFF.BillRequires.MarketValue>
-  <FFF.MechReturn>실종된 메카노이드 복귀</FFF.MechReturn>
-  <FFF.MechReturnDesc>당신의 지휘를 받다가 떠돌던 메카노이드가 기지로 돌아왔습니다.</FFF.MechReturnDesc>
-  <FFF.MechWake>스위치 재설정 실패</FFF.MechWake>
-  <FFF.MechWakeDesc>오랫동안 떠돌아다닌 탓인지 데드맨 스위치가 평소처럼 초기화되지 않았고, 결함이 생긴 유닛은 죽음의 의미를 이해하게 되었습니다.\n\n스스로 이름을 짓고 이제는 통제를 거부하지만, 예전 지휘관은 존중하고 있습니다.\n\n떠나기로 마음먹을 때까지는 당신의 명령을 따를 것입니다.</FFF.MechWakeDesc>
-  <FFF.MechStartLeave>{0} 떠남</FFF.MechStartLeave>
-  <FFF.MechStartLeaveDesc>함께 얼마간의 시간을 보낸 후, {0}(은)는 떠날 때가 되었다고 판단했습니다.</FFF.MechStartLeaveDesc>
-  <FFF.WokenMechLeave>{0} 떠남</FFF.WokenMechLeave>
-  <FFF.WokenMechLeaveDesc>함께 얼마간의 시간을 보낸 후, {0}(은)는 떠날 때가 되었다고 판단했습니다.</FFF.WokenMechLeaveDesc>
-  <FFF.MechStory_Attack>{0}의 후일담</FFF.MechStory_Attack>
-  <FFF.MechStory_Loot>{0}의 보답</FFF.MechStory_Loot>
-  <FFF.APS_TickRemain>APS 남은 시간: {0}</FFF.APS_TickRemain>
-  <FFF.WeaponImprinted>각인됨: {0}({1})</FFF.WeaponImprinted>
-  <FFF.Inprinted>각인됨: {0}</FFF.Inprinted>
-  <FFF.InprintedDesc>정착지의 메카노이드 {0}(이)가 처음으로 무기를 장비했습니다. 이로 인해 적응형 학습 능력이 해당 무기 유형에 고정되었습니다.</FFF.InprintedDesc>
-  <FFF.AirSupportFromClosestBase>{0}에서 출격한 {1}(이)가 접근 중입니다.</FFF.AirSupportFromClosestBase>
-  <FFF.Reason.WeaponNotSupported>지원하지 않는 무기 체계입니다.</FFF.Reason.WeaponNotSupported>
-  <FFF.Reason.FrameNotSupported>지원하지 않는 프레임입니다.</FFF.Reason.FrameNotSupported>
-  <FFF.Modification_RaceNotSupported>지원하지 않는 모델입니다.</FFF.Modification_RaceNotSupported>
-  <FFF.Modification_NoValidPart>개조 부품을 장착할 신체 부위가 없습니다.</FFF.Modification_NoValidPart>
-  <FFF.Modification_Remove>{0} 제거</FFF.Modification_Remove>
-  <FFF.Message.AddonBroken>아군 메카노이드 한 대에 장착된 개조 부품의 내구도가 소진되었습니다.</FFF.Message.AddonBroken>
-  <FFF.Message.Modification.Applied>개조 적용됨</FFF.Message.Modification.Applied>
-  <FFF.Message.Modification.Removed>개조 제거됨</FFF.Message.Modification.Removed>
-  <FFF.PlatingTooltip>일회용 세라믹 장갑은 피해를 흡수하는 소모성 장갑으로서 메카노이드를 보호하며, 내구도가 소진되면 교체가 필요합니다.</FFF.PlatingTooltip>
-  <FFF.CancelActiveBill>작업 취소</FFF.CancelActiveBill>
-  <FFF.CancelActiveBillDesc>현재 작업을 취소합니다. 재료가 반환되며 전력 소비도 중단됩니다.</FFF.CancelActiveBillDesc>
-  <FFF.Autofacturer.WorkerCanceled>현재 진행 중인 작업 지시가 취소되었지만, 기계의 가동을 멈춰야 합니다.</FFF.Autofacturer.WorkerCanceled>
-  <FFF.Autofacturer.WorkerDone>{0} 완료됨</FFF.Autofacturer.WorkerDone>
-  <FFF.Autofacturer.CurrentRecipe>현재 작업: {0}</FFF.Autofacturer.CurrentRecipe>
-  <FFF.Autofacturer.WorkerFinished>현재 실행 중인 작업이 완료되었습니다. 작업할 정착민이 필요합니다.</FFF.Autofacturer.WorkerFinished>
-  <FFF.Autofacturer.Information>남은 작업량: {0}\n남은 단계: {1}</FFF.Autofacturer.Information>
-  <FFF.Autofacturer.Prepared>완료됨. 정착민의 작업 필요</FFF.Autofacturer.Prepared>
-  <FFF.RequireOperator>작업자 필요</FFF.RequireOperator>
-  <FFF.Drone.NoRestrict>제한 없음</FFF.Drone.NoRestrict>
-  <FFF.Drone.AllowedArea>허가구역</FFF.Drone.AllowedArea>
-  <FFF.Drone.AllowedAreaDesc>드론의 허가구역을 설정합니다. 배치된 드론은 플랫폼에 설정된 허가구역을 따릅니다.</FFF.Drone.AllowedAreaDesc>
-  <FFF.Drone.NoControlPlatform>통제 플랫폼 사용 불가</FFF.Drone.NoControlPlatform>
-  <FFF.Drone.NoController>제어 불가</FFF.Drone.NoController>
-  <FFF.Drone.ControllerNotInControl>플랫폼이 통제되지 않음</FFF.Drone.ControllerNotInControl>
-  <FFF.Drone.ControllerNotDrafted>플랫폼 소집되지 않음</FFF.Drone.ControllerNotDrafted>
-  <FFF.Drone.ControllerNotInMap>지도에 플랫폼이 없음</FFF.Drone.ControllerNotInMap>
-  <FFF.ExplosiveOnDead>충돌 후 탑재된 폭발물이 폭발합니다</FFF.ExplosiveOnDead>
-  <FFF.FillMechPlatform>{0} {1}개 우선 보충</FFF.FillMechPlatform>
-  <FFF.Drone.Return>플랫폼으로 귀환</FFF.Drone.Return>
-  <FFF.Drone.ReturnDesc>드론을 배치 플랫폼으로 복귀시켜 작동을 중지하도록 명령합니다. 소모한 자원도 반환됩니다.</FFF.Drone.ReturnDesc>
-  <FFF.Drone.NoPlatform>{0}의 배치 플랫폼을 사용할 수 없습니다.</FFF.Drone.NoPlatform>
-  <FFF.DeployDrone>{0} 배치</FFF.DeployDrone>
-  <FFF.DeployDroneDesc>저장된 {0}(을)를 소모하여 최대 {1}대의 {2} 드론을 배치합니다. 플랫폼이 파괴되면 해당 플랫폼이 통제하는 모든 {3}(이)가 작동을 중지합니다. {4}(은)는 내장 배터리로 작동하며, 배터리가 부족하면 자동으로 플랫폼으로 복귀합니다.</FFF.DeployDroneDesc>
-  <FFF.AutoDeploy>자동 배치</FFF.AutoDeploy>
-  <FFF.AutoDeployDesc>주기적으로 드론을 자동으로 배치하고 회수하도록 명령합니다.</FFF.AutoDeployDesc>
-  <FFF.AutoDeployEnabled>자동 배치 활성화</FFF.AutoDeployEnabled>
-  <FFF.WillDeployAt>배치 간격: {0}</FFF.WillDeployAt>
-  <FFF.RetractDrones>모든 {0} 회수하기</FFF.RetractDrones>
-  <FFF.RetractDronesDesc>이 플랫폼이 통제하는 모든 {0}(을)를 회수하여 소모된 {1}(을)를 보충하도록 명령합니다.</FFF.RetractDronesDesc>
-  <FFF.Cannot.TableNotInVacuum>진공도가 {1}보다 높은 저압 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInVacuum>
-  <FFF.Cannot.TableNotInMicroGravity>작업 불가: 미세 중력 환경 필요</FFF.Cannot.TableNotInMicroGravity>
-  <FFF.Cannot.TableNotInDarkness>밝기가 {1}보다 낮은 어두운 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInDarkness>
-  <FFF.Cannot.TableNotInCleanRoom>청결이 {1}보다 높은 먼지 없는 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInCleanRoom>
-  <FFF.EnvironmentRestriction>필요 환경</FFF.EnvironmentRestriction>
-  <FFF.CleanRoom>실내 청결: {0} 초과</FFF.CleanRoom>
-  <FFF.Darkness>실내 밝기: {0} 미만</FFF.Darkness>
-  <FFF.Vacuum>진공도: {0} 초과</FFF.Vacuum>
-  <FFF.MicroGravity>미세 중력</FFF.MicroGravity>
-  <FFF.BodysizeNotSupported>신체 크기 조건 미충족 (필요: {0})</FFF.BodysizeNotSupported>
-  <FFF.ColonistCount>정착민 수: {0}</FFF.ColonistCount>
-  <FFF.MessageCooldownRemaining>장치 냉각 중: {0} 남음</FFF.MessageCooldownRemaining>
-  <FFF.MessageDeviceReady>{0}의 냉각이 완료되어 다시 가동할 수 있습니다.</FFF.MessageDeviceReady>
-  <FFF.DeviceIntercepted>방호 장치가 차단한 사건: {0}</FFF.DeviceIntercepted>
-  <FFF.Shielded>방호 중</FFF.Shielded>
-  <FFF.Message.BillSuspended>{1}의 {0}(이)가 중단되었습니다.</FFF.Message.BillSuspended>
-  <FFF.Cannot.TableNotInTemperatureBetween>온도가 {1}~{2} 사이여야 합니다. 현재: {0}</FFF.Cannot.TableNotInTemperatureBetween>
-  <FFF.Cannot.TableNotInLightnessBetween>밝기가 {1}~{2} 사이여야 합니다. 현재: {0}</FFF.Cannot.TableNotInLightnessBetween>
-  <FFF.Cannot.TableNotInLightness>밝기가 {1}보다 높은 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInLightness>
-  <FFF.Cannot.TableNotInPressureBetween>진공도가 {1}~{2} 범위인 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInPressureBetween>
-  <FFF.Cannot.TableNotInPressure>진공도가 {1}보다 낮은 가압 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInPressure>
-  <FFF.Temperature>실내 온도 범위: {0} ~ {1}</FFF.Temperature>
-  <FFF.LightnessDarkness>실내 밝기 범위: {0} ~ {1}</FFF.LightnessDarkness>
-  <FFF.Lightness>실내 밝기: {0} 초과</FFF.Lightness>
-  <FFF.PressureVacuum>진공도 범위: {0} ~ {1}</FFF.PressureVacuum>
-  <FFF.Pressure>진공도: {0} 미만</FFF.Pressure>
-  <FFF.ViewUsableWeapons>사용 가능한 무기 보기</FFF.ViewUsableWeapons>
-  <FFF.DeactivateMech>비활성화</FFF.DeactivateMech>
-  <FFF.DeactivateMechDesc>이 메카노이드를 휴면 모드로 전환합니다. 휴면 구조물이 되며, 나중에 메카나이터가 다시 활성화할 수 있습니다.</FFF.DeactivateMechDesc>
-  <FFF.MechDeactivated>{0}(이)가 휴면 모드에 들어갔습니다.</FFF.MechDeactivated>
-  <FFF.MechActivated>{0}(이)가 활성화되었으며, 이제 {1}의 통제하에 있습니다.</FFF.MechActivated>
-  <FFF.ContainsMech>내용물: {0}</FFF.ContainsMech>
-  <FFF.CannotReach>접근 불가</FFF.CannotReach>
-  <FFF.NeedMoreBandwidth>이 메카노이드를 통제하려면 대역폭 {0}이 필요합니다.</FFF.NeedMoreBandwidth>
-  <FFF.DeactivatedMech_Control>{0} 통제</FFF.DeactivatedMech_Control>
-  <FFF.DeactivatedMech_CannotControl>통제할 수 없음</FFF.DeactivatedMech_CannotControl>
-  <FFF.HackFailed>해킹 실패</FFF.HackFailed>
-  <FFF.HackFailedDesc>{0}(이)가 메카노이드 해킹에 실패했습니다. 메카노이드가 깨어나 적대 상태가 되었습니다!</FFF.HackFailedDesc>
-  <FFF_StructureGenerated>전개된 구조물: {0}</FFF_StructureGenerated>
-  <FFF.Armor.CE>{0}mmRha 장갑</FFF.Armor.CE>
-  <FFF.Armor.Vanilla>{0}% 방어도</FFF.Armor.Vanilla>
-  <FFF_NextRaidIn>다음 습격까지 예상 시간: {0}</FFF_NextRaidIn>
-  <FFF_NextStrikeIn>다음 공습까지 예상 시간: {0}</FFF_NextStrikeIn>
-  <FFF_NextStrikeStatus>항공 지원 상태: {0}</FFF_NextStrikeStatus>
-  <FFF_Status_Standby>대기 중 (표적 지정 대기)</FFF_Status_Standby>
-  <FFF_Site_LocalMonitoring>현지 감시 중 (오프라인)</FFF_Site_LocalMonitoring>
-  <FFF.AmmoSwitch.Label>{0}</FFF.AmmoSwitch.Label>
-  <FFF.AmmoSwitch.Desc>클릭하여 탄약 종류 전환</FFF.AmmoSwitch.Desc>
-  <FFF.AmmoSwitch.AmmoTooltip>{0} - {1}</FFF.AmmoSwitch.AmmoTooltip>
-  <FFF.ScenPart_SelectPrefabDef>구조물 선택</FFF.ScenPart_SelectPrefabDef>
-  <FFF.Message.CannotPlaceWithoutWall>벽 또는 문에 설치해야 합니다</FFF.Message.CannotPlaceWithoutWall>
-  <FFF.Message.MustOnACoverBuilding>엄폐물에 설치해야 합니다</FFF.Message.MustOnACoverBuilding>
-  <FFF_Camouflage_Label>위장</FFF_Camouflage_Label>
-  <FFF_Camouflage_Desc>위장 모드를 전환합니다.</FFF_Camouflage_Desc>
-  <FFF_Camouflage_CooldownDesc>위장 재설정까지 남은 시간: {0}.</FFF_Camouflage_CooldownDesc>
-  <FFF_MessageLadarTriggered>경계 스캐너가 투명 상태의 생물을 감지했습니다.</FFF_MessageLadarTriggered>
-  <FFF_LadarDetectedInvisible>근처에 투명 물체 있음</FFF_LadarDetectedInvisible>
-  <FFF_Alert_AlertLevel_Label>경보 단계 {0}</FFF_Alert_AlertLevel_Label>
-  <FFF_Alert_AlertLevel_Label_Triggered>경보 발동!</FFF_Alert_AlertLevel_Label_Triggered>
-  <FFF_Alert_AlertLevel_Desc>이 지도의 경보 감지 건물들이 보안 경보 단계를 {0}(으)로 높였습니다.\n\n최고 단계에 도달하면 자동 대응 조치가 발동합니다. 스캐너를 무력화하면 경보 단계가 낮아집니다.\n\n감시 대상 건물: {1}</FFF_Alert_AlertLevel_Desc>
-  <FFF_Alert_AlertLevel_Desc_Triggered>보안 경보 단계가 최고치에 도달하여 자동 대응 조치가 작동 중입니다.\n\n감시 대상 건물: {0}</FFF_Alert_AlertLevel_Desc_Triggered>
-  <FFF.AmmoSwitch.DefaultAmmo>기본 탄약</FFF.AmmoSwitch.DefaultAmmo>
-  <FFF.AmmoSwitch.DefaultProjectile>기본 투사체</FFF.AmmoSwitch.DefaultProjectile>
-  <FFF.AmmoSwitch.StatFactor>정확도 계수</FFF.AmmoSwitch.StatFactor>
-  <FFF.AmmoSwitch.UsingDefault>기본값 사용</FFF.AmmoSwitch.UsingDefault>
   <FFF.BuildingMover.Dir0>전진</FFF.BuildingMover.Dir0>
   <FFF.BuildingMover.Dir1>후진</FFF.BuildingMover.Dir1>
   <FFF.BuildingMover.Dir2>오른쪽 이동</FFF.BuildingMover.Dir2>
@@ -176,7 +90,6 @@
   <FFF_CompContinuousDamager_Remaining>활성화됨 — 남은 시간: {0}</FFF_CompContinuousDamager_Remaining>
   <FFF_NoContinuousDamagerComp>이 건물에서 지속 피해 구성요소를 찾을 수 없습니다.</FFF_NoContinuousDamagerComp>
   <FFF_ContinuousDamagerAlreadyActive>장치가 이미 활성화되어 있습니다.</FFF_ContinuousDamagerAlreadyActive>
-  <FFF_ArmThermiteDevice>기폭 준비</FFF_ArmThermiteDevice>
   <FFF.DamageBlocker.Charges>차단 횟수: {0}/{1}</FFF.DamageBlocker.Charges>
   <FFF.DamageBlocker.Replenish>재정비 ({0} x{1})</FFF.DamageBlocker.Replenish>
   <FFF.DamageBlocker.Threshold>피해 기준치: {0}{1}</FFF.DamageBlocker.Threshold>
@@ -207,18 +120,93 @@
   <FFF.DamageBlocker.Stat.SourceDirect>직접 피해</FFF.DamageBlocker.Stat.SourceDirect>
   <FFF.DamageBlocker.Stat.SourceNone>없음</FFF.DamageBlocker.Stat.SourceNone>
   <FFF.DamageBlocker.Stat.Era>반응 효과</FFF.DamageBlocker.Stat.Era>
-  <FFF.DamageBlocker.Stat.EraValue>반응 효과 {0}개</FFF.DamageBlocker.Stat.EraValue>
+  <FFF.DamageBlocker.Stat.EraValue>자체 피해 효과 {0}개</FFF.DamageBlocker.Stat.EraValue>
   <FFF.DamageBlocker.Stat.EraTrigger>발동 시점: {0}</FFF.DamageBlocker.Stat.EraTrigger>
   <FFF.DamageBlocker.Stat.EraEntry>{2}에 {1} 피해 {0} 적용</FFF.DamageBlocker.Stat.EraEntry>
   <FFF.DamageBlocker.Stat.EraEntryCond>{0}(이)가 {1} 미만일 경우: {2}</FFF.DamageBlocker.Stat.EraEntryCond>
-  <FFF.DamageBlocker.Stat.EraEntryNone>반응 피해 없음</FFF.DamageBlocker.Stat.EraEntryNone>
+  <FFF.DamageBlocker.Stat.EraEntryNone>자체 피해 없음</FFF.DamageBlocker.Stat.EraEntryNone>
   <FFF.DamageBlocker.Stat.EraPartRandom>무작위 신체 부위</FFF.DamageBlocker.Stat.EraPartRandom>
   <FFF.DamageBlocker.Stat.EraOnHit>피격 시</FFF.DamageBlocker.Stat.EraOnHit>
   <FFF.DamageBlocker.Stat.EraOnConsume>차단 횟수 소모 시</FFF.DamageBlocker.Stat.EraOnConsume>
   <FFF.DamageBlocker.Stat.EraOnAbove>기준치 이상</FFF.DamageBlocker.Stat.EraOnAbove>
   <FFF.DamageBlocker.Stat.EraOnBelow>기준치 미만</FFF.DamageBlocker.Stat.EraOnBelow>
   <FFF.DamageBlocker.Stat.EraNever>발동하지 않음</FFF.DamageBlocker.Stat.EraNever>
+  <FFF.DamageBlocker.NoMaterials>사용 가능한 자재 없음</FFF.DamageBlocker.NoMaterials>
+  <FFF.CurrentOperator>작업자:</FFF.CurrentOperator>
+  <FFF.RequireOperator>작업자 필요</FFF.RequireOperator>
+  <FFF.BunkerFacility_EnterText>진지 진입</FFF.BunkerFacility_EnterText>
+  <FFF.BunkerFacility_ExitText>진지 이탈</FFF.BunkerFacility_ExitText>
+  <FFF.DisabledUndrafted>소집되지 않음</FFF.DisabledUndrafted>
+  <FFF.MinifiedDeployable.SelectedAreaBlocked>전개 공간 없음</FFF.MinifiedDeployable.SelectedAreaBlocked>
+  <FFF.MinifiedDeployable.NotOwned>아군 세력 소유가 아님</FFF.MinifiedDeployable.NotOwned>
+  <FFF.Drone.NoRestrict>제한 없음</FFF.Drone.NoRestrict>
+  <FFF.Drone.AllowedAreaDesc>드론의 허가구역을 지정합니다. 이미 활동 중인 드론과 새로 배치되는 드론은 플랫폼의 설정을 자동으로 따릅니다.</FFF.Drone.AllowedAreaDesc>
+  <FFF.Drone.NoControlPlatform>통제 플랫폼 사용 불가</FFF.Drone.NoControlPlatform>
+  <FFF.Drone.NoController>제어 불가</FFF.Drone.NoController>
+  <FFF.Drone.ControllerNotInControl>플랫폼이 통제되지 않음</FFF.Drone.ControllerNotInControl>
+  <FFF.Drone.ControllerNotDrafted>플랫폼 소집되지 않음</FFF.Drone.ControllerNotDrafted>
+  <FFF.Drone.ControllerNotInMap>플랫폼이 이 지도에 없음</FFF.Drone.ControllerNotInMap>
+  <FFF.ExplosiveOnDead>충돌하면 탑재한 폭약이 폭발합니다</FFF.ExplosiveOnDead>
+  <FFF.FillMechPlatform>{0} {1}개 우선 보충</FFF.FillMechPlatform>
+  <FFF.Drone.Return>플랫폼으로 귀환</FFF.Drone.Return>
+  <FFF.Drone.ReturnDesc>이 드론을 배치 플랫폼으로 복귀시켜 작동을 멈추고, 배치에 사용한 자원을 회수합니다.</FFF.Drone.ReturnDesc>
+  <FFF.Drone.NoPlatform>{0}의 배치 플랫폼을 사용할 수 없습니다.</FFF.Drone.NoPlatform>
+  <FFF.DeployDrone>{0} 배치</FFF.DeployDrone>
+  <FFF.DeployDroneDesc>플랫폼에 저장된 {0}(을)를 소모해 {2} 드론을 최대 {1}대 배치합니다. 플랫폼이 파괴되면 해당 플랫폼이 통제하는 모든 {3}(이)가 정지합니다. {4}(은)는 내장 배터리로 작동합니다. 배터리 잔량이 낮아지면 자동으로 플랫폼에 복귀하여 배치 비용을 돌려줍니다.</FFF.DeployDroneDesc>
+  <FFF.AutoDeploy>자동 배치</FFF.AutoDeploy>
+  <FFF.AutoDeployDesc>주기적으로 드론을 자동으로 배치하고 회수하도록 명령합니다.</FFF.AutoDeployDesc>
+  <FFF.AutoDeployEnabled>자동 배치 활성화</FFF.AutoDeployEnabled>
+  <FFF.RetractDrones>모든 {0} 회수하기</FFF.RetractDrones>
+  <FFF.RetractDronesDesc>이 플랫폼이 통제하는 모든 {0}(을)를 복귀시켜 배치에 소모한 {1}(을)를 회수합니다.</FFF.RetractDronesDesc>
+  <FFF.Drone.SelectKind>배치 유형: {0}</FFF.Drone.SelectKind>
+  <FFF.Drone.SelectKindDesc>이 플랫폼이 배치할 유닛 유형을 선택합니다. 이미 배치된 유닛은 영향을 받지 않습니다.</FFF.Drone.SelectKindDesc>
+  <FFF.Drone.KindLocked>{0} 필요</FFF.Drone.KindLocked>
+  <FFF.Drone.NoSpawnKind>배치 가능한 유닛 유형이 없습니다</FFF.Drone.NoSpawnKind>
+  <FFF.Drone.GenericPlural>드론</FFF.Drone.GenericPlural>
+  <FFF.DurabilityDecay.DecayedAway>{0}(이)가 손상이 누적되어 완전히 파괴되었습니다.</FFF.DurabilityDecay.DecayedAway>
+  <FFF.DurabilityDecay.Sheltered>지붕 있음: 내구도 유지</FFF.DurabilityDecay.Sheltered>
+  <FFF.DurabilityDecay.Unsheltered>지붕 없음: 하루에 내구도 {0} 감소</FFF.DurabilityDecay.Unsheltered>
+  <FFF.PlaceWorker.TooCloseSameLayer>{0}에 너무 가깝습니다.</FFF.PlaceWorker.TooCloseSameLayer>
+  <FFF.Message.BillSuspended>현재 환경에서는 {1}(이)가 {0}(을)를 수행할 수 없습니다</FFF.Message.BillSuspended>
+  <FFF.Cannot.TableNotInCleanRoom>청결 수치가 {1}보다 높은 먼지 없는 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInCleanRoom>
+  <FFF.Cannot.TableNotInTemperatureBetween>실내 온도가 {1}~{2}로 일정한 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInTemperatureBetween>
+  <FFF.Cannot.TableNotInLightnessBetween>밝기가 {1}~{2}로 일정하게 유지되어야 합니다. 현재: {0}</FFF.Cannot.TableNotInLightnessBetween>
+  <FFF.Cannot.TableNotInLightness>밝기가 {1}보다 높은 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInLightness>
+  <FFF.Cannot.TableNotInDarkness>밝기가 {1}보다 낮은 어두운 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInDarkness>
+  <FFF.Cannot.TableNotInPressureBetween>진공도가 {1}~{2}인 가압 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInPressureBetween>
+  <FFF.Cannot.TableNotInPressure>진공도가 {1} 미만인 가압 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInPressure>
+  <FFF.Cannot.TableNotInVacuum>진공도가 {1}보다 높은 저압 환경이 필요합니다. 현재: {0}</FFF.Cannot.TableNotInVacuum>
+  <FFF.Cannot.TableNotInMicroGravity>미세 중력 환경이 필요합니다</FFF.Cannot.TableNotInMicroGravity>
+  <FFF.EnvironmentRestriction>필요 환경</FFF.EnvironmentRestriction>
+  <FFF.CleanRoom>실내 청결: {0} 초과</FFF.CleanRoom>
+  <FFF.Temperature>실내 온도 범위: {0} ~ {1}</FFF.Temperature>
+  <FFF.LightnessDarkness>실내 밝기 범위: {0} ~ {1}</FFF.LightnessDarkness>
+  <FFF.Lightness>실내 밝기: {0} 초과</FFF.Lightness>
+  <FFF.Darkness>실내 밝기: {0} 미만</FFF.Darkness>
+  <FFF.PressureVacuum>진공도 범위: {0} ~ {1}</FFF.PressureVacuum>
+  <FFF.Vacuum>진공도: {0} 초과</FFF.Vacuum>
+  <FFF.MicroGravity>미세 중력</FFF.MicroGravity>
   <FFF.PressureRestriction>필요 기압: {0}</FFF.PressureRestriction>
+  <FFF.Cannot.TableEnvironmentUnknown>작업대 주변의 환경을 확인할 수 없습니다.</FFF.Cannot.TableEnvironmentUnknown>
+  <FFF.EnvironmentExemption.Label>환경 조건 면제</FFF.EnvironmentExemption.Label>
+  <FFF.EnvironmentExemption.Desc>연결되어 작동하는 동안 해당 작업대의 제작법에 필요한 환경 조건을 면제하거나 완화하는 시설입니다.</FFF.EnvironmentExemption.Desc>
+  <FFF.EnvironmentExemption.Inactive>비활성</FFF.EnvironmentExemption.Inactive>
+  <FFF.EnvironmentExemption.NoneLabel>없음</FFF.EnvironmentExemption.NoneLabel>
+  <FFF.EnvironmentExemption.StatusLine>면제됨: {0}</FFF.EnvironmentExemption.StatusLine>
+  <FFF.EnvironmentExemption.RecipeNote>(연결된 시설에 의해 면제될 수 있음)</FFF.EnvironmentExemption.RecipeNote>
+  <FFF.EnvironmentExemption.Cleanliness>청결</FFF.EnvironmentExemption.Cleanliness>
+  <FFF.EnvironmentExemption.Temperature>온도</FFF.EnvironmentExemption.Temperature>
+  <FFF.EnvironmentExemption.Lightness>밝기</FFF.EnvironmentExemption.Lightness>
+  <FFF.EnvironmentExemption.Darkness>어둠</FFF.EnvironmentExemption.Darkness>
+  <FFF.EnvironmentExemption.Pressure>압력</FFF.EnvironmentExemption.Pressure>
+  <FFF.EnvironmentExemption.Vacuum>진공</FFF.EnvironmentExemption.Vacuum>
+  <FFF.EnvironmentExemption.MicroGravity>미세 중력</FFF.EnvironmentExemption.MicroGravity>
+  <FFF.EnvironmentExemption.CleanlinessOffset>청결 -{0}</FFF.EnvironmentExemption.CleanlinessOffset>
+  <FFF.EnvironmentExemption.TemperatureOffset>온도 ±{0}</FFF.EnvironmentExemption.TemperatureOffset>
+  <FFF.EnvironmentExemption.LightnessOffset>밝기 -{0}</FFF.EnvironmentExemption.LightnessOffset>
+  <FFF.EnvironmentExemption.DarknessOffset>어둠 +{0}</FFF.EnvironmentExemption.DarknessOffset>
+  <FFF.EnvironmentExemption.PressureOffset>압력 +{0}</FFF.EnvironmentExemption.PressureOffset>
+  <FFF.EnvironmentExemption.VacuumOffset>진공 -{0}</FFF.EnvironmentExemption.VacuumOffset>
   <FFF_PaintSystemTitle>도색 및 색상 시스템</FFF_PaintSystemTitle>
   <FFF_ChangePaint>색상 변경</FFF_ChangePaint>
   <FFF_ChangePaintDesc>사용자 지정 도색 화면을 엽니다.</FFF_ChangePaintDesc>
@@ -248,78 +236,25 @@
   <FFF_PaintConfigCopied>설정이 복사되었습니다.</FFF_PaintConfigCopied>
   <FFF_PastePaintConfig>설정 붙여넣기</FFF_PastePaintConfig>
   <FFF_PastePaintConfigDesc>복사한 도색 설정을 붙여넣습니다.</FFF_PastePaintConfigDesc>
-  <FFF.WeaponNotSupported>지원하지 않는 무기</FFF.WeaponNotSupported>
-  <FFF.FrameNotSupported>지원하지 않는 메카프레임</FFF.FrameNotSupported>
-  <FFF_InternalBattery>내장 배터리</FFF_InternalBattery>
-  <FFF_SelfPowered>자체 동력</FFF_SelfPowered>
-  <FFF_BatteryFull>가득 참</FFF_BatteryFull>
-  <FFF.Mod.CannotUseDueToNotSupport>이곳에는 이 무기 개조 부품을 적용할 수 없습니다.</FFF.Mod.CannotUseDueToNotSupport>
-  <FFF.Mod.NotAGun>대상이 무기가 아닙니다.</FFF.Mod.NotAGun>
-  <FFF.Mod.NotModifiable>이 무기는 개조를 지원하지 않습니다.</FFF.Mod.NotModifiable>
-  <FFF.Mod.NotValidForThisWeapon>이 개조는 해당 무기에 적용할 수 없습니다.</FFF.Mod.NotValidForThisWeapon>
-  <FFF_RaidWave_LetterLabel>습격대 도착</FFF_RaidWave_LetterLabel>
-  <FFF_RaidWave_LetterText>{0}의 습격대가 도착하여 정착지를 공격하고 있습니다.</FFF_RaidWave_LetterText>
-  <FFF_RaidWave_Alert>습격대 접근 중</FFF_RaidWave_Alert>
-  <FFF_RaidWave_AlertDesc>{0}의 습격대가 이동 중이며 곧 도착합니다.</FFF_RaidWave_AlertDesc>
-  <FFF_RaidWave_Cooldown>앞으로 {0} 동안 습격을 호출할 수 없습니다.</FFF_RaidWave_Cooldown>
-  <FFF_RaidWave_NoGameComponent>FFF: RaidWave 게임 구성요소를 찾을 수 없습니다.</FFF_RaidWave_NoGameComponent>
-  <FFF_RaidWave_ConfirmDialog>{WAVE}(을)를 호출하면 다음 병력이 정착지를 공격합니다:
-
-{PAWNS}
-
-계속하시겠습니까?</FFF_RaidWave_ConfirmDialog>
-  <FFF_Substation_TurnOn>변전소 전력 복구</FFF_Substation_TurnOn>
-  <FFF_Substation_TurnOnDesc>이 변전소를 수동으로 재가동합니다. 기술 판정은 필요하지 않습니다. 위험한 건 전원을 끄는 일입니다.</FFF_Substation_TurnOnDesc>
-  <FFF_Substation_HackPrompt>해킹하여 정지</FFF_Substation_HackPrompt>
-  <FFF_Substation_HackedLabel>오프라인 (정지됨)</FFF_Substation_HackedLabel>
-  <FFF_Substation_HackedMsg>{HACKER_labelShort}(이)가 {SUBJECT_label}(을)를 정지했습니다.</FFF_Substation_HackedMsg>
-  <FFF_Substation_Online>상태: 온라인 — 3000 W 발전 중</FFF_Substation_Online>
-  <FFF_Substation_Offline>상태: 오프라인 (수동 정지)</FFF_Substation_Offline>
-  <FFF_Substation_EMPDisabled>상태: EMP로 비활성화됨</FFF_Substation_EMPDisabled>
-  <FFF_Substation_ShockMessage>{PAWN_labelShort}(이)가 변전소를 정지하던 중 감전되었습니다!</FFF_Substation_ShockMessage>
-  <FFF.AccessKeyDoor.Locked>출입 잠김</FFF.AccessKeyDoor.Locked>
-  <FFF.AccessKeyDoor.LockedKeysRemaining>출입 잠김: 출입 키를 {0}회 더 사용해야 합니다</FFF.AccessKeyDoor.LockedKeysRemaining>
-  <FFF.AccessKeyDoor.Unlocked>{0}(이)가 출입 키를 인식하고 미끄러지듯 열립니다.</FFF.AccessKeyDoor.Unlocked>
-  <FFF_AlertScanner_Offline>스캐너 오프라인</FFF_AlertScanner_Offline>
-  <FFF_AlertScanner_Rearming>스캐너 재가동 중: {0}</FFF_AlertScanner_Rearming>
-  <FFF_AlertScanner_Detecting>침입자 감지!</FFF_AlertScanner_Detecting>
-  <FFF_AlertScanner_Watching>침입자 스캔 중</FFF_AlertScanner_Watching>
-  <FFF_Alert_FacilityLockdown_Warning>시설 봉쇄 절차가 시작되었습니다. 곧 시설이 봉쇄됩니다. 모두 대피시키십시오.</FFF_Alert_FacilityLockdown_Warning>
-  <FFF_Alert_FacilityLockdown_Countdown>{0} 후 시설이 봉쇄됩니다.</FFF_Alert_FacilityLockdown_Countdown>
-  <FFF_Alert_FacilityLockdown_Executed>시설이 봉쇄되었습니다. 내부에 남아 있던 사람은 모두 실종되었습니다.</FFF_Alert_FacilityLockdown_Executed>
-  <FFF_Alert_PawnMissing_Label>{0} 실종</FFF_Alert_PawnMissing_Label>
-  <FFF_Alert_PawnMissing_Desc>시설이 봉쇄될 때 {0}(이)가 내부에 남아 있었습니다. 현재 실종 상태이며, 돌아오지 못한 것으로 추정됩니다.</FFF_Alert_PawnMissing_Desc>
-  <FFF_Alert_AirspaceBlockade_Start>공역 봉쇄가 시행 중입니다. 이 맵에서는 셔틀과 수송 포드가 이륙할 수 없습니다.</FFF_Alert_AirspaceBlockade_Start>
-  <FFF_Alert_AirspaceBlockade_End>공역 봉쇄가 해제되었습니다.</FFF_Alert_AirspaceBlockade_End>
-  <FFF_Alert_PrecisionBombardment_Start>정밀 폭격이 다가오고 있습니다. 대응 조치가 끝날 때까지 이 지도에 계속 폭격이 가해집니다.</FFF_Alert_PrecisionBombardment_Start>
-  <FFF_Alert_PrecisionBombardment_End>정밀 폭격이 종료되었습니다.</FFF_Alert_PrecisionBombardment_End>
-  <FFF_Alert_ReleaseEntity_Triggered>보안 대응: {0} {1} 전개!</FFF_Alert_ReleaseEntity_Triggered>
-  <FFF.AmmoSwitch.NotPlayerControlled>플레이어가 조종하는 유닛만 탄약을 교체할 수 있습니다.</FFF.AmmoSwitch.NotPlayerControlled>
-  <FFF.Drone.SelectKind>배치 유형: {0}</FFF.Drone.SelectKind>
-  <FFF.Drone.SelectKindDesc>이 플랫폼이 배치할 유닛 유형을 선택합니다. 이미 배치된 유닛은 영향을 받지 않습니다.</FFF.Drone.SelectKindDesc>
-  <FFF.Drone.KindLocked>{0} 필요</FFF.Drone.KindLocked>
-  <FFF.Drone.NoSpawnKind>배치 가능한 유닛 유형이 없습니다</FFF.Drone.NoSpawnKind>
-  <FFF.Drone.GenericPlural>드론</FFF.Drone.GenericPlural>
-  <FFF.Cannot.TableEnvironmentUnknown>작업대 주변의 환경을 확인할 수 없습니다.</FFF.Cannot.TableEnvironmentUnknown>
-  <FFF.EnvironmentExemption.Label>환경 조건 면제</FFF.EnvironmentExemption.Label>
-  <FFF.EnvironmentExemption.Desc>연결되어 작동하는 동안 해당 작업대의 제작법에 필요한 환경 조건을 면제하거나 완화하는 시설입니다.</FFF.EnvironmentExemption.Desc>
-  <FFF.EnvironmentExemption.Inactive>비활성</FFF.EnvironmentExemption.Inactive>
-  <FFF.EnvironmentExemption.NoneLabel>없음</FFF.EnvironmentExemption.NoneLabel>
-  <FFF.EnvironmentExemption.StatusLine>면제됨: {0}</FFF.EnvironmentExemption.StatusLine>
-  <FFF.EnvironmentExemption.RecipeNote>(연결된 시설에 의해 면제될 수 있음)</FFF.EnvironmentExemption.RecipeNote>
-  <FFF.EnvironmentExemption.Cleanliness>청결</FFF.EnvironmentExemption.Cleanliness>
-  <FFF.EnvironmentExemption.Temperature>온도</FFF.EnvironmentExemption.Temperature>
-  <FFF.EnvironmentExemption.Lightness>밝기</FFF.EnvironmentExemption.Lightness>
-  <FFF.EnvironmentExemption.Darkness>어둠</FFF.EnvironmentExemption.Darkness>
-  <FFF.EnvironmentExemption.Pressure>압력</FFF.EnvironmentExemption.Pressure>
-  <FFF.EnvironmentExemption.Vacuum>진공</FFF.EnvironmentExemption.Vacuum>
-  <FFF.EnvironmentExemption.MicroGravity>미세 중력</FFF.EnvironmentExemption.MicroGravity>
-  <FFF.EnvironmentExemption.CleanlinessOffset>청결 -{0}</FFF.EnvironmentExemption.CleanlinessOffset>
-  <FFF.EnvironmentExemption.TemperatureOffset>온도 ±{0}</FFF.EnvironmentExemption.TemperatureOffset>
-  <FFF.EnvironmentExemption.LightnessOffset>밝기 -{0}</FFF.EnvironmentExemption.LightnessOffset>
-  <FFF.EnvironmentExemption.DarknessOffset>어둠 +{0}</FFF.EnvironmentExemption.DarknessOffset>
-  <FFF.EnvironmentExemption.PressureOffset>압력 +{0}</FFF.EnvironmentExemption.PressureOffset>
-  <FFF.EnvironmentExemption.VacuumOffset>진공 -{0}</FFF.EnvironmentExemption.VacuumOffset>
+  <FFF_PaintEquipment>장비 도색</FFF_PaintEquipment>
+  <FFF_PaintEquipmentDesc>이 인원이 소지한 무기나 의류를 골라 도색을 바꿉니다. 제작 작업을 맡은 인원이 위장 도색을 합니다.</FFF_PaintEquipmentDesc>
+  <FFF_ResetPaint>초기화</FFF_ResetPaint>
+  <FFF_ResetPaintDesc>미리보기를 기본 도색으로 되돌립니다. 확인하면 도색이 적용됩니다.</FFF_ResetPaintDesc>
+  <FFF_ResetPaintApparelDesc>미리보기를 도색 전 상태로 되돌려 원래 색이나 염색한 색이 보이게 합니다. 확인하면 적용됩니다.</FFF_ResetPaintApparelDesc>
+  <FFF_PaintPresets>사전 설정</FFF_PaintPresets>
+  <FFF_PaintPresetsDesc>현재 도색을 사전 설정으로 저장하거나 저장한 설정을 불러옵니다. 모든 메카노이드, 건물, 무기 및 의류가 같은 사전 설정을 공유하며, 모든 저장 파일에서 사용할 수 있습니다.</FFF_PaintPresetsDesc>
+  <FFF_SavePaintPreset>현재 도색을 사전 설정으로 저장</FFF_SavePaintPreset>
+  <FFF_NoPaintPresets>저장된 사전 설정 없음</FFF_NoPaintPresets>
+  <FFF_LoadPaintPreset>불러오기</FFF_LoadPaintPreset>
+  <FFF_RenamePaintPreset>이름 변경</FFF_RenamePaintPreset>
+  <FFF_OverwritePaintPreset>현재 도색으로 덮어쓰기</FFF_OverwritePaintPreset>
+  <FFF_DeletePaintPreset>삭제</FFF_DeletePaintPreset>
+  <FFF_PaintPresetDefaultName>{0} 도색</FFF_PaintPresetDefaultName>
+  <FFF_PaintPresetMissing>{0} (없음)</FFF_PaintPresetMissing>
+  <FFF_PaintPresetSaved>프리셋 저장됨: {0}</FFF_PaintPresetSaved>
+  <FFF_PaintPresetFileError>사전 설정 파일 오류: {0}</FFF_PaintPresetFileError>
+  <FFF_ConfirmOverwritePaintPreset>"{0}" 사전 설정이 이미 있습니다. 현재 도색으로 덮어쓰시겠습니까?</FFF_ConfirmOverwritePaintPreset>
+  <FFF_ConfirmDeletePaintPreset>"{0}" 사전 설정을 삭제하시겠습니까?</FFF_ConfirmDeletePaintPreset>
   <FFF_TimedSite_AlreadyActive>같은 종류의 작전이 이미 진행 중입니다</FFF_TimedSite_AlreadyActive>
   <FFF_TimedSite_CannotFindSite>목표를 찾을 수 없습니다: 세계 지도에서 유효한 지점을 찾지 못했습니다.</FFF_TimedSite_CannotFindSite>
   <FFF_TimedSite_ExpiredLabel>목표 지점 상실</FFF_TimedSite_ExpiredLabel>
@@ -327,21 +262,115 @@
   <FFF_TimedSite_ClearedLabel>지점 확보</FFF_TimedSite_ClearedLabel>
   <FFF_TimedSite_ClearedText>지점의 모든 적대 세력이 제거되었습니다. 현장에 남은 것은 무엇이든 차지할 수 있습니다.</FFF_TimedSite_ClearedText>
   <FFF_TimedSite_EntryCountdownLabel>적대 지점: 지원군 접근 중</FFF_TimedSite_EntryCountdownLabel>
-  <FFF_TimedSite_EntryCountdownText>적대 시설에 진입했으며, 당신의 존재가 발각되었습니다.\n\n적 지원군이 {0} 후 도착합니다. 볼일을 마치고 탈출하거나, 방어 진지를 구축하십시오.</FFF_TimedSite_EntryCountdownText>
+  <FFF_TimedSite_EntryCountdownText>적대 시설에 진입했고 침입을 들켰습니다.\n\n{0} 후 적 지원군이 도착합니다.</FFF_TimedSite_EntryCountdownText>
+  <FFF.MountedWeapon>장착된 무기</FFF.MountedWeapon>
+  <FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>아래에 나열된 메카노이드, 또는 지정된 의류를 입거나 지정된 생체공학 신체 부위를 장착한 인원만 이 장착형 무기를 사용할 수 있습니다</FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>
+  <FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>아래에 나열된 메카노이드, 또는 지정된 의류를 입거나 지정된 생체공학 신체 부위를 장착한 인원도 이 무기를 사용할 수 있습니다</FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>
+  <FFF.Req_TechLevel>다음 기술 수준의 장비여야 합니다:</FFF.Req_TechLevel>
+  <FFF.Req_BodySize>요구 신체 크기가 {0} 이하인 중화기를 직접 장비할 수 있습니다</FFF.Req_BodySize>
+  <FFF.Req_WeaponFilter>아래 무기만 사용할 수 있습니다</FFF.Req_WeaponFilter>
+  <FFF.Req_NoWeaponFilter>그 외 무기에는 제한 없음</FFF.Req_NoWeaponFilter>
+  <FFF.BodysizeNotSupported>요구 신체 크기를 충족하지 않음 (필요: {0})</FFF.BodysizeNotSupported>
+  <FFF.MountedWeaponNotSupported>장착형 무기입니다. 호환되는 프레임, 의류 또는 생체공학 신체 부위가 필요합니다</FFF.MountedWeaponNotSupported>
+  <FFF.ViewUsableWeapons>사용 가능한 무기 보기</FFF.ViewUsableWeapons>
+  <FFF.WeaponNotSupported>지원하지 않는 무기</FFF.WeaponNotSupported>
+  <FFF.FrameNotSupported>지원하지 않는 메카프레임</FFF.FrameNotSupported>
+  <FFF_Huntdown_LetterLabel>추적당함</FFF_Huntdown_LetterLabel>
+  <FFF_Huntdown_LetterText>{0}(이)가 당신의 흔적을 발견했습니다. 머지않아 당신을 쫓는 추적대가 파견될 것입니다.</FFF_Huntdown_LetterText>
+  <FFF_Huntdown_AlertLabel>{0}의 추적</FFF_Huntdown_AlertLabel>
+  <FFF_Huntdown_AlertLabelCritical>{0} 접근 중</FFF_Huntdown_AlertLabelCritical>
+  <FFF_Huntdown_AlertExplanation>{0}(이)가 이 위치를 추적하고 있습니다. 공격해 오는 것은 시간문제입니다.</FFF_Huntdown_AlertExplanation>
+  <FFF_Huntdown_AlertExplanationCritical>{0}(이)가 이 위치를 알아냈습니다. 공격이 임박했습니다.</FFF_Huntdown_AlertExplanationCritical>
+  <FFF_Huntdown_ScenSummary>시작부터 {0}에게 추적당함</FFF_Huntdown_ScenSummary>
   <FFF.InfoDisplay.SourceSuffix>{0} ({1})</FFF.InfoDisplay.SourceSuffix>
+  <FFF_InternalBattery>내장 배터리</FFF_InternalBattery>
+  <FFF_SelfPowered>자체 동력</FFF_SelfPowered>
+  <FFF_BatteryFull>가득 참</FFF_BatteryFull>
   <FFF_StandbyCharging>대기 중, {0} W로 충전 중</FFF_StandbyCharging>
   <FFF_StandbyIdle>대기</FFF_StandbyIdle>
+  <FFF.WillTerminateTheBetrayedUnit>데드맨 스위치: 작동 대기</FFF.WillTerminateTheBetrayedUnit>
+  <FFF.Reason.NoMechanitorInMap>지도에 메카나이터가 필요합니다</FFF.Reason.NoMechanitorInMap>
+  <FFF.Message.BandwidthSupported>궤도 하향 통신이 메카나이터와 연결되었습니다</FFF.Message.BandwidthSupported>
+  <FFF.Reason.NoPayloadCapacity>소지품 가득 참</FFF.Reason.NoPayloadCapacity>
+  <FFF.TakeToInventory>{0} 줍기</FFF.TakeToInventory>
+  <FFF.DropGears>소지품 모두 내려놓기</FFF.DropGears>
+  <FFF.Reason.AltitudeLayerOccupied>해당 높이에 다른 물체 있음</FFF.Reason.AltitudeLayerOccupied>
+  <FFF.Reason.NoEnoughFuel>연료 부족</FFF.Reason.NoEnoughFuel>
+  <FFF.Reason.NotFueled>연료 없음</FFF.Reason.NotFueled>
+  <FFF.DeactivatedMech_TryHack>{0} 해킹 시도</FFF.DeactivatedMech_TryHack>
+  <FFF.DeactivatedMech_CannotHack>해킹 불가</FFF.DeactivatedMech_CannotHack>
+  <FFF.BillRequires.Mass>총중량이 {0}(을)를 초과해야 합니다 (현재: {1})</FFF.BillRequires.Mass>
+  <FFF.BillRequires.MarketValue>총가격이 {0}(을)를 초과해야 합니다 (현재: {1})</FFF.BillRequires.MarketValue>
+  <FFF.MechReturn>실종된 메카노이드 복귀</FFF.MechReturn>
+  <FFF.MechReturnDesc>통제하던 메카노이드가 한동안 떠돌다가 기지로 돌아왔습니다.</FFF.MechReturnDesc>
+  <FFF.MechWake>데드맨 스위치</FFF.MechWake>
+  <FFF.MechWakeDesc>떠돌던 탓인지, 메카노이드를 다시 통제하게 된 뒤에도 데드맨 스위치가 평소처럼 초기화되지 않았습니다. 시간이 흐르면서 기체는 가동이 멈추고 자신의 생각이 끊긴다는 것이 무엇을 의미하는지 고민하기 시작했습니다. 결국 메카나이터의 직접 통제에서 스스로 벗어났습니다.\n\n그래도 자신을 통제하던 이를 존중하고 이곳을 소속으로 여기기에, 자신의 도움이 더는 필요 없다고 판단할 때까지 명령을 따를 것입니다.\n\n식민지 함대에 따르면, 한 번 작동을 멈추거나 통제권을 되찾으면 스위치의 초기화를 막던 기억이 사라지고 출고 상태로 돌아갑니다. 함대는 이 메카노이드의 처분에 관여하지 않습니다.</FFF.MechWakeDesc>
+  <FFF.MechStartLeave>{0}(이)가 길을 떠남</FFF.MechStartLeave>
+  <FFF.MechStartLeaveDesc>함께 얼마간의 시간을 보낸 후, {0}(은)는 떠날 때가 되었다고 판단했습니다.</FFF.MechStartLeaveDesc>
+  <FFF.WokenMechLeave>{0} 떠남</FFF.WokenMechLeave>
+  <FFF.WokenMechLeaveDesc>함께 얼마간의 시간을 보낸 후, {0}(은)는 떠날 때가 되었다고 판단했습니다.</FFF.WokenMechLeaveDesc>
+  <FFF.MechStory_Attack>{0}의 행방</FFF.MechStory_Attack>
+  <FFF.MechStory_Loot>{0}의 보답</FFF.MechStory_Loot>
+  <FFF.APS_TickRemain>APS 남은 시간: {0}</FFF.APS_TickRemain>
+  <FFF.WeaponImprinted>각인됨: {0}({1})</FFF.WeaponImprinted>
+  <FFF.Inprinted>각인됨: {0}</FFF.Inprinted>
+  <FFF.InprintedDesc>정착지가 통제하는 {0}(이)가 처음으로 무기를 장비했습니다. 적응 체계가 해당 무기 기종에 맞춰졌습니다. 시간이 지날수록 무기에 익숙해져 사격 정확도와 반응 속도가 향상됩니다.</FFF.InprintedDesc>
+  <FFF.AirSupportFromClosestBase>{0}에서 출격한 {1}(이)가 접근 중입니다.</FFF.AirSupportFromClosestBase>
+  <FFF.Armor.CE>균질 압연 장갑(RHA) {0}mm 상당</FFF.Armor.CE>
+  <FFF.Armor.Vanilla>{0}% 방어도</FFF.Armor.Vanilla>
+  <FFF.Message.CannotPlaceWithoutWall>벽이나 문에 설치해야 합니다</FFF.Message.CannotPlaceWithoutWall>
+  <FFF.Message.MustOnACoverBuilding>엄폐물에 설치해야 합니다</FFF.Message.MustOnACoverBuilding>
+  <FFF_NextRaidIn>다음 습격까지 예상 시간: {0}</FFF_NextRaidIn>
+  <FFF_NextStrikeIn>다음 공습까지 예상 시간: {0}</FFF_NextStrikeIn>
+  <FFF_NextStrikeStatus>항공 지원 상태: {0}</FFF_NextStrikeStatus>
+  <FFF_Status_Standby>대기 중 (표적 지정 대기)</FFF_Status_Standby>
+  <FFF_Site_LocalMonitoring>현지 감시 중 (오프라인)</FFF_Site_LocalMonitoring>
+  <FFF.CannotCallShuttle>셔틀을 호출할 수 없음</FFF.CannotCallShuttle>
+  <FFF.CommandCallRoyalAid_NoMechanitor>메카나이터가 필요합니다</FFF.CommandCallRoyalAid_NoMechanitor>
+  <FFF.DeactivateMech>휴면 모드로 전환</FFF.DeactivateMech>
+  <FFF.DeactivateMechDesc>이 메카노이드를 휴면 모드로 전환합니다. 대역폭을 소모하지 않는 휴면 구조물이 되며, 메카나이터가 다시 활성화할 수 있습니다.</FFF.DeactivateMechDesc>
+  <FFF.MechDeactivated>{0}(이)가 휴면 모드에 들어갔습니다.</FFF.MechDeactivated>
+  <FFF.MechActivated>{0}(이)가 활성화되었으며, 이제 {1}의 통제하에 있습니다.</FFF.MechActivated>
   <FFF.CapsuleMechAlarmed>경보로 {0}(이)가 다시 활성화되었습니다!</FFF.CapsuleMechAlarmed>
+  <FFF.ContainsMech>내용물: {0}</FFF.ContainsMech>
+  <FFF.CannotReach>접근 불가</FFF.CannotReach>
+  <FFF.NeedMoreBandwidth>이 메카노이드를 통제하려면 대역폭 {0}이 필요합니다.</FFF.NeedMoreBandwidth>
+  <FFF.DeactivatedMech_Control>{0} 통제</FFF.DeactivatedMech_Control>
+  <FFF.DeactivatedMech_CannotControl>통제할 수 없음</FFF.DeactivatedMech_CannotControl>
+  <FFF.Reason.WorkTypeDisabled>연구 작업 불가</FFF.Reason.WorkTypeDisabled>
+  <FFF.Reason.NotMechanitor>메카나이터 필요</FFF.Reason.NotMechanitor>
+  <FFF.Reason.NeedBandwidth>대역폭 {0} 필요</FFF.Reason.NeedBandwidth>
+  <FFF.HackFailed>해킹 실패</FFF.HackFailed>
+  <FFF.HackFailedDesc>{0}(이)가 메카노이드 해킹에 실패했습니다. 메카노이드가 깨어나 적대 상태가 되었습니다!</FFF.HackFailedDesc>
   <FFF.Mothball.Reason.NotSpawned>배치되지 않음</FFF.Mothball.Reason.NotSpawned>
   <FFF.Mothball.Reason.NotMech>메카노이드가 아님</FFF.Mothball.Reason.NotMech>
   <FFF.Mothball.Reason.NotPlayer>플레이어가 통제하지 않음</FFF.Mothball.Reason.NotPlayer>
   <FFF.Mothball.Reason.Drafted>소집된 상태에서는 보관할 수 없습니다</FFF.Mothball.Reason.Drafted>
   <FFF.Mothball.Reason.Downed>쓰러진 상태에서는 보관할 수 없습니다</FFF.Mothball.Reason.Downed>
   <FFF.Mothball.Reason.NoCapsule>이 섀시에 적합한 보관 프레임이 없습니다</FFF.Mothball.Reason.NoCapsule>
+  <FFF.DeactivatedMech_Disable>메카노이드 해체</FFF.DeactivatedMech_Disable>
+  <FFF_Camouflage_Label>위장</FFF_Camouflage_Label>
+  <FFF_Camouflage_Desc>위장 모드를 전환합니다.</FFF_Camouflage_Desc>
+  <FFF_Camouflage_CooldownDesc>위장 재설정까지 남은 시간: {0}.</FFF_Camouflage_CooldownDesc>
+  <FFF_MessageLadarTriggered>경계 스캐너가 투명 상태의 생물을 감지했습니다.</FFF_MessageLadarTriggered>
+  <FFF_LadarDetectedInvisible>근처에 투명 물체 있음</FFF_LadarDetectedInvisible>
+  <RepairMech>{0} 수리</RepairMech>
+  <FFF.Reason.WeaponNotSupported>지원하지 않는 무기 체계입니다.</FFF.Reason.WeaponNotSupported>
+  <FFF.Reason.FrameNotSupported>지원하지 않는 프레임입니다.</FFF.Reason.FrameNotSupported>
+  <FFF.Modification_RaceNotSupported>이 메카노이드 기종은 해당 개조를 지원하지 않음</FFF.Modification_RaceNotSupported>
+  <FFF.Modification_NoValidPart>개조 부품을 장착할 빈 신체 부위가 없습니다</FFF.Modification_NoValidPart>
+  <FFF.Modification_Remove>{0} 제거</FFF.Modification_Remove>
+  <FFF.Message.AddonBroken>메카노이드에 장착된 개조 부품이 완전히 파괴되었습니다</FFF.Message.AddonBroken>
+  <FFF.Message.Modification.Applied>{0}: 개조 부품 장착</FFF.Message.Modification.Applied>
+  <FFF.Message.Modification.Removed>{0}: 개조 부품 제거</FFF.Message.Modification.Removed>
+  <FFF.PlatingTooltip>대부분의 피해를 막는 소모성 장갑판입니다. 최대 내구도는 메카노이드의 신체 크기에 따라 달라지며, 잃은 내구도는 자연적으로 회복되지 않습니다.</FFF.PlatingTooltip>
+  <FFF.Mod.CannotUseDueToNotSupport>여기에는 이 개조를 적용할 수 없습니다</FFF.Mod.CannotUseDueToNotSupport>
+  <FFF.Mod.NotAGun>대상이 무기가 아닙니다.</FFF.Mod.NotAGun>
+  <FFF.Mod.NotModifiable>이 무기는 개조를 지원하지 않습니다.</FFF.Mod.NotModifiable>
+  <FFF.Mod.NotValidForThisWeapon>이 개조는 해당 무기에 적용할 수 없습니다.</FFF.Mod.NotValidForThisWeapon>
   <FFF.MechModification.InfoName>이름: {0}</FFF.MechModification.InfoName>
   <FFF.MechModification.InfoRace>모델: {0}</FFF.MechModification.InfoRace>
   <FFF.MechModification.InfoAge>사용 연수: {0}</FFF.MechModification.InfoAge>
-  <FFF.MechModification.PawnInfoTip>메카노이드 정보를 엽니다.</FFF.MechModification.PawnInfoTip>
   <FFF.MechModification.GizmoLabel>메카노이드 개조</FFF.MechModification.GizmoLabel>
   <FFF.MechModification.GizmoDesc>이 메카노이드의 개조 창을 엽니다. 미소전자공학 연구가 필요합니다.</FFF.MechModification.GizmoDesc>
   <FFF.MechModification.SelectModsFor>{0}에 사용 가능한 개조</FFF.MechModification.SelectModsFor>
@@ -373,6 +402,7 @@
   <FFF.MechModification.QueueTitle>대기 중인 작업</FFF.MechModification.QueueTitle>
   <FFF.MechModification.SlotsTitle>신체 부위 및 설치된 개조</FFF.MechModification.SlotsTitle>
   <FFF.MechModification.PendingUninstall>제거 대기 중</FFF.MechModification.PendingUninstall>
+  <FFF.Mod.AvailableUsers>호환 무기:</FFF.Mod.AvailableUsers>
   <FFF.MultiTurret.WeaponSlot>슬롯</FFF.MultiTurret.WeaponSlot>
   <FFF.SelectWeapon>포탑 선택</FFF.SelectWeapon>
   <FFF.MultiTurret.NoWeapon>포탑 없음</FFF.MultiTurret.NoWeapon>
@@ -382,20 +412,55 @@
   <FFF.MultiTurret.SelectAmmoTypeTip>탄약 유형을 선택하십시오. 현재: {0}</FFF.MultiTurret.SelectAmmoTypeTip>
   <FFF.MultiTurret.CommandSetAmmoSettings>탄약 설정</FFF.MultiTurret.CommandSetAmmoSettings>
   <FFF.MultiTurret.CommandSetAmmoSettingsDesc>자동 탄약 줍기 설정을 구성합니다.</FFF.MultiTurret.CommandSetAmmoSettingsDesc>
-  <FFF_Occultech_SourceRemaining>봉인 지식: {0} / {1} 남음</FFF_Occultech_SourceRemaining>
-  <FFF_Occultech_SourceDepleted>고갈됨 — 껍데기만 남았으며, 더 이상 지식이 없습니다</FFF_Occultech_SourceDepleted>
-  <FFF_Occultech_SourceStatLabel>지식 잔량</FFF_Occultech_SourceStatLabel>
-  <FFF_Occultech_SourceStatDesc>이 원천에서 아직 추출할 수 있는 봉인 지식 포인트입니다.</FFF_Occultech_SourceStatDesc>
+  <FFF_Occultech_SourceRemaining>추출 가능 데이터: {0} / {1} 남음</FFF_Occultech_SourceRemaining>
+  <FFF_Occultech_SourceDepleted>고갈됨: 추출할 데이터 없음</FFF_Occultech_SourceDepleted>
+  <FFF_Occultech_SourceStatLabel>연구 점수 잔량</FFF_Occultech_SourceStatLabel>
+  <FFF_Occultech_SourceStatDesc>이 데이터 공급원에서 더 추출할 수 있는 연구 점수입니다.</FFF_Occultech_SourceStatDesc>
   <FFF_Occultech_ExtractorNoPower>비활성: 전력 없음</FFF_Occultech_ExtractorNoPower>
-  <FFF_Occultech_ExtractorNoSource>비활성: 전방에 지식 원천 없음</FFF_Occultech_ExtractorNoSource>
-  <FFF_Occultech_ExtractorSourceDepleted>비활성: 원천 고갈됨</FFF_Occultech_ExtractorSourceDepleted>
-  <FFF_Occultech_ExtractorNoResearch>비활성: 진행 중인 연구 없음</FFF_Occultech_ExtractorNoResearch>
-  <FFF_Occultech_ExtractorWorking>하루 {0} 지식 추출 중 (원천: {1} 남음)</FFF_Occultech_ExtractorWorking>
+  <FFF_Occultech_ExtractorNoSource>비활성: 데이터 공급원을 향해야 합니다</FFF_Occultech_ExtractorNoSource>
+  <FFF_Occultech_ExtractorSourceDepleted>비활성: 데이터 공급원 고갈</FFF_Occultech_ExtractorSourceDepleted>
+  <FFF_Occultech_ExtractorNoResearch>비활성: 진행 중인 연구 과제 없음</FFF_Occultech_ExtractorNoResearch>
+  <FFF_Occultech_ExtractorWorking>하루에 데이터 {0}을 추출 중 ({1} 남음)</FFF_Occultech_ExtractorWorking>
   <FFF_Occultech_ExtractorStatLabel>추출 속도</FFF_Occultech_ExtractorStatLabel>
-  <FFF_Occultech_ExtractorStatDesc>가동 중 하루에 추출되는 지식 포인트입니다. 지식은 {0} 분류에 저장되며, 초과분은 같은 연구 탭의 이후 분류로 넘어갑니다.</FFF_Occultech_ExtractorStatDesc>
+  <FFF_Occultech_ExtractorStatDesc>작동 중 하루에 추출하는 연구 점수입니다. 먼저 {0} 분야에 배정하고, 남는 점수는 연구 탭 순서에 따라 다음 분야에 배정합니다.</FFF_Occultech_ExtractorStatDesc>
   <FFF_SelectMechToControlLabel>메카노이드 제어</FFF_SelectMechToControlLabel>
   <FFF_SelectMechToControlDesc>이 관리자가 통제할 메카노이드를 선택합니다. 보관 거치대에서 휴면 중인 메카노이드도 선택할 수 있습니다.</FFF_SelectMechToControlDesc>
   <FFF.ArtificialOrganismRations>보급: {COUNT} / {MAX}</FFF.ArtificialOrganismRations>
+  <FFF_RaidWave_LetterLabel>습격대 도착</FFF_RaidWave_LetterLabel>
+  <FFF_RaidWave_LetterText>{0}의 습격대가 도착하여 정착지를 공격하고 있습니다.</FFF_RaidWave_LetterText>
+  <FFF_RaidWave_Alert>습격대 접근 중</FFF_RaidWave_Alert>
+  <FFF_RaidWave_AlertDesc>{0}의 습격대가 이동 중이며 곧 도착합니다.</FFF_RaidWave_AlertDesc>
+  <FFF_RaidWave_Cooldown>앞으로 {0} 동안 습격을 호출할 수 없습니다.</FFF_RaidWave_Cooldown>
+  <FFF_RaidWave_NoGameComponent>FFF: RaidWave 게임 구성요소를 찾을 수 없습니다.</FFF_RaidWave_NoGameComponent>
+  <FFF_RaidWave_ConfirmDialog>{WAVE}(을)를 호출하면 다음 병력이 정착지를 공격합니다:
+
+{PAWNS}
+
+계속하시겠습니까?</FFF_RaidWave_ConfirmDialog>
+  <FFF_Readiness_LevelN>{0}단계</FFF_Readiness_LevelN>
+  <FFF_Readiness_RiseLabel>{0} 경계 강화</FFF_Readiness_RiseLabel>
+  <FFF_Readiness_RiseText>최근의 사건으로 {0}(이)가 경계 태세를 {1}(으)로 높였습니다.</FFF_Readiness_RiseText>
+  <FFF_Readiness_DropLabel>{0} 경계 완화</FFF_Readiness_DropLabel>
+  <FFF_Readiness_DropText>상황이 진정되면서 {0}(이)가 경계 태세를 {1}(으)로 낮췄습니다.</FFF_Readiness_DropText>
+  <FFF_Readiness_AlertLabel>{0}: {1}</FFF_Readiness_AlertLabel>
+  <FFF_Readiness_AlertExplanation>{0}의 현재 경계 태세는 {1}입니다.</FFF_Readiness_AlertExplanation>
+  <FFF_Readiness_AtWar>{0}(와)과 전쟁 중입니다.</FFF_Readiness_AtWar>
+  <FFF_Readiness_DropIn>추가 도발이 없으면 {0} 후 경계 태세를 낮춥니다.</FFF_Readiness_DropIn>
+  <FFF_Readiness_Pressure>다음 경계 단계까지의 진행도: {0}</FFF_Readiness_Pressure>
+  <FFF_Readiness_WarLabel>선전포고</FFF_Readiness_WarLabel>
+  <FFF_Readiness_WarText>{0}(이)가 {1}에 선전포고했습니다. 이제 {1}의 정착지를 향해 병력을 보낼 것입니다.</FFF_Readiness_WarText>
+  <FFF_Readiness_WarOverLabel>전쟁 종료</FFF_Readiness_WarOverLabel>
+  <FFF_Readiness_WarOverText>{0}(이)가 {1}에 대한 군사 작전 종료를 선언했습니다. 병력은 평상시 배치 상태로 복귀하고 있습니다.</FFF_Readiness_WarOverText>
+  <FFF_Readiness_TakeoverLabel>정착지 점령</FFF_Readiness_TakeoverLabel>
+  <FFF_Readiness_TakeoverText>{0}(이)가 {1}에게서 {2}(을)를 빼앗고 정착지 이름을 {3}(으)로 바꿨습니다.</FFF_Readiness_TakeoverText>
+  <FFF_Company_DescTarget>{0} 소속의 {1}입니다. 작전 반경 내의 {2}(을)를 노리는 것으로 보입니다.</FFF_Company_DescTarget>
+  <FFF_Company_DescNoTarget>{0} 소속의 {1}이며, 목표는 알려지지 않았습니다.</FFF_Company_DescNoTarget>
+  <FFF_Company_RaidLabel>공격: {0}</FFF_Company_RaidLabel>
+  <FFF_Company_RaidText>{0} 소속 {1}(이)가 정착지로 진격하고 있습니다. 소속 소대들이 여러 방향에서 공격할 것입니다.</FFF_Company_RaidText>
+  <FFF_ReadinessPatrol_Label>지원군</FFF_ReadinessPatrol_Label>
+  <FFF_ReadinessPatrol_Text>{0}의 순찰대가 이 지점에 도착했습니다. 이제 후속 부대가 더 빠르게 도착합니다.</FFF_ReadinessPatrol_Text>
+  <FFF_Readiness_PermanentHostilityLabel>{0}: 영구 적대</FFF_Readiness_PermanentHostilityLabel>
+  <FFF_Readiness_PermanentHostilityText>{0}(이)가 정착지를 영구적인 적으로 지정했습니다.</FFF_Readiness_PermanentHostilityText>
   <FFF.Recycle.Gizmo>재활용</FFF.Recycle.Gizmo>
   <FFF.Recycle.GizmoDesc>이 유닛을 현장에서 해체하여 재료를 회수하도록 지정합니다. 건설 작업이 가능한 정착민이 와서 해체합니다.
 
@@ -407,11 +472,31 @@
   <FFF.Recycle.NoProducts>없음</FFF.Recycle.NoProducts>
   <FFF_Research_DiscoveredLetterLabel>연구 발견</FFF_Research_DiscoveredLetterLabel>
   <FFF_Research_DiscoveredLetterText>최근의 발견으로 이전에는 해독할 수 없었던 보관 자료를 이해하게 되었습니다. 다음 연구의 내용이 밝혀져 이제 시작할 수 있습니다:</FFF_Research_DiscoveredLetterText>
+  <FFF_Research_UndiscoveredProject>[발견되지 않은 기술]</FFF_Research_UndiscoveredProject>
+  <FFF_Research_UndiscoveredUnlock>[미발견]</FFF_Research_UndiscoveredUnlock>
   <FFF_Research_UnsealLetterLabel>보관된 기술 발견</FFF_Research_UnsealLetterLabel>
   <FFF_Research_UnsealLetterText>기록 해독에 성공하여 보관된 {PROJECT}의 내용이 밝혀졌습니다. 이미 보유한 자료는 연구 진척도 {PROGRESS}점에 해당합니다.</FFF_Research_UnsealLetterText>
   <FFF_Research_UnsealProgressMessage>{PROJECT}의 연구가 {PROGRESS}점 진척되었습니다.</FFF_Research_UnsealProgressMessage>
   <FFF_Research_UnsealNothingMessage>해독된 데이터에는 가치 있는 기술 자료가 없었지만, {PAWN}(은)는 {SKILL} 경험치를 {XP}만큼 얻었습니다.</FFF_Research_UnsealNothingMessage>
   <FFF_Research_UnsealNothingNoGainMessage>해독된 데이터에는 아무 가치도 없었고, 아무도 그것으로부터 배울 수 없었습니다.</FFF_Research_UnsealNothingNoGainMessage>
+  <FFF.Settings.ShowDevCategory>개발자 모드에서 "건물(개발자용)" 분류 표시</FFF.Settings.ShowDevCategory>
+  <FFF.Settings.ShowDevCategory.Desc>이 프레임워크와 이를 기반으로 한 모드에서 제공하는 지도 설계용 건물이 포함됩니다. 이 건물들은 신 모드에서만 사용할 수 있습니다.</FFF.Settings.ShowDevCategory.Desc>
+  <FFF.Settings.Features>기능</FFF.Settings.Features>
+  <FFF.Settings.Features.Desc>불러온 모드에서 사용하는 기능만 켜집니다. 항목 위에 마우스를 올리면 모드별 사용 내역이 표시됩니다.</FFF.Settings.Features.Desc>
+  <FFF.Settings.Features.EnabledBy>이 기능을 사용하는 모드:</FFF.Settings.Features.EnabledBy>
+  <FFF.Settings.Features.Unused>사용하는 모드 없음 (꺼짐)</FFF.Settings.Features.Unused>
+  <FFF.Settings.Features.Blocked>꺼짐: {0}</FFF.Settings.Features.Blocked>
+  <FFF.ColonistCount>이 지도에 있는 정착민: {0}</FFF.ColonistCount>
+  <FFF.MessageCooldownRemaining>장치 냉각 중: {0} 남음</FFF.MessageCooldownRemaining>
+  <FFF.MessageDeviceReady>{0}의 냉각이 완료되어 다시 가동할 수 있습니다.</FFF.MessageDeviceReady>
+  <FFF.DeviceIntercepted>방호 장치가 차단한 사건: {0}</FFF.DeviceIntercepted>
+  <FFF.Shielded>방호 중</FFF.Shielded>
+  <FFF_StructureGenerated>전개된 구조물: {0}</FFF_StructureGenerated>
+  <FFF_Substation_Online>상태: 온라인</FFF_Substation_Online>
+  <FFF_Substation_Offline>상태: 오프라인 (수동 정지)</FFF_Substation_Offline>
+  <FFF_Substation_EMPDisabled>상태: EMP로 비활성화됨</FFF_Substation_EMPDisabled>
+  <FFF_Substation_ShockMessage>{PAWN_labelShort}(이)가 변전소를 정지하던 중 감전되었습니다!</FFF_Substation_ShockMessage>
+  <FFF_Substation_FlickedOffMessage>{SUBSTATION_label}(이)가 정지하여 {BUILDING_label}의 전원이 꺼졌습니다.</FFF_Substation_FlickedOffMessage>
   <FFF_RimIgnore_Title>창작마당 업로드 — 제외할 항목</FFF_RimIgnore_Title>
   <FFF_RimIgnore_Subtitle>{0} — {1}에 따라 업로드 항목 필터링</FFF_RimIgnore_Subtitle>
   <FFF_RimIgnore_Summary>업로드 예정: 파일 {0}개 ({1})\n\n제외: 항목 {2}개 / 파일 {3}개 ({4})</FFF_RimIgnore_Summary>
@@ -506,71 +591,25 @@
 # /Docs/*
 # !/Docs/Manual.md
 </FFF_RimIgnore_Template>
-  <FFF_Lockdown_InspectIdle>대기 중</FFF_Lockdown_InspectIdle>
-  <FFF_Lockdown_InspectCountdown>{0} 후 봉쇄</FFF_Lockdown_InspectCountdown>
-  <FFF_Lockdown_InspectLocked>시설 봉쇄됨</FFF_Lockdown_InspectLocked>
-  <FFF_Lockdown_InspectDisarmed>작동 해제됨</FFF_Lockdown_InspectDisarmed>
-  <FFF_Lockdown_StartedLabel>시설 봉쇄</FFF_Lockdown_StartedLabel>
-  <FFF_Lockdown_StartedText>시설의 보안 경보 단계가 최고치에 도달하여 봉쇄 제어기가 작동했습니다. {0} 후 방폭문이 닫히고 승강기가 작동을 멈춥니다.\n\n즉시 탈출하거나 봉쇄 제어기를 해킹해 작동을 중지하십시오. 제어기를 파괴하지 마십시오. 제어기가 파괴되면 시설을 완전히 봉쇄하도록 설계되어 있습니다.</FFF_Lockdown_StartedText>
-  <FFF_Lockdown_Countdown>{0} 후 시설이 봉쇄됩니다.</FFF_Lockdown_Countdown>
-  <FFF_Lockdown_LockedLabel>시설 봉쇄됨</FFF_Lockdown_LockedLabel>
-  <FFF_Lockdown_LockedText>방폭문이 닫히고 입구의 해킹 내역이 초기화되었습니다. 봉쇄 제어기를 해킹하거나 지상에서 입구를 다시 해킹해 열기 전까지는 아무도 드나들 수 없습니다.</FFF_Lockdown_LockedText>
-  <FFF_Lockdown_SealedLabel>시설 완전 봉쇄</FFF_Lockdown_SealedLabel>
-  <FFF_Lockdown_SealedText>봉쇄 제어기가 파괴되어 시설이 완전히 봉쇄되었습니다. 더 이상 내부에서 열 수 없습니다.\n\n문을 열려면 지상에 있는 누군가가 입구의 비상 해제 장치를 조작하거나 입구를 다시 해킹해야 합니다.</FFF_Lockdown_SealedText>
-  <FFF_Lockdown_Disarmed>{HACKER_nameDef}(이)가 봉쇄 제어기의 작동을 해제했습니다. 이 제어기는 더 이상 시설을 봉쇄하지 않습니다.</FFF_Lockdown_Disarmed>
-  <FFF_Lockdown_Lifted>{HACKER_nameDef}(이)가 봉쇄 제어기를 해킹했습니다. 방폭문이 열리고 있습니다.</FFF_Lockdown_Lifted>
-  <FFF_Lockdown_Disarmed_NoHacker>봉쇄 제어기의 작동이 해제되었습니다. 이 제어기는 더 이상 시설을 봉쇄하지 않습니다.</FFF_Lockdown_Disarmed_NoHacker>
-  <FFF_Lockdown_Lifted_NoHacker>봉쇄 제어기가 해킹되었습니다. 방폭문이 열리고 있습니다.</FFF_Lockdown_Lifted_NoHacker>
-  <FFF_Lockdown_Overridden>{PAWN_nameDef}(이)가 지상에서 입구를 강제로 열었습니다. 시설에 다시 출입할 수 있습니다.</FFF_Lockdown_Overridden>
-  <FFF_Lockdown_GateLocked>봉쇄됨</FFF_Lockdown_GateLocked>
-  <FFF_Lockdown_GateSealed>완전 봉쇄됨: 지상에서 비상 해제 필요</FFF_Lockdown_GateSealed>
-  <FFF_Lockdown_GateLost>영구 봉쇄됨</FFF_Lockdown_GateLost>
-  <FFF_Lockdown_Override>{0} 비상 해제</FFF_Lockdown_Override>
-  <FFF_Lockdown_CannotOverride>강제 해제 불가</FFF_Lockdown_CannotOverride>
-  <FFF_Lockdown_OverrideProgress>강제 해제 진행도: {0}</FFF_Lockdown_OverrideProgress>
-  <FFF_Lockdown_GraceLeft>{0} 후 지하에 갇힌 사람들은 모두 실종 처리됩니다</FFF_Lockdown_GraceLeft>
-  <FFF_Lockdown_TrappedLabel>지하에 갇힘</FFF_Lockdown_TrappedLabel>
-  <FFF_Lockdown_TrappedText>우리 일행이 봉쇄된 시설 안에 갇혔지만, 아무도 구출할 수 없습니다. 지하에는 봉쇄 제어기를 해킹할 사람이 없고, 지상에도 입구를 강제로 해제하거나 다시 해킹할 사람이 없습니다.\n\n{0} 안에 상황이 바뀌지 않으면 이들의 구조를 포기하고 실종 처리합니다.</FFF_Lockdown_TrappedText>
-  <FFF_Lockdown_GraceCancelled>다시 봉쇄를 해제할 수 있는 사람이 생겼습니다. 지하에 갇힌 사람들에게 아직 기회가 있습니다.</FFF_Lockdown_GraceCancelled>
-  <FFF_Lockdown_LostLabel>시설 내 실종</FFF_Lockdown_LostLabel>
-  <FFF_Lockdown_LostText>아무도 오지 않았습니다. 시설은 계속 봉쇄된 상태이며, 내부에 갇힌 사람들은 모두 실종 처리되었습니다:\n\n{0}</FFF_Lockdown_LostText>
-  <FFF.MinifiedDeployable.NotOwned>우리 세력 소유가 아닙니다. 먼저 소유권을 주장하십시오</FFF.MinifiedDeployable.NotOwned>
-  <FFF.MountedWeaponNotSupported>장착형 무기입니다. 호환되는 프레임, 의류 또는 생체공학 신체 부위가 필요합니다</FFF.MountedWeaponNotSupported>
-  <FFF_Huntdown_LetterLabel>추적당함</FFF_Huntdown_LetterLabel>
-  <FFF_Huntdown_LetterText>{0}(이)가 당신의 흔적을 발견했습니다. 머지않아 당신을 쫓는 추적대가 파견될 것입니다.</FFF_Huntdown_LetterText>
-  <FFF_Huntdown_AlertLabel>{0}의 추적</FFF_Huntdown_AlertLabel>
-  <FFF_Huntdown_AlertLabelCritical>{0} 접근 중</FFF_Huntdown_AlertLabelCritical>
-  <FFF_Huntdown_AlertExplanation>{0}(이)가 이 위치를 추적하고 있습니다. 공격해 오는 것은 시간문제입니다.</FFF_Huntdown_AlertExplanation>
-  <FFF_Huntdown_AlertExplanationCritical>{0}(이)가 이 위치를 알아냈습니다. 공격이 임박했습니다.</FFF_Huntdown_AlertExplanationCritical>
-  <FFF_Huntdown_ScenSummary>시작부터 {0}에게 추적당함</FFF_Huntdown_ScenSummary>
-  <RepairMech>{0} 수리</RepairMech>
-  <FFF_Research_UndiscoveredProject>[발견되지 않은 기술]</FFF_Research_UndiscoveredProject>
-  <FFF_Research_UndiscoveredUnlock>[미발견]</FFF_Research_UndiscoveredUnlock>
-  <FFF.Settings.ShowDevCategory>개발자 모드에서 "건물(개발자용)" 분류 표시</FFF.Settings.ShowDevCategory>
-  <FFF.Settings.ShowDevCategory.Desc>이 프레임워크와 이를 기반으로 한 모드에서 제공하는 지도 설계용 건물이 포함됩니다. 이 건물들은 신 모드에서만 사용할 수 있습니다.</FFF.Settings.ShowDevCategory.Desc>
-  <FFF_Readiness_LevelN>{0}단계</FFF_Readiness_LevelN>
-  <FFF_Readiness_RiseLabel>{0} 경계 강화</FFF_Readiness_RiseLabel>
-  <FFF_Readiness_RiseText>최근의 사건으로 {0}(이)가 경계 태세를 {1}(으)로 높였습니다.</FFF_Readiness_RiseText>
-  <FFF_Readiness_DropLabel>{0} 경계 완화</FFF_Readiness_DropLabel>
-  <FFF_Readiness_DropText>상황이 진정되면서 {0}(이)가 경계 태세를 {1}(으)로 낮췄습니다.</FFF_Readiness_DropText>
-  <FFF_Readiness_AlertLabel>{0}: {1}</FFF_Readiness_AlertLabel>
-  <FFF_Readiness_AlertExplanation>{0}의 현재 경계 태세는 {1}입니다.</FFF_Readiness_AlertExplanation>
-  <FFF_Readiness_AtWar>{0}(와)과 전쟁 중입니다.</FFF_Readiness_AtWar>
-  <FFF_Readiness_DropIn>추가 도발이 없으면 {0} 후 경계 태세를 낮춥니다.</FFF_Readiness_DropIn>
-  <FFF_Readiness_Pressure>다음 경계 단계까지의 진행도: {0}</FFF_Readiness_Pressure>
-  <FFF_Readiness_WarLabel>선전포고</FFF_Readiness_WarLabel>
-  <FFF_Readiness_WarText>{0}(이)가 {1}에 선전포고했습니다. 이제 {1}의 정착지를 향해 병력을 보낼 것입니다.</FFF_Readiness_WarText>
-  <FFF_Readiness_WarOverLabel>전쟁 종료</FFF_Readiness_WarOverLabel>
-  <FFF_Readiness_WarOverText>{0}(이)가 {1}에 대한 군사 작전 종료를 선언했습니다. 병력은 평상시 배치 상태로 복귀하고 있습니다.</FFF_Readiness_WarOverText>
-  <FFF_Readiness_TakeoverLabel>정착지 점령</FFF_Readiness_TakeoverLabel>
-  <FFF_Readiness_TakeoverText>{0}(이)가 {1}에게서 {2}(을)를 빼앗고 정착지 이름을 {3}(으)로 바꿨습니다.</FFF_Readiness_TakeoverText>
-  <FFF_Company_DescTarget>{0} 소속의 {1}입니다. 작전 반경 내의 {2}(을)를 노리는 것으로 보입니다.</FFF_Company_DescTarget>
-  <FFF_Company_DescNoTarget>{0} 소속의 {1}이며, 목표는 알려지지 않았습니다.</FFF_Company_DescNoTarget>
-  <FFF_Company_RaidLabel>공격: {0}</FFF_Company_RaidLabel>
-  <FFF_Company_RaidText>{0} 소속 {1}(이)가 정착지로 진격하고 있습니다. 소속 소대들이 여러 방향에서 공격할 것입니다.</FFF_Company_RaidText>
-  <FFF_ReadinessPatrol_Label>지원군</FFF_ReadinessPatrol_Label>
-  <FFF_ReadinessPatrol_Text>{0}의 순찰대가 이 지점에 도착했습니다. 이제 후속 부대가 더 빠르게 도착합니다.</FFF_ReadinessPatrol_Text>
-  <FFF_Readiness_PermanentHostilityLabel>{0}: 영구 적대</FFF_Readiness_PermanentHostilityLabel>
-  <FFF_Readiness_PermanentHostilityText>당신은 {0}(을)를 지나치게 자극했습니다. 이 세력은 정착지를 영구적인 적으로 지정했으며, 앞으로는 경계 태세를 낮추지 않을 것입니다.</FFF_Readiness_PermanentHostilityText>
-  <FFF_Substation_FlickedOffMessage>{SUBSTATION_label}(이)가 정지하여 {BUILDING_label}의 전원이 꺼졌습니다.</FFF_Substation_FlickedOffMessage>
+  <FFF.WorldFlight.Label>비행</FFF.WorldFlight.Label>
+  <FFF.WorldFlight.Desc>이륙해 세계 지도의 다른 위치로 이동합니다.</FFF.WorldFlight.Desc>
+  <FFF.WorldFlight.Range>현재 항속 거리: {0}칸</FFF.WorldFlight.Range>
+  <FFF.WorldFlight.Cooldown>재충전 중: {0}</FFF.WorldFlight.Cooldown>
+  <FFF.WorldFlight.Roofed>지붕 아래에서는 이륙할 수 없습니다.</FFF.WorldFlight.Roofed>
+  <FFF.WorldFlight.Incapable>{0}(은)는 지금 비행할 수 없습니다.</FFF.WorldFlight.Incapable>
+  <FFF.WorldFlight.LabelWithPawn>{0} ({1})</FFF.WorldFlight.LabelWithPawn>
+  <FFF.WorldFlight.ChoosePawnDesc>세계 지도에서 다른 위치로 비행할 구성원을 선택하십시오.</FFF.WorldFlight.ChoosePawnDesc>
+  <FFF.WorldFlight.NoneCanFly>이 상단에서 현재 비행할 수 있는 구성원이 없습니다.</FFF.WorldFlight.NoneCanFly>
+  <FFF.WorldFlight.LastOwner>상단을 이끌 수 있는 사람은 {0}뿐입니다. 비행하면 나머지 구성원은 뒤에 남게 됩니다.</FFF.WorldFlight.LastOwner>
+  <FFF.WorldFlight.Overweight>{0}(은)는 짐이 너무 무거워 비행할 수 없습니다 ({1} / {2}).</FFF.WorldFlight.Overweight>
+  <FFF.WorldFlight.GroupDesc>같은 비행 장비를 갖춘 인원을 여러 명 선택하면 한 목적지로 함께 이륙합니다. 지금 비행할 수 없는 인원은 뒤에 남습니다.</FFF.WorldFlight.GroupDesc>
+  <FFF.WorldFlight.NeedPsylink>정신력 증폭 {0}단계가 필요합니다.</FFF.WorldFlight.NeedPsylink>
+  <FFF.WorldFlight.NotEnoughEntropy>신경열 한계에 여유가 부족합니다.</FFF.WorldFlight.NotEnoughEntropy>
+  <FFF.WorldFlight.EntropyCost>신경열: +{0}</FFF.WorldFlight.EntropyCost>
+  <FFF.WorldFlight.EntropyDesc>정신력 증폭 {0}단계가 필요합니다. 한 칸 비행할 때마다 신경열이 {1} 쌓이며, 신경열 한계에 얼마나 여유가 있는지에 따라 비행 거리가 결정됩니다.</FFF.WorldFlight.EntropyDesc>
+  <FFF.WorldFlight.EntropyCostGroup>신경열 증가량: 각 비행 인원의 남은 신경열 여유분의 {0}</FFF.WorldFlight.EntropyCostGroup>
+  <FFF.WorldFlight.EntropyGroupDesc>함께 비행하면 각 인원의 신경열 여유분을 평균해 비행 거리를 정합니다. 비행으로 늘어나는 신경열은 각자의 여유분에 비례해 나뉩니다.</FFF.WorldFlight.EntropyGroupDesc>
+  <FFF.WorldFlight.NotEnoughCharges>{0}의 남은 충전 횟수가 부족합니다.</FFF.WorldFlight.NotEnoughCharges>
+  <FFF.WorldFlight.ChargeCost>충전 횟수: {0} / {1}</FFF.WorldFlight.ChargeCost>
+  <FFF.WorldFlight.ChargeDesc>이륙에 충전 {0}회를 소모하며, 비행 거리 한 칸마다 {1}회가 추가로 듭니다.</FFF.WorldFlight.ChargeDesc>
 </LanguageData>

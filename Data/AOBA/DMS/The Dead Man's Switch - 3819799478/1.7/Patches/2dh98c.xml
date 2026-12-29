@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=fist-->
+          <xpath>/Defs/HediffDef[defName="DMS_ProstheticArm"]/comps/li[1]/tools/fist/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=fist-->
+          <xpath>/Defs/HediffDef[defName="DMS_SyntheticArm"]/comps/li[1]/tools/fist/label</xpath>
+          <value>
+            <label>주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_LightMachineGun"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_LightMachineGun"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_LightMachineGun"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_AutomaticGrenadeLauncher"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_AutomaticGrenadeLauncher"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_AutomaticGrenadeLauncher"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_HeavyMachineGun"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_HeavyMachineGun"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_HeavyMachineGun"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Frogman"]/tools/left_fist/label</xpath>
+          <value>
+            <label>왼쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Frogman"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Frogman"]/tools/head/label</xpath>
+          <value>
+            <label>머리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Tarbosaurus"]/tools/left_leg/label</xpath>
+          <value>
+            <label>왼쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Tarbosaurus"]/tools/right_leg/label</xpath>
+          <value>
+            <label>오른쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Tarbosaurus"]/tools/head/label</xpath>
+          <value>
+            <label>머리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Iguana"]/tools/left_leg/label</xpath>
+          <value>
+            <label>왼쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Iguana"]/tools/right_leg/label</xpath>
+          <value>
+            <label>오른쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Iguana"]/tools/head/label</xpath>
+          <value>
+            <label>머리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Gecko"]/tools/left_leg/label</xpath>
+          <value>
+            <label>왼쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right leg-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Gecko"]/tools/right_leg/label</xpath>
+          <value>
+            <label>오른쪽 다리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Gecko"]/tools/head/label</xpath>
+          <value>
+            <label>머리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_HermitCrab"]/tools/head/label</xpath>
+          <value>
+            <label>머리</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=laser cutter-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_HermitCrab"]/tools/laser_cutter/label</xpath>
+          <value>
+            <label>레이저 커터</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=surgical drill-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_HermitCrab"]/tools/surgical_drill/label</xpath>
+          <value>
+            <label>수술용 드릴</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=forward reconnaissance variant of Arquebusier. with improved sight sensor equipped, it has better capability in night time operations, capable of hunting if needed.-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Pioneer"]/description</xpath>
+          <value>
+            <description>아르케부시어의 전방 정찰 변종입니다. 개선된 시야 센서가 장착되어 야간 작전 능력이 뛰어나며 필요하다면 사냥도 가능합니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right arm blade-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Ronin"]/tools/right_arm_blade/label</xpath>
+          <value>
+            <label>오른팔 칼날</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Ronin"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left arm blade-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Ronin"]/tools/left_arm_blade/label</xpath>
+          <value>
+            <label>왼팔 칼날</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Ronin"]/tools/left_fist/label</xpath>
+          <value>
+            <label>왼쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=assault shield-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Gladiator"]/tools/assault_shield/label</xpath>
+          <value>
+            <label>돌격 방패</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Gladiator"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=ballistic shield-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Protector"]/tools/ballistic_shield/label</xpath>
+          <value>
+            <label>방탄 방패</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Protector"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=flabellum-->
+          <xpath>/Defs/ThingDef[defName="DMS_Drone_Wildfowl"]/tools/flabellum/label</xpath>
+          <value>
+            <label>플라벨룸</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=manipulator claw-->
+          <xpath>/Defs/ThingDef[defName="DMS_Drone_Uca"]/tools/manipulator_claw/label</xpath>
+          <value>
+            <label>작업용 집게</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=pruning arm-->
+          <xpath>/Defs/ThingDef[defName="DMS_Drone_Erima"]/tools/pruning_arm/label</xpath>
+          <value>
+            <label>가지치기용 팔</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=left fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Lady"]/tools/left_fist/label</xpath>
+          <value>
+            <label>왼쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=right fist-->
+          <xpath>/Defs/ThingDef[defName="DMS_Mech_Lady"]/tools/right_fist/label</xpath>
+          <value>
+            <label>오른쪽 주먹</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=mounted KS&#45;23-->
+          <xpath>/Defs/ThingDef[defName="DMS_BullHound_ShotgunMounted"]/label</xpath>
+          <value>
+            <label>장착된 KS-23</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=A KS&#45;23 carbine shotgun fixed to a bullhound&apos;s back mount. Its 23x75mmR shells are built to stop intruders in corridors and doorways outright.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it.-->
+          <xpath>/Defs/ThingDef[defName="DMS_BullHound_ShotgunMounted"]/description</xpath>
+          <value>
+            <description>불하운드의 등쪽 거치대에 고정한 KS-23 카빈 산탄총입니다. 23x75mmR 산탄으로 복도와 출입구의 침입자를 단번에 저지하도록 설계되었습니다.\n\n거치 운용을 위해 특별히 설계된 무기로, 특정 유닛만 장착할 수 있습니다.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_KnuckledusterRevolver"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=blade-->
+          <xpath>/Defs/ThingDef[defName="DMS_KnuckledusterRevolver"]/tools/blade/label</xpath>
+          <value>
+            <label>칼날</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=point-->
+          <xpath>/Defs/ThingDef[defName="DMS_KnuckledusterRevolver"]/tools/point/label</xpath>
+          <value>
+            <label>칼끝</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_Revolver"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_Revolver"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_RiotShotgun"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_RiotShotgun"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_RiotShotgun"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_MiniMachineGun"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_MiniMachineGun"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_MiniMachineGun"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_SurvivalRifle"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_SurvivalRifle"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_SurvivalRifle"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_ElephantGun"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_ElephantGun"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_ElephantGun"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=stock-->
+          <xpath>/Defs/ThingDef[defName="DMS_SniperGrenadeLauncher"]/tools/stock/label</xpath>
+          <value>
+            <label>개머리판</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_SniperGrenadeLauncher"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_SniperGrenadeLauncher"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_Flameblaster"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_Flameblaster"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=tube-->
+          <xpath>/Defs/ThingDef[defName="DMS_Gun_RecoillessLight"]/tools/tube/label</xpath>
+          <value>
+            <label>발사관</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_TacticalPistol"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_TacticalPistol"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_PDW"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_PDW"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=grip-->
+          <xpath>/Defs/ThingDef[defName="DMS_AssaultPiercer"]/tools/grip/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=muzzle-->
+          <xpath>/Defs/ThingDef[defName="DMS_AssaultPiercer"]/tools/muzzle/label</xpath>
+          <value>
+            <label>총구</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=handle-->
+          <xpath>/Defs/ThingDef[defName="DMS_Machete"]/tools/handle/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=edge-->
+          <xpath>/Defs/ThingDef[defName="DMS_Machete"]/tools/edge/label</xpath>
+          <value>
+            <label>칼날</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=point-->
+          <xpath>/Defs/ThingDef[defName="DMS_Machete"]/tools/point/label</xpath>
+          <value>
+            <label>칼끝</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=handle-->
+          <xpath>/Defs/ThingDef[defName="DMS_StunBaton"]/tools/handle/label</xpath>
+          <value>
+            <label>손잡이</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=edge-->
+          <xpath>/Defs/ThingDef[defName="DMS_StunBaton"]/tools/edge/label</xpath>
+          <value>
+            <label>칼날</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=point-->
+          <xpath>/Defs/ThingDef[defName="DMS_StunBaton"]/tools/point/label</xpath>
+          <value>
+            <label>칼끝</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=barrel-->
+          <xpath>/Defs/ThingDef[defName="DMS_DoorBreaker"]/tools/barrel/label</xpath>
+          <value>
+            <label>총열</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <!--Original=head-->
+          <xpath>/Defs/ThingDef[defName="DMS_DoorBreaker"]/tools/head/label</xpath>
+          <value>
+            <label>헤드</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

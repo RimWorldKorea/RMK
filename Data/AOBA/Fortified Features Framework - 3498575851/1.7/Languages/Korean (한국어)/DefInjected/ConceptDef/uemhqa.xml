@@ -1,7 +1,55 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!--Original=special environment recipe-->
   <FFF_EnvironmentalBill.label>환경 조건이 있는 제작법</FFF_EnvironmentalBill.label>
-  <FFF_EnvironmentalBill.helpText>일부 제작법은 생산 건물이 진공, 청결 또는 미세 중력 환경에 있어야 사용할 수 있습니다. 즉, 해당 제작법을 사용하려면 생산 건물이 특정 환경 조건을 충족해야 합니다.\n\n제작법의 정보 창에서 필요한 특수 환경 조건을 확인할 수 있습니다.</FFF_EnvironmentalBill.helpText>
+  <!--Original=Some recipes require the production building to be in a vacuum, clean, or microgravity environment. The building must be in that specific environment before these recipes can be used.\n\nYou will be prompted when selecting such a recipe, and you can also check its environmental requirements in advance on the info card.-->
+  <FFF_EnvironmentalBill.helpText>일부 제작법을 사용하려면 생산 건물이 진공, 청결 또는 미세 중력 등 지정된 환경 조건을 충족해야 합니다.\n\n이러한 제작법을 선택하면 안내가 표시됩니다. 제작법의 정보 창에서 필요한 환경 조건을 미리 확인할 수도 있습니다.</FFF_EnvironmentalBill.helpText>
+  <!--Original=automatroid trading-->
   <FFF_MechTrade.label>오토마트로이드 거래</FFF_MechTrade.label>
-  <FFF_MechTrade.helpText>궤도 상인에게서 구매한 오토마트로이드는 거래 단말기로 투하됩니다. 활성화하려면 충분한 대역폭을 가진 메카나이터가 상호작용해야 합니다. 일부 기종은 언제든 보관을 위해 비활성화할 수 있지만, 봉인 과정에서 원격 해킹에 의한 재기동을 막기 위해 내부 에너지를 모두 방출합니다.</FFF_MechTrade.helpText>
+  <!--Original=Automatroids sold by orbital traders are dropped at the trade terminal in a shut&#45;down state. A mechanitor with enough spare bandwidth must interact with them to activate them. After activation, some automatroids can still be deactivated at any time for storage, but sealing them releases all internal energy to prevent them from being hacked and started remotely.-->
+  <FFF_MechTrade.helpText>궤도 상인에게서 구매한 오토마트로이드는 비활성 상태로 거래 단말기에 투하됩니다. 활성화하려면 여유 대역폭이 충분한 메카나이터가 직접 조작해야 합니다. 일부 기종은 활성화한 뒤에도 언제든 비활성화해 보관할 수 있습니다. 봉인 과정에서는 원격 해킹에 의한 재기동을 막기 위해 내부 에너지를 모두 방출합니다.</FFF_MechTrade.helpText>
+  <!--Original=NPC radar detection and air&#45;defense ranges-->
+  <FFF_NPCAirDefenseCircles.label>NPC 레이더 탐지 및 방공 범위</FFF_NPCAirDefenseCircles.label>
+  <!--Original=Once the radar detection network is complete, hostile factions can detect long&#45;range strikes, raise their alert level, and intercept missiles from sites with air defenses. Detection, interception, alert, and blockade circles are now shown on the world map. This research does not change air&#45;defense behavior on local maps.-->
+  <FFF_NPCAirDefenseCircles.helpText>레이더 탐지망을 완성하면 적대 세력이 장거리 타격을 탐지하고 경계 수준을 높일 수 있습니다. 방공 시설이 있는 거점에서는 미사일을 요격할 수 있습니다. 세계 지도에 탐지, 요격, 경계 및 봉쇄 범위가 표시됩니다. 이 연구는 개별 지도에서의 방공 동작에 영향을 주지 않습니다.</FFF_NPCAirDefenseCircles.helpText>
+  <!--Original=Air&#45;defense chain-->
+  <FFF_BVRChain.label>방공 체계</FFF_BVRChain.label>
+  <!--Original=Search radars detect incoming waves and set the warning time. Fire&#45;control radars lock targets, one channel per lock, and SAM launchers fire real interceptor missiles. CIWS is the last line, and artillery borrows the same channels. If any link is missing, the wave lands.-->
+  <FFF_BVRChain.helpText>탐색 레이더는 접근하는 미사일을 탐지하며 경보가 얼마나 일찍 울리는지 결정합니다. 사격 통제 레이더는 표적 하나를 포착할 때마다 채널 하나를 사용하고, 지대공 발사대는 요격 미사일을 발사합니다. 근접 방어 무기 체계가 최후 방어선입니다. 포병도 사격 통제 채널을 사용합니다. 방공 체계에서 어느 한 단계라도 빠지면 적 미사일이 표적에 떨어집니다.</FFF_BVRChain.helpText>
+  <!--Original=Seeker target selection-->
+  <FFF_SeekerTargeting.label>탐색기 표적 선택</FFF_SeekerTargeting.label>
+  <!--Original=A strike missile chooses its target after arrival, not at launch. Each seeker has its own rule: inertial hits a random hostile building, heat seeks the hottest room or largest pawn, anti&#45;radiation hunts operating radars, and TV lets you choose. If it finds nothing, it falls back to inertial. Seekers do not coordinate, so two missiles can hit the same target.-->
+  <FFF_SeekerTargeting.helpText>타격 미사일은 목표 지점에 도착한 뒤 표적을 고릅니다. 관성 유도는 적대 건물 하나를 무작위로 공격합니다. 열 추적은 가장 뜨거운 방이나 신체 크기가 가장 큰 대상을 찾고, 대방사 유도는 작동 중인 레이더를 노립니다. TV 유도는 플레이어가 표적을 직접 고릅니다. 표적을 찾지 못하면 관성 유도로 전환합니다. 탐색기끼리 표적을 조율하지 않으므로 두 발이 같은 표적에 명중할 수 있습니다.</FFF_SeekerTargeting.helpText>
+  <!--Original=Electronic warfare-->
+  <FFF_ElectronicWarfare.label>전자전</FFF_ElectronicWarfare.label>
+  <!--Original=Anti&#45;radiation missiles home on operating radars. Shut a radar down, or use a passive acoustic radar they cannot see. Chaff is a finite countermeasure: it can break a fire&#45;control lock or lower hit chance, but it never reloads in flight. Stealth shortens search range and lowers fire&#45;control hit chance.-->
+  <FFF_ElectronicWarfare.helpText>대방사 미사일은 작동 중인 레이더를 추적합니다. 레이더를 끄거나 대방사 미사일에 탐지되지 않는 수동 음향 레이더를 사용하십시오. 채프는 사격 통제 레이더의 추적을 끊거나 요격 명중률을 낮추는 소모품입니다. 비행 중에는 보충되지 않습니다. 스텔스는 적의 탐색 거리를 줄이고 요격 명중률을 낮춥니다.</FFF_ElectronicWarfare.helpText>
+  <!--Original=Missile assembly-->
+  <FFF_MissileAssembly.label>미사일 조립</FFF_MissileAssembly.label>
+  <!--Original=A missile is a body plus parts. The body sets size class, launch mode, fuel and slots; parts set range, damage, accuracy and countermeasures. Item missiles come with default parts already paid for. Silos and racks start empty and charge for every part.-->
+  <FFF_MissileAssembly.helpText>미사일은 본체와 부품으로 구성됩니다. 본체는 크기 등급, 발사 방식, 연료와 슬롯을, 부품은 사거리, 피해량, 정확도와 대응 수단을 결정합니다. 아이템 형태의 미사일 제작 비용에는 기본 부품이 포함됩니다. 사일로와 거치대는 비어 있는 상태에서 조립을 시작하므로 모든 부품에 비용이 듭니다.</FFF_MissileAssembly.helpText>
+  <!--Original=Strike planning-->
+  <FFF_StrikePlanning.label>타격 계획</FFF_StrikePlanning.label>
+  <!--Original=Strike missiles are launched in waves, not one at a time. Radio&#45;command, semi&#45;active and TV&#45;guided missiles need a fire&#45;control channel to guide them (ballistic missiles two, TV guidance one extra); autonomous seekers do not. Auto&#45;assign sends cheap missiles first to draw interceptors.-->
+  <FFF_StrikePlanning.helpText>타격 미사일은 여러 발을 차수로 묶어 발사합니다. 무선 지령, 반능동, TV 유도 미사일은 유도에 사격 통제 채널이 필요합니다(탄도 미사일은 2개, TV 유도는 1개 추가). 자율 탐색기는 채널이 필요하지 않습니다. 자동 배정 시 저렴한 미사일을 먼저 보내 요격 미사일을 소모시킵니다.</FFF_StrikePlanning.helpText>
+  <!--Original=Ballistic launch platforms-->
+  <FFF_BallisticPlatforms.label>탄도 미사일 발사 시설</FFF_BallisticPlatforms.label>
+  <!--Original=Ballistic missiles are assembled on the platform and never exist as items. The sealed silo launches safely; the open tower rack burns pawns and ignites flammables within 3.5 tiles without damaging buildings. Both accept any fitting ballistic body, and swapping one charges a new assembly.-->
+  <FFF_BallisticPlatforms.helpText>탄도 미사일은 발사 시설에서 조립하며 아이템 형태로 꺼낼 수 없습니다. 밀폐형 사일로에서는 안전하게 발사할 수 있습니다. 개방형 발사탑은 주변 3.5칸 이내에 있는 인원에게 화상을 입히고 가연물에 불을 붙입니다. 건물은 피해를 받지 않습니다. 두 시설 모두 규격이 맞는 탄도 미사일 본체를 수용하며, 본체를 바꾸면 새 조립 비용이 듭니다.</FFF_BallisticPlatforms.helpText>
+  <!--Original=Enemy missile bases-->
+  <FFF_EnemyMissileBases.label>적 미사일 기지</FFF_EnemyMissileBases.label>
+  <!--Original=Some hostile sites are mobile missile bases. They fire at your colony, resupply by drop pod, and relocate. Destroy their launchers and radars to end the site; killing only the crew is not enough.-->
+  <FFF_EnemyMissileBases.helpText>일부 적대 거점은 이동식 미사일 기지입니다. 정착지에 미사일을 발사하고 수송 포드로 보급을 받으며 위치를 옮깁니다. 거점을 제거하려면 발사대와 레이더를 파괴해야 합니다. 운용 인원을 처치하는 것만으로는 충분하지 않습니다.</FFF_EnemyMissileBases.helpText>
+  <!--Original=First air defense system-->
+  <FFF_FirstAirDefense.label>첫 방공 체계</FFF_FirstAirDefense.label>
+  <!--Original=Enemies may now strike you with missiles from far away. Air defense is a chain: search radar gives warning, fire control locks targets, launchers fire interceptors, and terminal defense handles whatever leaks through. Build a terminal defense gun first; it needs no radar. The Air defense alert on the right lists what is still missing. Click it to open the guide.-->
+  <FFF_FirstAirDefense.helpText>이제 적이 먼 곳에서 미사일로 타격해 올 수 있습니다. 방공은 여러 단계가 이어진 체계입니다. 탐색 레이더가 경보를 울리고, 사격 통제 레이더가 표적을 포착하며, 발사대가 요격 미사일을 발사하고, 이를 뚫고 들어온 표적은 종말 방어가 막아냅니다. 레이더가 필요 없는 종말 방어 포탑부터 먼저 건설하십시오. 오른쪽의 방공 경보에서 부족한 요소를 확인할 수 있으며, 클릭하면 안내 창이 열립니다.</FFF_FirstAirDefense.helpText>
+  <!--Original=Manning air defense-->
+  <FFF_AirDefenseCrew.label>방공 장비 조작</FFF_AirDefenseCrew.label>
+  <!--Original=Some air defense devices need an operator and do nothing without one. Select a colonist, right&#45;click the device and choose to man it. Nobody has to stand guard all day: send crews when the incoming alert sounds. Its description lists the vacant posts.-->
+  <FFF_AirDefenseCrew.helpText>일부 방공 장비는 조작 인원이 필요하며, 배치된 인원이 없으면 작동하지 않습니다. 정착민을 선택한 뒤 장비를 오른쪽 클릭해 조작을 명령하십시오. 하루 종일 자리를 지킬 필요는 없으며, 미사일 접근 경보가 울릴 때 인원을 보내면 됩니다. 경보 설명에서 비어 있는 조작 위치를 확인할 수 있습니다.</FFF_AirDefenseCrew.helpText>
+  <!--Original=Interceptor supply-->
+  <FFF_InterceptorSupply.label>요격 미사일 보급</FFF_InterceptorSupply.label>
+  <!--Original=A launcher is useless without interceptors. Make them at a workbench that can build missiles; haulers carry them to launchers and racks that allow them. Every interception uses one up, and missiles left in the open slowly deteriorate.-->
+  <FFF_InterceptorSupply.helpText>발사대는 요격 미사일이 없으면 쓸모가 없습니다. 미사일을 제작할 수 있는 작업대에서 요격 미사일을 만들면, 운반 담당자가 이를 허용된 발사대와 거치대로 옮깁니다. 요격할 때마다 미사일이 한 발씩 소모되며, 야외에 방치된 미사일은 서서히 훼손됩니다.</FFF_InterceptorSupply.helpText>
 </LanguageData>
