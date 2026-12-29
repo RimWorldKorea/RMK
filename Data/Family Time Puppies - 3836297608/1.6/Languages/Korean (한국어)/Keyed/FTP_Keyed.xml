@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Puppies join event -->
+  <FTP_PuppyJoinsLabel>댕댕이 합류!</FTP_PuppyJoinsLabel>
+  <FTP_PuppyJoinsText>{NAME}(이)라는 이름의 {KIND}(이)가 야생에서 꼬리를 흔들며 들어왔습니다. 정착민들을 한 번 둘러보더니, 이곳을 새로운 가족으로 삼기로 결심한 모양입니다.\n\n앞으로 안아달라는 애교를 아주 많이 보게 될 것입니다.</FTP_PuppyJoinsText>
+  <FTP_PuppiesJoinLabel>댕댕이 무리 합류!</FTP_PuppiesJoinLabel>
+  <FTP_PuppiesJoinText>{COUNT}마리의 {KINDPLURAL} 무리가 야생에서 뒤뚱거리며 굴러들어왔습니다: {NAMES}.\n\n녀석들은 정착지를 새로운 가족으로 삼기로 결심했습니다. 앞으로 안아달라는 애교를 아주 많이 보게 될 것입니다.</FTP_PuppiesJoinText>
+
+  <!-- Puppy rescue quest -->
+  <FTP_PuppyRescuedLabel>댕댕이 구출 완료!</FTP_PuppyRescuedLabel>
+  <FTP_PuppyRescuedText>갇혀 있던 댕댕이를 풀어주었습니다: {NAMES}.\n\n기쁨에 겨워 꼬리를 흔들고 몸을 비비며 정착지에 합류했습니다. 무사히 집으로 데려가세요!</FTP_PuppyRescuedText>
+  <FTP_PuppiesRescuedLabel>댕댕이들 구출 완료!</FTP_PuppiesRescuedLabel>
+  <FTP_PuppiesRescuedText>갇혀 있던 댕댕이들을 풀어주었습니다: {NAMES}.\n\n기쁨에 겨워 꼬리를 흔들고 몸을 비비며 정착지에 합류했습니다. 무사히 집으로 데려가세요!</FTP_PuppiesRescuedText>
+  <FTP_CaptivePuppiesDied>갇혀 있던 댕댕이들이 살아남지 못했습니다.</FTP_CaptivePuppiesDied>
+
+  <!-- Carrying puppies -->
+  <FTP_PickUpPuppy>{PUPPY} 안아 올리기</FTP_PickUpPuppy>
+  <FTP_CannotPickUp_Unavailable>이용 불가</FTP_CannotPickUp_Unavailable>
+  <FTP_CannotPickUp_NotBonded>유대감이 필요함</FTP_CannotPickUp_NotBonded>
+  <FTP_CannotPickUp_AlreadyCarrying>이미 댕댕이를 안고 있음</FTP_CannotPickUp_AlreadyCarrying>
+  <FTP_CannotPickUp_Hungry>배가 고픔</FTP_CannotPickUp_Hungry>
+  <FTP_CannotPickUp_Tired>피곤함</FTP_CannotPickUp_Tired>
+  <FTP_CannotPickUp_Busy>지금 바쁨</FTP_CannotPickUp_Busy>
+  <FTP_PutDownPuppy>{PUPPY} 내려놓기</FTP_PutDownPuppy>
+  <FTP_PutDownPuppyDesc>{PUPPY}(을)를 바닥에 살며시 내려놓습니다.</FTP_PutDownPuppyDesc>
+  <FTP_PutDownPuppyNotSpawned>지도 위에서만 내려놓을 수 있습니다.</FTP_PutDownPuppyNotSpawned>
+  <FTP_PuppyHoppedDown>{PUPPY}(이)가 {CARRIER}의 품에서 뛰어내렸습니다: {REASON}.</FTP_PuppyHoppedDown>
+  <FTP_HopReason_Hungry>배가 고파서</FTP_HopReason_Hungry>
+  <FTP_HopReason_Tired>졸려서</FTP_HopReason_Tired>
+  <FTP_HopReason_Other>내려오고 싶어서</FTP_HopReason_Other>
+
+  <!-- Wolfpack Mother gene (Biotech) -->
+  <FTP_WolfmotherBirthLabel>댕댕이 탄생!</FTP_WolfmotherBirthLabel>
+  <FTP_WolfmotherBirthText>{MOTHER}(이)가 댕댕이를 출산했습니다: {NAMES}.\n\n늑대무리 어미 유전자 덕분에 다음 출산에서는 댕댕이 {NEXT}마리가 태어납니다.</FTP_WolfmotherBirthText>
+  <FTP_WolfmotherBirthLabelPlural>댕댕이들 탄생!</FTP_WolfmotherBirthLabelPlural>
+  <FTP_WolfmotherBirthTextPlural>{MOTHER}(이)가 댕댕이 {COUNT}마리를 출산했습니다: {NAMES}.\n\n늑대무리 어미 유전자 덕분에 다음 출산에서는 댕댕이 {NEXT}마리가 태어납니다.</FTP_WolfmotherBirthTextPlural>
+  <FTP_WarcryResult>{CASTER}의 어미 늑대 포효가 댕댕이 {CALLED}마리(신규 길들이기 {TAMED}마리)를 불러 모으고 허기와 수면을 모두 회복시켰습니다.</FTP_WarcryResult>
+  <FTP_WarcryQuest>저 멀리서 울음소리가 메아리칩니다. 구출을 기다리는 댕댕이들이 있습니다!</FTP_WarcryQuest>
+  <FTP_WolfmotherNextLitter>다음 출산 마릿수</FTP_WolfmotherNextLitter>
+  <FTP_WolfmotherNextLitterDesc>다음 임신으로 태어날 댕댕이 마릿수입니다. 출산할 때마다 두 배로 늘어납니다.\n\n지금까지 출산 횟수: {BIRTHS}\n최대 출산 마릿수(모드 설정): {CAP}</FTP_WolfmotherNextLitterDesc>
+
+  <!-- Costumes & wardrobe -->
+  <FTP_Wardrobe_Open>댕댕이 옷 입히기</FTP_Wardrobe_Open>
+  <FTP_Wardrobe_OpenDesc>댕댕이 옷장을 열어 코스튬을 제작하고 각 댕댕이가 입을 옷을 선택합니다.</FTP_Wardrobe_OpenDesc>
+  <FTP_Wardrobe_InspectEmpty>옷장에 코스튬이 없습니다.</FTP_Wardrobe_InspectEmpty>
+  <FTP_Wardrobe_InspectStock>옷장 속 코스튬: {0}</FTP_Wardrobe_InspectStock>
+  <FTP_Wardrobe_Title>댕댕이 옷장</FTP_Wardrobe_Title>
+  <FTP_Wardrobe_Subtitle>코스튬을 제작(비축 구역 및 주거 구역의 재료 소모)한 뒤 댕댕이에게 입혀주세요. 창을 닫으면 지정된 댕댕이들이 옷장으로 달려가 옷을 갈아입습니다.</FTP_Wardrobe_Subtitle>
+  <FTP_Wardrobe_NoPuppies>이 지도에 댕댕이가 없습니다.</FTP_Wardrobe_NoPuppies>
+  <FTP_Wardrobe_StatusNone>코스튬 없음</FTP_Wardrobe_StatusNone>
+  <FTP_Wardrobe_StatusChanging>갈아입는 중: {COSTUME}</FTP_Wardrobe_StatusChanging>
+  <FTP_Wardrobe_StatusRemoving>코스튬 벗는 중</FTP_Wardrobe_StatusRemoving>
+  <FTP_Wardrobe_TakeOff>코스튬 벗기기 (무료)</FTP_Wardrobe_TakeOff>
+  <FTP_Wardrobe_PuppyBonus>댕댕이:</FTP_Wardrobe_PuppyBonus>
+  <FTP_Wardrobe_CarrierBonus>안고 있는 정착민:</FTP_Wardrobe_CarrierBonus>
+  <FTP_Wardrobe_Cost>개당 비용: {0}</FTP_Wardrobe_Cost>
+  <FTP_Wardrobe_CostHeader>개당 비용:</FTP_Wardrobe_CostHeader>
+  <FTP_Wardrobe_CostLine>  {1} {0}개 (보유: {2}개)</FTP_Wardrobe_CostLine>
+  <FTP_Wardrobe_Free>무료</FTP_Wardrobe_Free>
+  <FTP_Wardrobe_ComingSoon>출시 예정</FTP_Wardrobe_ComingSoon>
+  <FTP_Wardrobe_Locked>잠김</FTP_Wardrobe_Locked>
+  <FTP_Wardrobe_SuitsJob>{PUPPY}(이)가 이 역할을 익혔습니다</FTP_Wardrobe_SuitsJob>
+  <FTP_Wardrobe_NoJob>{PUPPY}(이)가 아직 이 역할을 익히지 못했습니다</FTP_Wardrobe_NoJob>
+  <FTP_Wardrobe_TabCostumes>코스튬</FTP_Wardrobe_TabCostumes>
+  <FTP_Wardrobe_ComingSoonDesc>출시 예정입니다.</FTP_Wardrobe_ComingSoonDesc>
+  <FTP_Wardrobe_InStock>옷장 보유량: {0}</FTP_Wardrobe_InStock>
+  <FTP_Wardrobe_Craft>제작</FTP_Wardrobe_Craft>
+  <FTP_Wardrobe_CraftTip>제작 시 비축 구역 및 주거 구역에서 즉시 {0}(을)를 소모합니다.</FTP_Wardrobe_CraftTip>
+  <FTP_Wardrobe_NotEnough>재료 부족: {0} 필요.</FTP_Wardrobe_NotEnough>
+  <FTP_Wardrobe_PutOn>{PUPPY}에게 입히기</FTP_Wardrobe_PutOn>
+  <FTP_Wardrobe_PutOnNobody>댕댕이 선택</FTP_Wardrobe_PutOnNobody>
+  <FTP_Wardrobe_Wearing>{PUPPY} 착용 중</FTP_Wardrobe_Wearing>
+  <FTP_Wardrobe_CantReach>댕댕이 {0}마리가 지금 옷장에 도달할 수 없습니다. 가능해지는 대로 갈아입을 것입니다.</FTP_Wardrobe_CantReach>
+  <FTP_CostumeInspectWearing>코스튬: {COSTUME}</FTP_CostumeInspectWearing>
+  <FTP_CostumeInspectChanging>코스튬 갈아입으러 옷장으로 이동 중: {COSTUME}</FTP_CostumeInspectChanging>
+  <FTP_CostumeInspectRemoving>코스튬 벗으러 옷장으로 이동 중</FTP_CostumeInspectRemoving>
+  <FTP_SecretSantaPresent>비밀 산타! {PUPPY}(이)가 {COLONIST}에게 선물을 남겼습니다: {PRESENT}.</FTP_SecretSantaPresent>
+  <FTP_PirateTreasure>해적 {PUPPY}(이)가 묻힌 보물을 파냈습니다: 은 {AMOUNT}개!</FTP_PirateTreasure>
+
+  <!-- Mod settings -->
+  <FTP_Settings_SoundsHeader>소리</FTP_Settings_SoundsHeader>
+  <FTP_Settings_Volume>댕댕이 소리 음량: {0}</FTP_Settings_Volume>
+  <FTP_Settings_VolumeTip>게임 기본 음량에 추가로 적용되는 모든 댕댕이 소리의 마스터 음량입니다.</FTP_Settings_VolumeTip>
+  <FTP_Settings_WanderSounds>돌아다니는 소리</FTP_Settings_WanderSounds>
+  <FTP_Settings_HungrySounds>배고픈 소리</FTP_Settings_HungrySounds>
+  <FTP_Settings_EatingSounds>먹는 소리</FTP_Settings_EatingSounds>
+  <FTP_Settings_UppiesSounds>안아줘 소리</FTP_Settings_UppiesSounds>
+  <FTP_Settings_WanderFreq>돌아다니는 소리 주기: 약 {0}마다</FTP_Settings_WanderFreq>
+  <FTP_Settings_WanderFreqTip>댕댕이가 돌아다니는 동안 소리를 내는 평균 게임 내 시간 간격입니다.</FTP_Settings_WanderFreqTip>
+  <FTP_Settings_HungryFreq>배고픈 소리 반복 주기: 약 {0}마다</FTP_Settings_HungryFreq>
+  <FTP_Settings_HungryFreqTip>댕댕이가 배고픈 상태로 있을 때 낑낑거리는 평균 게임 내 시간 간격입니다. 배고파진 직후에는 항상 한 번 소리를 냅니다.</FTP_Settings_HungryFreqTip>
+
+  <FTP_Settings_UppiesHeader>안아주기</FTP_Settings_UppiesHeader>
+  <FTP_Settings_UppiesEnabled>댕댕이가 안아달라고 조름</FTP_Settings_UppiesEnabled>
+  <FTP_Settings_UppiesEnabledTip>끄면 댕댕이가 정착민에게 다가와 안아달라고 조르지 않습니다.</FTP_Settings_UppiesEnabledTip>
+  <FTP_Settings_UppiesFreq>안아주기 요청 주기: 약 {0}마다</FTP_Settings_UppiesFreq>
+  <FTP_Settings_UppiesFreqTip>한가한 댕댕이가 안아달라고 조르는 평균 게임 내 시간 간격입니다.</FTP_Settings_UppiesFreqTip>
+  <FTP_Settings_UppiesMood>"안아줬음" 기분 보너스: {0}</FTP_Settings_UppiesMood>
+  <FTP_Settings_UppiesMoodTip>정착민이 댕댕이를 안아줬을 때 얻는 기분 보너스입니다. 최대 3회까지 중첩됩니다(추가 중첩은 절반씩 적용).</FTP_Settings_UppiesMoodTip>
+
+  <FTP_Settings_CarryHeader>댕댕이 안고 다니기</FTP_Settings_CarryHeader>
+  <FTP_Settings_CarryBond>유대감이 있는 정착민만 안아 올릴 수 있음</FTP_Settings_CarryBond>
+  <FTP_Settings_CarryBondTip>켜면 해당 댕댕이와 유대감이 있는 정착민만 안아 올릴 수 있습니다. 끄면(기본값) 누구나 안아 올릴 수 있습니다.</FTP_Settings_CarryBondTip>
+  <FTP_Settings_CarryBlocksBreaks>댕댕이를 안고 있으면 정신 붕괴 방지</FTP_Settings_CarryBlocksBreaks>
+  <FTP_Settings_CarryBlocksBreaksTip>켜면 댕댕이를 안고 있는 정착민은 기분 저하로 인한 무작위 정신 붕괴를 겪지 않습니다. 이벤트로 강제되는 정신 붕괴는 그대로 발생하며, 이때 댕댕이는 뛰어내립니다.</FTP_Settings_CarryBlocksBreaksTip>
+
+  <FTP_Settings_WolfmotherHeader>늑대무리 어미 유전자 (Biotech)</FTP_Settings_WolfmotherHeader>
+  <FTP_Settings_WolfmotherMaxLitter>출산당 최대 댕댕이 마릿수: {0}</FTP_Settings_WolfmotherMaxLitter>
+  <FTP_Settings_WolfmotherMaxLitterTip>이 상한에 도달할 때까지 출산마다 마릿수가 두 배(1, 2, 4, 8...)로 늘어납니다. 너무 많은 마릿수는 게임 성능을 저하시킬 수 있습니다.</FTP_Settings_WolfmotherMaxLitterTip>
+  <FTP_Settings_WolfmotherGestation>늑대무리 어미 임신 기간: {0}</FTP_Settings_WolfmotherGestation>
+  <FTP_Settings_WolfmotherGestationTip>임신부터 댕댕이 출산까지의 게임 내 시간입니다. 항상 16시간 미만입니다.</FTP_Settings_WolfmotherGestationTip>
+  <FTP_Settings_WolfmotherFamily>태어난 댕댕이를 어미의 자녀로 등록</FTP_Settings_WolfmotherFamily>
+  <FTP_Settings_WolfmotherFamilyTip>켜면(기본값) 늑대무리 어미가 낳은 댕댕이들이 어미의 자녀(사교 탭)로 등록됩니다. 주의: 다른 가족과 마찬가지로 댕댕이가 죽으면 어미가 슬퍼합니다.</FTP_Settings_WolfmotherFamilyTip>
+
+  <FTP_Settings_AutoPickUp>정착민이 스스로 댕댕이를 안아 올림</FTP_Settings_AutoPickUp>
+  <FTP_Settings_AutoPickUpTip>켜면 배부르고 푹 쉰 댕댕이를 정착민이 알아서 안아 올립니다. 자신의 작업에 맞는 코스튬을 우선 선택합니다(조련: 카우걸, 재배: 꿀벌, 사교: 나폴레옹 또는 산타클로스, 건설: 크리스마스 요정). 그 외에는 가장 가까운 댕댕이를 안습니다.</FTP_Settings_AutoPickUpTip>
+  <FTP_Settings_AutoPickUpThreshold>...댕댕이의 허기와 휴식이 최소 {0} 이상일 때</FTP_Settings_AutoPickUpThreshold>
+  <FTP_Settings_AutoPickUpThresholdTip>댕댕이의 허기와 휴식이 모두 이 수치 이상일 때만 자동으로 안아 올립니다.</FTP_Settings_AutoPickUpThresholdTip>
+  <FTP_Settings_AutoPickUpCooldown>내려놓은 뒤 대기 시간: {0}</FTP_Settings_AutoPickUpCooldown>
+  <FTP_Settings_AutoPickUpCooldownTip>정착민이 댕댕이를 내려놓거나 댕댕이가 뛰어내린 후, 다시 스스로 안아 올리기까지 기다리는 시간입니다.</FTP_Settings_AutoPickUpCooldownTip>
+  <FTP_Settings_NoWait>대기 없음</FTP_Settings_NoWait>
+  <FTP_Settings_EventsHeader>이벤트 및 퀘스트</FTP_Settings_EventsHeader>
+  <FTP_Settings_JoinChance>"댕댕이 합류" 이벤트 확률: {0}</FTP_Settings_JoinChance>
+  <FTP_Settings_JoinChanceTip>이야기꾼이 이 이벤트를 선택하는 기본 가중치입니다. 기본값은 0.40(바닐라 '가축 합류'와 동일)이며, 0으로 설정하면 비활성화됩니다.</FTP_Settings_JoinChanceTip>
+  <FTP_Settings_QuestWeight>"댕댕이 구출" 퀘스트 가중치: {0}</FTP_Settings_QuestWeight>
+  <FTP_Settings_QuestWeightTip>다른 퀘스트 대비 구출 퀘스트가 선택될 확률입니다. 기본값은 1.00(바닐라 포로 구출과 동일)이며, 0으로 설정하면 비활성화됩니다.</FTP_Settings_QuestWeightTip>
+
+  <FTP_Settings_Reset>기본값으로 초기화</FTP_Settings_Reset>
+  <FTP_Settings_Minutes>{0}분</FTP_Settings_Minutes>
+  <FTP_Settings_Hours>{0}시간</FTP_Settings_Hours>
+
+</LanguageData>

@@ -5,9 +5,9 @@
   <DMSE_SmoothedAsteroidIce.label>다듬은 소행성 얼음</DMSE_SmoothedAsteroidIce.label>
   <DMSE_SmoothedAsteroidIce.description>옅은 회백색 광택이 나도록 다듬은 오래된 소행성 얼음입니다. 다듬은 뒤에도 채굴하면 얼음 덩어리가 나옵니다.</DMSE_SmoothedAsteroidIce.description>
   <DMSE_IceChunk.label>얼음 덩어리</DMSE_IceChunk.label>
-  <DMSE_IceChunk.description>얼음 소행성에서 잘라낸 회백색 얼음 덩어리입니다. 물이 언 얼음에 얼어붙은 메탄, 암모니아, 이산화탄소가 섞여 있습니다. 연료 정제기로 휘발성 성분을 분리해 화학연료를 합성할 수 있습니다.
+  <DMSE_IceChunk.description>얼음 소행성에서 잘라낸 회백색 얼음 덩어리입니다. 얼음 속에 메탄, 암모니아, 이산화탄소가 함께 얼어 있습니다. 연료 정제기에서 휘발성 성분을 분리해 화학연료를 합성할 수 있습니다.
 
-기온이 0°C를 넘는 대기 중에서는 녹아 물웅덩이와 얼음 조각을 남깁니다. 이때 휘발성 성분이 끓어오르면서 연기가 납니다. 진공이나 냉동고에서는 녹지 않습니다.</DMSE_IceChunk.description>
+대기 중에서 기온이 0°C를 넘으면 녹아내려 물웅덩이와 얼음 조각을 남기며, 휘발성 성분이 끓어오르면서 연기가 납니다. 진공이나 냉동고에서는 녹지 않습니다.</DMSE_IceChunk.description>
   <DMSE_OrbitalDataTerminal.label>궤도 자료 단말기</DMSE_OrbitalDataTerminal.label>
   <DMSE_OrbitalDataTerminal.description>행성 개척민들이 남긴 항법·탐사 단말기입니다. 저장소에는 인근 정거장과 소행성의 궤도 추적 자료가 남아 있습니다.\n\n단말기를 해킹해 저장소의 암호를 풀면 궤도에 있는 장소의 위치를 알아낼 수 있습니다. 시간이 지나 궤도가 접근 가능한 범위를 벗어나면 그곳에 갈 수 없습니다.</DMSE_OrbitalDataTerminal.description>
   <DMSE_SeaPlatformPillar.label>플랫폼 기둥</DMSE_SeaPlatformPillar.label>
@@ -15,7 +15,7 @@
   <DMSE_Incoming_LegacyLoiter.label>구형 배회탄 (접근 중)</DMSE_Incoming_LegacyLoiter.label>
   <DMSE_Incoming_LegacyInterceptor.label>구형 요격탄 (접근 중)</DMSE_Incoming_LegacyInterceptor.label>
   <DMSE_Launch_LegacyLoiter.label>구형 배회탄 (발사 중)</DMSE_Launch_LegacyLoiter.label>
-  <DMSE_Incoming_ReentryVehicle.label>접근 중인 재진입체</DMSE_Incoming_ReentryVehicle.label>
+  <DMSE_Incoming_ReentryVehicle.label>재진입체 (접근 중)</DMSE_Incoming_ReentryVehicle.label>
   <DMSE_Incoming_AdvancedLightMissile.label>고급 경량 미사일 (접근 중)</DMSE_Incoming_AdvancedLightMissile.label>
   <DMSE_Incoming_AdvancedBallisticMissile.label>고급 탄도 미사일 (접근 중)</DMSE_Incoming_AdvancedBallisticMissile.label>
   <DMSE_Incoming_AdvancedCruiseMissile.label>고급 순항 미사일 (접근 중)</DMSE_Incoming_AdvancedCruiseMissile.label>
@@ -50,7 +50,7 @@
   <DMSE_Missile_Shahed.label>장거리 배회탄</DMSE_Missile_Shahed.label>
   <DMSE_Missile_Shahed.description>후방 추진 프로펠러와 삼각익을 갖춘 저가 공격 드론입니다. 멀리 날아갈 수 있지만 격추하기 쉽습니다.</DMSE_Missile_Shahed.description>
   <DMSE_Incoming_Shahed.label>장거리 배회탄 (접근 중)</DMSE_Incoming_Shahed.label>
-  <DMSE_Bullet_ClusterBomblet.label>이중목적 자탄</DMSE_Bullet_ClusterBomblet.label>
+  <DMSE_Bullet_ClusterBomblet.label>이중 목적 자탄</DMSE_Bullet_ClusterBomblet.label>
   <DMSE_AcousticEarlyWarningRadar.label>수동 음향 레이더</DMSE_AcousticEarlyWarningRadar.label>
   <DMSE_AcousticEarlyWarningRadar.description>먼 곳의 엔진 소리를 듣는 콘크리트 음향 반사기입니다. 전력이 필요 없고 신호도 방출하지 않아 대방사 미사일이 찾아낼 수 없습니다. 일찍 경보를 보내지만 정보가 모호하며, 빠르거나 스텔스 성능이 높은 표적의 소리는 잘 듣지 못합니다.\n\n접근하는 위협을 탐지할 뿐 요격 미사일을 유도할 수는 없습니다.</DMSE_AcousticEarlyWarningRadar.description>
   <DMSE_Building_BallisticRack.label>탄도 미사일 발사탑</DMSE_Building_BallisticRack.label>
@@ -62,7 +62,7 @@
   <DMSE_Building_RotaryLauncher.label>회전식 발사 레일</DMSE_Building_RotaryLauncher.label>
   <DMSE_Building_RotaryLauncher.description>손잡이를 돌려 한 바퀴 회전시킬 수 있는 구형 발사 레일입니다. 초기형 배회탄과 경량 미사일을 발사하며, 한 발씩 재장전합니다.\n\n전력은 필요 없지만 운용자가 항상 있어야 합니다. 탄을 장전한 상태에서 크게 파손되면 폭발합니다.</DMSE_Building_RotaryLauncher.description>
   <DMSE_Turret_LegacyFlak.label>구형 대공포</DMSE_Turret_LegacyFlak.label>
-  <DMSE_Turret_LegacyFlak.description>3.7 cm Flak 43을 기반으로 한 승무원 운용식 37 mm 자동 대공포입니다. 가스 작동식 기구에 8발들이 클립으로 급탄하며, 포수가 수동 핸들을 돌려 광학 조준기로 조준합니다. 소형 고폭탄을 빠르게 연사하여 느린 저공 표적에 유용하지만, 레이더나 전동 구동 장치, 자동 사격 통제 장치는 없습니다.\n\n포수가 필요합니다. 강철로 보급하는 37 mm 탄환으로 지상 표적과 최종 접근 중인 미사일을 공격합니다. 레이더 및 가스 작동식 연구가 필요합니다.</DMSE_Turret_LegacyFlak.description>
+  <DMSE_Turret_LegacyFlak.description>3.7 cm Flak 43을 바탕으로 만든 37 mm 자동 대공포입니다. 가스압으로 작동하며 8발들이 클립으로 급탄합니다. 포수가 광학 조준기를 보며 손잡이를 돌려 조준합니다. 소형 고폭탄을 빠르게 연사해 느린 저공 표적에 효과적이지만 레이더, 전동 구동 장치, 자동 사격 통제 장치는 없습니다.\n\n포수가 필요합니다. 강철로 보충하는 37 mm 포탄으로 지상 표적과 최종 접근 중인 미사일을 공격합니다. 레이더와 가스압 장치를 연구해야 합니다.</DMSE_Turret_LegacyFlak.description>
   <DMSE_Turret_LegacyFlak.comps.2.fuelLabel>37 mm 탄환</DMSE_Turret_LegacyFlak.comps.2.fuelLabel>
   <DMSE_Turret_LegacyFlak.comps.2.fuelGizmoLabel>37 mm 탄환</DMSE_Turret_LegacyFlak.comps.2.fuelGizmoLabel>
   <DMSE_Turret_LegacyFlak.comps.2.outOfFuelMessage>발사할 수 없습니다. 포탄이 없습니다.</DMSE_Turret_LegacyFlak.comps.2.outOfFuelMessage>
@@ -73,8 +73,8 @@
   <DMSE_Bullet_LegacyFlak_CIWS.label>37 mm 예광탄</DMSE_Bullet_LegacyFlak_CIWS.label>
   <DMSE_WarRoomConsole.label>작전실 콘솔</DMSE_WarRoomConsole.label>
   <DMSE_WarRoomConsole.description>방공 표적 식별과 레이더 제어를 위한 지휘 콘솔입니다. 교전 수칙을 설정하고, 지도에 있는 레이더와 전파 방해 장비를 원격으로 켜고 끄거나 출력을 조절합니다.\n\n운용자가 자리에 앉으면 기술 수준에 따라 레이더 탐색 범위가 늘어나거나 미사일 재발사 대기 시간이 줄어드는 등의 보너스가 적용됩니다. 콘솔 여러 대에서 운용자가 근무하면 기술 수준이 합산됩니다.</DMSE_WarRoomConsole.description>
-  <DMSE_JammerStation.label>전파 방해 스테이션</DMSE_JammerStation.label>
-  <DMSE_JammerStation.description>고출력 지상 전파 방해 시설입니다. 가동 중에는 넓은 범위에서 미사일이 표적을 놓치게 할 수 있습니다. 대방사 미사일과 관성 유도 미사일은 이 방해의 영향을 받지 않습니다.\n\n전파를 송신하는 동안 이 지도의 통신 콘솔에 간섭을 일으킵니다.</DMSE_JammerStation.description>
+  <DMSE_JammerStation.label>전자 방해소</DMSE_JammerStation.label>
+  <DMSE_JammerStation.description>고출력 지상 전파 방해 시설입니다. 가동 중에는 넓은 범위에서 미사일이 표적을 놓치게 할 수 있습니다. 대방사 미사일과 관성 유도 미사일은 이 방해의 영향을 받지 않습니다.\n\n전파를 송신하는 동안 이 지도의 통신기에 간섭을 일으킵니다.</DMSE_JammerStation.description>
   <DMSE_OTHWarningRadar.label>장거리 경보 레이더</DMSE_OTHWarningRadar.label>
   <DMSE_OTHWarningRadar.description>전파를 전리층에 반사시켜 먼 거리에서 접근하는 위협을 탐지하는 초수평선 레이더 배열입니다. 탐색 해상도가 낮아 작은 표적은 탐지하기 어렵고, 사격 통제 레이더로는 쓸 수 없습니다.</DMSE_OTHWarningRadar.description>
   <DMSE_StructuralFrame_Section.label>구조 프레임</DMSE_StructuralFrame_Section.label>
@@ -105,13 +105,13 @@
   <DMSE_lathedeco.label>회전 부품</DMSE_lathedeco.label>
   <DMSE_lathedeco.description>아직 설명이 없습니다.</DMSE_lathedeco.description>
   <DMSE_Cargo.label>화물 컨테이너</DMSE_Cargo.label>
-  <DMSE_Cargo.description>흔히 ‘표준 운송 컨테이너’로 알려진 것으로, 식민지 함대 모선과 여러 궤도 기지 사이에서 장비와 자원을 운송하는 데 쓰이는 표준 성간 화물 상자입니다. 다양한 표준 규격의 장비와 자원을 유연하게 수용할 수 있습니다.\n\n이 대형 컨테이너는 적재에 특수 장비가 필요하고 운송에도 중장비가 요구되므로, 주로 중계 플랫폼으로 사용되며 정교한 적재·하역 시스템을 갖춘 대규모 기지에서 많이 활용됩니다. 또한 운송 규격이 편리하다는 점 때문에, 변방계에서는 이를 여러 용도의 플랫폼이나 임시 거처로 개조해 사용하는 경우도 많습니다.</DMSE_Cargo.description>
+  <DMSE_Cargo.description>흔히 ‘표준 운송 컨테이너’라고 부르는 성간 화물 상자입니다. 식민지 함대의 모선과 각지의 궤도 기지 사이에서 장비와 자원을 운송하는 데 쓰입니다. 여러 표준 규격에 맞춰 다양한 크기의 장비와 자원을 실을 수 있습니다.\n\n크기가 커서 화물을 실으려면 전용 장비가, 옮기려면 중장비가 필요합니다. 주로 환적용 플랫폼으로 쓰거나 정교한 하역 설비를 갖춘 대형 기지에서 사용합니다. 운송하기에 편리한 규격이라 변방계 사람들은 다용도 플랫폼이나 임시 거처로 개조해 쓰기도 합니다.</DMSE_Cargo.description>
   <DMSE_FuelSilo.label>연료 사일로</DMSE_FuelSilo.label>
-  <DMSE_FuelSilo.description>액체 연료를 저장하는 대형 저장 탱크로, 여러 겹의 금속 판과 특수 합금을 사용해 거대한 몸체 내부에 다양한 연료를 안전하게 보관합니다. 궤도 플랫폼과 대형 연료 운반선에서 흔히 볼 수 있습니다.\n\n이 탱크는 상태가 양호하며 소량의 잔여 연료가 남아 있을 수도 있지만, 펌핑 장비 없이 이를 꺼내려면 상당한 시간이 걸립니다.</DMSE_FuelSilo.description>
+  <DMSE_FuelSilo.description>여러 겹의 금속판과 특수 합금으로 만든 대형 액체 연료 탱크입니다. 다양한 연료를 대량으로 안전하게 보관할 수 있어 궤도 플랫폼과 대형 연료 운반선에서 흔히 볼 수 있습니다.\n\n보존 상태가 좋아 아직 연료가 조금 남아 있을지도 모릅니다. 다만 펌프가 없으면 연료를 뽑아내는 데 상당한 시간이 걸립니다.</DMSE_FuelSilo.description>
   <DMSE_Crate.label>래빗 상자</DMSE_Crate.label>
-  <DMSE_Crate.description>‘래빗’이라는 별명으로 불리는 이 1/8 표준 운송 컨테이너는 소형 전초기지의 건설과 보급에 널리 사용됩니다. 소형·중형 셔틀과 경량 트럭의 적재함에 딱 맞게 들어가며, 현장에서는 파워 유닛을 착용한 인력이 직접 적재·하역합니다.\n\n식민지 함대의 화물선은 보통 표준 운송 컨테이너를 수만 개 단위로 싣고 다니며, 이는 궤도상의 중계 플랫폼을 거쳐 지상 시설과 공장으로 분배됩니다.</DMSE_Crate.description>
+  <DMSE_Crate.description>‘래빗’이라는 별명이 붙은 이 컨테이너는 표준 운송 컨테이너의 8분의 1 크기로, 소규모 전초기지 건설과 보급에 널리 쓰입니다. 중소형 왕복선과 경트럭의 적재함에 꼭 맞으며, 현장에서는 동력 장비를 착용한 작업자가 직접 싣고 내립니다.\n\n식민지 함대의 화물선은 보통 표준 운송 컨테이너를 수만 개씩 싣고 다닙니다. 이 컨테이너들은 궤도상의 환적 플랫폼을 거쳐 지상 시설과 공장으로 운송됩니다.</DMSE_Crate.description>
   <DMSE_PackCrate.label>군용 소포</DMSE_PackCrate.label>
-  <DMSE_PackCrate.description>군수 물류를 위한 보급품이 들어 있는 표준 지급 소포입니다. 이 소포들은 최근에 생산되어 여러 지역으로 발송된 것으로 보입니다.</DMSE_PackCrate.description>
+  <DMSE_PackCrate.description>군용 보급품이 들어 있는 표준 지급 소포입니다. 최근에 만들어 각지로 발송한 것으로 보입니다.</DMSE_PackCrate.description>
   <DMSE_StaircaseEntrance.label>고대 비축고 입구</DMSE_StaircaseEntrance.label>
   <DMSE_StaircaseEntrance.description>오랫동안 버려진 지하 시설의 입구입니다. 해킹하여 해치를 열 수 있습니다.</DMSE_StaircaseEntrance.description>
   <DMSE_StaircaseEntrance_Ancient.label>고대 비축고 입구</DMSE_StaircaseEntrance_Ancient.label>
@@ -141,7 +141,7 @@
   <DMSE_Building_MediumVLS.description>중형 미사일 네 발을 넣을 수 있는 수직 발사 장치입니다. 고압 가스로 미사일을 발사관 밖으로 밀어낸 뒤 점화하며, 내장된 화염 유도로 덕분에 연속으로 발사할 수 있습니다.\n\n장갑과 폭압 배출 장치 덕분에 거의 파괴될 때까지 장전된 미사일이 유폭하지 않으며, 유폭하더라도 폭발은 내부에 갇힙니다.\n\n중력부양선에는 건설할 수 없습니다.</DMSE_Building_MediumVLS.description>
   <DMSE_Building_MediumSurfaceVLS.label>지상 수직 발사기</DMSE_Building_MediumSurfaceVLS.label>
   <DMSE_Building_MediumSurfaceVLS.description>중형 미사일 네 발을 넣을 수 있는 수직 발사 장치입니다. 지상에 설치하므로 공간을 더 많이 차지하고 파손되기 쉽습니다. 수직 발사 사일로보다 요구되는 연구가 적고 고급 재료도 덜 듭니다.\n\n미사일을 장전한 상태에서 크게 파손되면 폭발합니다.\n\n중력부양선에는 건설할 수 없습니다.</DMSE_Building_MediumSurfaceVLS.description>
-  <DMSE_Turret_Millennium.label>고급 방공포</DMSE_Turret_Millennium.label>
+  <DMSE_Turret_Millennium.label>고급 대공포</DMSE_Turret_Millennium.label>
   <DMSE_Turret_Millennium.description>공중폭발 시점을 설정할 수 있는 탄약, 레이더와 전자광학 추적기, 여러 표적과 동시에 교전하는 사격 통제 시스템을 갖춘 현대식 35 mm 대공포입니다. 요격률이 놀라울 정도로 높고, 전력과 탄약도 그만큼 많이 소비합니다.</DMSE_Turret_Millennium.description>
   <DMSE_Turret_Millennium.comps.6.fuelLabel>35 mm 공중폭발탄</DMSE_Turret_Millennium.comps.6.fuelLabel>
   <DMSE_Turret_Millennium.comps.6.fuelGizmoLabel>35 mm 탄환</DMSE_Turret_Millennium.comps.6.fuelGizmoLabel>
@@ -155,7 +155,7 @@
   <DMSE_FusionCore.label>핵융합로</DMSE_FusionCore.label>
   <DMSE_FusionCore.description>식민지 함대와 번화계의 선박에서 흔히 사용되는 완성도가 높은 소형 토카막 핵융합로입니다. 자체 순환 계통과 함선 장비에 전력을 공급하기 위한 초임계 이산화탄소 터빈을 내장하고 있습니다. 그러나 가장 중요한 역할은 함선의 핵열 추진계를 예열해, 질량이 작은 천체를 이동시킬 수 있을 정도의 최대 설계 출력에 도달하도록 하는 것입니다.\n\n구조 지주로 만든 함선에서는 작동 중인 핵융합로 하나당 핵열 추진기를 최대 2기까지 지원합니다.</DMSE_FusionCore.description>
   <DMSE_FuelSiloTank.label>화학연료 사일로</DMSE_FuelSiloTank.label>
-  <DMSE_FuelSiloTank.description>액체 연료를 저장하기 위한 대형 저장 탱크입니다. 여러 겹의 금속판과 특수 합금을 사용해 탱크 내부에 가압 액화 연료를 저장합니다. 견고한 보호 성능과 대용량 저장 능력을 함께 갖추고 있으며, 중력부양선의 추진기나 구조 지주로 만든 함선의 전이 엔진에 연료를 공급합니다.</DMSE_FuelSiloTank.description>
+  <DMSE_FuelSiloTank.description>여러 겹의 금속판과 특수 합금으로 만든 대형 연료 탱크입니다. 압력을 가해 액화한 연료를 대량으로 저장하며 외부 충격에도 잘 견딥니다. 중력부양선의 추진기나 구조 지주로 만든 함선의 전이 엔진에 연료를 공급합니다.</DMSE_FuelSiloTank.description>
   <DMSE_FuelSiloTank.comps.0.fuelLabel>화학연료</DMSE_FuelSiloTank.comps.0.fuelLabel>
   <DMSE_FuelSiloTank.comps.0.fuelGizmoLabel>화학연료</DMSE_FuelSiloTank.comps.0.fuelGizmoLabel>
   <DMSE_FuelTankSmall.label>소형 화학연료 사일로</DMSE_FuelTankSmall.label>
@@ -165,7 +165,7 @@
   <DMSE_SolidRocketThruster.label>로켓 부스터</DMSE_SolidRocketThruster.label>
   <DMSE_SolidRocketThruster.description>단순하고 신뢰성이 높은 일회용 추진기입니다. 연료와 산화제를 미리 혼합한 고체 추진제를 사용하며, 점화 시 연소하여 고온의 가스를 발생시켜 추력을 만듭니다. 점화 후 곧바로 추력을 낼 수 있습니다. 우주 진출 이전 단계의 여러 행성에서 로켓 부스터나 전략 미사일의 초기 추진 장치로 널리 사용되며, 소형 및 중형 함선의 준궤도 비행 시 항속거리 연장을 위한 임시 추진기로도 자주 사용됩니다.\n\n구조 지주로 만든 함선에서는 전이 비행의 출발 점화 단계에 추력을 더합니다. 함선의 연료를 소비하지 않고 이륙 추력 대 중량비를 높이며, 출발 점화가 끝나면 소진됩니다. 플랫폼 위에 건설할 수 있습니다.</DMSE_SolidRocketThruster.description>
   <DMSE_NuclearThruster.label>핵열 추진기</DMSE_NuclearThruster.label>
-  <DMSE_NuclearThruster.description>핵융합으로 액체 수소를 가열해 추력을 발생시키는 대형 핵열로켓 추진기입니다. 비추력은 기존 화학 로켓의 두 배를 넘으며, 이러한 고추력 엔진은 대형 플랫폼의 주요 궤도 변경을 수행하는 성간 예인선에 흔히 사용됩니다. 발사 운용 시 상당한 방사성 오염을 유발하므로, 대기권 밖에서만 사용하도록 설계되었습니다.\n\n다나카–존슨 드라이브가 도입되기 전, 인류는 이 계열의 추진기를 사용해 최초의 알파 센타우리계행 아광속 우주선을 광속의 20%까지 가속했습니다. 그리고 10년 후, 태양계 바깥에서 촬영된 최초의 셀카를 수신했습니다.\n\n전이 엔진으로 사용할 때는 추력이 매우 높고 연료 소모가 적지만, 같은 함선에 있는 작동 중인 핵융합로의 지원이 필요합니다(핵융합로 하나당 추진기 2기 지원).</DMSE_NuclearThruster.description>
+  <DMSE_NuclearThruster.description>핵융합으로 액체 수소를 가열해 추력을 발생시키는 대형 핵열 로켓 추진기입니다. 비추력은 기존 화학 로켓의 두 배를 넘으며, 이러한 고추력 엔진은 대형 플랫폼의 주요 궤도 변경을 수행하는 성간 예인선에 흔히 사용됩니다. 점화 시 상당한 방사성 오염을 유발하므로, 대기권 밖에서만 사용하도록 설계되었습니다.\n\n다나카–존슨 드라이브가 도입되기 전, 인류는 이 계열의 추진기를 사용해 알파 센타우리계를 향해 떠난 최초의 아광속 우주선을 광속의 20%까지 가속했습니다. 그리고 10년 후, 태양계 바깥에서 촬영된 최초의 셀카를 수신했습니다.\n\n전이 엔진으로 사용할 때는 추력이 매우 높고 연료 소모가 적지만, 같은 함선에 있는 작동 중인 핵융합로의 지원이 필요합니다(핵융합로 하나당 추진기 2기 지원).</DMSE_NuclearThruster.description>
   <DMSE_Turret_HeavyMortar.label>중박격포</DMSE_Turret_HeavyMortar.label>
   <DMSE_Turret_HeavyMortar.description>차륜 포가를 갖춘 견인식 중박격포입니다. 포수가 비축 구역에서 박격포탄을 가져와 장전하며, 세계 지도의 표적을 포격할 수도 있습니다. 장전된 포탄을 그대로 장거리 사격에 사용합니다. 포탄 종류를 바꾸려면 비축 구역의 필터를 변경하십시오. 세계 지도 포격 임무 중에는 포신이 해당 방향을 유지하며 지역 지도 표적과 교전하지 않습니다.</DMSE_Turret_HeavyMortar.description>
   <DMSE_Turret_HeavyMortar.comps.2.fuelLabel>포신 교체까지 남은 발사 횟수</DMSE_Turret_HeavyMortar.comps.2.fuelLabel>
@@ -175,14 +175,14 @@
   <DMSE_Gun_HeavyMortar.description>중박격포의 포신입니다. 포수가 장전한 포탄으로 지역 지도의 표적을 공격하거나, 사격 통제 인원의 지원을 받아 세계 지도를 포격합니다.</DMSE_Gun_HeavyMortar.description>
   <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>중박격포 포신</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
   <DMSE_ArtilleryDeparture_HeavyMortar.label>발사된 박격포탄</DMSE_ArtilleryDeparture_HeavyMortar.label>
-  <DMSE_Incoming_LightMissile.label>경량 미사일(접근 중)</DMSE_Incoming_LightMissile.label>
+  <DMSE_Incoming_LightMissile.label>경량 미사일 (접근 중)</DMSE_Incoming_LightMissile.label>
   <DMSE_Building_LightMissileLauncher.label>경사 발사 컨테이너</DMSE_Building_LightMissileLauncher.label>
   <DMSE_Building_LightMissileLauncher.description>경량 미사일 네 발을 넣을 수 있는 경사형 발사함입니다. 장전과 발사가 자동으로 이루어져 작은 공간에서도 충분한 일제 사격을 할 수 있습니다.\n\n전력이 필요합니다. 타격 미사일은 지도 밖 표적을 향해 발사합니다. 지대공 미사일과 겸용 미사일은 사격 통제망에서 요격탄으로도 발사합니다. 미사일을 장전한 상태에서 크게 파손되면 폭발합니다.</DMSE_Building_LightMissileLauncher.description>
   <DMSE_Building_LightMissileVLS.label>경량 수직 발사 셀</DMSE_Building_LightMissileVLS.label>
   <DMSE_Building_LightMissileVLS.description>지면 높이에 맞춰 설치하는 반지하 수직 발사 장치입니다. 경량 미사일 네 발을 넣을 수 있습니다.\n\n장갑과 폭압 배출 장치 덕분에 거의 파괴될 때까지 장전된 미사일이 유폭하지 않으며, 유폭하더라도 폭발은 내부에 갇힙니다.\n\n중력부양선에는 건설할 수 없습니다.</DMSE_Building_LightMissileVLS.description>
   <DMSE_Building_NLOSLauncher.label>비가시선 발사함</DMSE_Building_NLOSLauncher.label>
   <DMSE_Building_NLOSLauncher.description>작은 공간에 경량 미사일 열다섯 발을 넣을 수 있는 상자형 수직 발사기입니다. 발사 셀 하나에 독립 사격 통제 장치를 넣었습니다. 자체 배터리 덕분에 특수한 상황에도 유연하게 운용할 수 있습니다.\n\n미사일을 장전한 상태에서 크게 파손되면 폭발합니다.\n\n중력부양선에는 건설할 수 없습니다.</DMSE_Building_NLOSLauncher.description>
-  <DMSE_Incoming_Loiter.label>배회탄(접근 중)</DMSE_Incoming_Loiter.label>
+  <DMSE_Incoming_Loiter.label>배회탄 (접근 중)</DMSE_Incoming_Loiter.label>
   <DMSE_Building_LoiteringLauncher.label>발사 레일</DMSE_Building_LoiteringLauncher.label>
   <DMSE_Building_LoiteringLauncher.description>구조가 단순한 경사형 발사 레일입니다. 전력은 필요 없지만 튼튼하지도 않습니다.\n\n타격용 탄은 지도 밖 수평선 너머에 있는 표적을 공격할 수 있습니다. 요격탄은 사격 통제망에서 자동으로 발사합니다. 탄을 장전한 상태에서 크게 파손되면 폭발합니다.</DMSE_Building_LoiteringLauncher.description>
   <DMSE_Turret_Empero.label>장거리포</DMSE_Turret_Empero.label>
@@ -217,10 +217,10 @@
   <DMSE_MicrogravityFacility.label>정밀 제작 작업대</DMSE_MicrogravityFacility.label>
   <DMSE_MicrogravityFacility.description>나노 규모의 가공과 극한의 까다로운 생산 환경에 대응하도록 설계된 매우 정교한 적층 제조 장비입니다. 미소중력, 진공, 초고압, 극한 온도와 같은 조건에서도 매우 정밀하게 제조할 수 있습니다.</DMSE_MicrogravityFacility.description>
   <DMSE_GravIsolator.label>중력 격리기</DMSE_GravIsolator.label>
-  <DMSE_GravIsolator.description>중력 코어를 중심으로 제작한 초월공학 장치입니다. 연결된 생산 시설의 작업 공간을 밀폐된 중력자 무효장으로 감싸 주변 환경과 관계없이 가공물을 모사된 미소중력과 고진공 상태로 유지합니다.\n\n전력이 공급되는 동안 연결된 생산 시설은 제작법의 진공·미소중력 요건을 무시하고 작업 속도 +10%를 얻습니다. 생산 시설 하나당 중력 격리기 하나를 연결할 수 있습니다.</DMSE_GravIsolator.description>
-  <DMSE_GrapheneBioreactor.label>그래핀 바이오 리액터</DMSE_GrapheneBioreactor.label>
-  <DMSE_GrapheneBioreactor.description>탄소-전기 기반의 고정식 바이오 리액터로, 이산화탄소를 이용해 생물학적 영양원인 다양한 탄수화물을 합성합니다. 반응 과정에서 그래핀을 촉매 담체로 사용하며, 일정한 온도와 안정적인 전력 공급 환경에서 작동해야 반응 효율이 높아집니다.</DMSE_GrapheneBioreactor.description>
-  <DMSE_TableLathe.label>가공 선반</DMSE_TableLathe.label>
+  <DMSE_GravIsolator.description>중력 코어를 이용한 첨단 장치입니다. 연결된 생산 시설의 작업 공간을 밀폐된 중력자 무효장으로 감싸 주변 환경과 관계없이 가공물 주위에 미소중력과 고진공 환경을 조성합니다.\n\n전력이 공급되는 동안 연결된 생산 시설은 제작법의 진공·미소중력 요건에 구애받지 않으며 작업 속도가 10% 증가합니다. 생산 시설 하나당 중력 격리기 하나를 연결할 수 있습니다.</DMSE_GravIsolator.description>
+  <DMSE_GrapheneBioreactor.label>그래핀 생물반응기</DMSE_GrapheneBioreactor.label>
+  <DMSE_GrapheneBioreactor.description>전력과 이산화탄소를 이용해 생물의 영양원이 되는 다양한 탄수화물을 합성하는 고정식 생물반응기입니다. 촉매를 지지하는 데 그래핀이 필요하며, 온도를 일정하게 유지하고 전력을 안정적으로 공급하면 반응 효율이 높아집니다.</DMSE_GrapheneBioreactor.description>
+  <DMSE_TableLathe.label>회전 단조기</DMSE_TableLathe.label>
   <DMSE_TableLathe.description>단조와 선삭 기능을 결합한 기계로, 가공물을 회전축에 물려 다양한 작업을 수행합니다.</DMSE_TableLathe.description>
   <DMSE_TableArtifuscle.label>유기물 합성기</DMSE_TableArtifuscle.label>
   <DMSE_TableArtifuscle.description>아티퓨슬과 뉴트로아민을 조립·합성하는 데 사용되는 대형 산업용 설비입니다.</DMSE_TableArtifuscle.description>
@@ -260,8 +260,8 @@
   <DMSE_StrikePlanningTable.label>타격 계획대</DMSE_StrikePlanningTable.label>
   <DMSE_StrikePlanningTable.description>탄도표와 계산자로 미사일 협동 타격 계획을 수동으로 세우는 작전대입니다. 차수별 발사 계획을 세우면 정착민이 이곳에서 연구 작업으로 사격 제원을 계산해야 합니다. 전력이 필요 없지만, 한 차례에 발사할 수 있는 수는 이 지도의 사격 통제 레이더에서 사용 가능한 유도 채널 수에 따릅니다.</DMSE_StrikePlanningTable.description>
   <DMSE_Sealed_Wall.label>진공 밀봉 시설 벽</DMSE_Sealed_Wall.label>
-  <DMSE_Sealed_Wall.description>플라스피버로 만든 진공 밀봉층을 갖춘 구조물입니다. 진공 펌프가 설치된 시설과 함께 사용하면 대기압 환경에서도 충분히 넓은 진공 공간을 효과적으로 유지할 수 있습니다. 인화성이 매우 높은 물질을 보관하거나 개체를 격리하는 데 적합합니다.</DMSE_Sealed_Wall.description>
-  <DMSE_PlatformHull.label>플랫폼 선체벽</DMSE_PlatformHull.label>
+  <DMSE_Sealed_Wall.description>플라스파이버로 만든 진공 밀봉층을 갖춘 구조물입니다. 진공 펌프가 설치된 시설과 함께 사용하면 대기압 환경에서도 충분히 넓은 진공 공간을 효과적으로 유지할 수 있습니다. 인화성이 매우 높은 물질을 보관하거나 개체를 격리하는 데 적합합니다.</DMSE_Sealed_Wall.description>
+  <DMSE_PlatformHull.label>플랫폼 외벽</DMSE_PlatformHull.label>
   <DMSE_PlatformHull.description>궤도 정거장에서 볼 수 있는 보강 리브가 달린 금속 격벽으로 만든 튼튼한 기밀 벽입니다. 어디든 지을 수 있습니다. 궤도 플랫폼 갑판 위에서는 모서리만 맞닿은 벽도 매끄러운 대각선 벽으로 이어지며, 플랫폼 바깥쪽 모서리도 비스듬하게 마감됩니다.</DMSE_PlatformHull.description>
   <DMSE_StructuralPile.label>대형 구조 지주</DMSE_StructuralPile.label>
   <DMSE_StructuralPile.description>범위 안의 플랫폼 구조물과 연결된 구조 지주를 한데 묶는 대형 보강 금속 구조물입니다. 추진기가 밀면 전체가 한 척의 함선처럼 움직입니다. 연결 범위 안에 소형 구조 지주를 건설할 수 있습니다.</DMSE_StructuralPile.description>
@@ -274,17 +274,17 @@
   <DMSE_TransferConsole.label>전이 비행 제어 콘솔</DMSE_TransferConsole.label>
   <DMSE_TransferConsole.description>설치된 함선의 전이 비행을 제어하는 비행 제어 콘솔입니다. 목적지를 정하고 연료와 출발 준비 상태를 확인할 수 있습니다.</DMSE_TransferConsole.description>
   <DMSE_DockingClamp.label>도킹 고정장치</DMSE_DockingClamp.label>
-  <DMSE_DockingClamp.description>중력부양선을 전이 함선에 고정하는 전동 장치입니다. 구조 지주가 형성하는 선체 범위 안에 완전히 들어오도록 중력부양선의 하부 구조 위나 바로 옆에 건설하십시오. 전력이 공급되고 장치가 잠겨 있으면 중력부양선 전체가 전이 함선과 함께 이동하며, 그 질량도 전이 함선에 합산됩니다. 잠금을 풀면 중력부양선이 다시 독립적으로 비행할 수 있습니다.</DMSE_DockingClamp.description>
+  <DMSE_DockingClamp.description>중력부양선을 전이 함선에 고정하는 전동 장치입니다. 구조 지주가 형성하는 선체 범위 안에 완전히 들어오도록 중력부양선의 하부구조 위나 바로 옆에 건설하십시오. 전력이 공급되고 장치가 잠겨 있으면 중력부양선 전체가 전이 함선과 함께 이동하며, 그 질량도 전이 함선에 합산됩니다. 잠금을 풀면 중력부양선이 다시 독립적으로 비행할 수 있습니다.</DMSE_DockingClamp.description>
   <DMSE_VacuumPump.label>진공 펌프</DMSE_VacuumPump.label>
   <DMSE_VacuumPump.description>밀폐된 실내의 공기를 서서히 배출해 인위적으로 진공 구역을 만드는 기체 펌프입니다. 특수한 생산 공정에 필요한 환경 조건을 맞추기 위해 널리 사용됩니다.\n\n다만 대기권 안에서는 진공 구역을 효과적으로 만들기 위해 전용 진공실이 필요합니다.</DMSE_VacuumPump.description>
   <DMSE_OxygenCandle.label>산소 캔들</DMSE_OxygenCandle.label>
   <DMSE_OxygenCandle.description>염소산나트륨을 연소시켜 호흡 가능한 산소를 생성하는 일회용 산소 공급 장치입니다. 밀폐된 선실에서 24시간 동안 산소를 공급한 뒤 소진됩니다.\n\n항공기, 잠수함, 유인 우주선과 같은 밀폐 환경에서 비상용으로 널리 사용되었습니다. 우주 식민 시대에는 감압 대피소의 표준 설비로도 자리 잡았습니다.</DMSE_OxygenCandle.description>
   <DMSE_VacuumRoom_Entrance.label>진공 밀폐실</DMSE_VacuumRoom_Entrance.label>
-  <DMSE_VacuumRoom_Entrance.description>지하의 밀폐실로 이어지는 출입구입니다. 여러 겹의 플라스피버 막과 가압 해치 덕분에 행성의 대기 환경에서도 진공을 유지할 수 있습니다. 시설 내부의 기압은 외부 환경과 완전히 독립되어 있습니다.\n\n진공 화상 사고를 방지하려면 들어가기 전에 반드시 전신 가압복을 착용하거나 공간 전체를 가압하세요.</DMSE_VacuumRoom_Entrance.description>
+  <DMSE_VacuumRoom_Entrance.description>지하의 밀폐실로 이어지는 출입구입니다. 여러 겹의 플라스파이버 막과 가압 해치 덕분에 행성의 대기 환경에서도 진공을 유지할 수 있습니다. 시설 내부의 기압은 외부 환경과 완전히 독립되어 있습니다.\n\n진공 화상 사고를 방지하려면 들어가기 전에 반드시 전신 가압복을 착용하거나 공간 전체를 가압하세요.</DMSE_VacuumRoom_Entrance.description>
   <DMSE_VacuumRoom_Exit.label>밀폐실 출구</DMSE_VacuumRoom_Exit.label>
   <DMSE_VacuumRoom_Exit.description>진공 밀폐형 출입구로, 사람이 출입할 때에도 실내 기압을 유지합니다.</DMSE_VacuumRoom_Exit.description>
   <DMSE_VacuumRoom_Filled.label>매립된 출입구</DMSE_VacuumRoom_Filled.label>
-  <DMSE_VacuumRoom_Filled.description>자원 회수를 위해 해체하여 재활용할 수 있도록 메워진 출입구입니다.</DMSE_VacuumRoom_Filled.description>
+  <DMSE_VacuumRoom_Filled.description>자원을 회수할 수 있도록 메워 둔 출입구입니다. 해체하면 자원을 돌려받습니다.</DMSE_VacuumRoom_Filled.description>
   <DMSE_Missile_AdvancedLight.label>고급 범용 미사일</DMSE_Missile_AdvancedLight.label>
   <DMSE_Missile_AdvancedLight.description>정확도가 높고 탑재물 성능이 뛰어난 소형 다목적 미사일입니다.\n\n이중 성형작약 탄두와 자동 영상 탐색기가 기본 장착되어 있습니다. 조립 탭에서 부품을 변경할 수 있습니다.</DMSE_Missile_AdvancedLight.description>
   <DMSE_Missile_AdvancedCruise.label>고급 순항 미사일</DMSE_Missile_AdvancedCruise.label>
@@ -328,7 +328,7 @@
   <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile.label>미사일 발사</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile.label>
   <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableLoiter.label>배회탄 발사</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableLoiter.label>
   <DMSE_Projectile_Stinger.label>경량 지대공 미사일</DMSE_Projectile_Stinger.label>
-  <DMS_Apparel_UniformCap.label>제복 모자</DMS_Apparel_UniformCap.label>
+  <DMS_Apparel_UniformCap.label>군모</DMS_Apparel_UniformCap.label>
   <DMS_Apparel_UniformCap.description>헬멧이 필요하지 않거나 사용할 수 없을 때 군인이 착용하는 부드러운 모자입니다.</DMS_Apparel_UniformCap.description>
   <DMS_Apparel_Uniform.label>정복</DMS_Apparel_Uniform.label>
   <DMS_Apparel_Uniform.description>공식 행사에서 입는 외투입니다. 쌀쌀한 날씨에도 체온을 유지할 수 있도록 만들었습니다.</DMS_Apparel_Uniform.description>
@@ -353,19 +353,19 @@
   <DMSE_Modular_AR.tools.3.label>총열</DMSE_Modular_AR.tools.3.label>
   <DMSE_Modular_AR.verbs.Verb_Shoot.label>무탄피 돌격소총</DMSE_Modular_AR.verbs.Verb_Shoot.label>
   <DMSE_Modular_C95_Pistol.label>무탄피 권총</DMSE_Modular_C95_Pistol.label>
-  <DMSE_Modular_C95_Pistol.description>무탄피 탄약을 사용하는 반자동 권총으로, 개인 방어에 주로 쓰입니다.</DMSE_Modular_C95_Pistol.description>
+  <DMSE_Modular_C95_Pistol.description>무탄피 탄약을 사용하는 반자동권총으로, 개인 방어에 주로 쓰입니다.</DMSE_Modular_C95_Pistol.description>
   <DMSE_Modular_C95_Pistol.tools.0.label>개머리판</DMSE_Modular_C95_Pistol.tools.0.label>
   <DMSE_Modular_C95_Pistol.tools.1.label>총열</DMSE_Modular_C95_Pistol.tools.1.label>
   <DMSE_Modular_C95_Pistol.tools.2.label>손잡이</DMSE_Modular_C95_Pistol.tools.2.label>
   <DMSE_Modular_C95_Pistol.verbs.Verb_Shoot.label>무탄피 권총</DMSE_Modular_C95_Pistol.verbs.Verb_Shoot.label>
   <DMSE_Modular_C95BP_Pistol.label>무탄피 자동권총</DMSE_Modular_C95BP_Pistol.label>
-  <DMSE_Modular_C95BP_Pistol.description>무탄피 탄약을 사용하는 자동 권총으로, 개인 방어에 주로 쓰입니다.</DMSE_Modular_C95BP_Pistol.description>
+  <DMSE_Modular_C95BP_Pistol.description>무탄피 탄약을 사용하는 자동권총으로, 개인 방어에 주로 쓰입니다.</DMSE_Modular_C95BP_Pistol.description>
   <DMSE_Modular_C95BP_Pistol.tools.0.label>개머리판</DMSE_Modular_C95BP_Pistol.tools.0.label>
   <DMSE_Modular_C95BP_Pistol.tools.1.label>총열</DMSE_Modular_C95BP_Pistol.tools.1.label>
   <DMSE_Modular_C95BP_Pistol.tools.2.label>손잡이</DMSE_Modular_C95BP_Pistol.tools.2.label>
   <DMSE_Modular_C95BP_Pistol.verbs.Verb_Shoot.label>무탄피 자동권총</DMSE_Modular_C95BP_Pistol.verbs.Verb_Shoot.label>
   <DMSE_Modular_LMG.label>무탄피 경기관총</DMSE_Modular_LMG.label>
-  <DMSE_Modular_LMG.description>복합소재로 무게를 줄이고 무탄피 탄약을 사용하는 경기관총입니다. 높은 장탄수와 억제된 무게, 작은 크기가 결합되어 뛰어난 지속 전투 성능을 발휘합니다.</DMSE_Modular_LMG.description>
+  <DMSE_Modular_LMG.description>복합 소재로 무게를 줄인 무탄피 경기관총입니다. 작고 가벼우면서도 장탄수가 많아 장시간 교전에 유리합니다.</DMSE_Modular_LMG.description>
   <DMSE_Modular_LMG.tools.0.label>개머리판</DMSE_Modular_LMG.tools.0.label>
   <DMSE_Modular_LMG.tools.1.label>총열</DMSE_Modular_LMG.tools.1.label>
   <DMSE_Modular_LMG.verbs.Verb_Shoot.label>무탄피 경기관총</DMSE_Modular_LMG.verbs.Verb_Shoot.label>
