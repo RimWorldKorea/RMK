@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Settings -->
+  <AvP_SettingsCategory>에일리언: 제노모프</AvP_SettingsCategory>
+  <AvP_Settings_MinXenosOff>맵 최소 제노모프 수: 끔</AvP_Settings_MinXenosOff>
+  <AvP_Settings_MinXenos>맵 최소 제노모프 수: {0}</AvP_Settings_MinXenos>
+  <AvP_Settings_MinXenos_Desc>제노모프를 일정 수만큼 유지합니다. 1~2일마다 각 정착지 맵의 성체 제노모프 수를 세고, 이보다 적으면 부족한 만큼 맵 가장자리에서 몰래 스며듭니다(한 번에 최대 {0}마리, 나머지는 다음 점검 때). 들키지 않고 들어와 군락이 있으면 합류하고, 없으면 일반 떠돌이 제노모프처럼 배회하며 사냥합니다.\n\n하위·중위 카스트만 등장합니다: 드론, 워리어, 러너, 스핏터, 스토커, 레이스, 그리고 가끔 프레데리언입니다. 프레토리안, 래비저, 타이탄, 퀸은 절대 오지 않습니다. 착륙 첫날이나 웨이브 연속 발생 중에는 오지 않으며, 맵당 제노모프 상한선은 유지됩니다. "게스트: 이벤트만" 시작 설정에서는 작동하지 않습니다.\n\n0으로 설정하면 꺼집니다(기본값).</AvP_Settings_MinXenos_Desc>
+  <AvP_Settings_AcidWeapons>산성 혈액이 근접 무기를 부식시킴</AvP_Settings_AcidWeapons>
+  <AvP_Settings_AcidWeapons_Desc>제노모프를 근접 공격하면 무기가 손상되거나 파괴될 수 있습니다. 플라스틸, 금, 은, 우라늄은 산성 피해를 덜 받습니다.</AvP_Settings_AcidWeapons_Desc>
+  <AvP_Settings_Reset>기본값으로 초기화</AvP_Settings_Reset>
+
+  <!-- Eggs -->
+  <AvP_Egg_Normal>제노모프 알</AvP_Egg_Normal>
+  <AvP_Egg_Royal>로열 알: 페이스허거가 퀸의 배아를 주입함</AvP_Egg_Royal>
+  <AvP_Egg_Gestating>발육 중: {0}</AvP_Egg_Gestating>
+  <AvP_Egg_Mutating>로열 알로 변이 중: {0}</AvP_Egg_Mutating>
+  <AvP_Egg_Ready>준비 완료. 숙주가 가까이 오면 열립니다.</AvP_Egg_Ready>
+  <AvP_Egg_Hatched>빈 껍질</AvP_Egg_Hatched>
+  <AvP_Message_RoyalEgg>제노모프 알 하나가 로열 알로 변이했습니다.</AvP_Message_RoyalEgg>
+
+  <!-- Facehuggers -->
+  <AvP_Facehugger_Withered>시듦</AvP_Facehugger_Withered>
+  <AvP_Facehugger_RoyalInspect>로열 페이스허거: {0}회 더 주입 가능</AvP_Facehugger_RoyalInspect>
+  <AvP_Facehugger_HelmetSaved>헬멧이 막아냈습니다!</AvP_Facehugger_HelmetSaved>
+  <AvP_Facehugger_Dodged>회피함!</AvP_Facehugger_Dodged>
+  <AvP_Facehugger_Detached>페이스허거가 {0}에게서 떨어졌습니다</AvP_Facehugger_Detached>
+  <AvP_RoyalLower>로열</AvP_RoyalLower>
+  <AvP_Letter_Facehugged_Label>페이스허거: {0}</AvP_Letter_Facehugged_Label>
+  <AvP_Letter_Facehugged_Text>페이스허거가 {PAWN_labelShort}의 얼굴에 달라붙었습니다. 이 개체가 배아를 주입하는 동안 {PAWN_pronoun}은(는) 의식을 잃은 채 생명이 유지됩니다.\n\n수술로 떼어낼 수 있지만 산성 혈액이 위험합니다. 기다리면 몇 시간 뒤 스스로 떨어지며 배아를 남깁니다.</AvP_Letter_Facehugged_Text>
+  <AvP_Message_HuggerShudders>페이스허거가 조임을 강하게 하자 {PAWN_labelShort}이(가) 몸서리칩니다... 무언가가 안에 주입되었습니다.</AvP_Message_HuggerShudders>
+  <AvP_Message_HuggerDetached>페이스허거가 {PAWN_labelShort}에게서 떨어졌습니다. {PAWN_pronoun}은(는) 괜찮아 보입니다.</AvP_Message_HuggerDetached>
+  <AvP_Message_HuggerRemoved>{0}이(가) {1}에게서 페이스허거를 잘라냈습니다.</AvP_Message_HuggerRemoved>
+
+  <!-- Embryo -->
+  <AvP_Embryo_Becomes>성장 대상: {0}</AvP_Embryo_Becomes>
+  <AvP_Message_EmbryoRemoved>{0}이(가) {1}의 몸에서 제노모프 배아를 제거했습니다.</AvP_Message_EmbryoRemoved>
+  <AvP_Message_EmbryoResisted>{0} 안의 배아가 몸부림치며 상처를 찢어놓았습니다. 수술이 실패했습니다.</AvP_Message_EmbryoResisted>
+  <AvP_Message_EmbryoBurstOnTable>{0} 안의 배아가 너무 컸습니다. 수술대 위에서 터져 나왔습니다!</AvP_Message_EmbryoBurstOnTable>
+  <AvP_Message_Chestburster>{0}의 가슴을 뚫고 {1}이(가) 튀어나왔습니다!</AvP_Message_Chestburster>
+  <AvP_Message_Bloodburster>{0}의 등을 찢고 {1}이(가) 빠져나왔습니다!</AvP_Message_Bloodburster>
+  <AvP_Letter_Burst_Label>부화: {0}</AvP_Letter_Burst_Label>
+
+  <!-- Host DNA -->
+  <AvP_HostDNA_Host>숙주: {0}</AvP_HostDNA_Host>
+  <AvP_HostDNA_Inherited>숙주로부터 물려받은 형질:</AvP_HostDNA_Inherited>
+  <AvP_HostDNA_UnknownHost>미확인 생명체</AvP_HostDNA_UnknownHost>
+  <AvP_HostDNA_InheritedWild>미확인 숙주로부터 물려받은 형질:</AvP_HostDNA_InheritedWild>
+  <AvP_HostDNA_Build>체형 특성:</AvP_HostDNA_Build>
+  <AvP_Message_BroodDrop>{0}이(가) 육아낭에서 페이스허거를 떨어뜨립니다!</AvP_Message_BroodDrop>
+  <AvP_Message_PsyHowl>{0}이(가) 사이킥 포효를 내질렀습니다. 근처 정착민들이 공황에 빠집니다!</AvP_Message_PsyHowl>
+  <AvP_Reason_PsyHowl>제노모프의 사이킥 포효</AvP_Reason_PsyHowl>
+  <AvP_NeoEgg_Ready>닫혀 있습니다. 누군가 가까이 가면 터져 열립니다.</AvP_NeoEgg_Ready>
+  <AvP_NeoEgg_Empty>갈라져 비어 있습니다. 천천히 다시 닫히고 있습니다.</AvP_NeoEgg_Empty>
+  <AvP_Message_BurrowEmerge>{0}이(가) 땅을 파고 솟아올랐습니다!</AvP_Message_BurrowEmerge>
+  <AvP_HostDNA_NoAdaptations>특이 사항 없음.</AvP_HostDNA_NoAdaptations>
+
+  <!-- Xenomorphs -->
+  <AvP_Xeno_Regrew>{0} 재생됨</AvP_Xeno_Regrew>
+  <AvP_Serum_Regrew>다시 자람: {0}</AvP_Serum_Regrew>
+  <AvP_Message_NightBreakIn>어둠 속에서 무언가가 벽을 긁으며 안으로 파고들고 있습니다. 노리는 대상은 {0}입니다.</AvP_Message_NightBreakIn>
+  <AvP_Message_EmpressScream>{0}이(가) 비명을 지릅니다: {1} 기절, {2} 공황. 주변의 개체들이 격노합니다.</AvP_Message_EmpressScream>
+  <AvP_EmpressScream_Reason>엠프리스의 비명</AvP_EmpressScream_Reason>
+  <AvP_Message_EmpressGuard>{0}이(가) 호위병을 부릅니다: 엠프리스에게 상처를 입힌 자를 향해 프레토리안들이 몰려옵니다.</AvP_Message_EmpressGuard>
+  <AvP_Message_EmpressClutch>죽어가던 엠프리스가 알 무더기({0})로 터져 내립니다.</AvP_Message_EmpressClutch>
+  <AvP_Message_XenoMatured>{0}이(가) 완전히 성장했습니다.</AvP_Message_XenoMatured>
+  <AvP_Message_WeaponMelted>{0}의 {1}이(가) 산성 혈액에 녹아내렸습니다.</AvP_Message_WeaponMelted>
+  <AvP_Acid_Active>아직 부식성을 띱니다.</AvP_Acid_Active>
+  <AvP_Queen_EggProgress>다음 알: {0}</AvP_Queen_EggProgress>
+
+  <!-- Hive and cocoons -->
+  <AvP_Hive_Inspect>구성원: {0}. 주변 알: {1}. 고치: {2}.</AvP_Hive_Inspect>
+  <AvP_Message_HiveDestroyed>제노모프 군락이 파괴되었습니다. 생존자들이 광란 상태에 빠집니다!</AvP_Message_HiveDestroyed>
+  <AvP_Message_QueenDied>제노모프 퀸이 죽었습니다. 그 무리가 광란에 빠졌습니다!</AvP_Message_QueenDied>
+  <AvP_Letter_NewHive_Label>제노모프 둥지</AvP_Letter_NewHive_Label>
+  <AvP_Letter_NewHive_Text>{0}이(가) 새 둥지를 틀기 시작했습니다. 곧 레진 벽, 고치, 알이 생겨날 것입니다.\n\n더 자라기 전에 군락을 파괴하세요.</AvP_Letter_NewHive_Text>
+  <AvP_Message_HiveReserve>제노모프들이 군락 심부에서 기어 올라오고 있습니다!</AvP_Message_HiveReserve>
+  <AvP_Hive_Reserve>심부 대기 개체: {0} / {1}</AvP_Hive_Reserve>
+  <AvP_Cocoon_Hugged>희생자의 얼굴에 페이스허거가 붙어 있습니다.</AvP_Cocoon_Hugged>
+  <AvP_Cocoon_Impregnated>희생자가 배아를 품고 있습니다.</AvP_Cocoon_Impregnated>
+  <AvP_Cocoon_EggMorph>알로 변하는 중: {0}</AvP_Cocoon_EggMorph>
+  <AvP_Letter_Cocooned_Label>고치에 갇힘: {0}</AvP_Letter_Cocooned_Label>
+  <AvP_Letter_Cocooned_Text>{PAWN_labelShort}이(가) 둥지로 끌려가 레진 고치에 봉인되었습니다. 곧 페이스허거가 {PAWN_objective}에게 다가갈 것입니다.\n\n고치를 선택해 "열기" 명령을 내리거나 부수어 {PAWN_objective}을(를) 구출하세요.</AvP_Letter_Cocooned_Text>
+  <AvP_Letter_EggMorph_Label>알로 변함</AvP_Letter_EggMorph_Label>
+  <AvP_Letter_EggMorph_Text>{PAWN_labelShort}이(가) 고치 안에서 용해되었습니다. {PAWN_pronoun}이(가) 매달려 있던 자리에는 이제 가죽질의 알이 남아 있습니다.</AvP_Letter_EggMorph_Text>
+
+  <!-- Neomorph -->
+  <AvP_Spores_Recharging>포자 재생 중: {0}</AvP_Spores_Recharging>
+
+  <!-- Hive economy -->
+  <AvP_Hive_Economy>젤리: {0} / {1}  |  숙주: {2} / {3}</AvP_Hive_Economy>
+  <AvP_Hive_Hunting>사냥대가 출동했습니다.</AvP_Hive_Hunting>
+  <AvP_Hive_Territory>세력권: 군락 주변 {0}셀. 침입자: {1}.</AvP_Hive_Territory>
+  <AvP_Message_TerritoryWarning>{0}이(가) 제노모프 세력권으로 들어갔습니다. 어둠 속에서 무언가 꿈틀거립니다. 어서 빠져나가세요.</AvP_Message_TerritoryWarning>
+  <AvP_Message_TerritoryIntruder>{0}이(가) 제노모프 세력권에 너무 오래 머물렀습니다. 둥지가 움직이기 시작했습니다.</AvP_Message_TerritoryIntruder>
+  <AvP_Message_HuntParty>제노모프들이 사냥을 위해 군락을 떠났습니다. 목표는 {0}입니다.</AvP_Message_HuntParty>
+  <AvP_Xeno_Satiation>포만감: {0}</AvP_Xeno_Satiation>
+  <AvP_Xeno_Starving>굶주림</AvP_Xeno_Starving>
+  <AvP_Xeno_Kills>처치 수: {0}</AvP_Xeno_Kills>
+  <AvP_Xeno_KillRegen>(재생 +{0})</AvP_Xeno_KillRegen>
+  <AvP_Xeno_ScarHealed>흉터 치유됨</AvP_Xeno_ScarHealed>
+  <AvP_Message_VentEmerge>{0}이(가) 환기구에서 기어 나왔습니다!</AvP_Message_VentEmerge>
+  <AvP_Message_FloorArrived>제노모프들이 맵 밖에서 스며들었습니다: {0}.</AvP_Message_FloorArrived>
+
+  <!-- Dynasties -->
+  <AvP_Xeno_Dynasty>혈통: {0}</AvP_Xeno_Dynasty>
+  <AvP_Dynasty_Label>{0} ({1}세대)</AvP_Dynasty_Label>
+  <AvP_Dynasty_NameFormat>{0} {1} 혈통</AvP_Dynasty_NameFormat>
+  <AvP_Dynasty_Adjectives>검은|핏빛|고요한|굶주린|잿빛|밤의|산성의|고대의|진홍|차가운|공허한|통곡하는|철의|창백한</AvP_Dynasty_Adjectives>
+  <AvP_Dynasty_Nouns>무리|첨탑|아귀|산란|코일|장막|왕좌|하이브|군단|합창|자궁|왕관</AvP_Dynasty_Nouns>
+  <AvP_HostDNA_FromQueen>(퀸 유래)</AvP_HostDNA_FromQueen>
+  <AvP_Message_BloodlineAbsorb>{0}의 퀸이 숙주를 포식하고 그 힘을 흡수했습니다: {1}.</AvP_Message_BloodlineAbsorb>
+
+  <!-- Metamorphosis -->
+  <AvP_Chrysalis_Inspect>변태: {0}</AvP_Chrysalis_Inspect>
+  <AvP_Letter_Chrysalis_Label>제노모프 변태</AvP_Letter_Chrysalis_Label>
+  <AvP_Letter_Chrysalis_Text>{0}이(가) 스스로를 레진 번데기로 감쌌습니다. 안에서 무언가가 자라고 있습니다. 무엇이 나올지는 아무도 모릅니다.\n\n열리기 전에 번데기를 파괴하세요.</AvP_Letter_Chrysalis_Text>
+  <AvP_Letter_Emerged_Label>{0} 우화</AvP_Letter_Emerged_Label>
+  <AvP_Letter_Emerged_Text>번데기가 갈라졌습니다. {0}이(가) 모습을 드러냈습니다.</AvP_Letter_Emerged_Text>
+
+  <!-- Extras -->
+  <AvP_Message_MotionTracker>모션 트래커: 시야 밖에서 움직임 감지. 접촉 신호: {0}.</AvP_Message_MotionTracker>
+  <AvP_MotionTracker_Contacts>이동 접촉 신호: {0}</AvP_MotionTracker_Contacts>
+  <AvP_Letter_StartNest_Label>이곳에 무언가가 살고 있습니다</AvP_Letter_StartNest_Label>
+  <AvP_Letter_StartNest_Text>정착민들이 이 땅에서 기이한 레진 구조물을 발견했습니다. 무언가가 이곳에 둥지를 틀었으며, 결코 우호적이지 않습니다.\n\n거리를 두세요. 둥지 근처에 오래 머무는 자는 사냥당하며, 더 많은 개체가 깊은 곳에서 잠들어 있습니다.</AvP_Letter_StartNest_Text>
+
+  <!-- Settings -->
+  <AvP_Settings_Sound>사운드</AvP_Settings_Sound>
+  <AvP_Settings_SoundVolume>제노모프 사운드 볼륨: {0}</AvP_Settings_SoundVolume>
+  <AvP_Settings_HiveFounding>생존 개체가 새 군락을 창설함</AvP_Settings_HiveFounding>
+  <AvP_Settings_HiveFounding_Desc>군락을 잃은 제노모프가 새 군락을 건설합니다. 드론이나 퀸은 3~5일 뒤, 그 외 성체는 6~10일 뒤에 건설하며 그전까지는 떠돌이로 지냅니다. 비활성화하면 아무도 새 군락을 세우지 않습니다.</AvP_Settings_HiveFounding_Desc>
+  <AvP_Message_HiveSortieStrong>군락이 포효합니다: 제노모프 {1}마리가 {0}을(를) 노리고 출격합니다.</AvP_Message_HiveSortieStrong>
+  <AvP_Message_HiveSortie>제노모프들이 {0}을(를) 향해 군락을 떠났습니다.</AvP_Message_HiveSortie>
+
+
+  <!-- World sites -->
+  <AvP_Settings_World>월드 거점</AvP_Settings_World>
+  <AvP_Settings_WorldSites>조난 신호 및 대군락</AvP_Settings_WorldSites>
+  <AvP_Settings_WorldSites_Desc>정착지 근처에 대군락이 자리 잡고, 버려진 연구 기지에서 조난 신호를 보냅니다. 대군락은 발견하기 전까지 숨겨져 있습니다. 기지의 데이터 드라이브를 확보하면 즉시 위치가 드러나며, 흔적 3개(파괴된 육아 군락, 처치된 팔라틴 등)를 모으거나 45일이 지나면 스스로 위치가 노출됩니다.</AvP_Settings_WorldSites_Desc>
+  <AvP_Settings_GreatHiveThreats>대군락이 제노모프를 파견함</AvP_Settings_GreatHiveThreats>
+  <AvP_Settings_GreatHiveThreats_Desc>대군락이 정착지 근처에 존재하는 동안(발견 여부와 무관하게) 무리를 보냅니다. 첫날부터 떠돌이 페이스허거가 오고, 약 일주일 뒤 배회 무리, 정착민, 약 2주 뒤 습격대가 이어지며 군락이 오래될수록 강해집니다. 가까울수록 더 자주 옵니다. "게스트: 이벤트만" 시작 설정에서는 아무것도 보내지 않습니다.</AvP_Settings_GreatHiveThreats_Desc>
+  <AvP_GreatHive_Inspect>{0}일 전에 자리 잡았습니다. 심장을 파괴하고 엠프리스 를 처치해야 끝납니다.</AvP_GreatHive_Inspect>
+  <AvP_GreatHive_Threatens>이곳의 제노모프가 {0}에 도달합니다.</AvP_GreatHive_Threatens>
+  <AvP_Message_GreatHive_HeartHurt>군락의 심장이 손상되었습니다! 터널 속 모든 제노모프가 몰려옵니다.</AvP_Message_GreatHive_HeartHurt>
+  <AvP_Message_GreatHive_EmpressHurt>엠프리스가 비명을 지릅니다! 군락 전체가 깨어나 침입자를 향해 몰려옵니다.</AvP_Message_GreatHive_EmpressHurt>
+  <AvP_Message_GreatHive_HeartLeft>엠프리스는 죽었지만 군락의 심장은 여전히 고동칩니다. 파괴하세요.</AvP_Message_GreatHive_HeartLeft>
+  <AvP_Message_GreatHive_EmpressLeft>군락의 심장은 파괴되었지만 엠프리스는 살아 있습니다. 처치하세요.</AvP_Message_GreatHive_EmpressLeft>
+  <AvP_Letter_GreatHiveCleared_Label>대군락 파괴됨</AvP_Letter_GreatHiveCleared_Label>
+  <AvP_Letter_GreatHiveCleared_Text>엠프리스가 죽고 군락의 심장이 멈췄습니다. 터널 속 생존 개체들은 미쳐버렸지만, 엠프리스 없이는 파멸할 뿐입니다.\n\n이 군락에서 더 이상 제노모프가 나오지 않습니다. 이것이 사라지면 한동안 새 군락이 나타나지 않고 제노모프도 극히 드물게 목격됩니다.\n\n챙길 수 있는 것을 챙겨 빠져나가세요.</AvP_Letter_GreatHiveCleared_Text>
+  <AvP_Message_XenoPackLeaving>제노모프 무리가 군락으로 돌아가고 있습니다.</AvP_Message_XenoPackLeaving>
+  <AvP_Message_DataStudied>{0}이(가) 데이터를 분석했습니다: 제노모프 연구 +{1}.</AvP_Message_DataStudied>
+  <AvP_Letter_GreatHiveRevealed_Label>대군락 위치 확인됨</AvP_Letter_GreatHiveRevealed_Label>
+  <AvP_Letter_GreatHiveRevealed_Text>기지 기록이 거대한 제노모프 군락을 추적했습니다. 이제 월드 맵에 위치가 표시됩니다.\n\n존재하는 한 제노모프가 계속 쏟아져 나올 것입니다. 끝내려면 군락에 진입해 엠프리스 를 처치하고 심장을 파괴하세요.</AvP_Letter_GreatHiveRevealed_Text>
+
+  <!-- Difficulty: what the player is told -->
+  <AvP_Settings_Difficulty>난이도</AvP_Settings_Difficulty>
+  <AvP_Settings_HiddenEmbryos>발견 전까지 배아 숨김</AvP_Settings_HiddenEmbryos>
+  <AvP_Settings_HiddenEmbryos_Desc>켬(기본값): 제노모프 배아(및 네오모프 포자)가 건강 탭에 표시되지 않습니다. 감염 여부를 확인하려면 의사가 검진을 해야 하며, 기생충학 연구 후 가능한 고통스러운 탐사 시술이 필요합니다. 발견된 배아만 절제할 수 있습니다.\n\n끔: 기존처럼 배아가 항상 표시됩니다. 개발자 모드(갓 모드)에서는 항상 보입니다.</AvP_Settings_HiddenEmbryos_Desc>
+  <AvP_Embryo_UnknownLabel>원인 불명 증세</AvP_Embryo_UnknownLabel>
+  <AvP_Embryo_UnknownDesc>무언가 이상하지만 무엇인지 알 수 없습니다. 검진을 하면 더 자세히 드러납니다.</AvP_Embryo_UnknownDesc>
+  <AvP_Message_ExamFound>{0} 검진 결과: {1} 발견({2}, {3}). 이제 절제할 수 있습니다.</AvP_Message_ExamFound>
+  <AvP_Message_ExamClean>{0} 검진 결과: 이상 없음. 흉부가 깨끗합니다.</AvP_Message_ExamClean>
+
+
+  <!-- Nostromo start, side events, Odyssey -->
+  <AvP_Nostromo_CatName>존시</AvP_Nostromo_CatName>
+  <AvP_Nostromo_KitGuns>무작위 화기 {0}정(산업 기술, 중급 가치)</AvP_Nostromo_KitGuns>
+  <AvP_Nostromo_KitMelee>무작위 근접 무기 {0}개</AvP_Nostromo_KitMelee>
+  <AvP_Nostromo_KitArmor>무작위 방어구 {0}점</AvP_Nostromo_KitArmor>
+  <AvP_Nostromo_KitHelmets>무작위 헬멧 {0}개</AvP_Nostromo_KitHelmets>
+  <AvP_Nostromo_KitClothes>무작위 의류 {0}점</AvP_Nostromo_KitClothes>
+  <AvP_Letter_Nostromo_Label>{0}, 표류선에서 공격받음</AvP_Letter_Nostromo_Label>
+  <AvP_Letter_Nostromo_Text>모두가 목격했습니다. 표류선 화물칸의 알에서 무언가가 튀어나와 {PAWN_labelShort}의 얼굴에 달라붙었습니다. 몇 시간 뒤 떨어져 죽었고, {PAWN_pronoun}은(는) 배고픔을 느낀 채 별일 없다는 듯 깨어났습니다.\n\n아무 일도 아니었을 수 있습니다. 기생충학 연구 후 의사가 {PAWN_objective}을(를) 검진하면 확실히 알 수 있습니다.</AvP_Letter_Nostromo_Text>
+  <AvP_Message_Stowaway>중력선에 작은 무언가가 함께 딸려 왔습니다.</AvP_Message_Stowaway>
+  <AvP_Letter_OrbitalSignal_Label>궤도에서 온 조난 신호</AvP_Letter_OrbitalSignal_Label>
+  <AvP_Letter_OrbitalSignal_Text>통신망이 궤도 연구 플랫폼의 자동 조난 호출을 수신했습니다. 메시지가 반복됩니다. "...격리 위반... 기지 봉쇄... 수신하는 누구라도..."\n\n내부에 풀려난 개체와 함께 기지가 봉쇄되었습니다. 연구 자료와 어쩌면 생존자도 아직 그곳에 있습니다. 가려면 중력선, 셔틀 또는 수송 포드가 필요합니다. 신호는 약 25일 뒤 사라집니다.</AvP_Letter_OrbitalSignal_Text>
+  <AvP_Settings_Stowaways>중력선 밀항자</AvP_Settings_Stowaways>
+  <AvP_Settings_Stowaways_Desc>제노모프나 알이 가까이 있는 상태에서 중력선이 이륙하면 페이스허거가 함께 실려 갈 수 있습니다.</AvP_Settings_Stowaways_Desc>
+  <AvP_Study_NeedsBench>{0}이(가) 필요합니다.</AvP_Study_NeedsBench>
+  <AvP_Letter_QueenEmerges_Label>퀸의 출현</AvP_Letter_QueenEmerges_Label>
+  <AvP_Letter_QueenEmerges_Text>군락 구덩이에서 거대한 무언가가 꿈틀거립니다. 그곳에서 잠들어 있던 둥지의 퀸이 깨어났습니다. 분노에 찬 채 올라오고 있습니다.</AvP_Letter_QueenEmerges_Text>
+  <AvP_Letter_QueenWakes_Label>구덩이를 떠난 퀸</AvP_Letter_QueenWakes_Label>
+  <AvP_Letter_QueenWakes_Text>퀸이 군락 구덩이에서 기어 나왔습니다. 이제 직접 둥지를 돌아다니며 알을 낳으므로 군락이 더 빨리 성장합니다.</AvP_Letter_QueenWakes_Text>
+  <AvP_Letter_SubNestGrew_Label>군락 재생</AvP_Letter_SubNestGrew_Label>
+  <AvP_Letter_SubNestGrew_Text>군락의 심장은 사라졌지만 보조 둥지 하나가 새 군락으로 자랐습니다. 이제 제노모프들이 그곳에 모입니다.</AvP_Letter_SubNestGrew_Text>
+  <AvP_Hive_Outpost>더 큰 군락의 전초기지.</AvP_Hive_Outpost>
+  <AvP_Message_OutpostFounded>제노모프들이 맵의 다른 곳에 새 둥지를 세웠습니다.</AvP_Message_OutpostFounded>
+  <AvP_Letter_BroodHiveCleared_Label>육아 군락 파괴됨</AvP_Letter_BroodHiveCleared_Label>
+  <AvP_Letter_BroodHiveCleared_Text>육아 군락이 전멸했습니다. 퀸이 사라지고 둥지가 파괴되었습니다. 더 이상 아무것도 나오지 않을 것입니다.</AvP_Letter_BroodHiveCleared_Text>
+  <AvP_BroodHive_Inspect>고리: {0}. {1}일째 성장 중.</AvP_BroodHive_Inspect>
+  <AvP_Letter_Migration_Label>군락 확산</AvP_Letter_Migration_Label>
+  <AvP_Letter_Migration_Text>맵의 군락이 한곳에 머물기엔 너무 커졌습니다. 제노모프 몇 마리가 야생으로 빠져나갔고, 정찰대가 정착지에서 약 {0}타일 떨어진 곳에서 자라는 새 둥지를 발견했습니다.\n\n이 육아 군락은 계속 커지며 소규모 무리를 보낼 것입니다. 페이스허거, 레이스, 밤의 스토커 등입니다. 본거지만큼 커지기 전에 파괴하세요.</AvP_Letter_Migration_Text>
+  <AvP_Message_Hardened>{0}이(가) 단련된 상태로 번데기에서 나왔습니다. 같은 제노모프지만 훨씬 강인해졌습니다.</AvP_Message_Hardened>
+
+  <!-- fighting moves -->
+  <AvP_Move_TailStrike>꼬리 강타!</AvP_Move_TailStrike>
+  <AvP_Move_Roar>포효!</AvP_Move_Roar>
+  <AvP_Move_Cleave>휘두르기!</AvP_Move_Cleave>
+  <AvP_Move_Slam>지면 강타!</AvP_Move_Slam>
+  <AvP_Move_Mortar>산성 폭탄!</AvP_Move_Mortar>
+  <AvP_Move_Stomp>짓밟기!</AvP_Move_Stomp>
+  <AvP_Move_Rage>핏빛 광분!</AvP_Move_Rage>
+  <AvP_Move_Paralysed>마비됨</AvP_Move_Paralysed>
+  <AvP_Reason_Roar>프레토리안의 포효</AvP_Reason_Roar>
+  <AvP_Message_Roar>{0}이(가) 포효합니다. 정착민 일부가 전의를 잃고 달아납니다!</AvP_Message_Roar>
+  <AvP_Message_PredalienImplant>{0}이(가) {PAWN_labelShort}에게 배아를 직접 주입했습니다.</AvP_Message_PredalienImplant>
+  <!-- Instincts and the ninth batch of events -->
+  <AvP_Settings_Instincts>본능</AvP_Settings_Instincts>
+  <AvP_Settings_InstinctsOn>본능 활성화</AvP_Settings_InstinctsOn>
+  <AvP_Settings_InstinctDays_Desc>가끔 제노모프 한 마리가 고유한 본능에 사로잡힙니다. 밤에 성벽 아래에서 울부짖고, 반려동물을 사냥하고, 밭을 헤집고, 전선을 갉아먹는 식입니다. 조사 창에는 "본능: ..."으로 표시됩니다. 둥지에서 멀리 떨어진 곳에서는 다른 개체들이 감싸주지 않으며, 충동이 가라앉으면 진정하고 군락으로 돌아갑니다. 다음 발생까지의 시간은 범위 내에서 무작위로 정해집니다. 같은 충동은 가장자리에서 배회하며 들어오는 떠돌이 제노모프(이벤트)에서도 나타납니다. 때로는 군락이 각기 다른 충동을 지닌 여러 마리를 한꺼번에 보내기도 합니다(군락 작전 이벤트).</AvP_Settings_InstinctDays_Desc>
+
+  <AvP_Instinct_Over>{0}이(가) 진정하고 돌아가고 있습니다.</AvP_Instinct_Over>
+  <AvP_Instinct_Msg_Howl>성벽 밖에서 무언가가 울부짖으며 여기저기 벽을 긁고 있습니다.</AvP_Instinct_Msg_Howl>
+  <AvP_Instinct_Msg_PetHunt>제노모프({0})가 {1}을(를) 사냥하고 있습니다! 목표에 닿기 위해 벽을 부술 것입니다.</AvP_Instinct_Msg_PetHunt>
+  <AvP_Instinct_Msg_Crops>제노모프({0})가 농작물을 짓이기고 있습니다.</AvP_Instinct_Msg_Crops>
+  <AvP_Instinct_Msg_Power>무언가가 전력망을 뜯고 있습니다: {1}.</AvP_Instinct_Msg_Power>
+  <AvP_Instinct_Msg_Thief>제노모프({0})가 저장 구역에서 {1}을(를) 끌고 가고 있습니다.</AvP_Instinct_Msg_Thief>
+  <AvP_Instinct_Msg_Watcher>제노모프({0})가 어둠 속에서 {1}을(를) 지켜보고 있습니다.</AvP_Instinct_Msg_Watcher>
+  <AvP_Instinct_Msg_Lights>무언가가 조명을 부수고 있습니다: {1}.</AvP_Instinct_Msg_Lights>
+  <AvP_Instinct_Msg_Challenge>어린 제노모프({0})가 {1}에게 맞대결을 걸었습니다. 홀로 달려듭니다.</AvP_Instinct_Msg_Challenge>
+  <AvP_Instinct_Msg_ChallengeWon>{0}이(가) {1}을(를) 쓰러뜨리고 단련된 모습으로 싸움에서 빠져나옵니다.</AvP_Instinct_Msg_ChallengeWon>
+  <AvP_Instinct_Msg_Guests>제노모프({0})가 손님 {1}을(를) 사냥하고 있습니다!</AvP_Instinct_Msg_Guests>
+  <AvP_Instinct_Msg_Mark>드론이 정착지 근처 지면에 영역 표시를 남기고 있습니다.</AvP_Instinct_Msg_Mark>
+  <AvP_Instinct_Msg_Egg>드론이 알을 안고 정착지 쪽으로 이동하고 있습니다.</AvP_Instinct_Msg_Egg>
+
+  <AvP_Letter_Stray_Label>떠돌이 제노모프</AvP_Letter_Stray_Label>
+  <AvP_Letter_Stray_Text>외로운 제노모프({0}) 한 마리가 맵에 들어왔습니다. 평소 사냥과는 다른 움직임입니다. 무언가에 이끌리고 있습니다.</AvP_Letter_Stray_Text>
+  <AvP_Instinct_Stray_Howl>성벽을 따라 어둠 속에 머뭅니다. 오늘 밤 울부짖음과 할큄 소리가 날 것입니다. 동이 트면 떠납니다.</AvP_Instinct_Stray_Howl>
+  <AvP_Instinct_Stray_PetHunt>동물 중 한 마리의 냄새를 맡았으며 벽 앞에서도 멈추지 않을 것입니다.</AvP_Instinct_Stray_PetHunt>
+  <AvP_Instinct_Stray_Crops>밭 쪽으로 향하고 있습니다.</AvP_Instinct_Stray_Crops>
+  <AvP_Instinct_Stray_Power>전선과 발전기의 웅웅거리는 소리에 이끌렸습니다.</AvP_Instinct_Stray_Power>
+  <AvP_Instinct_Stray_Thief>식량 비축고 냄새를 맡았습니다.</AvP_Instinct_Stray_Thief>
+  <AvP_Instinct_Stray_Watcher>어둠 속에 홀로 있는 대상을 찾고 있습니다. 지금은 지켜보기만 합니다.</AvP_Instinct_Stray_Watcher>
+  <AvP_Instinct_Stray_Lights>정착지의 불빛이 개체를 자극해 분노하게 만든 듯합니다.</AvP_Instinct_Stray_Lights>
+  <AvP_Instinct_Stray_Challenge>가장 강한 상대를 찾아 나선 어린 개체입니다.</AvP_Instinct_Stray_Challenge>
+  <AvP_Instinct_Stray_Guests>영지 내 외부인들을 추적하고 있습니다.</AvP_Instinct_Stray_Guests>
+  <AvP_Instinct_Stray_Mark>레진을 지니고 있습니다. 정착지 근처 땅을 차지하려는 의도입니다.</AvP_Instinct_Stray_Mark>
+  <AvP_Instinct_Stray_Spores>포자를 가득 품은 네오모프가 밭과 정원으로 향하고 있습니다.</AvP_Instinct_Stray_Spores>
+
+  <AvP_Message_SettlersFounded>대군락의 개척 무리가 맵에 둥지를 세웠습니다.</AvP_Message_SettlersFounded>
+  <AvP_Letter_GHSettleWorld_Label>대군락 확산</AvP_Letter_GHSettleWorld_Label>
+  <AvP_Letter_GHSettleWorld_Text>대군락 무리의 일부가 정착지에서 약 {0}타일 떨어진 곳에 자리 잡았습니다. 그곳에서 새 둥지가 자라며 독자적인 습격대를 보낼 것입니다.\n\n월드 맵에 표시되어 있습니다. 크게 자라기 전에 파괴하세요.</AvP_Letter_GHSettleWorld_Text>
+  <AvP_Letter_GHSettleMap_Label>대군락의 개척 무리</AvP_Letter_GHSettleMap_Label>
+  <AvP_Letter_GHSettleMap_Text>대군락에서 나온 제노모프 무리가 맵에 진입했습니다. 공격하려는 것이 아니라 구덩이에 잠든 퀸과 함께 새 둥지를 틀 조용한 곳을 찾고 있습니다.\n\n이동 중에 막아내세요. 그렇지 않으면 곧 이 일대에 독자적인 군락이 생깁니다.</AvP_Letter_GHSettleMap_Text>
+
+  <AvP_Letter_Survivor_Label>고치 속 생존자</AvP_Letter_Survivor_Label>
+  <AvP_Letter_Survivor_Text>야외의 레진 고치에서 도움을 요청하는 목소리가 들립니다. {PAWN_nameDef}이(가) 아직 살아 있습니다.\n\n고치를 열면 {PAWN_pronoun}이(가) 정착지에 합류합니다. 지체하지 마세요. 약 하루 반 뒤 고치가 수감자를 알로 바꿔버립니다. {PAWN_objective} 안에 이미 무언가 자라고 있다면 시간은 더 짧습니다. 주변의 알을 조심하세요.</AvP_Letter_Survivor_Text>
+  <AvP_Letter_SurvivorJoins_Label>{0} 합류</AvP_Letter_SurvivorJoins_Label>
+  <AvP_Letter_SurvivorJoins_Text>{PAWN_nameDef}이(가) 고치에서 풀려났으며 감사의 뜻으로 정착지에 남습니다.\n\n배아 감염 여부를 검진해 보는 편이 좋습니다.</AvP_Letter_SurvivorJoins_Text>
+  <AvP_Cocoon_Survivor>안에서 누군가 살아 도움을 요청하고 있습니다.</AvP_Cocoon_Survivor>
+
+  <AvP_Message_SwarmOver>군락의 군집 공세가 끝났습니다. 이제 더 강해졌습니다.</AvP_Message_SwarmOver>
+
+  <!-- v14: traits line, charge, undying, black blood, synthetics -->
+  <AvP_Xeno_Undying>다시 일어납니다!</AvP_Xeno_Undying>
+  <AvP_Message_XenoUndying>{0}이(가) 죽음에서 되살아났습니다.</AvP_Message_XenoUndying>
+  <AvP_Move_Charge>돌진!</AvP_Move_Charge>
+  <AvP_Move_Dodged>회피함</AvP_Move_Dodged>
+  <AvP_Xeno_Features>특성: {0}</AvP_Xeno_Features>
+  <AvP_Feat_More>(+{0}개 더)</AvP_Feat_More>
+  <AvP_Feat_Charge>돌진</AvP_Feat_Charge>
+  <AvP_Feat_Tail>꼬리 강타</AvP_Feat_Tail>
+  <AvP_Feat_Snare>레진 침</AvP_Feat_Snare>
+  <AvP_Feat_LongLeap>도약 공격</AvP_Feat_LongLeap>
+  <AvP_Feat_Roar>포효</AvP_Feat_Roar>
+  <AvP_Feat_Crest>아군 보호</AvP_Feat_Crest>
+  <AvP_Feat_Cleave>휘두르기</AvP_Feat_Cleave>
+  <AvP_Feat_Slam>지면 강타</AvP_Feat_Slam>
+  <AvP_Feat_Mortar>산성 박격</AvP_Feat_Mortar>
+  <AvP_Feat_AcidSpit>산성 침</AvP_Feat_AcidSpit>
+  <AvP_Feat_Implant>배아 주입</AvP_Feat_Implant>
+  <AvP_Feat_BleedBite>출혈 교상</AvP_Feat_BleedBite>
+  <AvP_Feat_Spores>사망 시 포자 방출</AvP_Feat_Spores>
+  <AvP_Feat_AllMoves>모든 카스트 기술</AvP_Feat_AllMoves>
+  <AvP_Feat_Stealth>어둠 속 은신</AvP_Feat_Stealth>
+  <AvP_Feat_Ghost>유령 망토</AvP_Feat_Ghost>
+  <AvP_Feat_Eggs>산란</AvP_Feat_Eggs>
+  <AvP_Feat_Leap>도약</AvP_Feat_Leap>
+  <AvP_Feat_FireSpit>화염 침</AvP_Feat_FireSpit>
+  <AvP_Feat_FrostSpit>냉기 침</AvP_Feat_FrostSpit>
+  <AvP_Feat_ShardSpit>파편 발사</AvP_Feat_ShardSpit>
+  <AvP_Feat_EmpSpit>EMP 침</AvP_Feat_EmpSpit>
+  <AvP_Feat_Blink>점멸</AvP_Feat_Blink>
+  <AvP_Feat_Rage>핏빛 광분</AvP_Feat_Rage>
+  <AvP_Feat_Pack>무리 사냥</AvP_Feat_Pack>
+  <AvP_Feat_NoStun>기절 떨쳐냄</AvP_Feat_NoStun>
+  <AvP_Feat_Venom>마비 독</AvP_Feat_Venom>
+  <AvP_Feat_Undying>사망 후 부활</AvP_Feat_Undying>
+  <AvP_Feat_Stomp>짓밟기</AvP_Feat_Stomp>
+  <AvP_Feat_Fly>벽 너머 비행</AvP_Feat_Fly>
+  <AvP_Feat_Brood>페이스허거 투하</AvP_Feat_Brood>
+  <AvP_Feat_Volatile>사망 시 폭발</AvP_Feat_Volatile>
+  <AvP_Feat_Burrow>굴착</AvP_Feat_Burrow>
+  <AvP_Feat_Builder>고속 건설</AvP_Feat_Builder>
+  <AvP_Feat_Howl>사이킥 포효</AvP_Feat_Howl>
+  <AvP_Feat_Quench>소화</AvP_Feat_Quench>
+  <AvP_Feat_Brace>사격 방어 자세</AvP_Feat_Brace>
+  <AvP_Feat_HitFire>타격 시 발화</AvP_Feat_HitFire>
+  <AvP_Feat_HitStun>타격 시 기절</AvP_Feat_HitStun>
+  <AvP_Feat_HitHediff>타격 시 {0} 유발</AvP_Feat_HitHediff>
+  <AvP_Feat_ColdHardy>내한성</AvP_Feat_ColdHardy>
+  <AvP_Feat_Regen>재생</AvP_Feat_Regen>
+  <AvP_Feat_LowPain>죽을 때까지 투쟁</AvP_Feat_LowPain>
+  <AvP_Feat_HighPain>부상에 쉽게 쓰러짐</AvP_Feat_HighPain>
+  <AvP_Feat_LowBleed>적은 출혈</AvP_Feat_LowBleed>
+  <AvP_Feat_FireResist>내화성</AvP_Feat_FireResist>
+  <AvP_Feat_FireWeak>화염 공포</AvP_Feat_FireWeak>
+  <AvP_FeatStat_MeleeDamageFactor>피해량</AvP_FeatStat_MeleeDamageFactor>
+  <AvP_FeatStat_IncomingDamageFactor>받는 피해</AvP_FeatStat_IncomingDamageFactor>
+  <AvP_FeatStat_MoveSpeed>이동 속도</AvP_FeatStat_MoveSpeed>
+  <AvP_FeatStat_ArmorRating_Sharp>관통 방어력</AvP_FeatStat_ArmorRating_Sharp>
+  <AvP_FeatStat_ArmorRating_Blunt>둔기 방어력</AvP_FeatStat_ArmorRating_Blunt>
+  <AvP_FeatStat_ArmorRating_Heat>열 방어력</AvP_FeatStat_ArmorRating_Heat>
+  <AvP_FeatStat_MeleeDodgeChance>회피율</AvP_FeatStat_MeleeDodgeChance>
+  <AvP_FeatStat_MeleeHitChance>명중률</AvP_FeatStat_MeleeHitChance>
+  <AvP_FeatStat_PsychicSensitivity>사이킥 감수성</AvP_FeatStat_PsychicSensitivity>
+  <AvP_FeatStat_ShootingAccuracyPawn>조준</AvP_FeatStat_ShootingAccuracyPawn>
+  <AvP_BlackBlood_Revealed>노출됨</AvP_BlackBlood_Revealed>
+  <AvP_Message_BlackBloodRevealed>{PAWN_labelShort}이(가) 군락을 공격했습니다. 이제 제노모프들은 {PAWN_objective}을(를) 동족으로 여기지 않습니다.</AvP_Message_BlackBloodRevealed>
+  <AvP_Letter_BlackBloodBurst_Label>흑혈</AvP_Letter_BlackBloodBurst_Label>
+  <AvP_Letter_BlackBloodBurst>{PAWN_nameDef}의 혈액 속 흑혈 혈청은 {PAWN_objective}과(와) 함께 죽지 않았습니다. 시신이 갈라지며 검은 포자 구름 속에서 네오모프가 기어 나왔습니다.</AvP_Letter_BlackBloodBurst>
+  <AvP_SynthNames>애시, 비숍, 데이비드, 월터, 콜, 앤디, 룩, 케이, 마더, 할, 페이스, 라일, 아든, 션, 리플리, 웨이랜드, 헨리, 엘리스, 노아, 콜</AvP_SynthNames>
+  <AvP_Synth_BurnFood>바이오리액터에서 {0} 소각</AvP_Synth_BurnFood>
+  <AvP_Synth_NoBlood>{PAWN_labelShort}에게는 혈액이 없습니다.</AvP_Synth_NoBlood>
+  <AvP_Synth_NoCell>전력 셀이 파괴되었습니다: 충전량이 {0}배 더 빨리 소모됩니다.</AvP_Synth_NoCell>
+  <AvP_Synth_NoComponent>수리에 필요한 부품이 없습니다</AvP_Synth_NoComponent>
+  <AvP_Feat_Aura>엠프리스의 부름</AvP_Feat_Aura>
+  <AvP_Feat_AcidShell>산성 외피</AvP_Feat_AcidShell>
+  <AvP_Feat_Scream>부상 비명</AvP_Feat_Scream>
+  <AvP_Feat_Guard>프레토리안 호위</AvP_Feat_Guard>
+  <AvP_Feat_Dynasty>혈통</AvP_Feat_Dynasty>
+  <AvP_Feat_DeathClutch>최후의 산란</AvP_Feat_DeathClutch>
+  <AvP_Synth_NeedCrafting>합성인 수리에는 제작 기술 {0}이(가) 필요합니다</AvP_Synth_NeedCrafting>
+  <AvP_DataDrive_HiveKnown>대군락이 이미 월드 맵에 표시되어 있습니다</AvP_DataDrive_HiveKnown>
+  <AvP_DataDrive_SitesOff>모드 설정에서 월드 거점이 꺼져 있습니다</AvP_DataDrive_SitesOff>
+  <AvP_DataDrive_NoPlace>기록이 너무 손상되어 군락 위치를 파악할 수 없습니다.</AvP_DataDrive_NoPlace>
+  <AvP_Settings_RimHud>RimHUD: 제노모프 패널</AvP_Settings_RimHud>
+  <AvP_Settings_RimHud_Desc>RimHUD에 포만감, 처치 수, 재생 보너스를 추가합니다. 숙주 DNA, 혈통, 능력은 적응 탭에서 확인하세요. RimHUD 레이아웃 편집기에서 "제노모프 정보"를 직접 배치하거나 제외하려면 이 옵션을 끄세요.</AvP_Settings_RimHud_Desc>
+  <AvP_Xeno_ShrugsOff>대수롭지 않게 넘김</AvP_Xeno_ShrugsOff>
+  <AvP_Move_AcidBurst>산성 분출!</AvP_Move_AcidBurst>
+  <AvP_Move_Trip>넘어뜨림!</AvP_Move_Trip>
+  <AvP_Move_Blind>눈에 산성액!</AvP_Move_Blind>
+  <AvP_Move_HiveCall>군락이 응답합니다!</AvP_Move_HiveCall>
+  <AvP_Move_Brood>구덩이에서 솟아오름!</AvP_Move_Brood>
+  <AvP_Move_Clutch>산란!</AvP_Move_Clutch>
+  <AvP_Move_Marked>표식당함!</AvP_Move_Marked>
+  <AvP_Move_Vanish>사라짐!</AvP_Move_Vanish>
+  <AvP_Move_Ambush>기습!</AvP_Move_Ambush>
+  <AvP_Message_HiveCall>{0}이(가) 포효하자 군락 전체가 달려옵니다!</AvP_Message_HiveCall>
+  <AvP_Trap_Sprung>레진에 갇힘!</AvP_Trap_Sprung>
+  <AvP_Trap_SpottedMote>덫!</AvP_Trap_SpottedMote>
+  <AvP_Message_TrapSpotted>{PAWN_labelShort}이(가) 레진 사이에 숨겨진 레진 덫을 발견했습니다.</AvP_Message_TrapSpotted>
+  <AvP_Trap_HiddenDev>숨김</AvP_Trap_HiddenDev>
+  <AvP_Feat_Blind>실명 침</AvP_Feat_Blind>
+  <AvP_Feat_Trip>걸어 넘어뜨리기</AvP_Feat_Trip>
+  <AvP_Feat_HiveCall>군락 소집</AvP_Feat_HiveCall>
+
+</LanguageData>
